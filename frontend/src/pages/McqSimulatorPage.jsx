@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { mcqAPI, catalogAPI, aiAPI } from '../api/client';
@@ -88,6 +88,80 @@ export const McqSimulatorPage = () => {
     closeAllModals();
     setter(true);
   };
+
+  const isSubmittingRef = useRef(false);
+
+  const handleTutorSelect = useCallback((q, optKey) => {
+    if (tutorUserAnswers[q.id]) return;
+    setTutorUserAnswers((prev) => ({ ...prev, [q.id]: optKey }));
+
+    if (optKey === q.correct_option) {
+      playSuccessChime();
+      setTutorStreak((prev) => prev + 1);
+      setFloatingXp((prev) => [...prev, { id: Date.now() + Math.random(), qId: q.id }]);
+      setTimeout(() => {
+        setFloatingXp((prev) => prev.slice(1));
+      }, 1200);
+
+
+    } else {
+      playWrongThud();
+      setTutorStreak(0);
+      setShakingQuestionId(q.id);
+      setTimeout(() => setShakingQuestionId(null), 500);
+    }
+  }, [tutorUserAnswers]);
+
+  const handleSubmitExam = useCallback(async () => {
+    // Ref guard (not state) so two near-simultaneous calls can never both pass.
+    if (isSubmittingRef.current) return;
+    isSubmittingRef.current = true;
+    setIsSubmitting(true);
+    setSubmissionError(null);
+    try {
+      const submissionList = mcqs.map((q) => ({
+        mcq_id: q.id,
+        selected_option: examAnswers[q.id] || null,
+      }));
+
+      const res = await mcqAPI.submitSimulator({
+        attempt_id: attemptId,
+        subject_id: selectedSubjectId ? Number(selectedSubjectId) : undefined,
+        unit_id: selectedUnitId ? Number(selectedUnitId) : undefined,
+        has_negative_marking: hasNegativeMarking,
+        time_taken_seconds: (mcqs.length || 20) * 60 - timeLeft,
+        answers: submissionList,
+      });
+
+      setExamResult(res.data);
+      setExamSubmitted(true);
+      setExamActive(false);
+
+      if (activeRoomCode) {
+        mcqAPI.submitChallengeRoom(activeRoomCode, {
+          attempt_id: res.data.attempt_id
+        }).then((lRes) => {
+          setRoomLeaderboard(lRes.data);
+        }).catch((err) => console.error(err));
+      }
+
+      if (res.data?.score_percentage >= 50) {
+        playLevelUpChime();
+        triggerConfettiBurst();
+      }
+    } catch (err) {
+      setSubmissionError(err.response?.data?.detail || 'Submission failed. Your answers are still available; please retry.');
+    } finally {
+      isSubmittingRef.current = false;
+      setIsSubmitting(false);
+    }
+  }, [mcqs, examAnswers, attemptId, selectedSubjectId, selectedUnitId, hasNegativeMarking, timeLeft, activeRoomCode]);
+
+  // Always points at the latest handleSubmitExam so the timer never calls a stale copy.
+  const submitRef = useRef(handleSubmitExam);
+  useEffect(() => {
+    submitRef.current = handleSubmitExam;
+  });
 
   // Global Escape key listener to close modals
   useEffect(() => {
@@ -203,23 +277,23 @@ export const McqSimulatorPage = () => {
     loadContent();
   }, [mode, selectedSubjectId, selectedUnitId, questionType, difficulty, activeRoomCode]);
 
-  // Exam / OMR Countdown Timer
+  // Exam / OMR Countdown Timer. The interval only depends on whether the clock
+  // is running, so it is not torn down and recreated on every tick.
+  const isExamType = mode === 'exam' || mode === 'omr';
+  const timerRunning = isExamType && examActive && !examSubmitted && timeLeft > 0;
   useEffect(() => {
-    let timer;
-    if ((mode === 'exam' || mode === 'omr') && examActive && !examSubmitted && timeLeft > 0) {
-      timer = setInterval(() => {
-        setTimeLeft((prev) => {
-          if (prev <= 1) {
-            clearInterval(timer);
-            handleSubmitExam();
-            return 0;
-          }
-          return prev - 1;
-        });
-      }, 1000);
-    }
+    if (!timerRunning) return undefined;
+    const timer = setInterval(() => {
+      setTimeLeft((prev) => (prev > 0 ? prev - 1 : 0));
+    }, 1000);
     return () => clearInterval(timer);
-  }, [mode, examActive, examSubmitted, timeLeft]);
+  }, [timerRunning]);
+
+  // Auto-submit exactly once when the clock expires, using the latest answers.
+  const timeExpired = isExamType && examActive && !examSubmitted && mcqs.length > 0 && timeLeft === 0;
+  useEffect(() => {
+    if (timeExpired) submitRef.current();
+  }, [timeExpired]);
 
   // Keyboard Shortcuts (1/A, 2/B, 3/C, 4/D, ArrowRight/Enter, ArrowLeft, F)
   useEffect(() => {
@@ -228,7 +302,6 @@ export const McqSimulatorPage = () => {
       if (['INPUT', 'TEXTAREA', 'SELECT'].includes(tag)) return;
       const key = e.key.toUpperCase();
       const currentQ = mcqs[currentIndex];
-      const isExamType = mode === 'exam' || mode === 'omr';
 
       // Option Selection Shortcuts
       if (['A', '1'].includes(key) && currentQ) {
@@ -276,7 +349,7 @@ export const McqSimulatorPage = () => {
 
     window.addEventListener('keydown', handleKeyShortcut);
     return () => window.removeEventListener('keydown', handleKeyShortcut);
-  }, [currentIndex, mcqs, mode, examActive, examSubmitted, tutorUserAnswers]);
+  }, [currentIndex, mcqs, mode, isExamType, examActive, examSubmitted, handleTutorSelect]);
 
   const handleStartExam = async () => {
     try {
@@ -294,27 +367,6 @@ export const McqSimulatorPage = () => {
     setExamFlags({});
     setCurrentIndex(0);
     setTimeLeft((mcqs.length || 20) * 60);
-  };
-
-  const handleTutorSelect = (q, optKey) => {
-    if (tutorUserAnswers[q.id]) return;
-    setTutorUserAnswers((prev) => ({ ...prev, [q.id]: optKey }));
-
-    if (optKey === q.correct_option) {
-      playSuccessChime();
-      setTutorStreak((prev) => prev + 1);
-      setFloatingXp((prev) => [...prev, { id: Date.now() + Math.random(), qId: q.id }]);
-      setTimeout(() => {
-        setFloatingXp((prev) => prev.slice(1));
-      }, 1200);
-
-
-    } else {
-      playWrongThud();
-      setTutorStreak(0);
-      setShakingQuestionId(q.id);
-      setTimeout(() => setShakingQuestionId(null), 500);
-    }
   };
 
   const calculateUniversityGrade = (percentage) => {
@@ -348,48 +400,6 @@ export const McqSimulatorPage = () => {
     setTimeLeft(missedList.length * 60);
     setExamSubmitted(false);
     setExamActive(true);
-  };
-
-  const handleSubmitExam = async () => {
-    if (isSubmitting) return;
-    setIsSubmitting(true);
-    setSubmissionError(null);
-    try {
-      const submissionList = mcqs.map((q) => ({
-        mcq_id: q.id,
-        selected_option: examAnswers[q.id] || null,
-      }));
-
-      const res = await mcqAPI.submitSimulator({
-        attempt_id: attemptId,
-        subject_id: selectedSubjectId ? Number(selectedSubjectId) : undefined,
-        unit_id: selectedUnitId ? Number(selectedUnitId) : undefined,
-        has_negative_marking: hasNegativeMarking,
-        time_taken_seconds: (mcqs.length || 20) * 60 - timeLeft,
-        answers: submissionList,
-      });
-
-      setExamResult(res.data);
-      setExamSubmitted(true);
-      setExamActive(false);
-
-      if (activeRoomCode) {
-        mcqAPI.submitChallengeRoom(activeRoomCode, {
-          attempt_id: res.data.attempt_id
-        }).then((lRes) => {
-          setRoomLeaderboard(lRes.data);
-        }).catch((err) => console.error(err));
-      }
-
-      if (res.data?.score_percentage >= 50) {
-        playLevelUpChime();
-        triggerConfettiBurst();
-      }
-    } catch (err) {
-      setSubmissionError(err.response?.data?.detail || 'Submission failed. Your answers are still available; please retry.');
-    } finally {
-      setIsSubmitting(false);
-    }
   };
 
   const handleDeleteMistake = async (id) => {
