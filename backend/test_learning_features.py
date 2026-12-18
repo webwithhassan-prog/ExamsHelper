@@ -8,6 +8,7 @@ from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
 from app.database import Base, get_db
 from app.main import app
+from test_support import seeded_engine
 from app.models import User, Subject, StudyUnit, MCQQuestion, QuestionReview, StudentProgress, LearningPlan
 from app.seeds.main_seed import run_all_seeds
 from app.security import get_current_student, get_current_admin
@@ -16,11 +17,9 @@ from app.services.learning_planner import record_review, plan_summary
 
 class LearningFeatureTests(unittest.TestCase):
     def setUp(self):
-        self.engine = create_engine('sqlite://', connect_args={'check_same_thread': False}, poolclass=StaticPool)
-        Base.metadata.create_all(self.engine)
+        self.engine = seeded_engine(migrate=False)
         self.sessions = sessionmaker(bind=self.engine)
         with self.sessions() as db:
-            run_all_seeds(db)
             db.add_all([User(id=901, full_name='Student', phone_number='test-one', hashed_password='unused', role='student'),
                         User(id=902, full_name='Other', phone_number='test-two', hashed_password='unused', role='student'),
                         User(id=903, full_name='Admin', phone_number='test-admin', hashed_password='unused', role='admin')])

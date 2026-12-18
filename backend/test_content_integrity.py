@@ -7,6 +7,7 @@ from fastapi.testclient import TestClient
 from app.database import Base, get_db
 from app.models import Subject, StudyUnit, MCQQuestion, User, StudentProgress
 from app.main import app
+from test_support import seeded_engine
 from app.content_migrations import migrate_content_schema
 from app.seeds.main_seed import run_all_seeds
 from app.services.content_quality import question_problem
@@ -19,12 +20,8 @@ from app.utils.cache import ttl_cache
 
 class ContentIntegrityTests(unittest.TestCase):
     def setUp(self):
-        self.engine = create_engine("sqlite://", connect_args={"check_same_thread": False}, poolclass=StaticPool)
-        Base.metadata.create_all(self.engine)
-        migrate_content_schema(self.engine)
+        self.engine = seeded_engine(migrate=True)
         self.sessions = sessionmaker(bind=self.engine)
-        with self.sessions() as db:
-            run_all_seeds(db)
         def request_db():
             with self.sessions() as db:
                 db.info["public_content"] = True
