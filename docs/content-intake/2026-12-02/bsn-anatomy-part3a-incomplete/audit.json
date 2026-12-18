@@ -1,0 +1,52 @@
+{
+  "source_sha256": "7e2e184bf894be13f2b0ad50f9f971704fc5e7f673ba2a2864c27087f06b38f9",
+  "extracted_count": 25,
+  "ids": [
+    "LOCAL-UHS-006__Q000246",
+    "LOCAL-UHS-006__Q000247",
+    "LOCAL-UHS-006__Q000248",
+    "LOCAL-UHS-006__Q000249",
+    "LOCAL-UHS-006__Q000250",
+    "LOCAL-UHS-006__Q000251",
+    "LOCAL-UHS-006__Q000252",
+    "LOCAL-UHS-006__Q000253",
+    "LOCAL-UHS-006__Q000254",
+    "LOCAL-UHS-006__Q000255",
+    "LOCAL-UHS-006__Q000256",
+    "LOCAL-UHS-006__Q000257",
+    "LOCAL-UHS-006__Q000258",
+    "LOCAL-UHS-006__Q000259",
+    "LOCAL-UHS-006__Q000260",
+    "LOCAL-UHS-006__Q000261",
+    "LOCAL-UHS-006__Q000262",
+    "LOCAL-UHS-006__Q000263",
+    "LOCAL-UHS-006__Q000264",
+    "LOCAL-UHS-006__Q000265",
+    "LOCAL-UHS-006__Q000266",
+    "LOCAL-UHS-006__Q000267",
+    "LOCAL-UHS-006__Q000268",
+    "LOCAL-UHS-006__Q000269",
+    "LOCAL-UHS-006__Q000270"
+  ],
+  "missing_id_range": null,
+  "missing_count": 0,
+  "unresolved_source_ids": [
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S25",
+    "S30"
+  ],
+  "exact_stem_matches_with_prior_drafts": [],
+  "answer_distribution": {
+    "A": 11,
+    "B": 8,
+    "C": 6
+  },
+  "contiguous_checkpoint_unchanged": "LOCAL-UHS-006__Q000271",
+  "database_writes": 0,
+  "status": "superseded_by_complete_package_not_counted_twice",
+  "replacement_package": "bsn-anatomy-package-221-270",
+  "old_source_registry_resolution": "Not inferred; replacement JSON has its own registry."
+}

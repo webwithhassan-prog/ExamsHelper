@@ -1,0 +1,934 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 1,
+    "target_unique_items": 10000,
+    "actual_item_count": 20,
+    "previous_last_id": null,
+    "next_id": "LOCAL-UHS-006__Q000021"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Search snippets confirmed Units I to X topic titles for Basic Anatomy; full PDF was not directly opened, so exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Search snippets confirmed nursing faculty training on MCQ-based assessment; full PDF was not opened and paper blueprint rules remain unverified."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Confirms separate 4-Year BSN (PNC and HEC) listing distinct from Post-RN BSN; full 4-Year BSN PDF was not directly opened."
+    },
+    {
+      "source_id": "S4",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 1.6 Anatomical Terminology",
+      "locator": "Section 1.6 Anatomical Terminology",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports standard anatomical position, body planes, directional terms, and dorsal/ventral body cavity organization."
+    },
+    {
+      "source_id": "S5",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.1 Types of Tissues",
+      "locator": "Section 4.1 Types of Tissues",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports the four primary tissue types and classification of epithelial versus connective tissue membranes."
+    },
+    {
+      "source_id": "S6",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.2 Epithelial Tissue",
+      "locator": "Section 4.2 Epithelial Tissue",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports simple squamous epithelium, mesothelium, endothelium, pseudostratified ciliated columnar epithelium, and goblet cells."
+    },
+    {
+      "source_id": "S7",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.3 Connective Tissue Supports and Protects",
+      "locator": "Section 4.3 Connective Tissue Supports and Protects",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports collagen, elastic, and reticular connective tissue fibers and their mechanical roles in ligaments and soft organs."
+    },
+    {
+      "source_id": "S8",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 19.1 Heart Anatomy",
+      "locator": "Section 19.1 Heart Anatomy",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports heart position in the mediastinum, pericardial layers and epicardium, pulmonary and systemic circulation, and mitral papillary muscles."
+    },
+    {
+      "source_id": "S9",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 22.1 Organs and Structures of the Respiratory System",
+      "locator": "Section 22.1 Organs and Structures of the Respiratory System",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports conducting versus respiratory zones, pharynx-larynx-esophagus orientation, bronchiole smooth muscle walls, and respiratory epithelium."
+    },
+    {
+      "source_id": "S10",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 22.2 The Lungs",
+      "locator": "Section 22.2 The Lungs",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports right versus left lung lobes, cardiac notch, hilum, and visceral/parietal pleura compartmentalization."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000001",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the upper-limb orientation that defines standard anatomical position for accurate surface documentation.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A first-year nursing student documents a superficial skin abrasion on the anterior surface of a patient's forearm. According to standard anatomical position, which upper-limb orientation defines that anterior surface?",
+      "options": [
+        "Arms hanging at the sides with palms facing medially toward the thighs",
+        "Arms hanging at the sides with palms facing anteriorly and thumbs pointing laterally",
+        "Elbows flexed to ninety degrees with palms facing superiorly toward the ceiling",
+        "Arms extended laterally at shoulder height with palms facing posteriorly"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Relaxed standing posture places the palms against the thighs (medially), which rotates the radius across the ulna and does not represent standard anatomical position.",
+        "Standard anatomical position requires the body upright with arms at the sides and forearms supinated so the palms face forward (anteriorly) and thumbs point laterally, establishing a fixed reference for anterior forearm surfaces.",
+        "Flexing the elbows changes limb joint alignment and is not part of the universal anatomical reference posture.",
+        "Abducting the arms to shoulder height with pronated, posteriorly facing palms reverses the standard reference orientation of the forearm."
+      ],
+      "foundation_to_review": "Standard anatomical position provides a single fixed reference frame (upright stance, feet parallel, supinated forearms with palms forward) so directional terms remain unambiguous across clinicians.",
+      "common_misconception": "Assuming the relaxed natural standing posture (palms facing the thighs) is the standard anatomical position.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "source_locator": "Section 1.6 Anatomical Terminology",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "anatomical_position|upper_limb_supination_reference|relaxed_posture_confusion|forearm_documentation",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000002",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match a described anatomical section of the thorax to its corresponding body plane.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "A thoracic cross-sectional diagram displays both the right and left lungs alongside the heart in a view that separates the anterior chest wall from the posterior vertebral column. Along which anatomical plane is this section oriented?",
+      "options": [
+        "Midsagittal plane",
+        "Parasagittal plane",
+        "Transverse plane",
+        "Frontal (coronal) plane"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "A midsagittal (median) plane runs vertically down the midline to divide the body into equal right and left halves rather than separating anterior from posterior structures.",
+        "A parasagittal plane divides the body vertically into unequal right and left portions, so a single slice cannot display both lungs symmetrically side by side.",
+        "A transverse (horizontal) plane divides the body into superior and inferior portions rather than separating the anterior chest wall from the posterior spine.",
+        "A frontal (coronal) plane runs vertically from side to side, dividing the thorax into anterior and posterior sections and displaying both lungs and the heart together."
+      ],
+      "foundation_to_review": "The three orthogonal anatomical planes divide the body along distinct axes: sagittal (right/left), frontal or coronal (anterior/posterior), and transverse (superior/inferior).",
+      "common_misconception": "Confusing coronal (frontal) slices with transverse slices when both lungs appear together in an anatomical view.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "source_locator": "Section 1.6 Anatomical Terminology",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "anatomical_planes|coronal_anterior_posterior_division|transverse_vs_coronal_confusion|thoracic_diagram",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000003",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Apply proximal and distal limb directional terms accurately when interpreting nursing documentation.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During a peripheral intravenous site inspection, a nurse documents an area of redness located 4 cm proximal to the wrist crease along the anterior forearm. Relative to the wrist crease, where should the oncoming nurse expect to find this redness?",
+      "options": [
+        "Closer to the elbow along the forearm",
+        "Closer to the fingertips across the palm",
+        "Closer to the midline along the ulnar border only",
+        "Closer to the skin surface rather than deeper fascia"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Proximal describes a position on a limb closer to its point of attachment to the trunk; moving proximally from the wrist travels up the forearm toward the elbow and shoulder.",
+        "Moving toward the fingertips moves away from the limb's trunk attachment, which is defined as distal rather than proximal.",
+        "Proximity to the body's midline describes a medial direction, not proximal alignment along a limb.",
+        "Proximity to the body surface describes a superficial depth, which is independent of proximal-distal limb location."
+      ],
+      "foundation_to_review": "Proximal and distal apply primarily to limbs and tubular structures, measuring distance relative to the point of attachment or origin.",
+      "common_misconception": "Equating proximal with medial or confusing proximal with distal when locating findings on a forearm.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "source_locator": "Section 1.6 Anatomical Terminology",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "directional_terms|proximal_limb_attachment_rule|proximal_distal_reversal|iv_site_handover",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000004",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Recognize that standard anatomical directional terms remain invariant regardless of a patient's current posture.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient lies prone on an examination table with the palms resting downward against the mattress. Using standard anatomical terminology, how is the sternum still described relative to the thoracic vertebral column?",
+      "options": [
+        "Superior to the thoracic vertebral column",
+        "Posterior to the thoracic vertebral column",
+        "Anterior to the thoracic vertebral column",
+        "Lateral to the thoracic vertebral column"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Superior refers to a position closer to the head; the sternum and thoracic vertebrae occupy overlapping vertical levels rather than one being superior to the other.",
+        "Posterior refers to the back side of the body; even when a patient lies face down, the sternum does not become posterior to the spine.",
+        "Standard anatomical terms are always referenced to standard anatomical position regardless of whether a patient is prone, supine, or side-lying, so the sternum remains anterior to the thoracic vertebral column.",
+        "Lateral means farther from the midline; both the sternum and the thoracic vertebral column lie directly along the midsagittal midline."
+      ],
+      "foundation_to_review": "Anatomical directional relationships are fixed to the body's internal coordinate frame (standard anatomical position), not to room gravity or bed orientation.",
+      "common_misconception": "Allowing a patient's prone or supine bed posture to redefine anterior, posterior, superior, or inferior relationships.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "source_locator": "Section 1.6 Anatomical Terminology",
+      "source_ids": [
+        "S1",
+        "S4"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "directional_terms|posture_invariance_prone_patient|gravity_based_relabeling|exam_table_positioning",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000005",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Integrate medial/lateral and superficial/deep directional relationships among major thoracic structures.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "An anatomy student compares the positions of the lungs, ribs, sternum, and heart inside the thorax. Which statement accurately combines two directional relationships in standard anatomical position?",
+      "options": [
+        "The lungs are medial to the heart and superficial to the ribs",
+        "The heart is medial to the lungs and deep to the sternum",
+        "The sternum is posterior to the heart and lateral to the ribs",
+        "The ribs are deep to the lungs and inferior to the diaphragm"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Both parts are inverted: the lungs lie lateral to the heart and deep (internal) to the protective rib cage.",
+        "The heart occupies the central mediastinum between the right and left lungs (medial to the lungs) and lies internal (deep/posterior) to the sternum.",
+        "Both parts are incorrect: the sternum lies anterior to the heart and medial to the laterally curving ribs.",
+        "The ribs enclose the lungs superficially rather than lying deep to them, and the thoracic rib cage lies primarily superior to the dome of the diaphragm."
+      ],
+      "foundation_to_review": "Combining orthogonal directional axes (medial-lateral with superficial-deep) prevents spatial errors when localizing thoracic organs during physical assessment.",
+      "common_misconception": "Confusing superficial and deep with anterior and posterior, or misplacing the lungs medially relative to the mediastinum.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_locator": "Section 19.1 Heart Anatomy",
+      "source_ids": [
+        "S1",
+        "S4",
+        "S8"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "directional_terms|thoracic_medial_deep_synthesis|axis_inversion|thorax_spatial_comparison",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000006",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish dorsal and ventral body cavity subdivisions even when approached from the posterior body wall.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "A penetrating injury enters through the posterior chest wall into the right pleural cavity without entering the mediastinum or crossing the diaphragm. Which major body cavity subdivision has been entered, and which organ is at direct risk?",
+      "options": [
+        "Ventral (thoracic) cavity subdivision; right lung",
+        "Dorsal (vertebral) cavity subdivision; spinal cord",
+        "Ventral (abdominopelvic) cavity subdivision; liver",
+        "Dorsal (cranial) cavity subdivision; brainstem"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The right pleural cavity is a subdivision of the thoracic cavity, which belongs to the ventral body cavity and encloses the right lung, regardless of whether entry occurred through the posterior chest wall.",
+        "Although entry occurred from the posterior surface, the dorsal (vertebral) cavity contains only the spinal cord inside the bony vertebral canal, not the pleural cavity.",
+        "The abdominopelvic cavity lies inferior to the diaphragm; because the diaphragm was not crossed, the liver is not inside the entered pleural cavity.",
+        "The dorsal cranial cavity is located inside the skull and houses the brain and brainstem, far superior to the thorax."
+      ],
+      "foundation_to_review": "The dorsal body cavity consists strictly of the cranial and vertebral cavities (CNS), whereas the ventral body cavity houses the thoracic (pleural and pericardial) and abdominopelvic viscera.",
+      "common_misconception": "Assuming any injury entering from the back (posterior chest wall) enters the dorsal body cavity.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "source_locator": "Section 1.6 Anatomical Terminology",
+      "source_ids": [
+        "S1",
+        "S4",
+        "S10"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "body_cavities|pleural_ventral_vs_dorsal_boundary|posterior_wall_dorsal_cavity_fallacy|penetrating_thorax_injury",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000007",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the primary tissue class responsible for covering surfaces, lining cavities, and forming secretory glands.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which primary tissue type covers external body surfaces, lines internal cavities and passageways, and forms the secretory units of glands?",
+      "options": [
+        "Muscular tissue",
+        "Nervous tissue",
+        "Connective tissue",
+        "Epithelial tissue"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Muscular tissue is specialized for excitability and contraction to generate force and movement, not for lining cavities or forming secretory glands.",
+        "Nervous tissue propagates electrical and chemical signals for rapid communication and control rather than forming surface sheets.",
+        "Connective tissue binds, supports, cushions, and transports materials via abundant extracellular matrix, rather than forming tightly joined barrier sheets over surfaces.",
+        "Epithelial tissue forms tightly packed cellular sheets covering body surfaces, lining hollow organs and cavities, and specializing into exocrine and endocrine glands."
+      ],
+      "foundation_to_review": "The four primary human tissues (epithelial, connective, muscular, nervous) each have distinct structural specializations matched to barrier, support, movement, or signaling roles.",
+      "common_misconception": "Classifying glands or internal cavity linings as connective tissue because they sit adjacent to underlying connective layers.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "source_locator": "Section 4.1 Types of Tissues",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "primary_tissues|epithelial_surface_gland_definition|connective_vs_epithelial_lining|histology_classification",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000008",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Relate the microscopic structure of simple squamous epithelium to passive diffusion in alveoli and capillaries.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Why are pulmonary alveoli and blood capillary walls lined by simple squamous epithelium rather than stratified squamous epithelium?",
+      "options": [
+        "Multiple stacked cell layers increase mucus trapping across the gas barrier",
+        "Tall columnar cells store larger reserves of fluid for passive diffusion",
+        "A single thin layer of flattened cells minimizes the distance required for rapid diffusion",
+        "Tightly packed collagen bundles prevent water molecules from crossing the membrane"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Multiple stacked layers describe stratified epithelium, which increases barrier thickness and would severely impede gas diffusion.",
+        "Simple squamous cells are flat and scale-like rather than tall and columnar, and diffusion relies on thinness rather than intracellular storage.",
+        "Simple squamous epithelium consists of a single layer of thin, flattened cells that creates an extremely short diffusion path (about 0.5 micrometers across the respiratory membrane) for rapid gas and solute exchange.",
+        "Collagen bundles belong to connective tissue extracellular matrix, not epithelial cell layers, and would obstruct rather than facilitate capillary exchange."
+      ],
+      "foundation_to_review": "Epithelial architecture follows function: thin single layers (simple squamous) optimize diffusion and filtration, while multi-layered sheets (stratified) resist mechanical wear.",
+      "common_misconception": "Thinking thicker, multi-layered epithelia provide better functional performance in delicate internal exchange sites like alveoli.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "source_locator": "Section 4.2 Epithelial Tissue",
+      "source_ids": [
+        "S1",
+        "S6",
+        "S9"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "epithelial_tissue|simple_squamous_diffusion_distance|stratified_protection_overgeneralization|alveoli_capillary_wall",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000009",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish pseudostratified ciliated columnar epithelium from truly stratified epithelium and explain mucociliary clearance.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Microscopic examination of a tracheal lining reveals cell nuclei staggered at multiple heights, apical cilia, and interspersed goblet cells, yet every epithelial cell contacts the basal lamina. How is this epithelium classified, and what is its primary protective role?",
+      "options": [
+        "Pseudostratified ciliated columnar epithelium; trapping inhaled particulates in mucus and sweeping them toward the pharynx",
+        "Stratified columnar epithelium; resisting high mechanical abrasion from swallowed solid food",
+        "Simple cuboidal epithelium; absorbing water and electrolytes across airway ducts",
+        "Transitional epithelium; stretching to accommodate volume shifts during forced expiration"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Because every cell rests on the basal lamina despite nuclei sitting at varied heights, the tissue is pseudostratified ciliated columnar epithelium; goblet cells secrete mucus to trap debris and cilia sweep it upward toward the laryngopharynx.",
+        "Truly stratified epithelium has upper cell layers that do not contact the basal lamina, and abrasion from solid food is resisted by stratified squamous epithelium in the oropharynx and esophagus.",
+        "Simple cuboidal epithelium consists of single-layered box-like cells with central round nuclei, typical of kidney tubules and gland ducts rather than the trachea.",
+        "Transitional epithelium is specialized for stretching in the urinary tract (such as the bladder) rather than mucociliary clearance in the trachea."
+      ],
+      "foundation_to_review": "Pseudostratified epithelium is a single layer in which varying cell heights stagger the nuclei, creating a false appearance of stratification while supporting mucociliary defense.",
+      "common_misconception": "Classifying any epithelium with nuclei at multiple vertical levels as stratified without checking whether all cells touch the basal lamina.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "source_locator": "Section 4.2 Epithelial Tissue",
+      "source_ids": [
+        "S1",
+        "S6",
+        "S9"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "epithelial_tissue|pseudostratified_basal_lamina_criterion|staggered_nuclei_stratified_error|tracheal_mucociliary_escalator",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000010",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the connective tissue fiber type that forms the internal branching stroma of soft organs.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A soft parenchymal organ such as the spleen or liver requires an internal branching meshwork to anchor its functional cells, blood vessels, and nerves without becoming rigid. Which connective tissue fiber provides this framework?",
+      "options": [
+        "Thick straight collagen bundles optimized for linear tensile pull in tendons",
+        "Narrow branching reticular fibers forming a supportive stroma around parenchymal cells",
+        "Elastin sheets designed primarily to recoil after arterial wall distension",
+        "Mineralized bone lamellae providing rigid weight-bearing compression support"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Thick straight collagen fibers excel at resisting linear stretching in tendons and ligaments, rather than creating a fine three-dimensional mesh around soft organ cells.",
+        "Reticular fibers are narrow collagen-subunit fibers arranged in a branching network that anchors and supports the parenchyma, blood vessels, and nerves of soft organs like the liver and spleen.",
+        "Elastic fibers composed of elastin allow stretch and recoil in structures such as skin and elastic arteries, not the reticular stroma of soft parenchymal organs.",
+        "Mineralized lamellae characterize supportive bone tissue, which would make a soft visceral organ rigid and non-compliant."
+      ],
+      "foundation_to_review": "Fibroblasts secrete three main connective tissue fibers—collagen (tensile strength), elastic (recoil), and reticular (branching internal organ stroma).",
+      "common_misconception": "Assuming all internal structural support in soft organs comes from rigid bone-like matrix or thick tendon-style collagen cords.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+      "source_locator": "Section 4.3 Connective Tissue Supports and Protects",
+      "source_ids": [
+        "S1",
+        "S7"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "connective_tissue|reticular_fiber_organ_stroma|collagen_vs_reticular_confusion|spleen_liver_framework",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000011",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Classify mucous, synovial, and serous tissue membranes by body location and tissue origin.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "A student compares the lining of the nasal cavity, the lining of a freely movable knee joint capsule, and the covering of the lungs. Which classification accurately pairs each site with its tissue-membrane category?",
+      "options": [
+        "Nasal cavity: serous; knee joint: mucous; lung surface: cutaneous",
+        "Nasal cavity: cutaneous; knee joint: serous; lung surface: mucous",
+        "Nasal cavity: synovial; knee joint: epithelial; lung surface: connective",
+        "Nasal cavity: mucous; knee joint: synovial (connective tissue); lung surface: serous"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Each site is mismatched: serous membranes line closed cavities (not the external-opening nasal cavity), mucous membranes do not line joint capsules, and the cutaneous membrane is skin.",
+        "The nasal cavity is lined by a moist mucous membrane rather than dry cutaneous skin, while lung surfaces are covered by serous pleura rather than mucus-secreting epithelium.",
+        "Synovial membranes line freely movable joint capsules and are connective tissue membranes (not epithelial), whereas the nasal cavity is lined by an epithelial mucous membrane.",
+        "Passageways open to the exterior (nasal cavity) have mucous membranes; freely movable joint capsules have connective-tissue synovial membranes secreting lubricating hyaluronan-rich fluid; closed thoracic organs (lungs) are covered by serous membranes."
+      ],
+      "foundation_to_review": "Body membranes fall into connective tissue membranes (synovial) and epithelial membranes (mucous for exterior-opening tracts, serous for closed ventral cavities, and cutaneous for skin).",
+      "common_misconception": "Grouping synovial joint membranes together with serous membranes because both produce lubricating fluid.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "source_locator": "Section 4.1 Types of Tissues",
+      "source_ids": [
+        "S1",
+        "S5"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "tissue_membranes|mucous_synovial_serous_classification|synovial_vs_serous_lubrication_confusion|three_site_membrane_comparison",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000012",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the shared epicardial layer connecting the heart wall and serous pericardium, including its mesothelial surface.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During an anatomy laboratory review of thoracic serous membranes, a student notes that the outermost layer of the heart wall is directly shared with the surrounding pericardial sac. Which pairing accurately identifies this shared layer and its surface epithelium?",
+      "options": [
+        "Endocardium shared with the fibrous pericardium; surfaced by stratified squamous epithelium",
+        "Myocardium shared with the parietal pericardium; surfaced by pseudostratified columnar epithelium",
+        "Epicardium (visceral pericardium) shared between the heart wall and serous pericardium; surfaced by simple squamous mesothelium",
+        "Parietal pleura shared with the endocardium; surfaced by simple cuboidal epithelium"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The endocardium is the innermost lining of the heart chambers (simple squamous endothelium), not the outer layer shared with the tough outer fibrous pericardium.",
+        "The myocardium is the middle muscular layer of the heart wall and is separated from the parietal pericardium by the epicardium and the pericardial cavity.",
+        "The epicardium is simultaneously the outermost layer of the heart wall and the visceral layer of the serous pericardium; like other serous membranes, its smooth lubricating surface is simple squamous mesothelium.",
+        "The parietal pleura lines the thoracic wall around the lungs and is separate from the internal endocardium of the heart."
+      ],
+      "foundation_to_review": "Serous membranes consist of parietal and visceral layers surfaced by mesothelium (simple squamous epithelium); around the heart, the visceral serous pericardium forms the epicardium.",
+      "common_misconception": "Treating the epicardium and visceral pericardium as two separate stacked layers rather than two names for the same shared layer.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_locator": "Section 19.1 Heart Anatomy",
+      "source_ids": [
+        "S1",
+        "S6",
+        "S8"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "serous_membranes|epicardium_visceral_pericardium_mesothelium|epicardium_double_counting_error|pericardial_lab_review",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000013",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate arteries from veins by blood-flow direction rather than oxygenation status in the pulmonary circuit.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In postnatal human circulation, which vessels carry relatively deoxygenated blood away from the heart toward the gas-exchange capillaries of the lungs?",
+      "options": [
+        "Pulmonary veins draining into the left atrium",
+        "Pulmonary arteries branching from the pulmonary trunk",
+        "Systemic arteries branching from the aortic arch",
+        "Superior and inferior venae cavae entering the right atrium"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Pulmonary veins carry highly oxygenated blood back toward the heart (left atrium) from the lungs, the opposite of both flow direction and oxygenation asked here.",
+        "Arteries are defined by carrying blood away from the heart; the pulmonary trunk and its right and left pulmonary arteries are the only postnatal arteries carrying relatively deoxygenated blood to pulmonary capillaries.",
+        "Systemic arteries branching from the aorta carry oxygenated blood away from the left ventricle to body tissues rather than to pulmonary gas-exchange capillaries.",
+        "The superior and inferior venae cavae carry relatively deoxygenated blood toward the right atrium from systemic tissues, not away from the heart toward the lungs."
+      ],
+      "foundation_to_review": "Arteries always carry blood away from the heart and veins always return blood to the heart; gas content reverses between the systemic and pulmonary circuits.",
+      "common_misconception": "Defining arteries as vessels carrying oxygenated blood and veins as vessels carrying deoxygenated blood.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_locator": "Section 19.1 Heart Anatomy",
+      "source_ids": [
+        "S1",
+        "S8"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cardiovascular_circulation|pulmonary_artery_deoxygenated_exception|artery_equals_oxygenated_myth|postnatal_circuit_vessels",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000014",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the sequential pathway of blood through all four cardiac chambers from systemic venous return to systemic ejection.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Trace a single red blood cell entering the heart from the inferior vena cava until it is ejected into the aorta. Which sequence lists the four cardiac chambers in the exact order the cell passes through them?",
+      "options": [
+        "Right atrium → right ventricle → left atrium → left ventricle",
+        "Right ventricle → right atrium → left ventricle → left atrium",
+        "Left atrium → left ventricle → right atrium → right ventricle",
+        "Right atrium → left atrium → right ventricle → left ventricle"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Systemic venous blood from the inferior vena cava enters the right atrium, flows into the right ventricle, travels through the pulmonary circuit to the lungs, returns via pulmonary veins to the left atrium, and enters the left ventricle for ejection into the aorta.",
+        "Atria are receiving chambers that precede ventricles; blood never flows from a ventricle back into an atrium under normal anatomy.",
+        "Starting in the left atrium corresponds to oxygenated pulmonary venous return rather than deoxygenated blood entering from the inferior vena cava.",
+        "In normal postnatal anatomy, the interatrial septum separates the right and left atria so blood does not cross directly from right atrium to left atrium."
+      ],
+      "foundation_to_review": "The heart functions as two linked pumps in series: the right side drives the pulmonary circuit and the left side drives the systemic circuit.",
+      "common_misconception": "Routing blood directly from right atrium to left atrium across the septum, or swapping the left and right sides relative to the venae cavae.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_locator": "Section 19.1 Heart Anatomy",
+      "source_ids": [
+        "S1",
+        "S8"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cardiovascular_circulation|four_chamber_blood_flow_sequence|interatrial_shortcut_error|rbc_tracing_ivc_to_aorta",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000015",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical boundary guarded by the mitral valve using its papillary muscle and chordae tendineae attachments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "While examining an anatomical heart model, a student identifies a left-sided atrioventricular valve anchored by chordae tendineae to two papillary muscles (anterior and posterior). Which chamber boundary does this valve guard?",
+      "options": [
+        "Between the right atrium and right ventricle",
+        "Between the right ventricle and pulmonary trunk",
+        "Between the left atrium and left ventricle",
+        "Between the left ventricle and ascending aorta"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The right atrioventricular (tricuspid) valve guards the right atrium-to-right ventricle opening and is anchored to three papillary muscles rather than two.",
+        "The pulmonary semilunar valve guards the junction between the right ventricle and pulmonary trunk and has pocket-like cusps without chordae tendineae or papillary muscles.",
+        "The mitral (bicuspid) valve sits between the left atrium and left ventricle and is stabilized against eversion during ventricular contraction by chordae tendineae attached to two left ventricular papillary muscles.",
+        "The aortic semilunar valve guards the outflow from the left ventricle into the ascending aorta and lacks chordae tendineae and papillary muscles."
+      ],
+      "foundation_to_review": "Only atrioventricular valves (tricuspid with three papillary muscles on the right; mitral/bicuspid with two papillary muscles on the left) attach to chordae tendineae.",
+      "common_misconception": "Assuming semilunar valves (aortic and pulmonary) are also tethered by chordae tendineae and papillary muscles.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "source_locator": "Section 19.1 Heart Anatomy",
+      "source_ids": [
+        "S1",
+        "S8"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "heart_valves|mitral_two_papillary_muscles_boundary|semilunar_chordae_confusion|heart_model_inspection",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000016",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast right and left lung gross lobar anatomy and identify the cardiac notch.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "How does the gross lobar organization of the left lung differ from that of the right lung, and what surface indentation accommodates the adjacent heart?",
+      "options": [
+        "Left lung has three lobes separated by two fissures; indented laterally by the costal surface",
+        "Left lung has one continuous lobe without fissures; indented superiorly by the lung apex",
+        "Left lung has four lobes matching the pulmonary veins; indented inferiorly by the diaphragmatic base",
+        "Left lung has two lobes (superior and inferior); indented medially by the cardiac notch"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Three lobes (superior, middle, inferior) characterize the right lung, not the left lung, and the costal surface borders the ribs laterally rather than the heart.",
+        "The left lung is divided by an oblique fissure into two distinct lobes, and the apex is its superior tip rather than a cardiac indentation.",
+        "Neither human lung has four lobes, and the inferior base rests on the diaphragm rather than forming the indentation for the heart.",
+        "Because the heart extends slightly into the left hemithorax, the left lung has two lobes (superior and inferior) and features a medial indentation called the cardiac notch."
+      ],
+      "foundation_to_review": "Right lung = three lobes (superior, middle, inferior); left lung = two lobes (superior, inferior) plus the cardiac notch to accommodate the heart.",
+      "common_misconception": "Assuming both lungs are symmetrical three-lobed organs or reversing which lung has three lobes versus two.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "source_locator": "Section 22.2 The Lungs",
+      "source_ids": [
+        "S1",
+        "S10"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lung_gross_anatomy|left_two_lobes_cardiac_notch|bilateral_symmetry_assumption|right_vs_left_lung_comparison",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000017",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the wall composition of bronchioles with larger bronchi along the conducting-to-respiratory transition.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "As air travels from a primary bronchus down into a terminal bronchiole before reaching alveolar sacs, which structural wall transition distinguishes bronchioles from larger bronchi?",
+      "options": [
+        "Cartilage disappears from the airway wall while smooth muscle predominates to adjust airway diameter",
+        "Simple squamous epithelium replaces smooth muscle to keep terminal bronchioles rigidly open",
+        "Goblet cells multiply densely inside alveolar walls to thicken the gas-exchange barrier",
+        "Hyaline cartilage plates fuse into complete bony rings prior to the alveolar ducts"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Unlike larger bronchi reinforced by cartilage, bronchioles lack cartilage and rely on muscular (smooth muscle) walls that constrict or dilate to regulate airflow into pulmonary lobules.",
+        "Terminal bronchioles retain smooth muscle and do not rely on simple squamous epithelium for rigidity; simple squamous epithelium lines the alveoli for gas diffusion.",
+        "Alveolar walls minimize mucus and thickness to allow rapid diffusion across the thin respiratory membrane rather than accumulating dense goblet cells.",
+        "Airway cartilage progressively decreases and disappears in bronchioles rather than fusing into bone."
+      ],
+      "foundation_to_review": "Moving distally down the bronchial tree, structural cartilage gives way to smooth muscle in bronchioles, enabling dynamic control of airway resistance.",
+      "common_misconception": "Believing cartilage rings continue all the way through the terminal bronchioles to prevent airway collapse.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "source_locator": "Section 22.1 Organs and Structures of the Respiratory System",
+      "source_ids": [
+        "S1",
+        "S9"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "respiratory_tree|bronchiole_no_cartilage_smooth_muscle|cartilage_throughout_airway_error|bronchus_to_bronchiole_transition",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000018",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain how paired pleural sacs and the mediastinum compartmentalize the right and left lungs.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "An inflammatory exudate remains confined inside the left pleural cavity without spreading directly across the midline into the right pleural cavity. Which anatomical arrangement of the thoracic serous membranes explains this compartmentalization?",
+      "options": [
+        "A single continuous pleural sac wraps around both lungs and communicates freely behind the sternum",
+        "Right and left pleurae form separate closed sacs separated medially by the mediastinum, with visceral and parietal layers continuous at each hilum",
+        "Thick bony septa extend from the costal surface of each lung to wall off the two hemithoraces",
+        "The muscular diaphragm projects vertically between the right and left lungs to separate the two cavities"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The two pleural cavities do not communicate across the midline; a single shared sac would allow fluid or infection to pass freely from one lung space to the other.",
+        "Each lung sits inside its own closed serous pleural sac (visceral pleura on the lung surface continuous with parietal pleura at the hilum), and the central mediastinum separates the right and left pleural cavities.",
+        "Lung surfaces are soft parenchymal tissue covered by visceral pleura and contain no bony midline septa.",
+        "The diaphragm forms a horizontal dome separating the thoracic cavity superiorly from the abdominopelvic cavity inferiorly, not a vertical wall between the two lungs."
+      ],
+      "foundation_to_review": "Independent right and left pleural cavities separated by the mediastinum prevent mechanical interference between organs and help limit the direct spread of infection.",
+      "common_misconception": "Picturing the two lungs as floating inside one shared thoracic pleural cavity.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "source_locator": "Section 22.2 The Lungs",
+      "source_ids": [
+        "S1",
+        "S10"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "pleural_cavities|independent_sacs_mediastinum_compartmentalization|single_shared_pleural_sac_error|unilateral_pleural_exudate",
+      "quality_flags": [
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000019",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the anterior-posterior anatomical division of the laryngopharynx into the larynx and esophagus.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During swallowing, a food bolus passes from the oral cavity through the oropharynx into the laryngopharynx. Which anatomical orientation at the inferior end of the laryngopharynx determines the entry to the digestive tract versus the lower airway?",
+      "options": [
+        "The esophagus opens anteriorly while the larynx opens posteriorly against the vertebral column",
+        "The nasopharynx opens directly into the esophagus superior to the muscular soft palate",
+        "The auditory (Eustachian) tubes channel swallowed material laterally past the larynx",
+        "The laryngopharynx opens anteriorly into the larynx and posteriorly into the esophagus"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This reverses the true anatomical order: the airway (larynx and trachea) lies anterior to the digestive tube (esophagus), not posterior to it.",
+        "The nasopharynx lies superior to the soft palate and functions solely as an airway passageway; it does not connect directly to the esophagus.",
+        "The auditory tubes connect the middle ear cavities to the nasopharynx to equalize air pressure and do not transport swallowed food.",
+        "At the inferior border of the laryngopharynx, the respiratory tract branches anteriorly into the larynx while the digestive tract continues posteriorly into the esophagus."
+      ],
+      "foundation_to_review": "The oropharynx and laryngopharynx serve as shared passageways for air and food, diverging inferiorly into an anterior airway (larynx) and posterior digestive tube (esophagus).",
+      "common_misconception": "Reversing the anterior-posterior position of the trachea/larynx and esophagus in the neck.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "source_locator": "Section 22.1 Organs and Structures of the Respiratory System",
+      "source_ids": [
+        "S1",
+        "S9"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "digestive_pharynx_anatomy|laryngopharynx_anterior_larynx_posterior_esophagus|trachea_esophagus_order_reversal|swallowing_pathway",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000020",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Compare how collagen versus elastin fiber predominance governs mechanical behavior in joint and vertebral ligaments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Compare a stabilizing knee ligament with an elastic ligament of the vertebral column. How does the predominant extracellular fiber composition explain their different mechanical responses under load?",
+      "options": [
+        "Reticular fibers give knee ligaments maximum stretchability, while collagen fibers make vertebral elastic ligaments brittle",
+        "Elastic fibers in knee ligaments prevent any joint motion, while liquid ground substance in vertebral ligaments resists stretching",
+        "Collagen fibers in knee ligaments provide high tensile strength resisting stretch, whereas elastin fibers in vertebral elastic ligaments allow recoil back to original shape",
+        "Mineralized bone matrix inside knee ligaments locks the joint, whereas smooth muscle cells inside vertebral ligaments produce voluntary contraction"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Reticular fibers form delicate branching networks inside soft organs like the liver and spleen rather than giving stretchability to knee ligaments, and collagen is flexible with high tensile strength rather than brittle.",
+        "Elastic fibers permit stretch and recoil rather than preventing motion, and fluid ground substance alone cannot resist mechanical tensile loading.",
+        "Dense collagen fibers resist stretching and provide strong tensile stability across joints such as the knee, whereas abundant elastin fibers in vertebral elastic ligaments allow stretching during spinal flexion and passive recoil to original shape.",
+        "Healthy ligaments are dense connective tissue proper rather than mineralized bone, and smooth muscle is involuntary and not the primary structural component of vertebral ligaments."
+      ],
+      "foundation_to_review": "Extracellular fiber type matches mechanical demand in musculoskeletal structures: collagen maximizes tensile resistance while elastin maximizes reversible recoil.",
+      "common_misconception": "Assuming all ligaments share identical fiber composition or confusing flexibility/tensile strength with elasticity/recoil.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+      "source_locator": "Section 4.3 Connective Tissue Supports and Protects",
+      "source_ids": [
+        "S1",
+        "S7"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "musculoskeletal_connective_tissue|collagen_tensile_vs_elastin_recoil|all_ligaments_identical_myth|knee_vs_vertebral_ligament",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 20,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000021",
+    "remaining_outcomes": [
+      "Unit I: Bone classification, cartilage types, synovial/fibrous/cartilaginous joints, skeletal/cardiac/smooth muscle gross anatomy",
+      "Unit II: Gross anatomy of digestive system (oral cavity, stomach, small intestine, large intestine, accessory organs)",
+      "Unit III: Gross anatomy of urinary system (kidney, ureter, urinary bladder, urethra)",
+      "Unit IV: Major systemic arteries and veins, portal circulation, lymphatic vessels and lymphoid organs",
+      "Unit V: Nose, paranasal sinuses, larynx, trachea, bronchial branching, blood supply and innervation of lungs",
+      "Unit VI: Gross anatomy of male and female reproductive systems",
+      "Unit VII: Gross anatomy of endocrine glands (pituitary, thyroid, parathyroid, adrenal, pancreas)",
+      "Unit VIII: Gross anatomy of central/peripheral nervous system and sensory organs (eye, ear)",
+      "Unit IX: Cell ultrastructure, glandular epithelia, loose/dense/adipose/fluid connective tissue histology",
+      "Unit X: Specialized histology of bone, cartilage, muscle types, cardiovascular vessels, and lymphoid organs"
+    ],
+    "blocked_items": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-27",
+  "repairs": [
+    "B12 absorption and post-gastrectomy terminology",
+    "Micelle and peptide uptake",
+    "Surface-area study scope",
+    "Vitamin K contribution uncertainty",
+    "Amylase timing and model assumptions",
+    "Synchronized exercises and assessment mappings"
+  ],
+  "numerical_checks_passed": 9,
+  "remaining": [
+    "Exact Unit 14 PDF locator remains unverified: official PDF opened, but follow-up unit lookup timed out. O57/O58 checked against existing manifest. Current 2026 applicability not newly verified.",
+    "Broad submitted T1/T2 chapter references not fully checked; ED1/ED4 direct excerpts, ED2 abstract and ED3 indexed excerpts checked.",
+    "Academic/clinical review required for all distractors, pH/length tables, gastric mucus cell distinctions, gallstone scenarios and Roman Urdu; this is not publication approval."
+  ],
+  "live_database_changed": false
+}

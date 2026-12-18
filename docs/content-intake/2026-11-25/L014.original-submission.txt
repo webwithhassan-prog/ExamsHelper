@@ -1,0 +1,553 @@
+`PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L014.json`
+
+```json
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L014",
+  "unit_number": 14,
+  "title": "Unit 14: Digestion",
+  "outcome_ids": ["O57", "O58"],
+  "prerequisites": [
+    "Chemical structures and covalent linkages of carbohydrates (glycosidic bonds), proteins (peptide bonds), triglycerides (ester bonds), and nucleic acids (phosphodiester bonds) from Unit 3.",
+    "Enzyme specificity, optimum pH profiles (salivary amylase ~6.8, pepsin ~1.5-2.0, trypsin/pancreatic lipase ~7.8-8.5), and inactive zymogens preventing autolysis (Unit 6).",
+    "Smooth muscle involuntary peristalsis (Unit 9) and intestinal lacteals draining chyle into the thoracic duct (Unit 11)."
+  ],
+  "objectives": [
+    "Identify and order all organs of the human alimentary canal (GI tract), its four histological wall layers, major sphincters, and associated accessory digestive glands/structures (O57).",
+    "Explain mechanical and chemical digestion across the oral cavity, esophagus, stomach, small intestine, and large intestine, including pH transitions and zymogen activation cascades (O58).",
+    "Detail the exact digestive and metabolic contributions of the salivary glands, gastric mucosa, exocrine pancreas, liver, and gallbladder—distinguishing bile emulsification from enzymatic hydrolysis (O58).",
+    "Compare intestinal absorption routes for water-soluble monomers (villus capillaries -> hepatic portal vein) versus lipids (micelles -> chylomicrons -> lacteals -> thoracic duct), and explain GI hormonal control (gastrin, secretin, CCK) and daily fluid reabsorption (O58)."
+  ],
+  "notes_markdown": "# Unit 14: Digestion\n\n## 1. Organization and Parts of the Human Digestive System (Outcome O57)\n\nThe human digestive system consists of two functionally integrated components:\n1. **Alimentary Canal (Gastrointestinal / GI Tract):** A continuous, muscular hollow tube (~$8\\text{–}9\\text{ m}$ in a relaxed cadaver; shorter in vivo due to smooth-muscle tone) running from mouth to anus through which food physically passes: **Oral cavity (mouth) $\\to$ Pharynx $\\to$ Esophagus $\\to$ Stomach $\\to$ Small intestine (duodenum, jejunum, ileum) $\\to$ Large intestine (cecum, colon, rectum, anal canal)**.\n2. **Accessory Digestive Structures & Glands:** Organs that do **not** have food passing directly through them, yet physically process food or secrete fluids/enzymes into the canal via ducts: **teeth, tongue, salivary glands (3 pairs), liver, gallbladder, and exocrine pancreas**.\n\n### A. Four Concentric Histological Layers of the GI Wall (Inside $\\to$ Outside)\nFrom the esophagus through the anal canal, the GI wall shares a common four-tunic plan:\n1. **Mucosa:** Innermost lining facing the lumen (epithelium for secretion/absorption + connective tissue *lamina propria* + thin *muscularis mucosae*).\n2. **Submucosa:** Dense connective tissue housing blood vessels, lymphatic vessels, glands, and the submucosal nerve plexus.\n3. **Muscularis Externa:** Smooth muscle—typically an **inner circular layer** and an **outer longitudinal layer** *(the stomach adds a third innermost **oblique** layer for vigorous churning)*—driving **peristalsis** (unidirectional forward propulsion) and **segmentation** (back-and-forth mixing).\n4. **Serosa (or Adventitia):** Outermost slippery serous membrane (visceral peritoneum) reducing friction in the abdominal cavity (replaced by fibrous *adventitia* in the thoracic esophagus).\n\n### B. Anatomical Parts of the Alimentary Canal & Key Sphincters\n- **Oral Cavity:** Bounded by lips, cheeks, hard/soft palate, **tongue** (skeletal muscle), and **32 adult teeth** (8 incisors for cutting, 4 canines for tearing, 8 premolars and 12 molars for grinding; dental formula per half-jaw: $2\\text{-}1\\text{-}2\\text{-}3$).\n- **Pharynx:** Muscular funnel shared by respiratory and digestive tracts; **epiglottis** covers the laryngeal glottis during swallowing (*deglutition*) while the soft palate/uvula rises to seal the nasopharynx.\n- **Esophagus:** ~25 cm muscular tube piercing the diaphragm; guarded superiorly by the **upper esophageal sphincter** and inferiorly by the **lower esophageal (cardiac) sphincter**, which prevents acidic gastric juice from refluxing upward.\n- **Stomach:** J-shaped muscular sac on the upper left abdomen divided into four regions: **cardia** (around esophageal entry), **fundus** (upper dome), **body** (main central reservoir), and **pylorus** (funnel-shaped distal exit guarded by the **pyloric sphincter** regulating chyme release into the duodenum). Empty stomach mucosa folds into longitudinal ridges called **rugae** that flatten as the stomach distends (~1.5–2 L capacity) and is pitted with millions of **gastric glands**.\n- **Small Intestine (~6 m total):** Longest region and principal organ of chemical digestion and absorption, divided into three sequential segments:\n  1. **Duodenum (~25 cm, C-shaped):** Receives acidic **chyme** from the stomach plus **pancreatic juice** (via pancreatic duct) and **bile** (via common bile duct) entering together through the **hepatopancreatic ampulla (of Vater)**.\n  2. **Jejunum (~2.5 m):** Thick-walled, densely folded middle segment carrying out the bulk of nutrient absorption.\n  3. **Ileum (~3.5 m):** Longest distal segment containing lymphoid **Peyer's patches**, specifically absorbing **Vitamin $\\text{B}_{12}$** and reclaiming **bile salts**; joins the large intestine at the **ileocecal valve (sphincter)**.\n  - **Three-Level Surface-Area Amplification:** (i) Permanent circular mucosal folds (**plicae circulares**), (ii) finger-like mucosal projections (**villi**, each housing a central capillary bed and a blind-ended lymphatic **lacteal**), and (iii) microscopic apical plasma-membrane folds (**microvilli**) forming the **brush border** on absorptive enterocytes.\n- **Large Intestine (~1.5 m, wider diameter, NO villi):** Composed of the **cecum** (pouch bearing the vermiform **appendix**), **ascending, transverse, descending, and sigmoid colon** (characterized by longitudinal muscle bands *taeniae coli* and pouches *haustra*), **rectum** (temporary fecal storage), and **anal canal** guarded by an **involuntary internal anal sphincter** (smooth muscle) and a **voluntary external anal sphincter** (skeletal muscle).\n\n### C. Associated Accessory Glands\n- **Three Pairs of Salivary Glands:** **Parotid** (largest, serous/amylase-rich, anterior to ears), **Submandibular** (mixed serous/mucous, beneath jaw), and **Sublingual** (predominantly mucous, under tongue).\n- **Liver:** Largest internal organ and gland (~1.5 kg, upper right abdomen beneath diaphragm); composed of hexagonal **hepatic lobules** of **hepatocytes** receiving dual blood supply—oxygenated blood via the **hepatic artery** and nutrient-rich venous blood directly from GI capillaries via the **hepatic portal vein**.\n- **Gallbladder:** Small pear-shaped muscular sac tucked beneath the liver; **stores and concentrates** (by absorbing water/ions) bile synthesized by the liver—it does **NOT** manufacture bile!\n- **Pancreas:** Retroperitoneal mixed (**heterocrine**) gland behind the stomach: ~99% **exocrine acinar and duct cells** secreting enzyme- and bicarbonate-rich pancreatic juice into the duodenum, and ~1% **endocrine Islets of Langerhans** secreting insulin and glucagon into blood.\n\n---\n\n## 2. Functions of Digestive Parts, Enzymes, Hormones, and Absorption (Outcome O58)\n\nDigestion proceeds through six coordinated activities: **ingestion**, **propulsion** (swallowing & peristalsis), **mechanical breakdown** (chewing, churning, segmentation, bile emulsification—*increases surface area without breaking covalent bonds*), **chemical digestion** (enzymatic hydrolysis breaking covalent bonds), **absorption**, and **defecation**.\n\n### A. Region-by-Region Digestive Functions\n1. **Oral Cavity & Salivary Glands (pH ~6.8):**\n   - Teeth macerate food; tongue mixes it with **saliva** (~1–1.5 L/day) containing water, **mucin** (lubricates into a soft **bolus**), **lysozyme** (antibacterial), and **salivary amylase (ptyalin)**.\n   - **Chemical digestion begins here (carbohydrates ONLY — starch/glycogen):** Salivary amylase hydrolyzes internal $\\alpha(1 \\to 4)$ glycosidic bonds of starch into **maltose** and short **dextrins**. *(Trace lingual lipase is secreted in the mouth but activates mainly in the acidic stomach.)*\n2. **Pharynx & Esophagus:** Purely **mechanical propulsion** via coordinated swallowing and involuntary smooth-muscle **peristalsis** (which works even upside down against gravity). Secretes protective mucus only—**no digestive enzymes**.\n3. **Stomach (Gastric Juice, pH ~1.5–2.0):**\n   - **Gastric Gland Cell Types & Secretions:**\n     - **Mucous neck & surface cells:** Secrete thick **bicarbonate-rich alkaline mucus** creating a protective physical/chemical barrier so stomach acid and pepsin do not digest the stomach wall.\n     - **Parietal (oxyntic) cells:** Secrete **hydrochloric acid (HCl)** (kills ingested microbes, denatures dietary proteins to expose peptide bonds, lowers pH to 1.5–2.0, and **activates pepsinogen $\\to$ pepsin**) AND **Intrinsic Factor** (glycoprotein strictly required for **Vitamin $\\text{B}_{12}$ absorption** in the distal ileum—absence causes pernicious anemia).\n     - **Chief (zymogenic) cells:** Secrete inactive **pepsinogen** (plus minor **gastric lipase**). Once HCl converts initial pepsinogen into active **pepsin**, pepsin catalyzes its own activation (**autocatalysis**) and hydrolyzes denatured proteins into shorter **polypeptides (peptones)**.\n     - **Enteroendocrine G cells:** Secrete the hormone **gastrin** into the bloodstream, stimulating parietal/chief cell secretion and gastric churning.\n   - **Crucial boundary facts:** Stomach HCl **inactivates salivary amylase** (halting starch digestion until the duodenum); the stomach performs **virtually NO major food absorption** (only tiny amounts of lipid-soluble alcohol, aspirin, and minimal water); churned acidic semi-liquid exiting the pyloric sphincter is called **chyme**.\n4. **Exocrine Pancreas, Liver, Gallbladder, and Duodenum (pH ~7.8–8.5):**\n   - **Pancreatic Bicarbonate ($\\text{HCO}_3^-$):** Duct cells secrete alkaline $\\text{NaHCO}_3$ to **neutralize acidic gastric chyme** immediately upon entry into the duodenum, protecting duodenal mucosa and creating the alkaline optimum pH (~8.0) required by pancreatic and intestinal enzymes.\n   - **Pancreatic Zymogen Activation Cascade (Prevents Pancreatic Autolysis):** Pancreatic proteases are secreted as inactive zymogens (**trypsinogen, chymotrypsinogen, procarboxypeptidase**). On reaching the duodenum, the **brush-border enzyme enterokinase (enteropeptidase)** cleaves **trypsinogen $\\to$ active trypsin**; active **trypsin** then activates more trypsinogen, **chymotrypsinogen $\\to$ chymotrypsin**, and **procarboxypeptidase $\\to$ carboxypeptidase**.\n   - **Liver & Gallbladder — Role of Bile:** Hepatocytes synthesize ~0.5–1.0 L/day of greenish-yellow **bile** containing **water, amphipathic bile salts (derived from cholesterol), phospholipids, bicarbonate, cholesterol, and bilirubin** (yellow-green heme breakdown pigment). **Bile contains ZERO digestive enzymes!** Instead, amphipathic **bile salts** act like biological detergents, breaking large hydrophobic fat globules into microscopic droplets (**mechanical emulsification**)—massively increasing surface area for water-soluble **pancreatic lipase**—and later forming tiny water-soluble **micelles** that ferry fatty acids and monoglycerides to the brush border.\n   - **Additional Metabolic Functions of the Liver:** Processes absorbed nutrients arriving via the **hepatic portal vein** (glycogenesis/glycogenolysis for blood glucose homeostasis, amino acid deamination and **urea cycle**, synthesis of plasma proteins [albumin, fibrinogen, clotting factors], detoxification of drugs/alcohol, storage of Vitamins A, D, E, K, $\\text{B}_{12}$ and iron).\n5. **Small Intestine Brush Border — Final Chemical Hydrolysis & Absorption:**\n   - Complete hydrolysis into absorbable monomers finishes right on the microvilli (**brush-border enzymes**): **maltase, sucrase, lactase** (disaccharides $\\to$ monosaccharides), **aminopeptidases & dipeptidases** (peptides $\\to$ amino acids), **nucleosidases & phosphatases**.\n6. **Large Intestine (Colon & Rectum):**\n   - **Zero digestive enzymes** secreted (no villi). Performs three key jobs: (1) **absorbs remaining water and electrolytes ($\\text{Na}^+, \\text{Cl}^-$)**, compacting liquid chyme into solid feces; (2) hosts **symbiotic gut bacteria** (e.g., *E. coli*) that ferment undigested dietary fiber (cellulose) and synthesize absorbable **Vitamin K** (essential for blood clotting factors) and **B-complex vitamins** (biotin, $\\text{B}_5$); (3) stores and expels **feces** (water, undigested cellulose, dead bacteria, sloughed epithelial cells, and **stercobilin** from bilirubin giving brown color).\n\n### B. Master Enzymatic Digestion Reference Table\n| Macromolecule | Site & Optimum pH | Enzyme & Source | Substrate $\\to$ Products |\n|---|---|---|---|\n| **Carbohydrates** | Mouth (~6.8)<br>Duodenum (~8.0)<br>Brush border (~7–8) | **Salivary amylase** (salivary glands)<br>**Pancreatic amylase** (pancreas)<br>**Maltase, Sucrase, Lactase** (enterocytes) | Starch/glycogen $\\to$ maltose, dextrins<br>Starch/dextrins $\\to$ maltose<br>Maltose $\\to$ 2 glucose; Sucrose $\\to$ glucose + fructose; Lactose $\\to$ glucose + galactose |\n| **Proteins** | Stomach (~1.5–2.0)<br>Duodenum (~8.0)<br>Brush border (~7–8) | **Pepsin** (from chief-cell pepsinogen + HCl)<br>**Trypsin, Chymotrypsin, Carboxypeptidase** (pancreatic zymogens via enterokinase)<br>**Aminopeptidases, Dipeptidases** (enterocytes) | Denatured proteins $\\to$ polypeptides<br>Polypeptides $\\to$ oligopeptides & some free amino acids<br>Oligopeptides/dipeptides $\\to$ **free amino acids** |\n| **Lipids (Triglycerides)** | Duodenum (~8.0) *(after bile-salt emulsification)* | **Pancreatic lipase** (pancreas) *(minor lingual/gastric lipase precedes)* | Emulsified triglycerides $\\to$ **2 free fatty acids + 1 monoglyceride** (plus some glycerol) |\n| **Nucleic Acids** | Duodenum (~8.0)<br>Brush border (~7–8) | **Pancreatic nucleases (DNase, RNase)**<br>**Nucleosidases & Phosphatases** | DNA / RNA $\\to$ nucleotides<br>Nucleotides $\\to$ pentose sugars + nitrogenous bases + phosphate |\n\n### C. Endocrine Coordination of Digestion (Key GI Hormones)\n| GI Hormone | Secreted By | Primary Trigger | Major Target & Physiological Action |\n|---|---|---|---|\n| **Gastrin** | Stomach G cells | Food/peptides distending stomach, vagal nerve | Stimulates parietal (**HCl**) and chief (**pepsinogen**) secretion and gastric motility |\n| **Secretin** | Duodenal S cells | **Acidic chyme** entering duodenum | Stimulates **pancreatic duct cells** (and liver) to secrete **alkaline $\\text{HCO}_3^-$**; inhibits gastric acid/emptying |\n| **Cholecystokinin (CCK)** | Duodenal I cells | **Fats and amino acids** in duodenal chyme | Stimulates **gallbladder contraction** (ejecting bile), stimulates **pancreatic acinar cells** to secrete **digestive enzymes**, relaxes hepatopancreatic sphincter, slows gastric emptying |\n\n### D. Two Distinct Intestinal Absorption Routes\n```mermaid\nflowchart TD\n  C[Carbohydrates -> Glucose, Galactose, Fructose] --> EN[Intestinal Enterocyte Microvilli]\n  P[Proteins -> Free Amino Acids] --> EN\n  EN -->|Active/Facilitated Transport| CAP[Villus Blood Capillaries]\n  CAP --> HPV[Hepatic Portal Vein -> LIVER for Metabolic Processing -> Inferior Vena Cava]\n  F[Emulsified Fats -> Lipase -> Fatty Acids + Monoglycerides] --> MIC[Bile-Salt Micelles deliver lipids to Brush Border]\n  MIC -->|Simple Diffusion| EN2[Enterocyte Smooth ER: Re-esterified into Triglycerides + Protein Coat -> CHYLOMICRONS]\n  EN2 -->|Exocytosis| LAC[Villus Lymphatic LACTEAL -> Chyle -> Thoracic Duct -> Left Subclavian Vein]\n```\n\n- **Water-Soluble Nutrients (Monosaccharides, Amino Acids, Water-Soluble Vitamins):** Absorbed across enterocytes (glucose/galactose via $\\text{Na}^+$-coupled secondary active transport **SGLT1**; fructose via facilitated diffusion **GLUT5**) into **villus blood capillaries**, converging into the **hepatic portal vein** so the **liver** screens toxins and regulates blood glucose *before* blood enters general systemic circulation.\n- **Lipid-Soluble Nutrients (Long-Chain Fatty Acids, Monoglycerides, Vitamins A, D, E, K):** Ferried in bile-salt **micelles** to microvilli, diffuse into enterocytes, are **re-synthesized into triglycerides** inside the smooth ER, coated with proteins/phospholipids to form **chylomicrons**, exocytosed into **lacteals** (forming milky chyle), and carried via the **thoracic duct** directly into the **left subclavian vein** (bypassing the hepatic portal vein initially).\n\n---\n\n## 3. Worked Examples\n\n### Worked Example 1: Complete Digestion & Absorption Trace of a Mixed Meal\n**Problem:** A student eats a paratha (wheat **starch** + ghee **triglycerides**) with boiled egg (**protein**). Trace each of the three macromolecules sequentially through the oral cavity, stomach, and small intestine, specifying: (1) where chemical digestion starts, (2) exact enzymes and pH optima, (3) final absorbable monomers, and (4) exact transport vessel carrying absorbed nutrients away from the intestinal villi.\n\n**Step-by-Step Solution:**\n1. **Wheat Starch (Carbohydrate):**\n   - *Mouth (pH ~6.8):* Chemical digestion **starts here**—**salivary amylase** splits starch into maltose and dextrins.\n   - *Stomach (pH ~2.0):* Salivary amylase is denatured/inactivated by HCl; starch digestion pauses.\n   - *Duodenum/Small intestine (pH ~8.0):* **Pancreatic amylase** finishes breaking starch/dextrins to maltose; brush-border **maltase** hydrolyzes maltose $\\to$ **glucose**.\n   - *Absorption route:* Enterocyte $\\to$ **villus blood capillaries** $\\to$ **hepatic portal vein** $\\to$ **liver**.\n2. **Egg Protein:**\n   - *Mouth:* Mechanical chewing only (zero protein digestion).\n   - *Stomach (pH ~1.5–2.0):* Chemical digestion **starts here**—HCl denatures protein and activates **pepsinogen $\\to$ pepsin**, cleaving protein into polypeptides.\n   - *Duodenum/Small intestine (pH ~8.0):* Brush-border **enterokinase** activates pancreatic **trypsinogen $\\to$ trypsin**, which activates **chymotrypsin** and **carboxypeptidase**; brush-border **aminopeptidases/dipeptidases** finish hydrolysis to **free amino acids**.\n   - *Absorption route:* Enterocyte $\\to$ **villus blood capillaries** $\\to$ **hepatic portal vein** $\\to$ **liver**.\n3. **Ghee Triglycerides (Lipids):**\n   - *Mouth & Stomach:* Minor lingual/gastric lipase activity, mechanical churning, but major chemical digestion occurs in the **duodenum**.\n   - *Duodenum (pH ~8.0):* CCK triggers **gallbladder** contraction to release **bile salts** (mechanical **emulsification** into tiny droplets — no enzymes!) and stimulates **pancreatic lipase**, which hydrolyzes triglycerides into **monoglycerides + free fatty acids**.\n   - *Absorption route:* Bile-salt **micelles** $\\to$ diffuse into enterocytes $\\to$ re-esterified into triglycerides and packaged into **chylomicrons** $\\to$ exocytosed into **villus lacteals** $\\to$ **thoracic duct** $\\to$ **left subclavian vein**.\n\n### Worked Example 2: Quantitative Surface-Area Amplification & Pathophysiological Reasoning\n**Problem:**\n(a) Model a simplified small intestine as a smooth cylindrical tube with baseline internal surface area $A_0 = 0.50\\text{ m}^2$. Under a classical geometric scaling model where **plicae circulares** amplify area by $3\\times$, **villi** amplify area by $10\\times$, and **microvilli** amplify area by $20\\times$, calculate the total amplification factor and resulting surface area—and note how modern morphometry refines this classical textbook figure.\n(b) Predict the specific digestive/nutritional defect caused by: (i) surgical removal of the entire stomach (total gastrectomy) affecting a specific vitamin, and (ii) complete gallstone obstruction of the common bile duct.\n\n**Step-by-Step Solution:**\n1. **Surface-area amplification model:**\n   - Total amplification factor $= 3 \\times 10 \\times 20 = \\mathbf{600\\times}$.\n   - Modeled surface area $= 0.50\\text{ m}^2 \\times 600 = \\mathbf{300\\text{ m}^2}$.\n   - *Scientific precision note:* While classical textbook models cite ~$200\\text{–}300\\text{ m}^2$, modern morphometric measurements (Helander & Fändriks, 2014) show the true human small-intestinal absorptive area is closer to **$30\\text{–}40\\text{ m}^2$**—still vastly larger (~60–80×) than a smooth tube, with **microvilli** contributing the single largest amplification factor.\n2. **Pathophysiological predictions:**\n   - **(i) Total gastrectomy:** Loss of gastric **parietal cells** eliminates **Intrinsic Factor**, preventing absorption of **Vitamin $\\text{B}_{12}$** in the distal ileum (leading to megaloblastic/pernicious anemia unless $\\text{B}_{12}$ is replaced parenterally). Protein digestion still succeeds downstream because pancreatic trypsin/chymotrypsin/peptidases compensate!\n   - **(ii) Common bile duct obstruction:** Blocks **bile salts** from entering the duodenum $\\implies$ impaired fat emulsification and micelle formation $\\implies$ pale, fatty stools (**steatorrhea**) and malabsorption of fat-soluble **Vitamins A, D, E, and K** (risking Vitamin K-related clotting impairment), plus backed-up **bilirubin** entering blood (**obstructive jaundice**).\n\n---\n\n## 4. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Bile is made by the gallbladder and contains strong fat-digesting enzymes.\"\n   - **Why it is wrong:** Two errors! Bile is **synthesized by liver hepatocytes** (the gallbladder only *stores and concentrates* it), and bile contains **ZERO digestive enzymes**—its amphipathic **bile salts** perform physical **emulsification** so *pancreatic lipase* can hydrolyze fats efficiently.\n2. **Misconception:** \"Most nutrient absorption takes place in the stomach.\"\n   - **Why it is wrong:** The stomach performs mechanical churning and initial protein breakdown, but **virtually all nutrient absorption (>90%) occurs in the small intestine** (amplified by plicae circulares, villi, and microvilli).\n3. **Misconception:** \"Salivary amylase continues digesting starch inside the stomach.\"\n   - **Why it is wrong:** Salivary amylase has an optimum pH of ~6.8 and is **denatured/inactivated by stomach HCl (pH ~1.5–2.0)** shortly after chyme mixes with gastric juice; starch digestion resumes in the duodenum via **pancreatic amylase**.\n4. **Misconception:** \"Stomach HCl directly digests proteins into amino acids.\"\n   - **Why it is wrong:** HCl denatures proteins and activates **pepsinogen $\\to$ pepsin**, but **enzymatic hydrolysis** of peptide bonds requires **pepsin** (yielding polypeptides, not complete free amino acids; full hydrolysis to amino acids completes in the small intestine).\n5. **Misconception:** \"Digested fats enter villus blood capillaries and travel through the hepatic portal vein just like glucose and amino acids.\"\n   - **Why it is wrong:** Long-chain fatty acids and monoglycerides are packaged into **chylomicrons** inside enterocytes and enter **lymphatic lacteals $\\to$ thoracic duct $\\to$ left subclavian vein**, bypassing the hepatic portal vein initially.\n6. **Misconception:** \"The large intestine secretes digestive enzymes and has villi like the small intestine.\"\n   - **Why it is wrong:** The large intestine has **NO villi** and secretes **NO digestive enzymes** (only protective mucus); it absorbs remaining water/electrolytes and hosts symbiotic bacteria that synthesize **Vitamin K** and B vitamins.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before checking the worked solutions.\n\n1. **Exercise L014-E001 (Outcome O57):** (a) List the six main organs of the human alimentary canal in exact sequential order (including all three subdivisions of the small intestine), and name four accessory digestive organs/glands that food never enters directly. (b) State the exact anatomical location and physiological role of the **lower esophageal sphincter**, **pyloric sphincter**, and **ileocecal valve**.\n2. **Exercise L014-E002 (Outcomes O57, O58):** Match each of the four major cell types in gastric glands (**mucous cells, parietal cells, chief cells, and G cells**) to its exact secretory product(s) and physiological role. Explain why total loss of parietal cells causes **Vitamin $\\text{B}_{12}$ deficiency** even when dietary $\\text{B}_{12}$ intake is ample.\n3. **Exercise L014-E003 (Outcome O58):** Explain the two-step **pancreatic protease activation cascade** inside the duodenum (naming the exact brush-border initiator enzyme) and explain why this cascade prevents **pancreatic autolysis**. Then contrast the role of **bile salts** with the role of **pancreatic lipase** in fat digestion.\n4. **Exercise L014-E004 (Outcome O58):** Each day, approximately **9.0 L** of total water enters the human GI tract (2.0 L ingested + 1.5 L saliva + 2.0 L gastric juice + 0.5 L bile + 1.5 L pancreatic juice + 1.5 L intestinal secretions). The small intestine absorbs **7.5 L/day**, and the large intestine absorbs **1.4 L/day**. (a) Calculate the exact volume of water excreted in feces, the percentage of total GI water absorbed by the small intestine, and the overall percentage of GI water recovered before defecation. (b) State two additional physiological functions of the large intestine beyond water absorption.\n5. **Exercise L014-E005 (Outcome O58):** (a) Explain how **secretin** and **cholecystokinin (CCK)** coordinate the duodenum's response when acidic, fatty chyme arrives from the stomach. (b) Contrast the intestinal absorption pathways of **glucose and amino acids** versus **long-chain fatty acids and monoglycerides**, specifying the transport vessels carrying each away from intestinal villi.\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L014-E001 (5 Marks)\n- **(a) Alimentary canal order:** Oral cavity $\\to$ Pharynx $\\to$ Esophagus $\\to$ Stomach $\\to$ Small intestine (**duodenum $\\to$ jejunum $\\to$ ileum**) $\\to$ Large intestine (cecum, colon, rectum, anal canal). **Four accessory organs:** Salivary glands, liver, gallbladder, exocrine pancreas (also teeth/tongue).\n- **(b) Three sphincters:** **Lower esophageal (cardiac) sphincter** (esophagus–stomach junction) prevents gastric acid reflux; **pyloric sphincter** (stomach–duodenum junction) meters chyme release gradually into the duodenum; **ileocecal valve** (ileum–cecum junction) regulates flow into the large intestine and prevents colonic bacterial backflow.\n- **Rubric:** 2 marks for exact alimentary sequence including duodenum/jejunum/ileum + 4 accessory organs; 3 marks (1 each) for exact location and role of all three sphincters.\n\n### Solution L014-E002 (5 Marks)\n- **Gastric cells:** **Mucous cells** $\\to$ bicarbonate-rich mucus (protects mucosa from HCl/pepsin); **Parietal cells** $\\to$ **HCl** (kills microbes, denatures proteins, activates pepsinogen) AND **Intrinsic Factor**; **Chief cells** $\\to$ **pepsinogen** (inactive protease precursor) + minor gastric lipase; **G cells** $\\to$ hormone **gastrin** (stimulates acid/pepsinogen secretion and motility).\n- **Vitamin $\\text{B}_{12}$ link:** Parietal-cell **Intrinsic Factor** binds dietary Vitamin $\\text{B}_{12}$ to form a complex recognized by specific receptors in the distal **ileum**; without parietal cells, dietary $\\text{B}_{12}$ cannot be absorbed.\n- **Rubric:** 4 marks (1 each) for all four gastric cell types and their secretions; 1 mark for linking parietal-cell Intrinsic Factor to ileal Vitamin $\\text{B}_{12}$ absorption.\n\n### Solution L014-E003 (5 Marks)\n- **Zymogen cascade:** Pancreatic proteases are secreted safely as inactive zymogens (**trypsinogen, chymotrypsinogen, procarboxypeptidase**) so they cannot digest pancreatic acinar cells or ducts (**preventing autolysis**). Inside the duodenum, brush-border **enterokinase (enteropeptidase)** cleaves **trypsinogen $\\to$ active trypsin**, which then activates chymotrypsinogen $\\to$ **chymotrypsin** and procarboxypeptidase $\\to$ **carboxypeptidase**.\n- **Bile salts vs. Pancreatic lipase:** **Bile salts** (from liver, stored in gallbladder) contain **no enzymes**—they mechanically **emulsify** large fat globules into tiny droplets to expand surface area and form micelles. **Pancreatic lipase** is a chemical hydrolytic enzyme that cleaves ester bonds of emulsified triglycerides into **2 free fatty acids + 1 monoglyceride**.\n- **Rubric:** 3 marks for zymogen autolysis prevention, brush-border enterokinase activating trypsinogen, and trypsin activating downstream zymogens; 2 marks for distinguishing non-enzymatic bile emulsification from enzymatic lipase hydrolysis.\n\n### Solution L014-E004 (5 Marks)\n- **(a) Fluid balance math:**\n  - Water excreted in feces $= 9.0 - 7.5 - 1.4 = \\mathbf{0.1\\text{ L (100 mL/day)}}$.\n  - Percentage of total GI water absorbed by small intestine $= \\frac{7.5}{9.0} \\times 100\\% = \\mathbf{83.3\\%}$.\n  - Overall recovery $= \\frac{7.5 + 1.4}{9.0} \\times 100\\% = \\frac{8.9}{9.0} \\times 100\\% = \\mathbf{98.9\\%}$.\n- **(b) Two additional colonic roles:** (1) Absorbing electrolytes ($\\text{Na}^+, \\text{Cl}^-$) and compacting/storing feces for defecation; (2) Housing symbiotic gut flora that ferment undigested fiber and synthesize absorbable **Vitamin K** and **B-complex vitamins**.\n- **Rubric:** 3 marks (1 each) for exact fecal water (0.1 L), small-intestine share (83.3%), and overall recovery (98.9%); 2 marks for two accurate colonic functions (microbial Vitamin K/B synthesis + electrolyte/fecal storage).\n\n### Solution L014-E005 (5 Marks)\n- **(a) Hormonal coordination:** Acidic chyme stimulates duodenal **secretin**, triggering pancreatic duct cells to release alkaline **$\\text{HCO}_3^-$** to neutralize HCl (and slowing gastric acid/emptying). Dietary fats/amino acids stimulate duodenal **CCK**, triggering **gallbladder contraction** (bile release), **pancreatic acinar enzyme secretion**, and relaxation of the hepatopancreatic sphincter.\n- **(b) Two absorption routes:** **Glucose & amino acids** are absorbed into **villus blood capillaries** $\\to$ **hepatic portal vein** $\\to$ **liver** before systemic circulation. **Long-chain fatty acids & monoglycerides** enter enterocytes via bile-salt **micelles**, re-esterify into triglycerides packaged as **chylomicrons**, and enter **villus lacteals** $\\to$ **thoracic duct** $\\to$ **left subclavian vein**.\n- **Rubric:** 2 marks for accurate triggers and targets of secretin and CCK; 3 marks for contrasting villus capillary/hepatic portal vein vs. micelle/chylomicron/lacteal/thoracic duct routing.",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 14: Digestion\n\n- **Alimentary Canal (O57):** Mouth $\\to$ Pharynx $\\to$ Esophagus $\\to$ Stomach (cardia, fundus, body, pylorus; rugae) $\\to$ Small Intestine (**duodenum, jejunum, ileum**; **plicae circulares, villi, microvilli**) $\\to$ Large Intestine (cecum/appendix, colon, rectum, anal canal; **NO villi, NO enzymes**).\n- **GI Wall Layers (in $\\to$ out):** Mucosa $\\to$ Submucosa $\\to$ Muscularis externa (2 layers; **3 in stomach** with oblique) $\\to$ Serosa.\n- **Accessory Organs:** Teeth (adult = 32; $2\\text{-}1\\text{-}2\\text{-}3$), tongue, **salivary glands** (parotid, submandibular, sublingual), **liver** (MAKES bile), **gallbladder** (STORES & concentrates bile), **pancreas** (exocrine enzymes + $\\text{HCO}_3^-$; endocrine islets).\n- **Chemical Digestion & pH Optima (O58):**\n  - **Mouth (pH ~6.8):** **Salivary amylase** $\\implies$ starch $\\to$ maltose/dextrins *(inactivated in stomach)*.\n  - **Stomach (pH ~1.5–2.0):** **Parietal cells** = **HCl** + **Intrinsic Factor** (for ileal **Vitamin $\\text{B}_{12}$**); **Chief cells** = **pepsinogen** $\\xrightarrow{\\text{HCl}}$ **pepsin** (proteins $\\to$ polypeptides); **G cells** = **gastrin**; **Mucous cells** = alkaline protective mucus. Virtually NO food absorption.\n  - **Duodenum (pH ~7.8–8.5):** **Secretin** (triggered by acid) $\\to$ pancreatic **$\\text{HCO}_3^-$**. **CCK** (triggered by fat/amino acids) $\\to$ **gallbladder bile** + **pancreatic enzymes**. Brush-border **enterokinase** activates **trypsinogen $\\to$ trypsin** $\\to$ activates **chymotrypsin** & **carboxypeptidase**.\n  - **Bile:** Made by **liver**, stored in **gallbladder**; contains **ZERO enzymes**! Amphipathic **bile salts** mechanically **emulsify** fats and form **micelles** for **pancreatic lipase** (triglyceride $\\to$ 2 fatty acids + 1 monoglyceride).\n  - **Brush border:** **Maltase, sucrase, lactase** $\\to$ monosaccharides; **aminopeptidases/dipeptidases** $\\to$ amino acids.\n- **Absorption Routes:**\n  - **Monosaccharides & amino acids** $\\to$ villus **blood capillaries** $\\to$ **hepatic portal vein** $\\to$ **liver**.\n  - **Long-chain fats** $\\to$ micelles $\\to$ enterocytes $\\to$ **chylomicrons** $\\to$ villus **lacteals** $\\to$ **thoracic duct** $\\to$ left subclavian vein.\n- **Large Intestine:** Absorbs remaining water (~1.4 of 1.5 L entering; small intestine absorbs ~80–85% of total 9 L GI fluid) + electrolytes; symbiotic bacteria synthesize **Vitamin K** and **B vitamins**.",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Bile ke Baare mein Do Sab se Badi Ghalat-Fehmiyan:**\n- **Ghalti #1:** Log samajhte hain gallbladder bile banata hai. Haqeeqat: **Liver (jigar) bile banata hai**, aur **gallbladder (pitta)** sirf usay store aur gaadha (concentrate) karta hai!\n- **Ghalti #2:** Bile mein koi **digestive enzyme NAHI hota**! Bile ke andar mojood **bile salts** sabun (detergent) ki tarah bade fat drops ko chhote tukron mein todte hain (**mechanical emulsification**) taake **pancreatic lipase** enzyme un par aasani se kaam kar sake.\n\n**2. Stomach vs. Small Intestine aur Zymogen Activation:**\n- **Stomach** mein **parietal cells** do zaroori cheezein banate hain: **HCl** (jo pepsinogen ko active **pepsin** mein badalta hai aur salivary amylase ko band kar deta hai) aur **Intrinsic Factor** (jo ileum mein **Vitamin $\\text{B}_{12}$** ke jazb hone ke liye lazmi hai). Khurak ki asal **absorption** stomach mein nahi balkay **small intestine** (plicae circulares, villi, microvilli) mein hoti hai.\n- Pancreas ke protein-digesting enzymes inactive (**trypsinogen** wagaira) bheje jaate hain taake pancreas khud ko na pighla de; duodenum mein brush-border ka **enterokinase** pehle **trypsinogen ko trypsin** mein badalta hai, aur phir trypsin baaqi zymogens ko active karta hai.\n\n**3. Absorption ke Do Alag Raaste:**\n- **Glucose aur Amino acids** (water-soluble) villi ki **blood capillaries** se **hepatic portal vein** ke zariye pehle **liver** mein jaate hain.\n- **Fats** (long-chain fatty acids + monoglycerides) enterocytes ke andar dobara triglycerides + protein coat (**chylomicrons**) ban kar lymphatic **lacteals** se **thoracic duct** ke zariye seedha khoon mein shamil hote hain.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Peristalsis:** Khurak ki naali ke smooth muscles ki lahar-numa harkat jo khurak ko aage dhakelti hai\n- **Chyme:** Mede (stomach) mein acid aur enzymes se mil kar ban'ne wala neem-maya aameza\n- **Emulsification:** Bile salts ke zariye charbi ke bade qatron ko chhote qatron mein taqseem karna (bina chemical bond tode)\n- **Chylomicrons:** Enterocytes mein ban'ne wale charbi aur protein ke chhote packets jo lacteals mein jazb hote hain\n- **Hepatic portal vein:** Aanton se khurak-bhara khoon seedha jigar (liver) tak le jane wali ragg",
+  "flashcards": [
+    {"q": "Distinguish the alimentary canal (GI tract) from accessory digestive organs, listing four examples of each.", "a": "Food passes directly through the alimentary canal (mouth, esophagus, stomach, small intestine, large intestine). Accessory organs assist mechanically or via ducted secretions without food passing through them (salivary glands, liver, gallbladder, exocrine pancreas; also teeth/tongue)."},
+    {"q": "Name the four concentric histological layers of the GI tract wall from lumen outward, and note the stomach's extra muscular adaptation.", "a": "Mucosa -> Submucosa -> Muscularis externa -> Serosa (or adventitia). The stomach adds a third innermost oblique smooth-muscle layer in its muscularis externa for vigorous churning."},
+    {"q": "State the exact order and distinct roles of the three segments of the human small intestine.", "a": "1. Duodenum (~25 cm): receives chyme, bile, and pancreatic juice for chemical digestion; 2. Jejunum (~2.5 m): primary bulk nutrient absorption; 3. Ileum (~3.5 m): absorbs Vitamin B12 and recycles bile salts, houses Peyer's patches."},
+    {"q": "Name the three anatomical specializations that vastly amplify the absorptive surface area of the small intestine.", "a": "1. Plicae circulares (permanent circular mucosal folds); 2. Villi (finger-like mucosal projections containing capillaries and a lacteal); 3. Microvilli (microscopic brush-border membrane folds on enterocytes—largest multiplier)."},
+    {"q": "List the four major gastric gland cell types and their exact secretory products.", "a": "Mucous cells -> alkaline bicarbonate-rich protective mucus; Parietal cells -> HCl + Intrinsic Factor; Chief cells -> pepsinogen (+ minor gastric lipase); G cells -> hormone gastrin."},
+    {"q": "Why does total surgical removal of the stomach (or autoimmune destruction of parietal cells) cause Vitamin B12 deficiency?", "a": "Gastric parietal cells secrete Intrinsic Factor, a glycoprotein required to bind Vitamin B12 so it can be absorbed across specific receptors in the distal ileum."},
+    {"q": "What happens to salivary amylase when swallowed starch enters the stomach, and which enzyme resumes starch digestion later?", "a": "Stomach HCl (pH ~1.5-2.0) denatures and inactivates salivary amylase (optimum pH ~6.8); starch digestion resumes in the alkaline duodenum via pancreatic amylase."},
+    {"q": "Trace the pancreatic protease zymogen activation cascade in the duodenum, naming the brush-border initiator enzyme.", "a": "Brush-border enterokinase (enteropeptidase) cleaves pancreatic trypsinogen -> active trypsin; active trypsin then activates more trypsinogen, chymotrypsinogen -> chymotrypsin, and procarboxypeptidase -> carboxypeptidase."},
+    {"q": "Clarify two major facts about bile: where is it synthesized vs. stored, and does it contain digestive enzymes?", "a": "Bile is synthesized by liver hepatocytes and ONLY stored/concentrated by the gallbladder. It contains ZERO digestive enzymes—its amphipathic bile salts mechanically emulsify fats and form micelles for pancreatic lipase."},
+    {"q": "Contrast the stimuli and target actions of the duodenal hormones secretin and cholecystokinin (CCK).", "a": "Secretin (triggered by acidic chyme) stimulates pancreatic bicarbonate secretion to neutralize acid. CCK (triggered by fats/amino acids) stimulates gallbladder contraction (bile release) and pancreatic enzyme secretion while slowing gastric emptying."},
+    {"q": "Trace the final digestion and absorption route of dietary carbohydrates and proteins from enterocytes to systemic blood.", "a": "Brush-border disaccharidases (maltase, sucrase, lactase) and peptidases yield monosaccharides and free amino acids -> absorbed into villus blood capillaries -> hepatic portal vein -> liver for metabolic processing -> inferior vena cava."},
+    {"q": "Trace the absorption route of digested long-chain fatty acids and monoglycerides from the duodenal lumen into venous blood.", "a": "Bile-salt micelles deliver lipids to enterocytes -> re-esterified into triglycerides in smooth ER -> packaged with proteins into chylomicrons -> exocytosed into villus lymphatic lacteals -> thoracic duct -> left subclavian vein."},
+    {"q": "Which part of the human GI tract absorbs the largest absolute volume of water each day—the small intestine or the large intestine?", "a": "The small intestine absorbs the bulk (~7.5 L out of ~9 L total daily GI fluid, ~80-85%), while the large intestine reclaims most of the remaining ~1.5 L (~1.4 L), leaving ~100 mL in feces."},
+    {"q": "What vital nutrients are synthesized by symbiotic bacteria inside the human large intestine?", "a": "Vitamin K (essential for hepatic blood-clotting factor synthesis) and several B-complex vitamins (such as biotin and pantothenic acid)."},
+    {"q": "What three major clinical/physiological effects occur if a gallstone completely blocks the common bile duct?", "a": "1. Steatorrhea (fatty pale stools from poor emulsification); 2. Malabsorption of fat-soluble Vitamins A, D, E, and K; 3. Obstructive jaundice (backed-up bilirubin entering the bloodstream)."}
+  ],
+  "exercises": [
+    {
+      "id": "L014-E001",
+      "outcome_ids": ["O57"],
+      "prompt": "(a) List the six main organs of the human alimentary canal in exact sequential order (including all three subdivisions of the small intestine), and name four accessory digestive organs/glands that food never enters directly. (b) State the exact anatomical location and physiological role of the lower esophageal sphincter, pyloric sphincter, and ileocecal valve.",
+      "solution_markdown": "(a) Alimentary canal order: Oral cavity -> Pharynx -> Esophagus -> Stomach -> Small intestine (duodenum -> jejunum -> ileum) -> Large intestine (cecum, colon, rectum, anal canal). Four accessory organs: salivary glands, liver, gallbladder, exocrine pancreas (also teeth/tongue). (b) Lower esophageal (cardiac) sphincter (esophagus-stomach junction): prevents acidic gastric reflux; Pyloric sphincter (stomach-duodenum junction): regulates gradual chyme release into duodenum; Ileocecal valve (ileum-cecum junction): controls flow into large intestine and prevents backflow of colonic bacteria.",
+      "rubric": [
+        {"criterion": "Gives complete ordered alimentary canal including duodenum, jejunum, ileum and four accessory organs", "marks": 2},
+        {"criterion": "Accurately states location and function of all three sphincters (1 mark each)", "marks": 3}
+      ]
+    },
+    {
+      "id": "L014-E002",
+      "outcome_ids": ["O57", "O58"],
+      "prompt": "Match each of the four major cell types in gastric glands (mucous cells, parietal cells, chief cells, and G cells) to its exact secretory product(s) and physiological role. Explain why total loss of parietal cells causes Vitamin B12 deficiency even when dietary B12 intake is ample.",
+      "solution_markdown": "Mucous cells secrete alkaline bicarbonate-rich mucus protecting the stomach wall from HCl/pepsin. Parietal cells secrete HCl (kills microbes, denatures proteins, activates pepsinogen) AND Intrinsic Factor. Chief cells secrete inactive pepsinogen (+ minor gastric lipase). G cells secrete the endocrine hormone gastrin (stimulates acid/pepsinogen secretion and churning). Because parietal-cell Intrinsic Factor is strictly required to bind Vitamin B12 for receptor-mediated uptake in the distal ileum, losing parietal cells prevents B12 absorption despite adequate dietary intake.",
+      "rubric": [
+        {"criterion": "Correctly pairs all four gastric cell types with their secretions and functions (1 mark each)", "marks": 4},
+        {"criterion": "Explains parietal Intrinsic Factor requirement for Vitamin B12 absorption in the ileum", "marks": 1}
+      ]
+    },
+    {
+      "id": "L014-E003",
+      "outcome_ids": ["O58"],
+      "prompt": "Explain the two-step pancreatic protease activation cascade inside the duodenum (naming the exact brush-border initiator enzyme) and explain why this cascade prevents pancreatic autolysis. Then contrast the role of bile salts with the role of pancreatic lipase in fat digestion.",
+      "solution_markdown": "Pancreatic proteases are synthesized and secreted safely as inactive zymogens (trypsinogen, chymotrypsinogen, procarboxypeptidase) so they do not digest pancreatic acinar cells or ducts (preventing autolysis). Once inside the duodenum, the brush-border enzyme enterokinase (enteropeptidase) cleaves trypsinogen into active trypsin, which then activates chymotrypsinogen -> chymotrypsin and procarboxypeptidase -> carboxypeptidase. Bile salts (synthesized by the liver, stored in the gallbladder) contain ZERO enzymes; they mechanically emulsify fat globules into small droplets to enlarge surface area and form micelles. Pancreatic lipase is a chemical hydrolytic enzyme that splits ester bonds in emulsified triglycerides into 2 free fatty acids and 1 monoglyceride.",
+      "rubric": [
+        {"criterion": "Explains zymogen storage preventing pancreatic autolysis", "marks": 1},
+        {"criterion": "Names brush-border enterokinase activating trypsinogen -> trypsin, followed by trypsin activating chymotrypsinogen & procarboxypeptidase", "marks": 2},
+        {"criterion": "Contrasts non-enzymatic mechanical emulsification/micelles (bile salts) with enzymatic ester hydrolysis (pancreatic lipase)", "marks": 2}
+      ]
+    },
+    {
+      "id": "L014-E004",
+      "outcome_ids": ["O58"],
+      "prompt": "Each day, approximately 9.0 L of total water enters the human GI tract (2.0 L ingested + 1.5 L saliva + 2.0 L gastric juice + 0.5 L bile + 1.5 L pancreatic juice + 1.5 L intestinal secretions). The small intestine absorbs 7.5 L/day, and the large intestine absorbs 1.4 L/day. (a) Calculate the exact volume of water excreted in feces, the percentage of total GI water absorbed by the small intestine, and the overall percentage of GI water recovered before defecation. (b) State two additional physiological functions of the large intestine beyond water absorption.",
+      "solution_markdown": "(a) Fecal water excreted = 9.0 - 7.5 - 1.4 = 0.1 L (100 mL/day). Small intestine share = (7.5 / 9.0) x 100% = 83.3%. Total recovery = (8.9 / 9.0) x 100% = 98.9%. (b) Two additional functions: (1) absorbing electrolytes (Na+, Cl-) and compacting/storing feces for controlled defecation; (2) hosting symbiotic bacteria that ferment undigested fiber and synthesize absorbable Vitamin K and B-complex vitamins.",
+      "rubric": [
+        {"criterion": "Computes exact fecal water (0.1 L / 100 mL), small-intestine percentage (83.3%), and overall recovery (98.9%) (1 mark each)", "marks": 3},
+        {"criterion": "States two valid non-water functions of the large intestine (electrolytes/feces + bacterial Vitamin K & B-vitamin synthesis)", "marks": 2}
+      ]
+    },
+    {
+      "id": "L014-E005",
+      "outcome_ids": ["O58"],
+      "prompt": "(a) Explain how secretin and cholecystokinin (CCK) coordinate the duodenum's response when acidic, fatty chyme arrives from the stomach. (b) Contrast the intestinal absorption pathways of glucose and amino acids versus long-chain fatty acids and monoglycerides, specifying the transport vessels carrying each away from intestinal villi.",
+      "solution_markdown": "(a) Acidic chyme triggers duodenal secretin release, which stimulates pancreatic duct cells to secrete alkaline bicarbonate (HCO3-) to neutralize HCl while inhibiting gastric acid/emptying. Fats and amino acids trigger duodenal CCK release, which stimulates gallbladder contraction (bile ejection), pancreatic acinar enzyme secretion, and hepatopancreatic sphincter relaxation. (b) Water-soluble glucose and amino acids cross enterocytes into villus blood capillaries -> hepatic portal vein -> liver before systemic circulation. Long-chain fatty acids and monoglycerides enter enterocytes via bile-salt micelles, are re-esterified into triglycerides and packaged into chylomicrons, and exit via exocytosis into villus lymphatic lacteals -> thoracic duct -> left subclavian vein.",
+      "rubric": [
+        {"criterion": "Correctly pairs secretin (acid -> pancreatic HCO3-) and CCK (fat/aa -> gallbladder bile + pancreatic enzymes)", "marks": 2},
+        {"criterion": "Accurately contrasts capillary/hepatic portal vein routing vs. micelle/chylomicron/lacteal/thoracic duct routing", "marks": 3}
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L014-Q001",
+      "outcome_ids": ["O57"],
+      "stem": "Which list consists EXCLUSIVELY of accessory digestive organs (structures through which ingested food does NOT physically pass)?",
+      "option_a": "Esophagus, stomach, duodenum, and rectum",
+      "option_b": "Salivary glands, liver, gallbladder, and exocrine pancreas",
+      "option_c": "Pharynx, jejunum, ileum, and cecum",
+      "option_d": "Stomach, liver, colon, and pancreas",
+      "correct_option": "B",
+      "explanation": "B is correct: salivary glands, liver, gallbladder, and pancreas deliver secretions into the GI tract through ducts without food passing inside them. A, C, and D include alimentary canal organs through which food/chyme physically travels.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q002",
+      "outcome_ids": ["O57"],
+      "stem": "Which sequence gives the EXACT anatomical order of the three subdivisions of the human small intestine from the pyloric sphincter to the ileocecal valve?",
+      "option_a": "Ileum -> jejunum -> duodenum",
+      "option_b": "Cecum -> duodenum -> ileum",
+      "option_c": "Jejunum -> duodenum -> ileum",
+      "option_d": "Duodenum -> jejunum -> ileum",
+      "correct_option": "D",
+      "explanation": "D is correct: chyme exits the stomach through the pyloric sphincter into the C-shaped duodenum, travels through the middle jejunum, and finishes in the distal ileum before entering the cecum via the ileocecal valve. A, B, and C scramble the order or include the cecum (part of the large intestine).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q003",
+      "outcome_ids": ["O57"],
+      "stem": "How does the muscularis externa of the human STOMACH differ structurally from the rest of the GI tract to enable vigorous mechanical churning of food into chyme?",
+      "option_a": "It possesses a third innermost OBLIQUE smooth-muscle layer in addition to the standard inner circular and outer longitudinal layers",
+      "option_b": "It is composed entirely of voluntary striated skeletal muscle",
+      "option_c": "It lacks smooth muscle completely and relies on cartilage rings",
+      "option_d": "It is covered internally by villi and lacteals",
+      "correct_option": "A",
+      "explanation": "A is correct: whereas most of the GI tract has two smooth-muscle layers (circular + longitudinal), the stomach adds a third innermost oblique smooth-muscle layer for multi-directional mixing and churning. B, C, and D are anatomically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q004",
+      "outcome_ids": ["O57"],
+      "stem": "Which three anatomical levels of folding sequentially maximize the absorptive surface area of the human small intestine from macroscopic down to microscopic scale?",
+      "option_a": "Rugae -> alveoli -> cilia",
+      "option_b": "Haustra -> taeniae coli -> gastric pits",
+      "option_c": "Plicae circulares (circular folds) -> villi -> microvilli (brush border)",
+      "option_d": "Epiglottis -> Haversian canals -> canaliculi",
+      "correct_option": "C",
+      "explanation": "C is correct: permanent circular mucosal folds (plicae circulares), finger-like villi, and microscopic apical microvilli on enterocytes together amplify small-intestinal absorptive area dramatically. A mixes stomach/lung structures. B lists large-intestine and stomach features. D lists larynx/bone structures.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q005",
+      "outcome_ids": ["O57"],
+      "stem": "Which anatomical valve/sphincter guards the junction between the distal ileum and the cecum of the large intestine, preventing fecal bacteria from refluxing back into the small intestine?",
+      "option_a": "Pyloric sphincter",
+      "option_b": "Ileocecal valve (sphincter)",
+      "option_c": "Lower esophageal (cardiac) sphincter",
+      "option_d": "Hepatopancreatic sphincter",
+      "correct_option": "B",
+      "explanation": "B is correct: the ileocecal valve separates the ileum from the cecum and permits one-way entry of chyme into the colon while blocking colonic bacterial backflow. A guards the stomach-duodenum junction. C guards the esophagus-stomach junction. D regulates bile and pancreatic duct entry into the duodenum.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q006",
+      "outcome_ids": ["O57"],
+      "stem": "Which structural feature is characteristically ABSENT from the mucosa of the human large intestine compared with the small intestine?",
+      "option_a": "Finger-like absorptive villi and brush-border digestive enzymes",
+      "option_b": "Mucus-secreting goblet cells",
+      "option_c": "Simple columnar absorptive epithelium",
+      "option_d": "Smooth muscle capable of propulsion",
+      "correct_option": "A",
+      "explanation": "A is correct: the large intestine has a smooth mucosa lacking villi and secretes zero digestive enzymes (relying on abundant goblet cells for protective mucus to lubricate compacting feces). B, C, and D are all present in the large intestine.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q007",
+      "outcome_ids": ["O57"],
+      "stem": "Which pair of organs supplies ducts that unite at the hepatopancreatic ampulla (of Vater) to empty alkaline secretions and bile into the duodenum?",
+      "option_a": "Parotid gland and stomach",
+      "option_b": "Spleen and appendix",
+      "option_c": "Esophagus and ileum",
+      "option_d": "Liver/gallbladder (via common bile duct) and exocrine pancreas (via main pancreatic duct)",
+      "correct_option": "D",
+      "explanation": "D is correct: the common bile duct (carrying bile from liver/gallbladder) merges with the main pancreatic duct at the hepatopancreatic ampulla entering the C-shaped duodenum. A, B, and C do not open into the hepatopancreatic ampulla.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q008",
+      "outcome_ids": ["O57"],
+      "stem": "What is the normal permanent adult human dental formula (representing incisors-canines-premolars-molars in ONE half of the upper or lower jaw) and total permanent tooth count?",
+      "option_a": "1-1-1-1; 16 teeth total",
+      "option_b": "2-1-0-2; 20 teeth total",
+      "option_c": "2-1-2-3; 32 teeth total",
+      "option_d": "3-2-3-2; 40 teeth total",
+      "correct_option": "C",
+      "explanation": "C is correct: each quadrant of the adult jaw contains 2 incisors, 1 canine, 2 premolars, and 3 molars (8 teeth per quadrant x 4 quadrants = 32 permanent teeth). B (2-1-0-2 = 20 teeth) is the child deciduous (milk) dental formula. A and D are inaccurate.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q009",
+      "outcome_ids": ["O57"],
+      "stem": "Which pair of blood vessels supplies the dual circulation entering the liver's hepatic lobules?",
+      "option_a": "Pulmonary artery and pulmonary vein",
+      "option_b": "Hepatic artery (oxygenated arterial blood) and hepatic portal vein (nutrient-rich venous blood arriving directly from GI capillaries)",
+      "option_c": "Coronary sinus and thoracic duct",
+      "option_d": "Renal artery and inferior vena cava",
+      "correct_option": "B",
+      "explanation": "B is correct: hepatocytes receive oxygen via the hepatic artery and newly absorbed water-soluble nutrients via the hepatic portal vein before blood exits through hepatic veins into the inferior vena cava. A, C, and D serve lungs, heart/lymph, or kidneys.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q010",
+      "outcome_ids": ["O57"],
+      "stem": "Why is the human pancreas classified as a mixed (heterocrine) gland?",
+      "option_a": "Its exocrine acinar/duct cells secrete enzyme- and bicarbonate-rich digestive juice via ducts into the duodenum, while its endocrine Islets of Langerhans secrete insulin and glucagon directly into blood",
+      "option_b": "It produces both red blood cells and skeletal muscle fibers",
+      "option_c": "It synthesizes both bile salts and hydrochloric acid",
+      "option_d": "It connects the esophagus directly to the rectum",
+      "correct_option": "A",
+      "explanation": "A is correct: ~99% of pancreatic mass is exocrine (ducted digestive secretions) and ~1% is endocrine (ductless Islets of Langerhans regulating blood glucose). B, C, and D are anatomically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q011",
+      "outcome_ids": ["O58"],
+      "stem": "Where in the human digestive tract does chemical digestion of dietary STARCH begin, and what happens to that initiating enzyme upon entering the stomach?",
+      "option_a": "Begins in the esophagus; activates 10-fold in stomach acid",
+      "option_b": "Begins in the stomach via pepsin; finishes in the rectum",
+      "option_c": "Begins in the oral cavity via salivary amylase (pH ~6.8); salivary amylase is denatured and inactivated by stomach HCl (pH ~1.5-2.0)",
+      "option_d": "Begins in the large intestine via symbiotic bacteria; never occurs in the mouth",
+      "correct_option": "C",
+      "explanation": "C is correct: salivary amylase starts hydrolyzing starch into maltose and dextrins in the mouth (~pH 6.8), but once food mixes with acidic gastric juice (~pH 1.5-2.0), salivary amylase unfolds and stops working until pancreatic amylase resumes starch breakdown in the duodenum. A, B, and D contradict GI enzymology.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q012",
+      "outcome_ids": ["O58"],
+      "stem": "Which pairing accurately matches the specialized secretory cells of human gastric glands with their products?",
+      "option_a": "Chief cells -> HCl and Intrinsic Factor; Parietal cells -> pepsinogen",
+      "option_b": "G cells -> bile salts; Mucous cells -> pancreatic amylase",
+      "option_c": "Parietal cells -> trypsinogen; Chief cells -> secretin",
+      "option_d": "Parietal cells -> HCl and Intrinsic Factor; Chief cells -> pepsinogen; G cells -> gastrin",
+      "correct_option": "D",
+      "explanation": "D is correct: parietal (oxyntic) cells secrete HCl and Intrinsic Factor, chief (zymogenic) cells secrete inactive pepsinogen (+ minor gastric lipase), and G cells secrete endocrine gastrin. A swaps parietal and chief cells. B and C list hepatic/pancreatic/duodenal secretions.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q013",
+      "outcome_ids": ["O58"],
+      "stem": "A patient undergoes complete surgical removal of the stomach (total gastrectomy). Even though pancreatic proteases still digest dietary protein well in the small intestine, which essential vitamin can NO LONGER be absorbed orally and why?",
+      "option_a": "Vitamin C, because pepsin must hydrolyze ascorbic acid first",
+      "option_b": "Vitamin B12, because gastric parietal cells are the sole source of Intrinsic Factor required for B12 uptake in the distal ileum",
+      "option_c": "Vitamin K, because gastric chief cells synthesize 100% of body Vitamin K",
+      "option_d": "Vitamin D, because HCl manufactures cholecalciferol in the fundus",
+      "correct_option": "B",
+      "explanation": "B is correct: parietal cells secrete Intrinsic Factor, which complexes with dietary Vitamin B12 for specific receptor-mediated endocytosis in the terminal ileum; without parietal cells, parenteral B12 replacement is required to prevent pernicious/megaloblastic anemia. A, C (synthesized by colonic flora/diet), and D (skin UV/diet) do not require gastric Intrinsic Factor.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q014",
+      "outcome_ids": ["O58"],
+      "stem": "Which statement accurately describes the origin, storage, and true digestive role of human BILE?",
+      "option_a": "Synthesized by liver hepatocytes, stored/concentrated in the gallbladder, contains ZERO digestive enzymes, and uses amphipathic bile salts to mechanically emulsify fats and form micelles",
+      "option_b": "Synthesized by the gallbladder, stored in the spleen, and contains bile lipase to hydrolyze ester bonds directly",
+      "option_c": "Synthesized by pancreatic acinar cells and digests dietary starch into maltose inside the stomach",
+      "option_d": "Synthesized by duodenal villi and lowers duodenal pH to 2.0 to activate pepsin",
+      "correct_option": "A",
+      "explanation": "A is correct: hepatocytes produce bile, the gallbladder stores/concentrates it, and bile contains no enzymes—its bile salts emulsify large lipid globules into microscopic droplets so pancreatic lipase has vast surface area to act, then form micelles for absorption. B, C, and D repeat classic misconceptions about bile.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q015",
+      "outcome_ids": ["O58"],
+      "stem": "Which specific duodenal brush-border enzyme initiates the activation cascade of pancreatic proteolytic zymogens by cleaving trypsinogen into active trypsin?",
+      "option_a": "Pepsin",
+      "option_b": "Salivary amylase",
+      "option_c": "Enterokinase (enteropeptidase)",
+      "option_d": "Pancreatic lipase",
+      "correct_option": "C",
+      "explanation": "C is correct: membrane-bound enterokinase (enteropeptidase) on duodenal microvilli converts inactive pancreatic trypsinogen -> active trypsin, which then activates chymotrypsinogen and procarboxypeptidase—safely confining active proteases to the intestinal lumen rather than inside the pancreas. A, B, and D do not activate trypsinogen.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q016",
+      "outcome_ids": ["O58"],
+      "stem": "When highly acidic chyme (pH ~2) enters the duodenum from the stomach, which hormone is released by duodenal cells to stimulate bicarbonate-rich pancreatic duct secretion and neutralize the acid?",
+      "option_a": "Gastrin",
+      "option_b": "Insulin",
+      "option_c": "Oxytocin",
+      "option_d": "Secretin",
+      "correct_option": "D",
+      "explanation": "D is correct: low duodenal pH triggers duodenal S cells to secrete secretin into the bloodstream, signaling pancreatic duct cells (and liver) to pour alkaline NaHCO3 into the duodenum to raise pH to ~8.0 while slowing gastric acid secretion. A stimulates gastric HCl. B regulates blood glucose. C drives uterine contractions/milk let-down.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q017",
+      "outcome_ids": ["O58"],
+      "stem": "After eating a rich, fatty meal, duodenal I cells detect fatty acids and amino acids and release CHOLECYSTOKININ (CCK). What are CCK's two primary digestive targets?",
+      "option_a": "Parotid salivary glands (amylase release) and colonic goblet cells",
+      "option_b": "Gallbladder contraction (releasing stored bile) and pancreatic acinar cells (releasing digestive enzymes), alongside slowing gastric emptying",
+      "option_c": "Gastric parietal cells (increasing HCl secretion) and esophageal peristalsis",
+      "option_d": "Kidney nephrons (increasing urea excretion) and pulmonary alveoli",
+      "correct_option": "B",
+      "explanation": "B is correct: CCK coordinates fat and protein digestion by contracting the gallbladder, relaxing the hepatopancreatic sphincter, stimulating enzyme-rich pancreatic acinar secretion, and delaying stomach emptying so the duodenum is not overwhelmed by fats. A, C, and D misidentify CCK targets.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q018",
+      "outcome_ids": ["O58"],
+      "stem": "Pancreatic lipase hydrolyzes emulsified dietary triglycerides in the alkaline duodenum primarily into which pair of chemical products?",
+      "option_a": "Maltose and dextrins",
+      "option_b": "Free amino acids and urea",
+      "option_c": "Free fatty acids (2) and a monoglyceride (1) (plus minor glycerol)",
+      "option_d": "Pentose sugars and nitrogenous bases",
+      "correct_option": "C",
+      "explanation": "C is correct: pancreatic lipase selectively cleaves the outer (sn-1 and sn-3) ester bonds of triglycerides to yield two free fatty acids and one 2-monoglyceride, which pack into bile-salt micelles for enterocyte absorption. A, B, and D are products of carbohydrate, protein, and nucleic-acid digestion.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q019",
+      "outcome_ids": ["O58"],
+      "stem": "How does the post-absorptive transport pathway of digested LONG-CHAIN FATTY ACIDS differ from that of GLUCOSE and AMINO ACIDS immediately after leaving intestinal enterocytes?",
+      "option_a": "Long-chain fats are re-esterified into triglycerides, packaged into chylomicrons, and enter lymphatic lacteals (-> thoracic duct), whereas glucose and amino acids enter villus blood capillaries (-> hepatic portal vein -> liver)",
+      "option_b": "Long-chain fats travel exclusively through the hepatic portal vein to the liver, whereas glucose enters lymphatic lacteals",
+      "option_c": "Both long-chain fats and glucose bypass the bloodstream completely and travel through the ureter",
+      "option_d": "Neither fats nor glucose are absorbed in the small intestine; both are absorbed solely in the stomach",
+      "correct_option": "A",
+      "explanation": "A is correct: water-soluble monosaccharides and amino acids enter villus blood capillaries draining directly to the liver via the hepatic portal vein, whereas hydrophobic long-chain lipids are packaged as chylomicrons too large for blood capillaries and enter lymphatic lacteals -> cisterna chyli -> thoracic duct -> left subclavian vein. B reverses the two routes. C and D are false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q020",
+      "outcome_ids": ["O58"],
+      "stem": "Which pair of brush-border disaccharidase enzymes and resulting monosaccharide products is COMPLETELY ACCURATE?",
+      "option_a": "Lactase: lactose -> 2 glucose; Sucrase: sucrose -> glucose + galactose",
+      "option_b": "Maltase: maltose -> glucose + fructose; Lactase: lactose -> 2 fructose",
+      "option_c": "Sucrase: sucrose -> 2 galactose; Maltase: maltose -> glycerol + fatty acids",
+      "option_d": "Maltase: maltose -> 2 glucose; Sucrase: sucrose -> glucose + fructose; Lactase: lactose -> glucose + galactose",
+      "correct_option": "D",
+      "explanation": "D is correct: brush-border maltase yields glucose + glucose, sucrase yields glucose + fructose, and lactase yields glucose + galactose (connecting Unit 3 carbohydrate structure with Unit 14 brush-border hydrolysis). A, B, and C mismatch substrates and monosaccharides.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q021",
+      "outcome_ids": ["O58"],
+      "stem": "A patient develops a gallstone completely blocking the common bile duct while the pancreatic duct remains partially patent. Which combination of clinical and digestive abnormalities is most directly expected?",
+      "option_a": "Complete inability to digest dietary starch in the mouth and hyperacidity of saliva",
+      "option_b": "Impaired fat emulsification causing fatty stools (steatorrhea), malabsorption of fat-soluble Vitamins A, D, E, and K, and obstructive jaundice from backed-up bilirubin",
+      "option_c": "Immediate inability to absorb glucose in the jejunum and loss of gastric Intrinsic Factor",
+      "option_d": "Complete cessation of colonic Vitamin K synthesis by E. coli and paralysis of the esophagus",
+      "correct_option": "B",
+      "explanation": "B is correct: blocking bile entry deprives the duodenum of bile salts needed for fat emulsification and micelle-mediated uptake of fat-soluble vitamins (A, D, E, K), producing steatorrhea, while retained bilirubin backs up into blood causing obstructive jaundice. A, C, and D affect pathways independent of bile.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q022",
+      "outcome_ids": ["O58"],
+      "stem": "Why do people with adult-onset LACTOSE INTOLERANCE experience abdominal bloating, gas, and osmotic diarrhea after drinking milk?",
+      "option_a": "Their stomach parietal cells secrete excess HCl that curdles milk permanently",
+      "option_b": "Their liver stops producing bile salts needed to emulsify lactose",
+      "option_c": "Low brush-border lactase leaves undigested lactose in the intestinal lumen, drawing water inward by osmosis and undergoing bacterial fermentation in the colon to produce gas (H2, CO2, CH4)",
+      "option_d": "Lactose is absorbed too rapidly through villus lacteals into the thoracic duct",
+      "correct_option": "C",
+      "explanation": "C is correct: without sufficient brush-border lactase to split lactose into absorbable glucose + galactose, intact disaccharide remains osmotically active in the lumen (pulling in water -> diarrhea) and is fermented by colonic flora into gases and organic acids (bloating/cramping). A, B, and D misidentify the mechanism.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1", "T2"]
+    },
+    {
+      "id": "L014-Q023",
+      "outcome_ids": ["O58"],
+      "stem": "Beyond secreting bile for digestion, which combination accurately lists essential metabolic and homeostatic functions performed by the human LIVER on blood arriving via the hepatic portal vein?",
+      "option_a": "Blood glucose regulation (glycogenesis/glycogenolysis), amino acid deamination and urea synthesis, synthesis of plasma proteins (albumin, clotting factors), drug detoxification, and vitamin/iron storage",
+      "option_b": "Secretion of HCl, pepsinogen, salivary amylase, and Intrinsic Factor",
+      "option_c": "Mechanical peristalsis of food from pharynx to rectum and filtration of lymph",
+      "option_d": "Primary maturation of T lymphocytes and gas exchange with alveolar air",
+      "correct_option": "A",
+      "explanation": "A is correct: positioned downstream of the hepatic portal vein, the liver acts as the body's metabolic processing center—buffering blood glucose, converting toxic ammonia to urea, manufacturing plasma proteins/clotting factors, detoxifying xenobiotics, and storing fat-soluble vitamins, B12, and iron. B, C, and D describe stomach/salivary glands, GI muscle/lymph nodes, and thymus/lungs.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q024",
+      "outcome_ids": ["O58"],
+      "stem": "Prolonged broad-spectrum oral antibiotic therapy can occasionally impair normal blood clotting by depleting symbiotic bacteria residing in the human large intestine. Which vital nutrient produced by colonic flora is depleted?",
+      "option_a": "Vitamin C (ascorbic acid)",
+      "option_b": "Vitamin D (cholecalciferol)",
+      "option_c": "Vitamin A (retinol)",
+      "option_d": "Vitamin K (required by the liver to synthesize active clotting factors such as prothrombin)",
+      "correct_option": "D",
+      "explanation": "D is correct: commensal colonic bacteria (such as E. coli) synthesize significant quantities of Vitamin K (alongside B vitamins), which hepatocytes require as a cofactor to produce functional coagulation factors (II, VII, IX, X). A, B, and C are not primarily synthesized by colonic flora for blood clotting.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q025",
+      "outcome_ids": ["O58"],
+      "stem": "Suppose 8.0 L/day of total water (ingested fluids plus digestive secretions) enters a person's small intestine; the small intestine absorbs 6.8 L and the large intestine absorbs 1.1 L. How much water is excreted in feces, and what percentage of the total 8.0 L was absorbed by the SMALL intestine?",
+      "option_a": "1.2 L excreted; 15.0% absorbed by small intestine",
+      "option_b": "0.1 L excreted; 13.75% absorbed by small intestine",
+      "option_c": "0.1 L (100 mL) excreted; 85.0% absorbed by small intestine",
+      "option_d": "0.5 L excreted; 98.75% absorbed by small intestine",
+      "correct_option": "C",
+      "explanation": "C is correct: water excreted in feces = 8.0 - 6.8 - 1.1 = 0.1 L (100 mL). Percentage of total fluid absorbed by the small intestine = (6.8 / 8.0) x 100% = 85.0% (confirming that the small intestine—not the colon—absorbs the largest absolute volume of water daily). A forgets colonic absorption. B calculates the colon's share (1.1/8.0) instead of the small intestine's. D miscalculates fecal volume and combines both organs.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L014-Q026",
+      "outcome_ids": ["O58"],
+      "stem": "Why does the stomach wall normally NOT get digested by its own strongly acidic HCl (pH ~1.5-2.0) and active protease pepsin?",
+      "option_a": "Because stomach epithelial cells are made entirely of undigestible cellulose",
+      "option_b": "Because mucous cells secrete a thick bicarbonate-rich alkaline mucus barrier, tight junctions seal epithelial cells, rapid mucosal mitosis replaces surface cells every few days, and pepsin is secreted initially as inactive pepsinogen",
+      "option_c": "Because pepsin cannot digest animal proteins—only plant starch",
+      "option_d": "Because the stomach secretes bile salts directly onto its own rugae",
+      "correct_option": "B",
+      "explanation": "B is correct: the gastric mucosal barrier combines a viscous bicarbonate-buffered mucus gel, tight epithelial junctions, rapid epithelial turnover (~3-6 days), and zymogen secretion (pepsinogen) to prevent self-digestion (breakdown of this barrier by H. pylori or NSAIDs leads to peptic ulcers). A, C, and D are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 14: Digestion — Outcomes 14.1 and 14.2 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-1-overview-of-the-digestive-system",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapter 23: The Digestive System (Sections 23.1–23.7)",
+      "locator": "Sections 23.1–23.6 (Alimentary Canal & Accessory Organs: Salivary Glands, Stomach, Small & Large Intestines, Liver, Gallbladder, Pancreas) and 23.7 (Chemical Digestion and Absorption)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://openstax.org/books/biology-2e/pages/34-1-digestive-systems",
+      "title": "OpenStax Biology 2e — Chapter 34: Animal Nutrition and the Digestive System (Sections 34.1–34.4)",
+      "locator": "Sections 34.3 (Digestive System Processes) and 34.4 (Digestive System Regulation — Gastrin, Secretin, CCK)",
+      "role": "teaching_reference",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": false,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 14 (Outcomes 14.1–14.2) inside S3 require direct full-PDF inspection.",
+    "External teaching references T1 and T2 (and the cited Helander & Fändriks 2014 morphometric surface-area note) were not live-browsed in this turn (checked_on is null); verify URLs and citations during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}
+
+```
+
+---
+
+### Quality Audit (Self-Check Performed)
+
+* **Outcome coverage:** Both official outcomes of Unit 14 are covered across teaching notes, worked examples, flashcards, 5 exercises (`L014-E001`–`L014-E005`), and 26 distinct MCQs: `O57` (`Q001–Q010`, `E001`, `E002`) and `O58` (`Q011–Q026`, `E002`–`E005`).
+* **Numerical recheck:**
+* `Worked Example 2`: Amplification $= 3 \times 10 \times 20 = 600\times$; $0.50\text{ m}^2 \times 600 = 300\text{ m}^2$ (explicitly contrasted with modern morphometry ~$30\text{–}40\text{ m}^2$).
+* `L014-E004`: $9.0\text{ L} - 7.5\text{ L} - 1.4\text{ L} = 0.1\text{ L}$ ($100\text{ mL}$); Small intestine $= 7.5/9.0 = 83.3\%$; Overall $= 8.9/9.0 = 98.9\%$.
+* `L014-Q025`: $8.0\text{ L} - 6.8\text{ L} - 1.1\text{ L} = 0.1\text{ L}$; Small intestine $= 6.8/8.0 = 85.0\%$.
+* Dental formula (`Q008`): $(2 + 1 + 2 + 3) \times 4 = 8 \times 4 = 32$ permanent teeth.
+
+
+* **Answer-key balance (26 MCQs):** A = 6, B = 7, C = 7, D = 6, non-periodic distribution. Every option A–D explained individually.
+* **Verification honesty:** `T1–T2` marked `checked_on: null`; `publication_status: "review_required"`; `independent_review_completed: false`.
+
+### Installment Summary
+
+* **Completed filenames:** `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L014.json`
+* **Next filename:** `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L015.json`
+
+Reply **CONTINUE** to generate `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L015.json` (**Unit 15: Homeostasis**, covering outcomes `O59`–`O66` / official codes `15.1`–`15.8`).

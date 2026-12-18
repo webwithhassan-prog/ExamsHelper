@@ -1,0 +1,23 @@
+{
+  "status": "editorial_draft_not_published",
+  "corrections": [
+    "ATP distinguished from nucleic-acid polymers",
+    "Glycogen osmotic explanation and Q003 corrected",
+    "Formal condensation distinguished from cellular polymer synthesis",
+    "Gene and DNA convention qualifications added to revision sheet",
+    "Manifest assessment links rebuilt from actual outcome mappings"
+  ],
+  "arithmetic_checks": {
+    "insulin_peptide_bonds": 49,
+    "hemoglobin_peptide_bonds": 570,
+    "DNA_example_H_bonds": 4880,
+    "DNA_exercise_H_bonds": 780,
+    "coding_length_Q026": 453
+  },
+  "remaining": [
+    "Academic review across all explanations, distractors and source locators",
+    "Roman Urdu review",
+    "Remove remaining overgeneralizations during full editorial review"
+  ],
+  "live_database_changed": false
+}

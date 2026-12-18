@@ -1,0 +1,33 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Scoped sensory transduction and synaptic signaling claims",
+    "Qualified reflex pathways and ventral-root injury question",
+    "Removed unsupported neuron proportion and centriole claims",
+    "Corrected escaped LaTeX tabs",
+    "Qualified calcium-dependent evoked release",
+    "Clarified rapid adaptation in pressure exercise"
+  ],
+  "remaining": [
+    "Academic review of all answers and distractors",
+    "Clinical localization and spinal-shock example review",
+    "Roman Urdu and summary consistency review",
+    "Confirm exact official source locators"
+  ],
+  "live_database_changed": false,
+  "replacement_counts": {
+    "Mature neurons generally lack functional centrioles and remain post-mitotic": 1,
+    "Located entirely **within the CNS** (~99% of human neurons; **multipolar**);": 1,
+    "so current cannot leak across internodes": 1,
+    "requiring prior cortical conditioning": 1,
+    "Developed through repeated associative learning involving the cerebral cortex (e.g., Pavlovian salivation to a bell, braking at a red traffic light)": 1,
+    "Why you withdraw your hand BEFORE consciously feeling pain": 1,
+    "Withdrawal occurs before conscious pain": 1,
+    "explain why the hand pulls back before conscious pain is felt": 2,
+    "Patellar reflex is monosynaptic (1 central synapse, no interneuron)": 1,
+    "can fire hundreds of impulses before gradients gradually dissipate and RMP collapses": 1,
+    "Because vesicles exist only presynaptically and receptors postsynaptically, chemical synapses enforce strict **one-way transmission**.": 1,
+    "\text{": 2
+  }
+}

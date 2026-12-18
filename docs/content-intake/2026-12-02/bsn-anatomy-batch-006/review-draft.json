@@ -1,0 +1,1490 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 6,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000120",
+    "next_id": "LOCAL-UHS-006__Q000146"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior turn search snippets confirmed Units II (Digestive), III (Urinary), and IV (Cardiovascular and Lymphatic) in Basic Anatomy; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S15",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Digestive, Urinary, and Cardiovascular Blood Vessels Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Authoritative standard anatomy textbook mapped for Units II, III, and IV depth-pass drafts; specific chapter/section locators were not live-opened in this turn and require verification during editorial review."
+    },
+    {
+      "source_id": "B6-S16",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "title": "23.3 Mouth, Pharynx and Esophagus",
+      "locator": "23.3 Mouth, Pharynx and Esophagus",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed in editorial review; this is not exhaustive claim verification or independent approval. Official outcome mapping remains pending."
+    },
+    {
+      "source_id": "B6-S17",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "title": "23.5 Small and Large Intestines",
+      "locator": "23.5 Small and Large Intestines",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed in editorial review; this is not exhaustive claim verification or independent approval. Official outcome mapping remains pending."
+    },
+    {
+      "source_id": "B6-S18",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "title": "25.4 Microscopic Anatomy of the Kidney",
+      "locator": "25.4 Microscopic Anatomy of the Kidney",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed in editorial review; this is not exhaustive claim verification or independent approval. Official outcome mapping remains pending."
+    },
+    {
+      "source_id": "B6-S19",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "title": "20.5 Circulatory Pathways",
+      "locator": "20.5 Circulatory Pathways",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed in editorial review; this is not exhaustive claim verification or independent approval. Official outcome mapping remains pending."
+    },
+    {
+      "source_id": "B6-S20",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+      "title": "28.3 Fetal Development",
+      "locator": "28.3 Fetal Development",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed in editorial review; this is not exhaustive claim verification or independent approval. Official outcome mapping remains pending."
+    },
+    {
+      "source_id": "B6-S21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22984899/",
+      "title": "Stones lodge at three sites of anatomic narrowing in the ureter: clinical fact or fiction?",
+      "locator": "Abstract; stone-distribution study",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Primary-study search result inspected. Full abstract/article review pending; recorded as a reason to remove the unqualified clinical prediction, not as a verified curricular source."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000121",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical position, oral duct opening, and facial nerve relationship of the parotid salivary gland.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three pairs of major extrinsic salivary glands secrete saliva into the oral cavity. Which anatomical description uniquely characterizes the parotid gland?",
+      "options": [
+        "Lies beneath the anterior floor of the mouth and empties through numerous tiny ducts along the sublingual fold",
+        "Lies along the medial aspect of the mandibular body and empties on a papilla beside the lingual frenulum",
+        "Lies anterior and inferior to the external ear, transmits branches of the facial nerve through its substance, and drains into the oral vestibule opposite the upper second molar",
+        "Lies inside the posterior wall of the nasopharynx and drains directly into the proximal esophagus"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Lying beneath the anterior floor of the mouth and emptying via multiple small ducts along the sublingual fold describes the sublingual gland, not the parotid gland.",
+        "Sitting along the medial mandible and opening through a single main duct beside the base of the lingual frenulum characterizes the submandibular gland.",
+        "The parotid is the largest salivary gland, situated anterior and inferior to the ear over the masseter muscle; the facial nerve (CN VII) divides into its motor branches inside the gland (without providing parotid secretomotor control), and the parotid duct pierces the buccinator muscle to open opposite the upper second molar.",
+        "No major salivary gland resides in the nasopharynx or drains directly into the esophagus."
+      ],
+      "foundation_to_review": "Major salivary glands: parotid (anterior/inferior to ear; duct opposite upper 2nd molar; traversed by CN VII), submandibular (medial mandible; duct beside lingual frenulum), and sublingual (floor of mouth; multiple small ducts).",
+      "common_misconception": "Assuming all major salivary glands open under the tongue or believing the facial nerve provides secretomotor innervation to the parotid simply because it passes through it.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "source_locator": "23.3 Mouth, Pharynx and Esophagus",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "oral_salivary_glands|parotid_upper_second_molar_cn7_relation|all_salivary_ducts_sublingual_myth|major_salivary_comparison",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000122",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the bony composition of the hard palate from the muscular structure and swallowing function of the soft palate.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The roof of the oral cavity is divided into an anterior hard palate and a posterior soft palate bearing the midline uvula. Which statement accurately describes their anatomical composition and role during swallowing?",
+      "options": [
+        "The hard palate is supported by the maxillae and palatine bones, whereas the muscular soft palate and uvula elevate during swallowing to close off the nasopharynx",
+        "The hard palate is formed by the mandible and vomer, whereas the soft palate descends to seal the esophagus during swallowing",
+        "Both hard and soft palates consist entirely of hyaline cartilage that remains immobile during swallowing",
+        "The soft palate lies anterior to the maxillary teeth, whereas the hard palate hangs freely into the laryngopharynx"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The anterior hard palate (formed by the palatine processes of the maxillae and horizontal plates of the palatine bones) provides a rigid floor beneath the nasal cavity for chewing, while the posterior muscular soft palate and uvula elevate reflexively during swallowing to prevent food and liquid from entering the nasopharynx.",
+        "The mandible forms the lower jaw (not the palate) and the soft palate moves upward against the posterior pharyngeal wall to seal the nasopharynx rather than sealing the esophagus.",
+        "The hard palate is bony (not hyaline cartilage) and the soft palate is actively moved by skeletal muscles during swallowing and speech.",
+        "This reverses anterior and posterior positions: the bony hard palate forms the anterior two-thirds of the oral roof, while the muscular soft palate forms the posterior one-third."
+      ],
+      "foundation_to_review": "Oral roof: anterior bony hard palate (maxillae + palatine bones) + posterior muscular soft palate and uvula (elevates to seal the nasopharynx during deglutition).",
+      "common_misconception": "Thinking the soft palate drops downward like the epiglottis during swallowing instead of elevating to block the nasopharynx.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "source_locator": "23.3 Mouth, Pharynx and Esophagus",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "oral_palate_anatomy|hard_palate_maxilla_palatine_soft_palate_elevates|soft_palate_drops_like_epiglottis_myth|palate_swallowing",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000123",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Recall the full adult permanent dental formula per quadrant and identify the protective mineralized tissues of a tooth.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A complete set of adult permanent dentition consists of 32 teeth arranged symmetrically across four jaw quadrants. Which tally accurately lists the teeth in a single adult quadrant from midline to posterior, and identifies the hardest tissue covering the exposed crown?",
+      "options": [
+        "2 incisors, 2 canines, 2 premolars, 2 molars; cementum covers the crown",
+        "2 incisors, 1 canine, 2 premolars, 3 molars; enamel covers the crown",
+        "1 incisor, 1 canine, 3 premolars, 3 molars; dentin covers the outer crown directly",
+        "2 incisors, 1 canine, 0 premolars, 2 molars; periodontal ligament covers the crown"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Each adult quadrant contains only one canine (not two) and three molars (including the third molar/wisdom tooth), and cementum covers the root rather than the crown.",
+        "Each quadrant of a full 32-tooth adult dentition holds 2 incisors, 1 canine, 2 premolars, and 3 molars (8 teeth per quadrant times 4 equals 32); acellular, heavily mineralized enamel covers the visible crown over underlying dentin.",
+        "Each quadrant has two incisors and two premolars rather than one and three, and living dentin sits deep to the protective outer enamel cap on the crown.",
+        "Two incisors, one canine, zero premolars, and two molars (5 per quadrant, 20 total) describes deciduous (baby) dentition rather than adult permanent dentition, and the periodontal ligament anchors the root inside the bony alveolus."
+      ],
+      "foundation_to_review": "Adult permanent formula per quadrant = 2-1-2-3 (8 x 4 = 32; deciduous = 2-1-0-2 = 20). Tooth tissues: enamel (crown surface), cementum (root surface), dentin (bulk), and vascular/nervous pulp cavity.",
+      "common_misconception": "Confusing deciduous dentition (no premolars, 20 teeth) with permanent dentition (32 teeth) or assuming cementum covers the exposed crown.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "source_locator": "23.3 Mouth, Pharynx and Esophagus",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "oral_dentition|permanent_formula_2123_enamel_crown|deciduous_vs_permanent_formula_error|tooth_layers",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000124",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate lingual papillae that mediate mechanical friction from taste-bud-bearing papillae and locate the sulcus terminalis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The dorsal surface of the anterior two-thirds of the tongue is covered by tiny mucosal projections called papillae, bordered posteriorly by the V-shaped sulcus terminalis. Which papilla type is the most abundant across the tongue dorsum yet contains NO taste buds?",
+      "options": [
+        "Vallate (circumvallate) papillae arranged directly anterior to the sulcus terminalis",
+        "Fungiform papillae scattered across the tip and lateral margins of the tongue",
+        "Foliate papillae forming parallel folds along the posterolateral borders of the tongue",
+        "Filiform papillae providing keratinized mechanical friction to grip and manipulate food"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The large dome-shaped vallate (circumvallate) papillae forming an inverted V just anterior to the sulcus terminalis are richly lined with taste buds along their surrounding trenches.",
+        "Mushroom-shaped fungiform papillae scattered over the anterior tongue and tip house taste buds.",
+        "Foliate papillae along the posterolateral tongue margins contain taste buds (especially prominent in childhood).",
+        "Conical, keratin-tipped filiform papillae are the most numerous projections over the anterior two-thirds of the tongue; they lack taste buds and instead provide rough tactile friction for moving and positioning food during chewing."
+      ],
+      "foundation_to_review": "Tongue dorsum: sulcus terminalis separates anterior two-thirds (oral) from posterior one-third (pharyngeal, housing lingual tonsil). Filiform papillae = mechanical friction only (no taste buds); fungiform, foliate, and vallate papillae = bear taste buds.",
+      "common_misconception": "Assuming every visible bump (papilla) on the surface of the tongue contains taste buds.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-3-the-mouth-pharynx-and-esophagus",
+      "source_locator": "23.3 Mouth, Pharynx and Esophagus",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "tongue_anatomy|filiform_papillae_no_taste_buds_friction|all_papillae_taste_buds_myth|lingual_dorsum_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000125",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the falciform ligament, ligamentum teres, and exact vascular/ductal structures traversing the hepatic porta hepatis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When inspecting the anterior and visceral (inferior) surfaces of a liver model, which statement accurately describes its surface peritoneal anchor and the primary structures traversing the porta hepatis?",
+      "options": [
+        "The falciform ligament anchors the liver anteriorly to the abdominal wall and separates the anatomical right and left lobes externally, while the porta hepatis transmits the hepatic portal vein, hepatic artery proper, and hepatic ducts (not the hepatic veins)",
+        "The falciform ligament encloses the gallbladder posteriorly, while the porta hepatis transmits only the hepatic veins emptying into the inferior vena cava",
+        "The round ligament of the liver (ligamentum teres) is a hollow bile conduit draining the caudate lobe directly into the transverse colon",
+        "The porta hepatis sits on the superior diaphragmatic dome of the liver and transmits the celiac trunk directly into the right atrium"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Anteriorly, the peritoneal falciform ligament secures the liver to the anterior abdominal wall and diaphragm (carrying the fibrous ligamentum teres in its inferior free margin); inferiorly, the porta hepatis transmits the portal triad (hepatic portal vein, hepatic artery proper, hepatic ducts) along with nerves and lymphatics, whereas hepatic veins exit separately on the posterior bare area straight into the inferior vena cava.",
+        "The gallbladder rests in a fossa on the visceral surface between the right and quadrate lobes rather than inside the falciform ligament, and hepatic veins bypass the porta hepatis to enter the posterior IVC directly.",
+        "The ligamentum teres (round ligament) is the solid fibrous remnant of the obliterated fetal umbilical vein, not an active bile duct.",
+        "The porta hepatis is a deep transverse fissure on the inferior visceral surface of the liver rather than on the smooth superior diaphragmatic surface."
+      ],
+      "foundation_to_review": "Liver landmarks: anterior falciform ligament (with ligamentum teres at free edge) divides anatomical right and left lobes; inferior porta hepatis carries portal vein + hepatic artery proper + hepatic ducts; posterior hepatic veins drain directly into IVC.",
+      "common_misconception": "Assuming the hepatic veins exit through the inferior porta hepatis alongside the hepatic portal vein and hepatic artery.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "liver_gross_anatomy|falciform_ligament_porta_hepatis_excludes_hepatic_veins|hepatic_veins_at_porta_hepatis_error|liver_surface_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000126",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the anatomical attachments and functional roles of the greater omentum, lesser omentum, and mesentery proper.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Double-layered folds of peritoneum suspend abdominal organs and provide protected routes for blood vessels, nerves, and lymphatics. Which pairing accurately distinguishes the greater omentum, lesser omentum, and mesentery proper?",
+      "options": [
+        "Greater omentum suspends the jejunum to the posterior wall; lesser omentum drapes over the colon; mesentery proper joins the liver to the diaphragm",
+        "Lesser omentum hangs from the greater curvature of the stomach to the pelvic brim; greater omentum spans the lesser curvature to the porta hepatis",
+        "Greater omentum hangs as a fat-laden four-layered apron from the greater curvature of the stomach over the intestines; lesser omentum links the lesser curvature and proximal duodenum to the liver; mesentery proper anchors the jejunum and ileum to the posterior abdominal wall",
+        "All three folds are retroperitoneal fibrous sheets lacking blood vessels and lymph nodes"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This misassigns all three peritoneal folds: the mesentery proper (not the greater omentum) suspends the jejunum and ileum posteriorly, and the coronary/falciform ligaments anchor the liver to the diaphragm.",
+        "This swaps the attachments of the greater and lesser omenta along the greater and lesser curvatures of the stomach.",
+        "The greater omentum descends from the greater curvature of the stomach like an adipose-rich apron over the small intestine (helping insulate organs and wall off localized inflammation), the lesser omentum connects the lesser curvature and proximal duodenum to the liver (carrying the portal triad in its hepatoduodenal border), and the fan-shaped mesentery proper suspends the mobile jejunum and ileum from the posterior wall.",
+        "Omenta and mesenteries are intraperitoneal serous folds packed with blood vessels, autonomic nerves, fat, and lymph nodes supplying mobile GI organs."
+      ],
+      "foundation_to_review": "Major peritoneal folds: lesser omentum (lesser curvature/duodenum ↔ liver; contains portal triad), greater omentum (greater curvature apron over intestines), and mesentery proper (posterior abdominal wall ↔ jejunum/ileum).",
+      "common_misconception": "Confusing the greater omentum (hanging anteriorly from the stomach) with the mesentery proper (fan-shaped posterior anchor of the small intestine).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "peritoneal_folds|greater_omentum_lesser_omentum_mesentery_proper|omentum_vs_mesentery_attachment_swap|abdominal_peritoneum",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000127",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Relate the microscopic vascular and lymphatic architecture inside a small-intestinal villus to selective nutrient absorption pathways.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Circular folds, finger-like villi, and microscopic microvilli vastly expand the absorptive surface of the small intestine. Inside the lamina propria core of each intestinal villus, which vessel specifically absorbs chylomicrons assembled by intestinal epithelial cells from absorbed dietary lipids rather than routing them directly into hepatic portal capillary blood?",
+      "options": [
+        "Fenestrated sinusoidal branch of the hepatic artery",
+        "Central lacteal (a blind-ended lymphatic capillary)",
+        "Cystic biliary canaliculus draining toward the gallbladder",
+        "Direct venous tributary of the superior vena cava"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Intestinal villi receive arterial blood from mesenteric arteries (not the hepatic artery), and blood capillaries absorb water-soluble monosaccharides and amino acids rather than bulky chylomicrons.",
+        "Each intestinal villus contains both a capillary bed (absorbing water-soluble sugars and amino acids into the hepatic portal vein) and a wide, blind-ended lymphatic capillary called a central lacteal that absorbs chylomicrons as milky chyle into the lymphatic system (cisterna chyli → thoracic duct).",
+        "Biliary canaliculi exist inside the liver parenchyma between hepatocytes rather than inside small-intestinal villi.",
+        "Villus blood capillaries drain into mesenteric tributaries of the hepatic portal vein—not directly into the superior vena cava—and do not transport chylomicrons."
+      ],
+      "foundation_to_review": "Small-intestinal villus core: capillary network (absorbs carbohydrates/amino acids → hepatic portal vein) + central lacteal (absorbs dietary fats/chylomicrons → lymphatics → thoracic duct).",
+      "common_misconception": "Assuming all digested nutrients—including long-chain dietary lipids—enter the hepatic portal blood directly from intestinal villi.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_locator": "23.5 Small and Large Intestines",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "small_intestine_villus|central_lacteal_lipid_absorption_vs_capillaries|all_nutrients_portal_blood_myth|villus_microanatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending",
+        "concept_overlap_with_Q000052_requires_review"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000128",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the tissue type and neural control of the internal and external anal sphincters and identify the significance of the pectinate line.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The anal canal is guarded by internal and external sphincters. Which statement correctly contrasts their muscle types and the sensory territories above and below the pectinate line?",
+      "options": [
+        "Both internal and external anal sphincters are voluntary skeletal muscles innervated exclusively by the vagus nerve",
+        "The internal anal sphincter is voluntary skeletal muscle at the skin margin, whereas the external anal sphincter is involuntary smooth muscle inside the sigmoid colon",
+        "Above the pectinate line, the mucosa is somatic keratinized skin highly sensitive to sharp pain, whereas below the pectinate line it is painless columnar epithelium",
+        "The internal anal sphincter is involuntary smooth muscle and the external anal sphincter is voluntary skeletal muscle; above the pectinate line innervation is visceral autonomic (relatively insensitive to sharp pain), whereas below it innervation is somatic (pain-sensitive)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Only the external anal sphincter is voluntary skeletal muscle (innervated by the somatic pudendal nerve); the internal anal sphincter is involuntary smooth muscle, and the vagus nerve does not supply the anal sphincters.",
+        "This swaps the muscle types and anatomical locations of the internal and external anal sphincters.",
+        "The sensory territories are reversed. Below the pectinate line, somatic sensation includes sharp pain. The epithelial transition is more nuanced than columnar mucosa changing directly into external skin: nonkeratinized squamous lining occurs before the cutaneous margin.",
+        "The thickened circular smooth muscle of the gut forms the involuntary internal anal sphincter while surrounding pelvic-floor skeletal muscle forms the voluntary external anal sphincter; at the pectinate line, upper visceral autonomic/portal-vein anatomy transitions to lower somatic-nerve (sharp-pain-sensitive)/systemic-vein anatomy."
+      ],
+      "foundation_to_review": "Internal anal sphincter: smooth muscle. External anal sphincter: skeletal muscle. The pectinate line is an important sensory and developmental landmark; it is not identical to the transition to keratinized external skin. Venous drainage territories communicate.",
+      "common_misconception": "Assuming both anal sphincters are under conscious voluntary control or reversing sensory pain sensitivity above and below the pectinate line.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_locator": "23.5 Small and Large Intestines",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "anal_canal_anatomy|internal_smooth_external_skeletal_pectinate_line|both_sphincters_voluntary_myth|terminal_gi_transition",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000129",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the major anatomical portacaval (portal-systemic) venous anastomosis sites connecting hepatic portal tributaries to systemic veins.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Although abdominal GI blood normally routes through the hepatic portal vein to the liver, valveless venous interconnections (portacaval anastomoses) exist where portal tributaries meet systemic caval veins. Which triad identifies the three classic anatomical sites of these portacaval anastomoses?",
+      "options": [
+        "Distal esophagus, rectum/anal canal, and paraumbilical anterior abdominal wall",
+        "Pulmonary hilum, coronary sinus, and brachial cubital fossa",
+        "Renal cortex, cranial dural sinuses, and femoral triangle",
+        "Nasal septum, parotid capsule, and popliteal fossa"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "At three classic anatomical junctions—the distal esophagus (left gastric portal veins meeting systemic esophageal/azygos veins), the lower rectum/anal canal (superior rectal portal veins meeting middle/inferior rectal systemic veins), and the paraumbilical anterior abdominal wall (paraumbilical veins meeting systemic epigastric veins)—portal venous beds communicate directly with systemic veins.",
+        "The pulmonary hilum, coronary sinus, and cubital fossa belong to pulmonary, cardiac, and upper-limb systemic circuits with no hepatic portal tributaries.",
+        "The kidneys, cranial dural sinuses, and femoral triangle drain into systemic venous trunks rather than hepatic portal tributaries.",
+        "The nasal septum, parotid region, and popliteal fossa have no anatomical connection to the hepatic portal venous system."
+      ],
+      "foundation_to_review": "Classic anatomical portacaval anastomoses: distal esophagus (esophageal submucosal veins), rectum/anal canal (rectal venous plexus), and umbilical/anterior abdominal wall (paraumbilical ↔ epigastric veins).",
+      "common_misconception": "Assuming the hepatic portal venous system is completely isolated from the systemic caval venous system with zero collateral interconnections.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "portacaval_anastomoses|esophagus_rectum_paraumbilical_portal_systemic_links|isolated_portal_system_myth|venous_collateral_sites",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000130",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Map the microscopic nephron segments accurately to the gross renal cortex versus the renal medulla.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When correlating a kidney histology slide with the gross zones seen on a coronal kidney section, which nephron structures are located exclusively within the outer renal cortex rather than inside the medullary renal pyramids?",
+      "options": [
+        "Papillary collecting ducts and minor calyces",
+        "Renal corpuscles (glomeruli and glomerular capsules) along with proximal and distal convoluted tubules",
+        "Deep ascending and descending limbs of juxtamedullary nephron loops",
+        "Vasa recta capillaries and renal papillae"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Collecting ducts converge through the medullary pyramids to open at the renal papillae into minor calyces—not exclusively within the cortex.",
+        "All renal corpuscles (glomerular capillary tufts enclosed by Bowman capsules) as well as the tightly coiled proximal and distal convoluted tubules reside inside the granular-appearing renal cortex (and cortical renal columns), whereas straight nephron loops and collecting ducts give the medullary pyramids their striated appearance.",
+        "The long hairpin nephron loops of juxtamedullary nephrons descend deep into the renal medulla.",
+        "Vasa recta descend alongside juxtamedullary loops inside the medulla, and renal papillae form the medullary pyramid tips."
+      ],
+      "foundation_to_review": "Renal cortex (granular appearance) = all renal corpuscles + PCT + DCT. Renal medulla (striated pyramids) = nephron loops (loops of Henle) + medullary collecting ducts + vasa recta.",
+      "common_misconception": "Assuming glomeruli are scattered uniformly inside the medullary pyramids as well as the cortex.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "source_locator": "25.4 Microscopic Anatomy of the Kidney",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "renal_cortex_medulla|corpuscles_pct_dct_in_cortex_loops_in_medulla|glomeruli_in_medulla_myth|kidney_zone_histology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending",
+        "concept_overlap_with_Q000041_requires_review"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000131",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the sequential intrarenal arterial branching pathway from the renal artery to the glomerular capillary bed.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Arterial blood enters the renal hilum via the renal artery and branches systematically through the kidney parenchyma before reaching the filtering glomeruli. Which sequence accurately orders the intrarenal arterial pathway from the renal artery to the glomerulus?",
+      "options": [
+        "Renal artery → arcuate artery → interlobar artery → segmental artery → efferent arteriole → glomerulus",
+        "Renal artery → cortical radiate artery → segmental artery → interlobar artery → afferent arteriole → glomerulus",
+        "Renal artery → segmental arteries → interlobar arteries → arcuate arteries → cortical radiate (interlobular) arteries → afferent arterioles → glomerulus",
+        "Renal artery → minor calyx artery → renal column vein → arcuate artery → afferent arteriole → glomerulus"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses segmental, interlobar, and arcuate arteries and mistakenly places the outflow efferent arteriole before the glomerulus.",
+        "Cortical radiate (interlobular) arteries are the small outer cortical branches arising from arcuate arteries, not the first branches leaving the renal artery.",
+        "Inside the renal sinus, the renal artery divides into segmental arteries, which branch into interlobar arteries ascending through renal columns, arch along the corticomedullary junction as arcuate arteries, radiate outward into the cortex as cortical radiate (interlobular) arteries, and give off afferent arterioles feeding each glomerulus.",
+        "Minor calyces are urine ducts rather than arterial trunks, and veins do not feed arterial blood into arcuate arteries."
+      ],
+      "foundation_to_review": "Intrarenal arterial sequence: renal artery → segmental → interlobar (in renal columns) → arcuate (corticomedullary border) → cortical radiate/interlobular (cortex) → afferent arteriole → glomerulus.",
+      "common_misconception": "Confusing interlobar arteries (between pyramids) with interlobular/cortical radiate arteries (within the cortex), or placing efferent arterioles upstream of the glomerulus.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "renal_vasculature|segmental_interlobar_arcuate_cortical_radiate_afferent|interlobar_interlobular_swap|intrarenal_arterial_tree",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000132",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the serial two-capillary-bed microvascular arrangement of a nephron with typical systemic tissue capillary beds.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Unlike skeletal muscle or skin, where a single arteriole empties into one capillary bed that drains directly into a venule, each nephron relies on an unusual microvascular arrangement. Which vessel directly links the two capillary beds of a nephron in series?",
+      "options": [
+        "Renal venule draining the glomerulus straight into the renal vein",
+        "Arcuate vein carrying filtered blood back into the afferent arteriole",
+        "Segmental artery bypassing the renal cortex into the ureter",
+        "Efferent arteriole draining the glomerular capillaries and branching into peritubular capillaries or vasa recta"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The glomerulus is NOT drained by a venule; it is both fed and drained by arterioles, maintaining the high hydrostatic pressure needed for filtration.",
+        "Arcuate veins collect deoxygenated venous blood leaving the peritubular capillaries and never return blood into afferent arterioles.",
+        "Segmental arteries sit proximally at the renal sinus and do not link the two microscopic nephron capillary beds.",
+        "Each nephron routes blood through two specialized capillary beds in series: afferent arteriole → high-pressure glomerular capillaries (filtration) → efferent arteriole → low-pressure peritubular capillaries / vasa recta (tubular reabsorption and secretion) → renal venous system."
+      ],
+      "foundation_to_review": "Nephron serial microcirculation: afferent arteriole → glomerulus (arterial-to-arterial high-pressure filter) → efferent arteriole → peritubular capillaries / vasa recta → cortical radiate vein.",
+      "common_misconception": "Assuming the glomerulus drains directly into a venule like an ordinary systemic capillary bed.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "source_locator": "25.4 Microscopic Anatomy of the Kidney",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "nephron_microcirculation|efferent_arteriole_links_glomerulus_peritubular_beds|glomerulus_drains_to_venule_myth|dual_capillary_nephron",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000133",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the relative proportion, nephron-loop depth, and associated capillaries of cortical versus juxtamedullary nephrons.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Human kidneys contain two structural classes of nephrons—cortical nephrons and juxtamedullary nephrons. Which statement accurately contrasts them?",
+      "options": [
+        "Cortical nephrons make up about 85 percent of all nephrons with short loops barely entering the outer medulla, whereas juxtamedullary nephrons (~15 percent) sit near the corticomedullary border and send long loops deep into the inner medulla alongside vasa recta",
+        "Juxtamedullary nephrons make up 85 percent of all nephrons and lie strictly inside the fibrous renal capsule",
+        "Cortical nephrons lack glomeruli and perform urine concentration, whereas juxtamedullary nephrons lack nephron loops",
+        "Both nephron classes have identical short loops that never cross the corticomedullary boundary"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Roughly 85 percent of nephrons are cortical (outer cortex corpuscles, short nephron loops surrounded by peritubular capillaries), while roughly 15 percent are juxtamedullary (corpuscles near the cortex-medulla junction with long loops plunging deep into the medullary pyramids alongside straight vasa recta capillaries).",
+        "This reverses the numerical proportions and misplaces nephrons into the fibrous outer capsule.",
+        "Every functional nephron possesses both a filtering renal corpuscle (glomerulus) and a renal tubule including a nephron loop.",
+        "Juxtamedullary nephrons specifically extend deep through the medulla toward the renal papilla, establishing the structural architecture for concentrated urine."
+      ],
+      "foundation_to_review": "Cortical nephrons (~85%, short loops, outer cortex) versus juxtamedullary nephrons (~15%, corticomedullary border, long loops deep into medulla + vasa recta).",
+      "common_misconception": "Assuming all nephrons extend all the way down to the tips of the medullary pyramids or reversing the 85/15 ratio.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-4-microscopic-anatomy-of-the-kidney",
+      "source_locator": "25.4 Microscopic Anatomy of the Kidney",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "nephron_classes|cortical_85_short_vs_juxtamedullary_15_long_vasa_recta|uniform_loop_depth_myth|nephron_structural_types",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000134",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the anatomical length asymmetry of the left versus right renal vessels based on midline aortic and IVC placement.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In typical anatomy, the aorta lies slightly left of midline and the inferior vena cava lies to the right. Which comparison of renal vessel lengths and courses is most accurate?",
+      "options": [
+        "The right renal vein is much longer than the left renal vein and crosses anterior to the abdominal aorta",
+        "The left renal vein is longer than the right renal vein, crossing anterior to the abdominal aorta (inferior to the superior mesenteric artery), whereas the right renal artery is longer than the left renal artery",
+        "Both the right renal artery and right renal vein are shorter than their left-sided counterparts because the right kidney sits directly over the midline",
+        "The left renal vein drains into the hepatic portal vein rather than crossing the midline to reach the inferior vena cava"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Because the inferior vena cava already lies on the right side close to the right kidney, the right renal vein is short and does not cross the aorta.",
+        "With the IVC on the right, the left renal vein must travel farther across the midline (passing anterior to the abdominal aorta just below the superior mesenteric artery) to enter the IVC—and commonly receives the left gonadal and left suprarenal veins; conversely, with the aorta slightly left of midline, the right renal artery is longer and crosses posterior to the IVC to reach the right kidney.",
+        "Neither kidney sits directly over the midline; they flank the vertebral column, creating inverse artery-versus-vein length asymmetries.",
+        "Both right and left renal veins are systemic tributaries draining directly into the inferior vena cava, not into the hepatic portal vein."
+      ],
+      "foundation_to_review": "Great-vessel offset (aorta slightly left, IVC on right) creates inverse renal vessel lengths: right renal artery is longer (passes posterior to IVC); left renal vein is longer (passes anterior to aorta, inferior to SMA).",
+      "common_misconception": "Assuming both vessels on the left (or both on the right) are equally longer rather than recognizing inverse arterial vs. venous lengths.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "renal_vessel_asymmetry|left_renal_vein_longer_anterior_aorta_right_artery_longer|same_side_length_assumption|retroperitoneal_great_vessels",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000135",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the ureteropelvic junction, iliac-vessel crossing and ureterovesical junction along the ureter.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Which sequence orders three commonly taught anatomical landmarks along the ureter from the kidney toward the bladder?",
+      "options": [
+        "Minor calyx, major calyx, and external urethral meatus",
+        "Renal papilla, abdominal aorta bifurcation, and prostatic urethra",
+        "Ureteropelvic junction, crossing of the pelvic brim (over common/external iliac vessels), and oblique entry through the bladder wall (ureterovesical junction)",
+        "Celiac trunk crossing, ileocecal junction, and membranous urethra"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Calyces sit inside the kidney proximal to the ureter, and the external urethral meatus sits at the far distal end of the urethra rather than along the ureter.",
+        "Renal papillae lie inside the kidney medulla and the prostatic urethra lies inferior to the bladder, outside the ureter.",
+        "The ureter begins at the renal pelvis, crosses the iliac vessels near the pelvic brim, and enters the bladder through an intramural segment. These landmarks are often taught as three narrowing sites, but imaging studies challenge the claim that all three are common stone-impaction peaks.",
+        "The celiac trunk and ileocecal junction are gastrointestinal landmarks unrelated to the retroperitoneal ureter, and the membranous urethra is distal to the bladder."
+      ],
+      "foundation_to_review": "Ureteral landmark sequence: ureteropelvic junction, iliac-vessel crossing near the pelvic brim, ureterovesical junction. Do not infer stone location from this mnemonic alone.",
+      "common_misconception": "Confusing ureteral constrictions (kidney-to-bladder) with urethral segments (bladder-to-exterior).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S21"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "ureter_constrictions|upj_pelvic_brim_iliac_uvj_three_narrowings|ureter_urethra_site_confusion|retroperitoneal_ureter_course",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "stone_location_claim_removed_pending_source_review",
+        "lesson_depth_gap",
+        "independent_academic_review_pending",
+        "concept_overlap_with_Q000043_requires_review"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000136",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the muscle tissue type, anatomical position, and neural control of the internal and external urethral sphincters.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In the conventional description of adult male urethral sphincter anatomy, which statement correctly contrasts the proximal smooth-muscle mechanism with the external striated sphincter?",
+      "options": [
+        "The internal urethral sphincter is voluntary skeletal muscle controlled consciously, whereas the external urethral sphincter is involuntary smooth muscle",
+        "Both sphincters are involuntary smooth muscle rings located inside the renal pelvis",
+        "The external urethral sphincter lies superior to the bladder dome, whereas the internal sphincter surrounds the distal urethral meatus",
+        "The bladder-neck smooth-muscle mechanism is involuntary, whereas the external urethral sphincter is skeletal muscle surrounding the urethra more inferiorly"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps voluntary and involuntary control: the proximal internal sphincter is involuntary smooth muscle, while the distal external sphincter is voluntary skeletal muscle.",
+        "Both sphincters guard the urethra below the bladder (not the renal pelvis), and the external sphincter is skeletal rather than smooth muscle.",
+        "This reverses their superior-inferior anatomy: the internal sphincter sits superiorly at the bladder neck, while the external sphincter sits inferiorly within the deep perineal pouch.",
+        "The male bladder-neck smooth-muscle mechanism is under autonomic control; the external striated sphincter has somatic control. This simplified male model should not be imposed on female sphincter anatomy, and continence depends on more than two isolated muscle rings."
+      ],
+      "foundation_to_review": "Distinguish involuntary smooth muscle from the external striated urethral sphincter. Sphincter anatomy differs by sex; avoid treating the historical term urogenital diaphragm as a precise universal compartment.",
+      "common_misconception": "Reversing which urethral sphincter is under conscious skeletal control versus involuntary autonomic control.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "urethral_sphincters|internal_smooth_involuntary_external_skeletal_voluntary|sphincter_control_reversal|continence_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000137",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the structural walls of cranial dural venous sinuses and trace venous outflow from the superior sagittal sinus to the internal jugular vein.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The superior sagittal sinus is a valveless, endothelium-lined channel within cranial dura. Which option correctly describes its typical layer relationship and drainage route into the neck?",
+      "options": [
+        "Endothelium-lined valveless channels between periosteal and meningeal dura layers; superior sagittal sinus → confluence of sinuses → transverse sinus → sigmoid sinus → internal jugular vein",
+        "Thick smooth-muscle-walled veins with bicuspid valves inside the pia mater; superior sagittal sinus → carotid canal → external jugular vein",
+        "Air-filled bony cavities inside the ethmoid bone; superior sagittal sinus → vertebral foramen → subclavian artery",
+        "Elastic arterial trunks between arachnoid and pia mater; superior sagittal sinus → foramen magnum → azygos vein"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The superior sagittal sinus lies at the attached superior margin of the falx, where dural layers separate. Its typical outflow passes toward the confluence, transverse and sigmoid sinuses, then the internal jugular vein. This description should not be generalized to the layer arrangement of every dural sinus.",
+        "Dural venous sinuses lack smooth muscle walls and valves, lie within dura mater (not pia mater), and drain via the jugular foramen into the internal jugular vein rather than through the carotid canal.",
+        "Air-filled skull cavities are paranasal sinuses (not dural venous sinuses), and cerebral venous blood does not drain into the subclavian artery.",
+        "Dural venous sinuses carry low-pressure venous blood inside dural folds rather than arterial blood in the subarachnoid space."
+      ],
+      "foundation_to_review": "Dural venous sinuses are endothelial-lined channels within cranial dura. For the superior sagittal sinus, recall the typical route via the confluence, transverse and sigmoid sinuses to the internal jugular vein; drainage patterns vary.",
+      "common_misconception": "Confusing venous dural sinuses with air-filled paranasal sinuses or assuming dural sinuses possess muscular walls and valves like limb veins.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cerebral_venous_drainage|dural_sinuses_valveless_sagittal_transverse_sigmoid_ijv|paranasal_vs_dural_sinus_confusion|cranial_venous_outflow",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending",
+        "concept_overlap_with_Q000079_requires_review"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000138",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the two paired parent arterial systems feeding the cerebral arterial circle (circle of Willis) and its anatomical role at the base of the brain.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The cerebral arterial circle (circle of Willis) provides potential collateral routes at the brain base. Which two pairs of arteries supply its anterior and posterior circulations?",
+      "options": [
+        "External carotid arteries and external jugular veins",
+        "Internal carotid arteries (anterior circulation) and vertebral arteries uniting into the basilar artery (posterior circulation)",
+        "Facial arteries and internal thoracic arteries",
+        "Subclavian arteries directly entering the foramen magnum without branching"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "External carotid arteries supply superficial face, scalp, and neck structures outside the cranium, and jugular veins carry venous blood away from the brain.",
+        "The internal carotids supply the anterior circulation and the vertebral arteries unite as the basilar artery for posterior circulation. Communicating arteries connect these territories. Anatomical variation and vessel caliber affect collateral capacity, so the ring does not guarantee adequate perfusion after an obstruction.",
+        "Facial arteries are branches of the external carotid supplying the face, and internal thoracic arteries descend inside the anterior chest wall.",
+        "Subclavian arteries remain in the root of the neck and give off the vertebral arteries; subclavian arteries themselves never enter the foramen magnum."
+      ],
+      "foundation_to_review": "Brain arterial inflow = paired internal carotid arteries (anterior) + paired vertebral arteries → basilar artery (posterior), joined at the base of the brain by the cerebral arterial circle (circle of Willis).",
+      "common_misconception": "Assuming external carotid arteries enter the skull to supply the brain, or forgetting the posterior vertebral-basilar contribution to the circle of Willis.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cerebral_arterial_circle|internal_carotid_vertebral_basilar_circle_of_willis|external_carotid_supplies_brain_myth|brain_collateral_perfusion",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000139",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the anatomical course, thoracic wall drainage, and superior vena cava termination of the azygos vein.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Along the posterior thoracic wall, an unpaired longitudinal venous pathway drains most posterior intercostal veins and creates a vital collateral bridge between inferior and superior caval territories. Which description accurately characterizes the azygos vein?",
+      "options": [
+        "Ascends on the left side of the sternum and drains oxygenated blood directly into the left atrium",
+        "Runs inside the abdominal mesentery and empties nutrient-rich blood into the hepatic portal vein",
+        "Ascends along the right side of the thoracic vertebral column, receives hemiazygos tributaries from the left, arches over the right lung root, and empties into the superior vena cava",
+        "Descends from the cranial dural sinuses through the carotid sheath to empty into the right femoral vein"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The azygos vein runs posteriorly against the right side of the vertebral column (not anteriorly by the sternum) and carries systemic venous blood to the superior vena cava rather than the left atrium.",
+        "Mesenteric veins—not the thoracic azygos vein—drain abdominal GI organs into the hepatic portal vein.",
+        "The azygos vein ascends on the right side of the thoracic vertebral bodies, collects right posterior intercostal veins plus left-sided hemiazygos and accessory hemiazygos tributaries, arches anteriorly over the root of the right lung, and enters the posterior aspect of the superior vena cava.",
+        "Cranial dural sinuses drain into the internal jugular veins in the carotid sheath rather than forming the thoracic azygos vein."
+      ],
+      "foundation_to_review": "Azygos venous system: right-sided azygos vein + left-sided hemiazygos/accessory hemiazygos veins drain the thoracic wall/mediastinum into the SVC and provide collateral venous return if the IVC is obstructed.",
+      "common_misconception": "Placing the azygos vein on the left side of the spine or assuming posterior intercostal veins drain directly into the right atrium.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "thoracic_venous_drainage|azygos_right_vertebral_column_arches_into_svc|azygos_left_side_or_portal_confusion|posterior_thoracic_veins",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000140",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the continuous proximal-to-distal arterial trunk of the upper limb and identify its anatomical naming boundaries.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A single continuous main artery supplies the upper limb, changing its anatomical name as it crosses successive bony and muscular boundaries before bifurcating in the cubital fossa. Which sequence orders these arterial names accurately from the thorax to the forearm?",
+      "options": [
+        "Brachial artery → axillary artery → subclavian artery → radial and ulnar arteries",
+        "Subclavian artery → brachial artery → axillary artery → median cubital artery",
+        "Internal carotid artery → subclavian artery → radial artery → brachial artery",
+        "Subclavian artery → axillary artery → brachial artery → radial (lateral) and ulnar (medial) arteries"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This reverses the proximal-to-distal progression from the arm back toward the chest.",
+        "The axillary segment passes through the axilla proximal to—not distal to—the brachial segment in the arm, and the median cubital is a superficial vein rather than a forearm artery.",
+        "The internal carotid artery ascends to the brain rather than entering the upper limb, and the brachial artery precedes the radial artery.",
+        "The subclavian artery becomes the axillary artery past the lateral border of the first rib, becomes the brachial artery past the inferior border of teres major (used for blood pressure auscultation in the anterior arm/cubital fossa), and bifurcates just distal to the elbow into the lateral radial artery (thumb-side wrist pulse) and medial ulnar artery."
+      ],
+      "foundation_to_review": "Upper-limb main arterial trunk: subclavian (lateral border of rib 1) → axillary (inferior border of teres major) → brachial (cubital fossa bifurcation) → radial (lateral) + ulnar (medial).",
+      "common_misconception": "Thinking subclavian, axillary, and brachial arteries are three separate branches rather than one continuous vessel renamed at regional borders, or placing the radial pulse medially.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "upper_limb_arteries|subclavian_axillary_brachial_radial_ulnar_sequence|median_cubital_artery_or_order_error|arm_arterial_nomenclature",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000141",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the lower-limb arterial continuation and match peripheral foot pulse sites to their exact bony and tendinous surface landmarks.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Before learning peripheral vascular assessment in clinical nursing, students map lower-limb arterial landmarks. Which pairing accurately matches the two distal ankle/foot pulse arteries with their parent tibial trunks and palpable surface landmarks?",
+      "options": [
+        "Dorsalis pedis (continuation of anterior tibial artery) palpated on the dorsum of the foot; posterior tibial artery palpated just posterior and inferior to the medial malleolus",
+        "Dorsalis pedis (continuation of fibular artery) palpated on the sole of the heel; posterior tibial artery palpated anterior to the patella",
+        "Popliteal artery palpated on the anterior shin; dorsalis pedis palpated posterior to the lateral malleolus",
+        "Femoral artery palpated posterior to the medial malleolus; anterior tibial artery palpated inside the inguinal triangle"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Distal to the popliteal fossa, the anterior tibial artery descends the anterior leg and continues onto the dorsum of the foot as the dorsalis pedis artery (typically just lateral to the extensor hallucis longus tendon), while the posterior tibial artery descends behind the tibia and becomes superficial just posterior/inferior to the medial malleolus.",
+        "The dorsalis pedis continues from the anterior tibial artery on the top (dorsum) of the foot rather than from the fibular artery on the heel, and the posterior tibial artery lies behind the medial malleolus rather than at the patella.",
+        "The popliteal artery lies deep in the posterior knee (popliteal fossa), and the small saphenous vein—not the dorsalis pedis artery—passes posterior to the lateral malleolus.",
+        "The femoral artery is palpated superiorly in the femoral triangle just inferior to the inguinal ligament, not at the ankle."
+      ],
+      "foundation_to_review": "Lower-limb arterial pulse chain: femoral (inguinal/femoral triangle) → popliteal (posterior knee) → anterior tibial → dorsalis pedis (dorsum of foot) and posterior tibial (posterior to medial malleolus).",
+      "common_misconception": "Palpating for the posterior tibial pulse behind the lateral malleolus instead of the medial malleolus, or mistaking the origin of the dorsalis pedis artery.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "lower_limb_pulses|dorsalis_pedis_anterior_tibial_posterior_tibial_medial_malleolus|lateral_malleolus_pulse_error|foot_arterial_landmarks",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000142",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical contents and relative arrangement of the carotid sheath and the level of common carotid bifurcation.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In the lateral neck, a fibrous fascial column called the carotid sheath runs deep to the sternocleidomastoid muscle and houses major neurovascular structures. Which three primary structures are enclosed within the carotid sheath, and near which anterior laryngeal landmark does the common carotid artery typically bifurcate?",
+      "options": [
+        "External jugular vein, subclavian artery, and phrenic nerve; bifurcates behind the sternoclavicular joint",
+        "Common/internal carotid artery (medial), internal jugular vein (lateral), and vagus nerve (posterior between them); bifurcates near the superior border of the thyroid cartilage",
+        "Vertebral artery, thoracic duct, and hypoglossal nerve; bifurcates at the level of the cricoid cartilage",
+        "Brachiocephalic trunk, azygos vein, and accessory nerve; bifurcates inside the superior mediastinum"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The external jugular vein runs superficially over the sternocleidomastoid outside the carotid sheath, the subclavian artery arches over the first rib, and the phrenic nerve descends on the anterior scalene muscle posterior to the sheath.",
+        "Inside the carotid sheath, the common (and superiorly internal) carotid artery sits medially, the internal jugular vein sits laterally, and the vagus nerve (CN X) descends posteriorly between them; near the upper border of the thyroid cartilage (~C4), the common carotid divides into external and internal carotid arteries (adjacent to the carotid sinus).",
+        "The vertebral artery ascends inside the cervical transverse foramina outside the carotid sheath, and the hypoglossal nerve crosses superiorly rather than traveling vertically inside the sheath.",
+        "The brachiocephalic trunk and azygos vein reside in the thorax rather than inside the cervical carotid sheath."
+      ],
+      "foundation_to_review": "Carotid sheath contents: carotid artery (medial) + internal jugular vein (lateral) + vagus nerve CN X (posterior). Common carotid bifurcates near the upper border of the thyroid cartilage.",
+      "common_misconception": "Placing the superficial external jugular vein or the phrenic nerve inside the carotid sheath instead of the internal jugular vein and vagus nerve.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "neck_carotid_sheath|carotid_artery_ijv_vagus_thyroid_cartilage_bifurcation|external_jugular_phrenic_in_sheath_error|cervical_neurovascular_bundle",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000143",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the courses of the great and small saphenous veins and explain the directional role of valves in lower-limb perforating veins.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Venous return from the lower limb relies on superficial subcutaneous veins, deep veins paired with arteries, and communicating perforating veins. Which statement accurately describes the great saphenous vein and normal blood flow across perforating veins?",
+      "options": [
+        "The great saphenous vein ascends along the lateral thigh to enter the popliteal vein, and perforating vein valves direct blood outward from deep veins to superficial veins",
+        "The great saphenous vein runs deep inside the femoral shaft, and lower-limb veins lack valves because skeletal muscle alone prevents downward reflux",
+        "The great saphenous vein ascends anterior to the medial malleolus up the medial leg and thigh to empty into the femoral vein, while valved perforating veins direct blood inward from superficial veins to deep veins",
+        "The small saphenous vein ascends the entire medial thigh into the external iliac vein, while the great saphenous vein ends at the ankle"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The great saphenous vein runs medially all the way to the upper thigh (femoral vein)—not laterally to the popliteal vein—and normal perforating vein valves prevent blood from flowing outward from deep to superficial veins.",
+        "The great saphenous vein is a superficial subcutaneous vein rather than intraosseous, and venous valves are essential alongside the skeletal muscle pump to prevent retrograde pooling.",
+        "The great saphenous vein (longest vein in the body) begins on the medial foot, passes anterior to the medial malleolus, ascends the medial leg and thigh, and pierces deep fascia near the groin to join the femoral vein; valved perforating veins channel blood inward from superficial to deep veins where contracting leg muscles propel blood upward.",
+        "This reverses the lengths and terminations of the great and small saphenous veins: the shorter small saphenous vein ascends posterior to the lateral malleolus along the posterior calf to drain into the popliteal vein."
+      ],
+      "foundation_to_review": "Lower-limb superficial veins: great saphenous (medial foot → anterior to medial malleolus → medial leg/thigh → femoral vein); small saphenous (lateral foot → posterior to lateral malleolus → posterior calf → popliteal vein). Perforating vein valves direct blood superficial → deep.",
+      "common_misconception": "Reversing perforating vein flow direction (thinking blood flows from deep veins out to superficial veins) or confusing great and small saphenous terminations.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-5-circulatory-pathways",
+      "source_locator": "20.5 Circulatory Pathways",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "lower_limb_veins|great_saphenous_medial_femoral_perforating_superficial_to_deep|deep_to_superficial_perforator_error|saphenous_drainage",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000144",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match the three fetal cardiovascular shunts (foramen ovale, ductus arteriosus, ductus venosus) to the organs they bypass and their postnatal anatomical remnants.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Before birth, fetal blood largely bypasses the non-functioning lungs and partially bypasses the liver through three temporary vascular shunts that close postnatally. Which pairing accurately matches each fetal shunt with its postnatal anatomical remnant?",
+      "options": [
+        "Foramen ovale → ligamentum arteriosum; ductus arteriosus → fossa ovalis; ductus venosus → falciform ligament",
+        "Foramen ovale → coronary sinus; ductus arteriosus → chordae tendineae; ductus venosus → hepatic portal vein",
+        "Foramen ovale → interventricular septum; ductus arteriosus → ligamentum venosum; ductus venosus → ligamentum arteriosum",
+        "Foramen ovale → fossa ovalis (interatrial septum); ductus arteriosus → ligamentum arteriosum (pulmonary trunk to aortic arch); ductus venosus → ligamentum venosum (liver bypass)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps the remnants of the foramen ovale and ductus arteriosus, and the falciform ligament is a peritoneal fold rather than the remnant of the ductus venosus.",
+        "The coronary sinus, chordae tendineae, and hepatic portal vein are active permanent adult structures rather than obliterated fetal shunts.",
+        "This scrambles ductus arteriosus and ductus venosus remnants, and the foramen ovale lies in the interatrial—not interventricular—septum.",
+        "After birth, closure of the interatrial foramen ovale leaves a shallow depression called the fossa ovalis; obliteration of the ductus arteriosus (which shunted blood from pulmonary trunk to aortic arch) leaves the fibrous ligamentum arteriosum; and closure of the ductus venosus (which shunted umbilical venous blood past liver sinusoids to the IVC) leaves the ligamentum venosum."
+      ],
+      "foundation_to_review": "Fetal shunts → adult remnants: foramen ovale (RA→LA, lung bypass) → fossa ovalis; ductus arteriosus (pulmonary trunk→aorta, lung bypass) → ligamentum arteriosum; ductus venosus (umbilical vein→IVC, liver bypass) → ligamentum venosum.",
+      "common_misconception": "Confusing ligamentum venosum (remnant of ductus venosus) with ligamentum teres hepatis (remnant of umbilical vein) or swapping fossa ovalis and ligamentum arteriosum.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+      "source_locator": "28.3 Fetal Development",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S20"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "fetal_circulation_shunts|foramen_ovale_ductus_arteriosus_ductus_venosus_remnants|shunt_remnant_scramble|postnatal_vascular_ligaments",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000145",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the number, blood-flow direction, and oxygenation profile of the umbilical arteries and umbilical vein in the umbilical cord.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Just as pulmonary vessels reverse the usual oxygenation pattern of systemic vessels, the vessels of the fetal umbilical cord follow flow-direction naming rather than oxygenation naming. Which description accurately characterizes a normal human umbilical cord?",
+      "options": [
+        "Two umbilical veins carrying deoxygenated blood to the placenta and one umbilical artery carrying oxygenated blood to the fetus",
+        "One umbilical artery and one umbilical vein, both carrying fully oxygenated blood away from the placenta",
+        "Two umbilical arteries carrying relatively deoxygenated blood from the fetus to the placenta, and one umbilical vein carrying oxygenated, nutrient-rich blood from the placenta to the fetus",
+        "Two umbilical arteries carrying oxygenated blood from the placenta to the fetal aorta, and two umbilical veins returning waste to the placenta"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses both vessel count (2 arteries, 1 vein—not 2 veins, 1 artery) and directional definitions of arteries versus veins.",
+        "A normal umbilical cord contains three vessels (two arteries and one vein), not two, and blood flows in opposite directions between fetus and placenta.",
+        "Arteries always carry blood away from the fetal heart and veins carry blood back toward it: two umbilical arteries branch from the fetal internal iliac arteries to carry deoxygenated, waste-laden blood to the placenta, while a single umbilical vein returns oxygenated, nutrient-rich blood from the placenta toward the fetal liver and ductus venosus (becoming the round ligament of the liver postnatally).",
+        "There is normally one umbilical vein (not two), and umbilical arteries carry low-oxygen blood away from the fetus rather than oxygenated blood from the placenta."
+      ],
+      "foundation_to_review": "Typical cord: two umbilical arteries carry relatively deoxygenated blood toward the placenta; one umbilical vein returns relatively oxygen-rich blood. After birth, distal umbilical arterial portions form medial umbilical ligaments, while proximal portions remain patent as part of the superior vesical supply. The umbilical vein becomes ligamentum teres hepatis.",
+      "common_misconception": "Assuming umbilical arteries carry oxygenated blood from mother to fetus or thinking there are two umbilical veins and one umbilical artery.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/28-3-fetal-development",
+      "source_locator": "28.3 Fetal Development",
+      "source_ids": [
+        "S1",
+        "S15",
+        "B6-S20"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "fetal_umbilical_vessels|two_umbilical_arteries_deoxygenated_one_vein_oxygenated|artery_equals_oxygenated_fetal_transfer_error|umbilical_cord_anatomy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending",
+        "concept_overlap_with_Q000013_requires_review"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 145,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000146",
+    "remaining_outcomes": [
+      "Units I-IV remain incompletely audited; sample depth questions do not establish complete outcome coverage.",
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Unit V depth pass: larynx intrinsic muscles and vocal folds, pleural recesses (costodiaphragmatic), bronchopulmonary segments, phrenic nerve and diaphragm openings (T8/T10/T12)",
+      "Unit VI depth pass: testicular tunics and descent, penile erectile bodies, ovarian follicle structural stages, pelvic floor/perineum, mammary gland gross anatomy",
+      "Unit VII depth pass: hypothalamo-hypophyseal portal system vs hypothalamo-hypophyseal tract, thyroid blood supply and recurrent laryngeal nerve relation, adrenal cortical three zones",
+      "Unit VIII depth pass: cranial nerves I to XII individual modalities and foramina, spinal nerve plexuses (brachial, lumbar, sacral), autonomic sympathetic vs parasympathetic gross layout, basal nuclei and limbic system",
+      "Units IX and X depth pass: stratified and transitional epithelial subtypes, histological differences between elastic vs muscular arteries and veins, skeletal muscle sarcomere bands"
+    ],
+    "blocked_items": [
+      {
+        "id": "LOCAL-UHS-006__Q000121",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000122",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000123",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000124",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000125",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000126",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000127",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending",
+          "concept_overlap_with_Q000052_requires_review"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000128",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000129",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000130",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending",
+          "concept_overlap_with_Q000041_requires_review"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000131",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000132",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000133",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000134",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000135",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "stone_location_claim_removed_pending_source_review",
+          "lesson_depth_gap",
+          "independent_academic_review_pending",
+          "concept_overlap_with_Q000043_requires_review"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000136",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000137",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending",
+          "concept_overlap_with_Q000079_requires_review"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000138",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000139",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000140",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000141",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000142",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000143",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000144",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000145",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending",
+          "concept_overlap_with_Q000013_requires_review"
+        ]
+      }
+    ]
+  }
+}

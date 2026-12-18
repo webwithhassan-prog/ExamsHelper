@@ -1,0 +1,255 @@
+{
+  "lesson_count": 9,
+  "total_proposed_lessons": 15,
+  "supplied_question_links": 195,
+  "batch8_local_candidate_links": 25,
+  "total_proposed_question_links": 270,
+  "complete_teaching_coverage_verified": false,
+  "edited_lessons": 8,
+  "line_changes": [
+    {
+      "file": "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "before": "| **Supporting Sources** | `S1` (unverified PDF), `S4`, `S8`, `S10`, `S19`, `S20`, `S21`, `S22` (verified 2026-12-02) |",
+      "after": "| **Supporting Sources** | `S1` (unverified PDF), `S4`, `S8`, `S10`, `S19`, `S20`, `S21`, `S22` (generator verification claim; independently unverified) |"
+    },
+    {
+      "file": "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "before": "*   **Dorsal Body Cavity:** Contains ONLY the central nervous system—brain inside the **cranial cavity** and spinal cord inside the **vertebral canal**.",
+      "after": "* **Dorsal cavity:** cranial cavity and vertebral canal contain the CNS and associated meninges, fluid, vessels and nerve roots."
+    },
+    {
+      "file": "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "before": "   *   *Above the arcuate line:* Internal oblique aponeurosis splits to enclose rectus abdominis anteriorly and posteriorly (external oblique anterior; transversus abdominis posterior).",
+      "after": "   * Between the costal margin and arcuate line, internal oblique splits around rectus. The arrangement above the costal margin differs."
+    },
+    {
+      "file": "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "before": "   *   **Contents:** **Spermatic cord** (males) or **round ligament of the uterus** (females) + **ilioinguinal nerve**.",
+      "after": "   * **Contents:** spermatic cord or uterine round ligament, with the ilioinguinal nerve joining through the canal wall rather than the deep ring."
+    },
+    {
+      "file": "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "before": "*   **Mistake 2 — Calling any back-entry wound a \"dorsal cavity\" injury:** The dorsal cavity contains ONLY brain and spinal cord; the lungs sit in the **ventral (thoracic)** cavity even when approached posteriorly.",
+      "after": "* **Cavity classification:** a posterior entry wound can enter the thoracic cavity; dorsal cavity refers to the cranial and vertebral compartments, not all structures behind the body."
+    },
+    {
+      "file": "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "before": "only transversalis fascia remains posterior",
+      "after": "transversalis fascia and deeper extraperitoneal tissues remain posterior"
+    },
+    {
+      "file": "lessons/L08_tissues_membranes_and_general_histology.md",
+      "before": "   *   *Keratinized vs. Nonkeratinized Stratified Squamous:* Dry skin epidermis shows a thick dead, **anucleate** keratin stratum corneum; moist esophagus/oral/vaginal epithelium keeps **living flattened nuclei** right to the luminal edge.",
+      "after": "   * Nonkeratinized stratified squamous epithelium lines esophagus, vagina and lining oral mucosa; oral masticatory mucosa may be keratinized."
+    },
+    {
+      "file": "lessons/L08_tissues_membranes_and_general_histology.md",
+      "before": "   *   *Three Cartilage Slides:* **Hyaline** = smooth glassy homogeneous matrix (fine invisible type II collagen); **Elastic** = dark branching elastin fiber web (ear, epiglottis); **Fibrocartilage** = thick pink collagen bundles separating chondrocyte rows with **NO perichondrium** (intervertebral discs, menisci).",
+      "after": "   * **Cartilage:** hyaline matrix appears glassy; elastic fibers are best shown with an appropriate elastic stain; fibrocartilage has conspicuous collagen bundles and lacunar chondrocytes."
+    },
+    {
+      "file": "lessons/L08_tissues_membranes_and_general_histology.md",
+      "before": "Elastic (dark branching web)",
+      "after": "Elastic (fibers highlighted with a suitable stain)"
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "   *   *Sole movable adult skull joint:* **Mandible** articulating with the mandibular fossa of the **temporal bone** (TMJ).",
+      "after": "   * **TMJ:** the major freely movable jaw articulation; middle-ear ossicular joints are exceptions to the simplified only-movable-skull-joint claim."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "   *   **Coxal Bone:** Fused **ilium + ischium + pubis** meeting at the acetabulum. Adult female pelvis is broader/shallower with wider inlet/outlet and **subpubic angle > 90°**.",
+      "after": "   * **Coxal bone:** ilium, ischium and pubis unite at the acetabulum. Pelvic shape and subpubic angle vary; sex-associated averages are not absolute cutoffs."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "2. **Sternocleidomastoid (SCM):** Bilateral contraction flexes neck forward; **unilateral right SCM** pulls right mastoid forward/down → **ipsilateral (right) lateral flexion + contralateral (left) face rotation**.",
+      "after": "2. **SCM:** unilateral contraction produces ipsilateral lateral flexion and contralateral rotation. Bilateral action depends on head position and includes lower cervical flexion with upper cervical extension."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "3. **Ventilation Muscles:** Quiet inspiration = **diaphragm** (flattens downward when contracting!) + **external intercostals**; quiet expiration = passive elastic recoil; forced expiration = **internal intercostals + abdominal wall muscles**.",
+      "after": "3. **Ventilation:** diaphragm and external intercostals assist inspiration. Interosseous internal intercostals assist forced expiration; interchondral portions can elevate ribs."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "4. **Shoulder & Safe IM Sites:**",
+      "after": "4. **Shoulder and Gluteal Anatomical Relationships:**"
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "   *   **Deltoid IM Zone:** Center in the thick middle triangle (~2.5–5 cm below acromion, above axillary fold) to avoid the **subacromial bursa/joint capsule** superiorly and the **axillary/radial nerves** posteriorly/distally.",
+      "after": "   * **Deltoid anatomy:** the axillary nerve and nearby bursa make individual anatomy and clinical technique important; fixed surface distances do not guarantee safe injection."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "   *   **Ventrogluteal IM Site:** Palm on **greater trochanter**, fingers spread to **ASIS** and **iliac crest** → accesses thick **gluteus medius/minimus** well anterior to the **sciatic nerve** and superior gluteal vessels.",
+      "after": "   * **Gluteal anatomy:** distinguish gluteal muscles, sciatic nerve and superior gluteal structures. This lesson does not prescribe an injection technique."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "5. **Thigh Compartments:** Anterior **quadriceps femoris** (4 heads converging via patellar ligament to tibial tuberosity → **extend knee**; ONLY rectus femoris also flexes hip) vs. posterior **hamstrings** (ischial tuberosity → **extend hip + flex knee**).",
+      "after": "5. **Thigh:** quadriceps extend the knee; rectus femoris also flexes the hip. Most hamstrings extend the hip and flex the knee; the short head of biceps femoris does not cross the hip."
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "before": "selecting safe **deltoid** and **ventrogluteal** intramuscular injection zones",
+      "after": "understanding deltoid and gluteal anatomical relationships"
+    },
+    {
+      "file": "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "field": "worked_example_2",
+      "after": "### Worked Example 2: Comparing Gluteal Structures\n\nThe sciatic nerve usually passes below piriformis and deep to gluteus maximus. Gluteus medius and minimus occupy the lateral pelvis. Identify these relationships on a diagram; they do not establish an injection site without clinical assessment.\n\n"
+    },
+    {
+      "file": "lessons/L10_cardiovascular_and_lymphatic_gross_anatomy.md",
+      "before": "| **Supporting Sources** | `S1`, `S12`, `S15` (unverified), `S8`, `S17`, `S18` (verified 2026-12-02) |",
+      "after": "| **Supporting Sources** | `S1`, `S12`, `S15` (unverified), `S8`, `S17`, `S18` (generator verification claim; independently unverified) |"
+    },
+    {
+      "file": "lessons/L10_cardiovascular_and_lymphatic_gross_anatomy.md",
+      "before": "   *   **Circle of Willis:** Fed by **internal carotid** (anterior) + **vertebral → basilar** (posterior) arteries (*external carotid stays outside the cranium*).",
+      "after": "   * **Cerebral supply:** internal carotid and vertebrobasilar systems supply the brain. External carotid branches can enter the cranium, including the middle meningeal artery."
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "before": "| **Supporting Sources** | `S1`, `S12`, `S16` (unverified), `S9`, `S10` (verified 2026-12-02) |",
+      "after": "| **Supporting Sources** | `S1`, `S12`, `S16` (unverified), `S9`, `S10` (generator verification claim; independently unverified) |"
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "before": "   *   **Pulmonary Hilum (Typical Anterior → Posterior Order):** **Pulmonary Veins** (anterior/inferior) → **Pulmonary Artery** (middle) → **Main Bronchus** (most posterior).",
+      "after": "   * **Lung root:** superior pulmonary vein is generally anterior, inferior vein lowest. Right pulmonary artery lies anterior to bronchus; left pulmonary artery lies superior to it."
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "before": "3. **Intercostal Neurovascular Safety Rule:** Inside each intercostal space, the neurovascular bundle (`Vein → Artery → Nerve`, superior to inferior) sits tucked inside the **costal groove on the inferior border of the upper rib**—so the safest procedural corridor hugs the **superior border of the lower rib**.",
+      "after": "3. **Intercostal bundle:** main vein, artery and nerve follow the inferior rib groove. Collateral branches and variation mean neither rib border guarantees a vessel-free procedural corridor."
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "before": "       - **`T12` Aortic hiatus** (posterior to median arcuate ligament, behind diaphragm): **Descending aorta + thoracic duct + azygos vein** (contraction cannot pinch aortic flow).",
+      "after": "       - **Approximate T12:** aorta and thoracic duct pass through the aortic hiatus; azygos passage varies."
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "before": "| **Pleura, Ribs, Diaphragm** | Independent right/left pleural sacs; Costodiaphragmatic recess = ~2 ribs below resting lung; Intercostal **VAN** in inferior costal groove (safe corridor = superior border of lower rib); Diaphragm = **T8 IVC / T10 Esophagus / T12 Aorta**; Phrenic nerve = **C3–C5**, anterior to hilum |",
+      "after": "| **Pleura and diaphragm** | Main intercostal bundle follows inferior rib groove; collateral vessels vary. Diaphragm levels T8/T10/T12 are approximate. |"
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "before": "allowing safe thoracic wall navigation",
+      "after": "explaining thoracic procedural risk"
+    },
+    {
+      "file": "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "field": "worked_example_1",
+      "after": "### Worked Example 1: Intercostal Bundle and Pleural Recess\n\nThe main intercostal bundle follows the inferior groove of a rib. Collateral vessels and anatomical variation prevent assuming the opposite rib border is vessel-free. The costodiaphragmatic recess is a potential space between pleural reflections, not a fixed puncture target.\n\n"
+    },
+    {
+      "file": "lessons/L12_digestive_system_gross_anatomy_and_peritoneum.md",
+      "before": "| **Supporting Sources** | `S1`, `S11`, `S15` (unverified), `S9` (verified 2026-12-02) |",
+      "after": "| **Supporting Sources** | `S1`, `S11`, `S15` (unverified), `S9` (generator verification claim; independently unverified) |"
+    },
+    {
+      "file": "lessons/L12_digestive_system_gross_anatomy_and_peritoneum.md",
+      "before": "| **Anal Canal & Collaterals** | Internal sphincter = smooth/involuntary; External = skeletal/voluntary; Pectinate line = visceral painless above vs. somatic painful below; Portacaval anastomoses = **distal esophagus, rectum/anal canal, paraumbilical wall** |",
+      "after": "| **Anal canal** | Sensory and venous territories differ across the pectinate line; visceral tissue is not insensitive to every form of pain. |"
+    },
+    {
+      "file": "lessons/L13_urinary_and_reproductive_gross_anatomy.md",
+      "before": "1. **Three Physiological Ureteral Narrowings (Stone Impaction Sites, Superior → Inferior):**",
+      "after": "1. **Ureteral landmarks (superior to inferior):** These are conventional anatomical landmarks, not three universally established peaks of stone impaction."
+    },
+    {
+      "file": "lessons/L13_urinary_and_reproductive_gross_anatomy.md",
+      "before": "   *   **Internal urethral sphincter:** Superior (bladder neck), **involuntary smooth muscle** (autonomic).",
+      "after": "   * **Bladder-neck smooth muscle:** the discrete internal-sphincter description chiefly applies to male anatomy; female continence anatomy differs."
+    },
+    {
+      "file": "lessons/L13_urinary_and_reproductive_gross_anatomy.md",
+      "before": "   *   **External urethral sphincter:** Inferior (pelvic floor/urogenital diaphragm), **voluntary skeletal muscle** (somatic pudendal nerve).",
+      "after": "   * **External urethral sphincter complex:** striated muscle with sex-specific organization; avoid treating the older urogenital-diaphragm model as a complete description."
+    },
+    {
+      "file": "lessons/L13_urinary_and_reproductive_gross_anatomy.md",
+      "before": "   *   **Male:** Long (~18–20 cm), S-curved, **3 segments** (**prostatic → membranous → spongy/penile**), conducts both urine and semen.",
+      "after": "   * **Male urethra:** often described as prostatic, membranous and spongy; four-part schemes also distinguish an intramural/preprostatic region."
+    },
+    {
+      "file": "lessons/L13_urinary_and_reproductive_gross_anatomy.md",
+      "before": "   *   **Mammary gland:** Modified sweat gland lying **superficial** to pectoralis major fascia, supported by **suspensory (Cooper) ligaments**, 15–20 lobes draining via **lactiferous ducts** to the nipple, with ~75% of lymph draining to **axillary lymph nodes**.",
+      "after": "   * **Breast:** supported by fibrous ligaments, with branching ducts and variable lobular anatomy. Most lymph drains toward axillary nodes, with additional routes including parasternal nodes."
+    },
+    {
+      "file": "lessons/L13_urinary_and_reproductive_gross_anatomy.md",
+      "before": "3 ureteral narrowings:",
+      "after": "conventional ureteral landmarks:"
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "| **Supporting Sources** | `S1`, `S13` (unverified), `S23`, `S24`, `S25` (verified 2026-12-02) |",
+      "after": "| **Supporting Sources** | `S1`, `S13` (unverified), `S23`, `S24`, `S25` (generator verification claim; independently unverified) |"
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "   *   *Adult Termination:* Cord ends at **conus medullaris (`L1–L2`)** while dural/subarachnoid sac continues to **~S2** containing **cauda equina** roots in CSF → safe lower lumbar access at `L3–L4` or `L4–L5`.",
+      "after": "   * **Adult cord:** conus usually near L1-L2, with individual variation. Lower lumbar CSF access depends on clinical assessment and technique, not an anatomical guarantee of safety."
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "   *   **Lower Limb & Perineum:** `L2–L3` (anterior thigh/medial knee) → **`L4` (medial lower leg & medial malleolus)** → **`L5` (lateral lower leg & dorsum of foot)** → **`S1` (lateral foot & sole/heel)** → **`S2–S4` (perineal saddle area)**.",
+      "after": "   * **Approximate sensory landmarks:** L4 medial malleolus, L5 dorsum of foot, S1 lateral foot. Distinguish the broader saddle region from the standardized S4-S5 perianal sensory point."
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "| **Internal acoustic meatus** | Temporal (post cranial fossa) | **CN VII + CN VIII** (*CN VIII ends inside inner ear*) |",
+      "after": "| **Internal acoustic meatus** | Temporal (post cranial fossa) | **CN VII + CN VIII** (*CN VIII connects inner ear and brainstem*) |"
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "    1. Inside the petrous temporal bone, **CN VIII** terminates completely inside the inner-ear cochlea and vestibular labyrinth and never exits the inferior skull base.",
+      "after": "    1. CN VIII connects the inner-ear sensory apparatus to the brainstem through the internal acoustic meatus; it is not confined to the inner ear."
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "    2. **CN VII** continues through the facial canal and exits alone via the **stylomastoid foramen** to supply muscles of facial expression—so external injury there spares hearing completely.",
+      "after": "    2. An isolated facial motor-trunk lesion at the stylomastoid foramen affects facial movement; injury extent determines whether other structures are also involved."
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "*   **Mistake 5 — Thinking foramen spinosum carries a cranial nerve:** Foramen spinosum transmits the **middle meningeal artery** (clinically vital in epidural hematomas near the pterion).",
+      "after": "* **Foramen spinosum:** carries middle meningeal vessels and the recurrent meningeal branch of V3; it does not carry a major cranial-nerve trunk."
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "(safe rationale for L3–L4/L4–L5 lumbar puncture)",
+      "after": "(clinical access requires individual assessment)"
+    },
+    {
+      "file": "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "before": "S2–S4 perineum",
+      "after": "lower sacral perineal territories; S4-S5 perianal test point"
+    }
+  ],
+  "archive_sha256": "088b31f88415ada71b177cfdda4147261d2f5a32e51a72ef7bcc96b45a4244e4",
+  "member_sha256": {
+    "README.md": "d5db85d8d282f20aedc168d3a47a7429436faed48e7e14c47dfd4cf3dd238b4d",
+    "manifest.json": "d2ff0ecdb2cba8316f212b27c1ac218ebfce6f19910ab821e41004ec9011daf9",
+    "lessons/L07_anatomical_position_planes_cavities_and_body_wall.md": "7bbcfabe6c60065741fe627d22112569cb9e7f8565400f1678bc9fc91b615ff5",
+    "lessons/L08_tissues_membranes_and_general_histology.md": "2edcf3f85de1f26509ee0fb0fcd964a907580874fbadf8eb07548fcabd55c86e",
+    "lessons/L09_musculoskeletal_system_axial_appendicular_and_myology.md": "7328b791b448b4ccbfa8473e6dd0445cbe04aff78aceaeaec0bc81c0f2f8c28f",
+    "lessons/L10_cardiovascular_and_lymphatic_gross_anatomy.md": "092efafa821d00e5441dbb8d44689aa098896dee83f23b3d56296b7453c587f3",
+    "lessons/L11_respiratory_gross_anatomy_pleura_and_diaphragm.md": "2cc6e9b5bc327907948ff7393c72663637e9a2f57d1b7b31346748aa6cd853e6",
+    "lessons/L12_digestive_system_gross_anatomy_and_peritoneum.md": "a471008f783e14ac2d944f2e35054b9f132ffbfb6caf98d02c0c118c7f0b87cc",
+    "lessons/L13_urinary_and_reproductive_gross_anatomy.md": "bc08604258c410fe7781bdaccd4d50f927f4e57d52862c385198b829980177c1",
+    "lessons/L14_endocrine_system_gross_and_microscopic_anatomy.md": "2b2903c62a3fe0a41c1043f712d8d8898693606bb9858c8cd82f986b4cc98996",
+    "lessons/L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md": "c56a6dace9026f1fe36be996ba349bc635d26a87e205446d25dcbf4f3d4975f3",
+    "lessons/lesson_mapping.json": "20bb0d798c41a8a728ee214824e9057a5fcba52d784b86d0997037e52684395a",
+    "sources/source_registry.json": "664f3618f985cce66be4ccdbace522c4c98a3246262bfef45c73aa66696600be"
+  },
+  "database_writes": 0,
+  "next_question_id": "LOCAL-UHS-006__Q000271",
+  "next_lesson_id": "LOCAL-UHS-006__L16"
+}

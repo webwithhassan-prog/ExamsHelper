@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Qualified origin-of-life hypotheses and metabolic sequence",
+    "Corrected universal 70S organelle claim and Q007 ambiguity",
+    "Scoped Weismann and epigenetics claims",
+    "Corrected resistance mechanism example and competition generalization",
+    "Distinguished survival selection differential, offspring response and allele frequency",
+    "Rebuilt practice and revision sheet from corrected material"
+  ],
+  "numerical_checks_passed": 4,
+  "remaining": [
+    "Official PDF fetch timed out; exact Unit 7 page locator not reverified in this intake. Outcome IDs checked against the existing reconciled manifest.",
+    "T2 opened; T1 remains unverified. Supplementary endosymbiosis and CDC results were search indexed; mitochondrial primary page returned a browser challenge.",
+    "Academic review pending for origin-of-life chronology, historical claims, epigenetics, cavefish mechanisms and all remaining distractors.",
+    "Roman Urdu language review remains pending."
+  ],
+  "live_database_changed": false
+}

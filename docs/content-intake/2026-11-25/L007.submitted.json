@@ -1,0 +1,748 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L007",
+  "unit_number": 7,
+  "title": "Unit 7: Evolution",
+  "outcome_ids": [
+    "O29",
+    "O30",
+    "O31"
+  ],
+  "prerequisites": [
+    "Chemical structure of amino acids, nucleotides, phospholipids, DNA, and RNA (including ribozymes) from Units 3 and 6.",
+    "Distinction between prokaryotic and eukaryotic cells, including circular DNA and 70S ribosomes in mitochondria and chloroplasts (Unit 4).",
+    "Distinction between somatic body cells and germline reproductive cells (gametes), and basic concepts of mutation and meiosis."
+  ],
+  "objectives": [
+    "Explain the evolutionary origin of life from chemical evolution (Oparin-Haldane hypothesis and Miller-Urey experiment) through the RNA world, protocells, early anaerobic and photosynthetic prokaryotes, the Great Oxidation Event, and eukaryotic endosymbiosis (O29).",
+    "Describe Jean-Baptiste Lamarck's theory of evolution (law of use and disuse and inheritance of acquired characteristics), evaluate it using Weismann's germ-plasm principle and modern genetics, and identify Lamarck's historical contribution (O30).",
+    "Explain Charles Darwin's theory of evolution by natural selection step by step, apply it quantitatively to directional trait shifts, distinguish evolutionary fitness from physical strength, and contrast natural selection with Lamarckism (O31)."
+  ],
+  "notes_markdown": "# Unit 7: Evolution\n\n## 1. Origin of Life According to the Concept of Evolution (Outcome O29)\n\nEvolutionary biology distinguishes two sequential chapters in life's history: **abiogenesis (chemical evolution)**—how non-living inorganic molecules assembled into the first self-replicating cells on early Earth—and **biological evolution**—how populations of living organisms diversified over billions of years through descent with modification.\n\n### A. Conditions on Primitive Earth (~4.5–3.8 Billion Years Ago)\nEarth formed approximately **4.5–4.6 billion years ago (Ga)**. Early Earth was intensely volcanic, bombarded by meteorites, and bathed in strong ultraviolet (UV) radiation (because no stratospheric ozone $\\text{O}_3$ shield existed yet) and frequent electrical storms. Crucially, the primitive atmosphere contained **virtually no free molecular oxygen ($\\text{O}_2$)**.\n\n- **Why the absence of $\\text{O}_2$ was essential for chemical evolution:** Molecular oxygen is a powerful oxidizing agent that rapidly breaks down newly formed organic molecules back into $\\text{CO}_2$ and $\\text{H}_2\\text{O}$. Without free $\\text{O}_2$ (and without living decomposers to eat them), organic molecules could accumulate in primitive oceans (the \"primordial soup\") or around mineral-rich **deep-sea hydrothermal vents**.\n\n### B. The Oparin-Haldane Hypothesis & Miller-Urey Experiment (1953)\nIn the 1920s, **Aleksandr Oparin** and **J. B. S. Haldane** independently proposed that early Earth's reducing atmosphere, energized by lightning and UV light, could drive the abiotic synthesis of organic monomers.\n\nIn **1953**, **Stanley Miller** and **Harold Urey** tested this hypothesis in a closed sterile glass apparatus:\n- **Simulated primitive atmosphere:** Methane ($\\text{CH}_4$), ammonia ($\\text{NH}_3$), hydrogen gas ($\\text{H}_2$), and water vapor ($\\text{H}_2\\text{O}$) boiled from a \"miniature ocean\" flask, with **zero $\\text{O}_2$**.\n- **Energy source:** Continuous high-voltage electrical sparks simulating lightning, followed by a condenser cooling products back into the water trap.\n- **Result:** Within one week, the aqueous trap accumulated simple organic compounds, notably **amino acids** (such as glycine, alanine, and aspartate), organic acids, and urea.\n- **Critical scientific boundaries (do not overstate):**\n  1. Miller and Urey produced **simple organic monomers**—they did **NOT** create living cells, DNA, or self-replicating enzymes.\n  2. *Modern geological nuance:* Newer geochemical evidence suggests early Earth's bulk atmosphere was likely *weakly reducing or neutral* (richer in $\\text{CO}_2$, $\\text{N}_2$, and $\\text{H}_2\\text{O}$), though strongly reducing local microenvironments existed near **volcanic plumes** and **alkaline deep-sea hydrothermal vents**, where mineral surfaces (iron-sulfur catalysts) also support abiotic organic synthesis.\n\n### C. Four Key Stages from Chemistry to Eukaryotic Cells\n```mermaid\nflowchart TD\n  S1[1. Abiotic Monomer Synthesis: Amino acids, simple sugars, nucleotides via lightning / hydrothermal vents] --> S2[2. Polymerization & RNA World: Clay/mineral surfaces catalyze polymers; RNA acts as both genetic template and ribozyme catalyst]\n  S2 --> S3[3. Protocells / Protobionts: Amphipathic lipids self-assemble into membrane vesicles enclosing self-replicating RNA + metabolism]\n  S3 --> S4[4. Early Prokaryotes ~3.5-3.8 Ga: Anaerobic heterotrophs -> Photosynthetic cyanobacteria -> Great Oxidation Event ~2.4 Ga]\n  S4 --> S5[5. Origin of Eukaryotes ~1.8-2.1 Ga: Endosymbiosis — ancestral host engulfs aerobic bacterium -> Mitochondrion; later engulfs cyanobacterium -> Chloroplast]\n```\n\n1. **RNA World Hypothesis:** Modern cells face a \"chicken-and-egg\" puzzle: DNA stores code but needs protein enzymes to replicate, whereas proteins catalyze reactions but need DNA instructions to be built. **RNA** resolves this bottleneck because RNA can both **store genetic sequence** and **catalyze chemical reactions as a ribozyme** (for example, rRNA peptidyl transferase). DNA likely evolved later as a more chemically stable double-stranded archive (lacking the reactive $2'\\text{-OH}$ of ribose).\n2. **Protocells (Protobionts):** Amphipathic lipids spontaneously assemble in water into bilayer vesicles (liposomes) capable of maintaining an internal chemical environment distinct from the ocean, absorbing monomers, and splitting mechanically when large.\n3. **Prokaryotic Metabolism & the Great Oxidation Event (~2.4 Ga):** The earliest fossils (stromatolites and microfossils, ~3.5 Ga) represent **anaerobic prokaryotes**. Early **heterotrophs** absorbed abiotic organic molecules; as those dwindled, selection favored **chemoautotrophs** and eventually **oxygenic photosynthetic prokaryotes (cyanobacteria)** that split $\\text{H}_2\\text{O}$ and released free $\\text{O}_2$. Over hundreds of millions of years, accumulating $\\text{O}_2$ triggered the **Great Oxidation Event (~2.4 Ga)**, which (a) wiped out or restricted many obligate anaerobes, (b) formed the protective **stratospheric ozone ($\\text{O}_3$) layer** blocking lethal UV rays so life could eventually colonize land, and (c) drove the evolution of **aerobic respiration** (yielding ~15–16× more ATP per glucose than fermentation).\n4. **Endosymbiotic Theory of Eukaryotic Origin (Lynn Margulis, 1967):** Eukaryotic organelles (**mitochondria** and **chloroplasts**) originated when a larger ancestral host cell (archaeal-lineage host with membrane infolding forming the nuclear envelope/ER) engulfed free-living bacteria that resisted digestion and established a mutually beneficial **endosymbiosis**:\n   - **Serial endosymbiosis order:** **Mitochondria evolved FIRST** (from engulfed aerobic heterotrophic $\\alpha$-proteobacteria), which explains why virtually *all* eukaryotes (animals, fungi, plants, protists) possess mitochondria (or mitochondrial remnants). **Chloroplasts evolved SECOND** (from engulfed photosynthetic cyanobacteria) in only one lineage, giving rise to algae and plants.\n   - **Four Lines of Evidence:** Both mitochondria and chloroplasts (i) have a **double membrane** (inner = bacterial plasma membrane; outer = host phagocytic vesicle), (ii) carry **circular, histone-free DNA** closely homologous to bacterial genomes, (iii) contain bacterial-type **70S ribosomes** sensitive to bacterial antibiotics, and (iv) replicate independently inside the cell via **binary fission**.\n\n---\n\n## 2. Lamarck's Theory of Inheritance of Acquired Characteristics (Outcome O30)\n\nIn **1809** (the exact year Charles Darwin was born), French naturalist **Jean-Baptiste Lamarck** published *Philosophie Zoologique*, offering the first comprehensive, mechanistic hypothesis for how species change over time.\n\n### A. Core Postulates of Lamarckism\nLamarck proposed that organisms possess an innate drive toward greater complexity and adapt actively to environmental changes through two coupled principles:\n1. **Law of Use and Disuse:** Body parts used intensively during an organism's lifetime become larger, stronger, and more developed; body parts that fall into disuse gradually weaken, shrink, and eventually disappear.\n2. **Inheritance of Acquired Characteristics:** Structural modifications acquired by an individual during its lifetime through use or disuse are transmitted directly to its offspring.\n\n### B. Classic Lamarckian Examples\n- **Giraffe's long neck:** Ancestral short-necked giraffes continually stretched their necks to reach higher tree leaves; each generation stretched slightly further and passed that newly acquired extra neck length to its young.\n- **Blacksmith's muscular arms:** A blacksmith develops heavy arm muscles through lifelong hammering and—under Lamarck's second law—would pass naturally larger muscles to his children.\n- **Loss of legs in snakes / vestigial eyes in cave animals:** Ancestral lizards slithering through dense crevices stopped using their limbs, causing legs to atrophy across generations.\n\n### C. Why Lamarck's Inheritance Mechanism Was Refuted\n1. **August Weismann's Germ-Plasm Theory & Mouse-Tail Experiment (1880s–1890s):** Weismann severed the tails of laboratory mice across roughly **20–22 consecutive generations** and bred them; every new generation was born with full-length tails. Weismann formulated the **Weismann barrier**: **somatic cells** (body tissues like muscle, bone, skin) do *not* transfer acquired physical changes into **germline cells** (sperm and eggs).\n2. **Modern Molecular Genetics:** Heritable traits are encoded in the nucleotide sequence of **germline DNA**. Lifting weights enlarges skeletal muscle fibers (somatic phenotype), and stretching a neck affects somatic tissues, but neither action rewrites the base sequence of DNA inside testes or ovaries.\n3. **Important Precision Notes:**\n   - *Lamarck's genuine historical merit:* Although his mechanism of inheritance was wrong, Lamarck deserves credit for breaking with the dogma of \"fixity of species\" by arguing that species **evolve gradually** and that **environmental interactions drive adaptation**.\n   - *Modern epigenetics nuance:* Transient **epigenetic modifications** (e.g., DNA methylation or histone tags altering gene expression without changing DNA sequence) can occasionally persist for a few generations in plants and some animals. However, epigenetic inheritance is mechanistically unrelated to Lamarck's directed \"use-and-disuse\" remodeling of organs like giraffe necks.\n\n---\n\n## 3. Darwin's Theory of Natural Selection (Outcome O31)\n\nDuring his five-year voyage aboard **HMS *Beagle* (1831–1836)**—most famously observing geographic variation among **Galápagos finches** (13–14 species with distinct beak shapes adapted to seeds, insects, or cactus) and giant tortoises—**Charles Darwin** synthesized a testable mechanism for evolution. Influenced by geologist **Charles Lyell** (gradual geological change over vast deep time) and economist **Thomas Malthus** (populations grow exponentially while food grows arithmetically, forcing competition), and spurred in **1858** when **Alfred Russel Wallace** independently reached the exact same conclusion from the Malay Archipelago, Darwin published ***On the Origin of Species* (1859)**.\n\n### A. The Five-Step Logical Framework of Natural Selection (Ernst Mayr's Formulation)\n1. **Overproduction (High Biotic Potential):** Organisms produce far more offspring than can possibly survive to adulthood (e.g., a single codfish lays millions of eggs; elephants could cover the globe within centuries if every calf survived).\n2. **Limited Resources & Relative Population Stability:** Essential resources (food, water, nesting sites, mates) are finite, so natural populations normally fluctuate around a carrying capacity rather than growing infinitely.\n3. **Struggle for Existence:** Overproduction plus finite resources inevitably creates competition—among individuals of the same species (**intraspecific competition**, the fiercest because resource needs overlap completely), between different species (**interspecific competition**), and against abiotic hazards (drought, cold, predators, pathogens).\n4. **Pre-Existing Heritable Variation:** Individuals within any population naturally vary in morphology, physiology, and behavior, and a substantial fraction of this variation is **heritable** (passed from parents to offspring).\n5. **Differential Survival and Reproduction (Natural Selection) $\\to$ Descent with Modification:** Individuals carrying heritable traits better suited to the **current local environment** survive and leave **more viable, fertile offspring** than less-suited individuals. Over many generations, advantageous heritable traits increase in frequency across the population (**adaptation**), and isolated populations adapting to distinct environments can diverge into new species (**speciation**).\n\n### B. Clarifying Critical Darwinian Concepts\n- **Evolutionary Fitness $\\neq$ Physical Strength or Longevity:** In biology, **fitness** measures an individual's **relative reproductive contribution of viable, fertile offspring** to the next generation. A huge, muscular sterile stallion has **zero evolutionary fitness**, whereas a small camouflaged mouse that raises 25 healthy offspring has high fitness.\n- **Populations Evolve — Individuals Do NOT:** Individual organisms can acclimatize physiologically during their lifetimes, but an individual's genotype does not evolve. **Natural selection acts on individual phenotypes**, while **evolution occurs as a shift in heritable trait / allele frequencies across a population over generations**.\n- **Natural Selection Is Non-Random Sorting of Random Variation:** Mutations arise **randomly** with respect to need (an organism cannot will a helpful mutation into existence), but **natural selection is decidedly NON-random**: the environment consistently filters which pre-existing variants leave more descendants.\n- **Natural Selection Has No Foresight or Goal:** Selection favors traits advantageous *right now*; a trait beneficial today (e.g., dark soot-camouflaged moth wings) becomes disadvantageous if the environment changes (clean-air trees).\n- **Darwin's Historical Gap & the Modern Synthesis (Neo-Darwinism):** In 1859, Darwin did not know the molecular mechanism of heredity or the source of new variation (Mendel's 1866 paper remained overlooked until 1900). In the 1930s–1940s, **Neo-Darwinism (the Modern Synthesis)** unified Darwinian natural selection with Mendelian genetics and molecular biology, showing that **random DNA mutations** create new alleles while **meiotic crossing over, independent assortment, and random fertilization** reshuffle them.\n\n### C. Direct Comparison: Lamarckism vs. Darwinism\n| Feature | Lamarck's Theory (1809) | Darwin's Natural Selection (1859) |\n|---|---|---|\n| **Source of Variation** | Arises *in response to need* during an individual's lifetime via use/disuse | **Pre-existing** random heritable variation present *before* environmental selection |\n| **Role of the Environment** | Actively *induces* directed physiological changes in the individual | Acts as a **selective filter** favoring survival/reproduction of pre-existing better-adapted variants |\n| **Unit That Changes** | Individual organism transforms during its life and passes that change on | **Population** shifts in trait frequencies across generations via differential reproduction |\n| **Giraffe Neck Explanation** | Short-necked ancestors stretched necks to reach high leaves and passed longer necks to offspring | Ancestral population already had varied neck lengths; during food scarcity, longer-necked individuals ate more, survived better, and left more longer-necked offspring |\n| **Antibiotic Resistance Explanation** | *Incorrect Lamarckian view:* Exposure to penicillin causes bacteria to develop resistance deliberately | *Correct Darwinian view:* Random resistant mutants already existed before penicillin; penicillin kills susceptible cells and lets resistant mutants multiply |\n| **Scientific Status** | Inheritance of acquired somatic traits refuted by genetics and Weismann's work | Core unifying mechanism of modern evolutionary biology (integrated into Modern Synthesis) |\n\n### D. Classic Empirical Evidence of Natural Selection in Action\n1. **Industrial Melanism (*Biston betularia*, Peppered Moth):** Before 19th-century British industrialization, light speckled moths blended onto lichen-covered birch bark while rare dark (melanic) variants were quickly spotted and eaten by birds. Soot pollution killed lichens and blackened bark, reversing predation pressure so dark moths surged to >90% in industrial zones; after Clean Air Acts restored lighter bark, light moths rebounded.\n2. **Galápagos Medium Ground Finch (*Geospiza fortis*, Peter & Rosemary Grant):** During the 1977 drought on Daphne Major, small soft seeds disappeared, leaving mostly large hard seeds. Finches with pre-existing deeper, thicker beaks survived at much higher rates and bred, measurably increasing average beak depth in the next generation.\n3. **Bacterial Antibiotic Resistance:** Exposure to antibiotics wipes out sensitive bacteria, leaving pre-existing resistant mutants (carrying mutated target enzymes or efflux pumps) to dominate the population rapidly.\n\n---\n\n## 4. Worked Examples\n\n### Worked Example 1: Diagnosing Lamarckian vs. Darwinian Reasoning — Emergence of Antibiotic Resistance\n**Scenario:** A hospital ward uses methicillin heavily for 18 months. Initially, 99.9% of *Staphylococcus aureus* isolates are killed by methicillin, but by month 18, methicillin-resistant *S. aureus* (MRSA) accounts for over 60% of infections. Two students offer explanations:\n- **Student A:** \"Repeated contact with methicillin forced individual bacterial cells to sense the drug and manufacture a resistance mutation so they could survive, then pass it to daughter cells.\"\n- **Student B:** \"Rare random mutations conferring methicillin resistance already occurred spontaneously in the population *before* drug exposure; methicillin eliminated susceptible cells, allowing pre-existing resistant cells to survive and multiply.\"\n\n**Step-by-Step Analysis:**\n1. **Classify each explanation:**\n   - **Student A** is giving a **Lamarckian** explanation (the environment *causes* a directed adaptive trait in response to need).\n   - **Student B** is giving a **Darwinian natural-selection** explanation (selection acts on *pre-existing* random heritable variation).\n2. **Experimental test (Lederberg & Lederberg replica-plating logic, 1952):** Grow bacterial colonies on an antibiotic-free master agar plate, then stamp an exact spatial replica onto an antibiotic-containing plate. Resistant colonies appear at the **exact same geometric coordinates** on duplicate antibiotic plates—proving those colonies were *already resistant* on the master plate before ever touching the antibiotic!\n3. **Verdict:** **Student B (Darwinian)** is biologically correct. Antibiotics are **selective agents**, never directed mutagens.\n\n### Worked Example 2: Quantitative Directional Selection in Galápagos Finches\n**Problem:** Before a severe drought on an island, a population of **100** ground finches consists of three heritable beak-depth phenotypes:\n- **40 small-beaked** finches (mean depth $= 8.0\\text{ mm}$)\n- **40 medium-beaked** finches (mean depth $= 9.5\\text{ mm}$)\n- **20 large-beaked** finches (mean depth $= 11.0\\text{ mm}$)\n\nDuring the drought, small soft seeds vanish. Survival rates across the drought are: **10%** of small-beaked finches, **50%** of medium-beaked finches, and **80%** of large-beaked finches.\n(a) Calculate the population mean beak depth **before** the drought and **after** the drought.\n(b) Compute the exact evolutionary shift ($\\Delta\\bar{x}$), and explain why this shift demonstrates Darwinian selection rather than Lamarckian stretching.\n\n**Step-by-Step Solution:**\n1. **Pre-drought mean beak depth ($N_0 = 100$):**\n   - Sum of beak depths $= (40 \\times 8.0) + (40 \\times 9.5) + (20 \\times 11.0) = 320 + 380 + 220 = 920\\text{ mm}$.\n   - $$\\bar{x}_{\\text{before}} = \\frac{920\\text{ mm}}{100} = \\mathbf{9.20\\text{ mm}}$$\n2. **Post-drought survivor counts:**\n   - Small-beaked survivors: $0.10 \\times 40 = 4$ birds\n   - Medium-beaked survivors: $0.50 \\times 40 = 20$ birds\n   - Large-beaked survivors: $0.80 \\times 20 = 16$ birds\n   - Total surviving population: $N_1 = 4 + 20 + 16 = \\mathbf{40\\text{ birds}}$.\n3. **Post-drought mean beak depth ($N_1 = 40$):**\n   - Sum of surviving beak depths $= (4 \\times 8.0) + (20 \\times 9.5) + (16 \\times 11.0) = 32 + 190 + 176 = 398\\text{ mm}$.\n   - $$\\bar{x}_{\\text{after}} = \\frac{398\\text{ mm}}{40} = \\mathbf{9.95\\text{ mm}}$$\n   - *Independent check:* $9.95 \\times 40 = 398$; also $9.95\\text{ mm}$ sits logically between $9.5\\text{ mm}$ and $11.0\\text{ mm}$ since medium (50%) and large (40%) birds dominate survivors. Exact!\n4. **Selection differential & mechanism:**\n   - Shift $\\Delta\\bar{x} = 9.95 - 9.20 = \\mathbf{+0.75\\text{ mm}}$.\n   - **Why Darwinian, not Lamarckian:** Not a single individual bird's beak grew even $0.01\\text{ mm}$ thicker during the drought! The population average rose by $+0.75\\text{ mm}$ purely through **differential survival** of pre-existing large- and medium-beaked individuals, who then pass their heritable beak-depth alleles to the next generation.\n\n---\n\n## 5. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"The Miller-Urey experiment created living bacteria from non-living chemicals.\"\n   - **Why it is wrong:** Miller and Urey synthesized **simple organic monomers** (such as amino acids) from inorganic gases under simulated early-Earth sparks—not cells, proteins, or DNA.\n2. **Misconception:** \"Evolutionary biology says organisms evolve *because they need to* (e.g., bacteria mutate intentionally to resist antibiotics, or giraffes grew long necks because they tried hard to reach leaves).\"\n   - **Why it is wrong:** That is **Lamarckian teleology**, not Darwinian natural selection. Mutations arise randomly regardless of need; the environment simply filters which pre-existing heritable variants survive and reproduce best.\n3. **Misconception:** \"'Survival of the fittest' means the physically biggest, strongest, or longest-lived individual always wins.\"\n   - **Why it is wrong:** Evolutionary **fitness** is strictly **reproductive success** (number of viable, fertile offspring left in the next generation). During a famine, smaller individuals needing fewer calories—or better-camouflaged individuals—often have far higher fitness than larger, stronger ones.\n4. **Misconception:** \"Individual organisms evolve during their lifetimes.\"\n   - **Why it is wrong:** Individuals can acclimatize (e.g., tanning in sun or building muscle), which is non-heritable; **populations** evolve across generations as heritable allele frequencies shift.\n5. **Misconception:** \"Chloroplasts evolved before mitochondria in early eukaryotes.\"\n   - **Why it is wrong:** **Mitochondria evolved first** (present in animals, fungi, plants, and protists), whereas **chloroplasts were acquired second** in only the algal/plant lineage (serial endosymbiosis).\n6. **Misconception:** \"Charles Darwin discovered DNA mutations and Mendelian genes to explain where variation comes from.\"\n   - **Why it is wrong:** Darwin observed that heritable variation existed, but he had **no correct genetic mechanism** for its origin in 1859; mutations and Mendelian genetics were integrated decades later in the **Modern Synthesis (Neo-Darwinism)**.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before checking the worked solutions.\n\n1. **Exercise L007-E001 (Outcome O29):** (a) State the four gases used in the 1953 Miller-Urey apparatus, identify the energy source simulated, and state why free oxygen ($\\text{O}_2$) was deliberately excluded. (b) State what organic products were formed, clarify one major thing the experiment did *not* produce, and note one modern geological revision regarding early Earth's atmosphere/sites of chemical evolution.\n2. **Exercise L007-E002 (Outcome O29):** According to Lynn Margulis's endosymbiotic theory, explain the sequence in which mitochondria and chloroplasts entered the eukaryotic lineage (justifying which came first), and cite four distinct structural or molecular lines of evidence supporting their prokaryotic ancestry.\n3. **Exercise L007-E003 (Outcome O30):** State Jean-Baptiste Lamarck's two primary evolutionary postulates, explain how August Weismann's mouse-tail experiment and modern genetics refuted Lamarck's mechanism of inheritance, and identify one genuine conceptual contribution Lamarck made to evolutionary thought.\n4. **Exercise L007-E004 (Outcome O31):** A cotton field hosts **1,000 bollworm larvae**, of which **4%** carry a pre-existing heritable allele conferring pesticide resistance and **96%** are susceptible. After spraying a pesticide, **80%** of resistant larvae survive while only **5%** of susceptible larvae survive. (a) Calculate the exact number of resistant and susceptible survivors and the new percentage of resistant larvae after a single spray. (b) Map this scenario onto Darwin's core steps of natural selection.\n5. **Exercise L007-E005 (Outcomes O30, O31):** Blind cave-dwelling fish (*Astyanax mexicanus*) living in pitch-black underground caves have degenerate, non-functional eyes compared with their sighted surface-river relatives. Contrast a **Lamarckian** explanation with a **Darwinian natural-selection** explanation for eye loss in cave fish, and define **evolutionary fitness** precisely.\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L007-E001 (5 Marks)\n- **(a) Conditions:** Gases = **$\\text{CH}_4$, $\\text{NH}_3$, $\\text{H}_2$, and $\\text{H}_2\\text{O}$ vapor**; energy source = **electrical sparks simulating lightning**. Free $\\text{O}_2$ was excluded because primitive Earth lacked atmospheric $\\text{O}_2$ (before oxygenic photosynthesis) and $\\text{O}_2$ would rapidly oxidize and destroy newly synthesized organic molecules.\n- **(b) Products, limit & modern nuance:** Formed simple **organic monomers (amino acids, organic acids)**—it did **NOT** create living cells or self-replicating DNA/enzymes. Modern geochemistry indicates bulk early atmosphere was likely weakly reducing/neutral ($\\text{CO}_2$, $\\text{N}_2$, $\\text{H}_2\\text{O}$), with strongly reducing microenvironments around **volcanic plumes** and **deep-sea hydrothermal vents**.\n- **Rubric:** 1 mark for the 4 gases + electrical spark; 1 mark for why $\\text{O}_2$ was excluded; 1 mark for organic monomers/amino acids; 1 mark for clarifying no living cells were created; 1 mark for modern neutral-atmosphere / hydrothermal-vent nuance.\n\n### Solution L007-E002 (5 Marks)\n- **Serial sequence:** **Mitochondria evolved first** (engulfed aerobic heterotrophic bacterium) before **chloroplasts** (engulfed photosynthetic cyanobacterium), evidenced by the fact that virtually all eukaryotes (animals, fungi, plants, protists) have mitochondria, whereas only algae and plants also have chloroplasts.\n- **Four lines of evidence:** (1) **Double membrane** (bacterial inner membrane + host vesicle outer membrane); (2) **Circular, histone-free DNA** homologous to bacterial genomes; (3) Bacterial-type **70S ribosomes**; (4) Independent replication via **binary fission**.\n- **Rubric:** 1 mark for correct order (mitochondria first) with phylogenetic justification; 4 marks (1 each) for four distinct structural/molecular lines of evidence.\n\n### Solution L007-E003 (4 Marks)\n- **Lamarck's postulates:** (1) **Law of Use and Disuse** (frequently used organs strengthen/enlarge; unused organs shrink); (2) **Inheritance of Acquired Characteristics** (lifetime modifications pass directly to offspring).\n- **Refutation:** August Weismann cut mouse tails for ~20–22 generations and observed normal-tailed offspring every generation (**germ-plasm theory / Weismann barrier**: somatic changes do not alter germline gametes); modern molecular genetics confirms somatic wear/exercise does not rewrite germline DNA sequences.\n- **Historical merit:** Lamarck recognized that **species are not fixed**—they change gradually over time in relation to environmental conditions.\n- **Rubric:** 2 marks for accurately stating both Lamarckian postulates; 1 mark for Weismann's germ-plasm / germline-DNA refutation; 1 mark for acknowledging Lamarck's historical contribution.\n\n### Solution L007-E004 (5 Marks)\n- **(a) Quantitative calculation ($N_0 = 1,000$):**\n  - Initial resistant $= 0.04 \\times 1000 = 40$ larvae; initial susceptible $= 0.96 \\times 1000 = 960$ larvae.\n  - Resistant survivors $= 0.80 \\times 40 = \\mathbf{32}$ larvae.\n  - Susceptible survivors $= 0.05 \\times 960 = \\mathbf{48}$ larvae.\n  - Total survivors $= 32 + 48 = \\mathbf{80}$ larvae.\n  - New resistant percentage $= \\frac{32}{80} \\times 100\\% = \\mathbf{40\\%}$ (a 10-fold jump in one generation!).\n- **(b) Darwinian mapping:** Pre-existing heritable variation (4% resistant vs. 96% susceptible) $\\to$ strong environmental selection pressure (pesticide) $\\to$ differential survival/reproduction (80% vs. 5% survival) $\\to$ rapid population-level shift in resistance frequency (4% $\\to$ 40%) passed to offspring.\n- **Rubric:** 1 mark for initial counts (40 and 960); 1 mark for survivor counts (32 and 48, total 80); 1 mark for final percentage (40%); 2 marks for mapping accurately onto Darwinian selection on pre-existing variation.\n\n### Solution L007-E005 (5 Marks)\n- **Lamarckian explanation:** Because cave fish never used their eyes in total darkness (disuse), their eyes shrank during their lifetimes and those shrunken acquired eyes were inherited by offspring until lost.\n- **Darwinian explanation:** In complete darkness, functional eyes provide no survival benefit yet consume substantial metabolic ATP and risk infection/injury. Pre-existing random mutations reducing eye development were either neutral (accumulating by drift) or actively favored by natural selection because saved energy could be invested into enhanced non-visual senses (taste buds, lateral line) and higher reproduction.\n- **Evolutionary fitness:** An individual's relative reproductive success—the number of viable, fertile offspring it contributes to the next generation in a given environment.\n- **Rubric:** 2 marks for accurate Lamarckian disuse/acquired-inheritance framing; 2 marks for Darwinian framing (random pre-existing eye-reduction mutations + metabolic energy savings/differential reproduction); 1 mark for precise definition of evolutionary fitness.",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 7: Evolution\n\n- **Origin of Life (O29 / 7.1):**\n  - Primitive Earth (~4.5 Ga): Volcanic, intense UV (no $\\text{O}_3$), **no free $\\text{O}_2$** (reducing/localized reducing conditions so organic molecules aren't oxidized).\n  - **Oparin-Haldane (1920s) & Miller-Urey (1953):** $\\text{CH}_4 + \\text{NH}_3 + \\text{H}_2 + \\text{H}_2\\text{O}$ vapor + electric sparks $\\to$ **amino acids & simple organic monomers** (NOT living cells). Modern nuance: bulk atmosphere likely weakly reducing ($\\text{CO}_2, \\text{N}_2, \\text{H}_2\\text{O}$) with reducing **hydrothermal vents**.\n  - **RNA World:** RNA stores code + catalyzes reactions (**ribozymes**) $\\to$ enclosed in lipid **protocells** $\\to$ anaerobic heterotrophic prokaryotes $\\to$ **cyanobacteria** $\\to$ **Great Oxidation Event (~2.4 Ga)** (creates $\\text{O}_2$ + ozone $\\text{O}_3$ + aerobic respiration).\n  - **Endosymbiotic Theory (Lynn Margulis):** **Mitochondria first** (aerobic bacterium), **chloroplasts second** (cyanobacterium). Evidence: double membrane, circular naked DNA, **70S ribosomes**, binary fission.\n- **Lamarckism (O30 / 7.2 — 1809, *Philosophie Zoologique*):**\n  - **Law of Use and Disuse** + **Inheritance of Acquired Characteristics** (giraffe neck stretching, blacksmith arms, snake leg loss).\n  - Refuted by **Weismann's germ-plasm theory** (mouse tails cut ~20–22 generations; somatic changes cannot rewrite germline DNA). Historical credit: first systematic theory that species evolve over time.\n- **Darwinism / Natural Selection (O31 / 7.3 — 1859, *On the Origin of Species*; co-conceived by Wallace, 1858):**\n  - Influenced by **Lyell** (geology/deep time) & **Malthus** (population vs. limited resources); HMS *Beagle* / **Galápagos finches**.\n  - **5 steps:** Overproduction + Limited resources $\\to$ Struggle for existence + **Pre-existing heritable variation** $\\to$ Differential survival & reproduction (**natural selection**) $\\to$ Adaptation & speciation.\n  - **Key rules:** **Fitness = viable fertile offspring** (NOT strength). **Populations evolve**, NOT individuals. Mutations are **random**; selection is **non-random** with no foresight. Antibiotics/pesticides **select** pre-existing mutants (do NOT induce directed mutations).\n  - **Modern Synthesis (Neo-Darwinism):** Filled Darwin's 1859 gap by adding Mendelian genetics, random DNA mutation, and meiotic recombination.",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Miller-Urey Experiment aur Free Oxygen ($\\text{O}_2$) ki Ghair-Mojoodgi:**\nIbtidai Zameen par azaad oxygen ($\\text{O}_2$) nahi thi—agar hoti toh woh naye ban'ne wale organic molecules ko foran oxidize (tabah) kar deti. Miller aur Urey (1953) ne $\\text{CH}_4, \\text{NH}_3, \\text{H}_2$ aur pani ke bhaap par bijli ke sparks chala kar **amino acids** (simple organic monomers) banaye—yaad rakhein unhon ne **zinda cell nahi banaya tha**. Baad mein **cyanobacteria** ne photosynthesis se $\\text{O}_2$ banai (Great Oxidation Event), aur **Endosymbiotic Theory** ke mutabiq pehle **mitochondria** aur baad mein **chloroplasts** eukaryote cells mein shamil hue.\n\n**2. Lamarckism vs. Darwinism (Giraffe aur Antibiotic Resistance):**\n- **Lamarck (1809):** Kehta tha giraffe ne unche patton ke liye gardan lambi ki (use and disuse) aur apni zindagi mein hasil ki hui lambi gardan bachon ko de di. **Weismann** aur genetics ne sabit kiya ke jism (somatic cells) ki tabdeeli sperm/egg ke DNA ko nahi badalti.\n- **Darwin (1859):** Giraffes ki aabadi mein pehle se hi mukhtalif lambai ki gardanon wale (heritable variation) janwar mojood the. Qehat mein lambi gardan wale zyada khana kha kar bache aur un ke zyada bache paida hue. Isi tarah **antibiotic bacteria ko mutate nahi karti**—pehle se mojood resistant bacteria bach jaate hain aur phail jaate hain.\n\n**3. Evolutionary Fitness ka Asal Matlab:**\nBiology mein \"fittest\" ka matlab sab se taqatwar ya sab se bada hona NAHI hai—balkay us fard se hai jo mojooda mahol mein **sab se zyada zinda aur fertile aulad (offspring)** chhor kar jaye.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Abiogenesis (Chemical evolution):** Ghair-zinda chemical maddo se ibtidai zindagi ke ajzaa ka ban'na\n- **Endosymbiosis:** Aik chhote organism (bacterium) ka bade host cell ke andar baahmi faide ke saath rehna\n- **Acquired characteristic:** Woh khasoosiyat jo janwar apni zindagi mein istemal ya mahol se hasil kare\n- **Natural selection (Qudrati intekhab):** Mahol ke mutabiq behtar maurusi (heritable) khasoosiyat rakhne wale afrad ka zyada bachna aur nasl barhana\n- **Evolutionary fitness:** Agli nasl mein zinda aur qabil-e-tawleed aulad dene ki salahiyat",
+  "flashcards": [
+    {
+      "q": "Why was the absence of free molecular oxygen (O2) crucial for chemical evolution on primitive Earth?",
+      "a": "Free O2 is a strong oxidizing agent that rapidly breaks down newly formed organic molecules back into CO2 and H2O; an oxygen-free reducing environment allowed organic monomers to accumulate."
+    },
+    {
+      "q": "What gases and energy source were used in the 1953 Miller-Urey experiment, what did it produce, and what did it NOT produce?",
+      "a": "CH4, NH3, H2, and H2O vapor energized by electrical sparks (simulating lightning) produced simple organic monomers such as amino acids; it did NOT produce living cells, DNA, or functional enzymes."
+    },
+    {
+      "q": "How does the RNA World Hypothesis resolve the 'chicken-and-egg' problem between DNA and proteins?",
+      "a": "RNA can both store genetic sequence information and act as a catalyst (ribozyme), performing both roles before DNA evolved as a more stable double-stranded archive."
+    },
+    {
+      "q": "What caused the Great Oxidation Event (~2.4 Ga), and what were its three major evolutionary consequences?",
+      "a": "Oxygenic photosynthesis by early cyanobacteria released massive O2, which: (1) restricted/killed many obligate anaerobes, (2) formed the UV-blocking stratospheric ozone (O3) shield, and (3) drove the evolution of high-ATP aerobic respiration."
+    },
+    {
+      "q": "According to Lynn Margulis's serial endosymbiotic theory, did mitochondria or chloroplasts evolve first, and what evidence proves this order?",
+      "a": "Mitochondria evolved first (from an engulfed aerobic bacterium) because virtually all eukaryotes (animals, fungi, plants, protists) have mitochondria, whereas chloroplasts (from an engulfed cyanobacterium) occur only in algae and plants."
+    },
+    {
+      "q": "List four structural or molecular lines of evidence supporting the endosymbiotic origin of mitochondria and chloroplasts.",
+      "a": "1. Double membrane; 2. Circular, histone-free DNA homologous to bacterial genomes; 3. Bacterial-type 70S ribosomes; 4. Independent replication by binary fission."
+    },
+    {
+      "q": "State the two main principles of Jean-Baptiste Lamarck's 1809 evolutionary theory.",
+      "a": "1. Law of Use and Disuse (frequently used organs enlarge/strengthen; unused organs atrophy); 2. Inheritance of Acquired Characteristics (modifications acquired during an individual's lifetime are passed to offspring)."
+    },
+    {
+      "q": "How did August Weismann's mouse-tail experiment and modern molecular genetics refute Lamarck's inheritance mechanism?",
+      "a": "Cutting mouse tails across ~20-22 generations still produced normal-tailed offspring (Weismann's germ-plasm barrier); modern genetics confirms somatic body changes do not rewrite germline DNA nucleotide sequences."
+    },
+    {
+      "q": "Despite his mechanism being refuted, what important historical contribution did Lamarck make to evolutionary biology?",
+      "a": "He was among the first naturalists to challenge species fixity by proposing a systematic theory that species change gradually over time in relation to their environment."
+    },
+    {
+      "q": "Who independently co-conceived the theory of evolution by natural selection alongside Charles Darwin in 1858, and which two non-biologists strongly influenced Darwin?",
+      "a": "Alfred Russel Wallace independently developed natural selection in 1858. Geologist Charles Lyell (vast geological deep time) and economist Thomas Malthus (population overproduction vs. limited food) deeply influenced Darwin."
+    },
+    {
+      "q": "List the five logical steps of Darwin's theory of natural selection.",
+      "a": "1. Overproduction of offspring; 2. Limited environmental resources; 3. Struggle for existence; 4. Pre-existing heritable variation within populations; 5. Differential survival and reproduction (natural selection) leading to adaptation and descent with modification."
+    },
+    {
+      "q": "In evolutionary biology, how is 'fitness' defined, and why is 'strongest or biggest' a misconception?",
+      "a": "Evolutionary fitness is an individual's relative reproductive success (number of viable, fertile offspring contributed to the next generation). A huge sterile animal has zero fitness, whereas a small, well-camouflaged breeder has high fitness."
+    },
+    {
+      "q": "Explain why bacterial antibiotic resistance is a textbook example of Darwinian natural selection rather than Lamarckian adaptation.",
+      "a": "Random resistance mutations arise spontaneously BEFORE antibiotic exposure (proven by replica plating); the antibiotic does not cause directed mutation—it acts as a selective filter killing susceptible cells so pre-existing resistant mutants multiply."
+    },
+    {
+      "q": "What major scientific gap existed in Darwin's original 1859 theory, and what later framework resolved it?",
+      "a": "Darwin lacked a genetic mechanism explaining how heritable variation originates and passes cleanly without blending. The Modern Synthesis (Neo-Darwinism) integrated Mendelian genetics, random DNA mutation, and meiotic recombination with natural selection."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L007-E001",
+      "outcome_ids": [
+        "O29"
+      ],
+      "prompt": "(a) State the four gases used in the 1953 Miller-Urey apparatus, identify the energy source simulated, and state why free oxygen (O2) was deliberately excluded. (b) State what organic products were formed, clarify one major thing the experiment did NOT produce, and note one modern geological revision regarding early Earth's atmosphere/sites of chemical evolution.",
+      "solution_markdown": "(a) Gases: CH4, NH3, H2, and H2O vapor; energy source: electrical sparks simulating lightning. Free O2 was excluded because early Earth lacked atmospheric O2 prior to oxygenic photosynthesis and O2 would rapidly oxidize and destroy newly formed organic compounds. (b) Products: simple organic monomers such as amino acids and organic acids—it did NOT create living cells or self-replicating genomes. Modern geological evidence suggests early Earth's bulk atmosphere was likely weakly reducing/neutral (CO2, N2, H2O), with locally reducing conditions near volcanic plumes and deep-sea hydrothermal vents.",
+      "rubric": [
+        {
+          "criterion": "Correctly lists all four gases (CH4, NH3, H2, H2O vapor) and electric-spark energy source",
+          "marks": 1
+        },
+        {
+          "criterion": "Explains exclusion of O2 (absent pre-photosynthesis; oxidizing agent destroys organic monomers)",
+          "marks": 1
+        },
+        {
+          "criterion": "Identifies amino acids / simple organic monomers as products",
+          "marks": 1
+        },
+        {
+          "criterion": "Clarifies no living cells or self-replicating polymers were created",
+          "marks": 1
+        },
+        {
+          "criterion": "States modern weakly reducing bulk-atmosphere / hydrothermal-vent nuance",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L007-E002",
+      "outcome_ids": [
+        "O29"
+      ],
+      "prompt": "According to Lynn Margulis's endosymbiotic theory, explain the sequence in which mitochondria and chloroplasts entered the eukaryotic lineage (justifying which came first), and cite four distinct structural or molecular lines of evidence supporting their prokaryotic ancestry.",
+      "solution_markdown": "Mitochondria evolved first via engulfment of an aerobic heterotrophic bacterium, followed later by chloroplasts via engulfment of a photosynthetic cyanobacterium in the algal/plant lineage—evidenced by the fact that virtually all eukaryotes (animals, fungi, plants, protists) have mitochondria, whereas only algae/plants also possess chloroplasts. Four lines of evidence: (1) double membrane, (2) circular histone-free DNA homologous to bacterial genomes, (3) bacterial-type 70S ribosomes, and (4) independent division resembling binary fission.",
+      "rubric": [
+        {
+          "criterion": "States mitochondria evolved before chloroplasts with phylogenetic justification",
+          "marks": 1
+        },
+        {
+          "criterion": "Provides four distinct structural/molecular lines of evidence (1 mark each)",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "L007-E003",
+      "outcome_ids": [
+        "O30"
+      ],
+      "prompt": "State Jean-Baptiste Lamarck's two primary evolutionary postulates, explain how August Weismann's mouse-tail experiment and modern genetics refuted Lamarck's mechanism of inheritance, and identify one genuine conceptual contribution Lamarck made to evolutionary thought.",
+      "solution_markdown": "Lamarck's postulates: (1) Law of Use and Disuse (frequently used structures develop further; unused ones atrophy); (2) Inheritance of Acquired Characteristics (modifications gained during an individual's lifetime pass directly to offspring). Refutation: August Weismann severed mouse tails for ~20-22 consecutive generations and obtained normal-tailed offspring every generation (establishing the germ-plasm barrier separating somatic tissues from gametes); modern genetics confirms somatic physical changes do not alter germline DNA sequences. Historical contribution: Lamarck systematically rejected species fixity and proposed that species evolve gradually in interaction with their environment.",
+      "rubric": [
+        {
+          "criterion": "Accurately states both Lamarckian postulates (use/disuse and acquired inheritance)",
+          "marks": 2
+        },
+        {
+          "criterion": "Explains refutation via Weismann's mouse-tail/germ-plasm barrier and germline DNA",
+          "marks": 1
+        },
+        {
+          "criterion": "Identifies Lamarck's historical contribution (rejecting species fixity / recognizing adaptive evolution)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L007-E004",
+      "outcome_ids": [
+        "O31"
+      ],
+      "prompt": "A cotton field hosts 1,000 bollworm larvae, of which 4% carry a pre-existing heritable allele conferring pesticide resistance and 96% are susceptible. After spraying a pesticide, 80% of resistant larvae survive while only 5% of susceptible larvae survive. (a) Calculate the exact number of resistant and susceptible survivors and the new percentage of resistant larvae after a single spray. (b) Map this scenario onto Darwin's core steps of natural selection.",
+      "solution_markdown": "(a) Initial counts: resistant = 0.04 x 1,000 = 40; susceptible = 0.96 x 1,000 = 960. Survivors: resistant = 0.80 x 40 = 32; susceptible = 0.05 x 960 = 48. Total survivors = 32 + 48 = 80 larvae. Post-spray resistant percentage = (32 / 80) x 100% = 40% (a 10-fold increase in one generation). (b) Darwinian mapping: pre-existing heritable variation (4% resistant alleles) -> severe selective pressure (pesticide) -> differential survival/reproduction (80% vs 5% survival) -> population-level shift toward resistance (4% -> 40%) inherited by the next generation.",
+      "rubric": [
+        {
+          "criterion": "Computes initial counts accurately (40 resistant, 960 susceptible)",
+          "marks": 1
+        },
+        {
+          "criterion": "Computes survivor counts accurately (32 resistant, 48 susceptible, 80 total)",
+          "marks": 1
+        },
+        {
+          "criterion": "Computes exact post-spray resistance frequency = 40%",
+          "marks": 1
+        },
+        {
+          "criterion": "Maps scenario accurately to Darwinian selection on pre-existing heritable variation",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L007-E005",
+      "outcome_ids": [
+        "O30",
+        "O31"
+      ],
+      "prompt": "Blind cave-dwelling fish (Astyanax mexicanus) living in pitch-black underground caves have degenerate, non-functional eyes compared with their sighted surface-river relatives. Contrast a Lamarckian explanation with a Darwinian natural-selection explanation for eye loss in cave fish, and define evolutionary fitness precisely.",
+      "solution_markdown": "Lamarckian explanation: Cave fish stopped using their eyes in total darkness (disuse), causing eyes to shrink during each individual's lifetime, and those shrunken acquired eyes were passed directly to offspring. Darwinian explanation: In complete darkness, eyes confer no survival benefit while consuming significant metabolic ATP and risking injury/infection; random pre-existing mutations reducing eye development were conserved or favored by natural selection because saved energy supported enhanced non-visual senses (taste buds, lateral line) and higher reproductive output. Evolutionary fitness is an individual's relative reproductive success—the number of viable, fertile offspring it leaves in the next generation.",
+      "rubric": [
+        {
+          "criterion": "Accurately frames Lamarckian explanation (disuse + inheritance of acquired eye shrinkage)",
+          "marks": 2
+        },
+        {
+          "criterion": "Accurately frames Darwinian explanation (random pre-existing mutations + metabolic cost/differential reproduction)",
+          "marks": 2
+        },
+        {
+          "criterion": "Defines evolutionary fitness strictly as relative production of viable, fertile offspring",
+          "marks": 1
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L007-Q001",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Why did Stanley Miller and Harold Urey deliberately exclude free molecular oxygen (O2) from the gas mixture in their 1953 origin-of-life apparatus?",
+      "option_a": "Because early Earth had an ozone layer so thick that O2 could not enter the oceans",
+      "option_b": "Because amino acids contain no oxygen atoms in their chemical formulas",
+      "option_c": "Because primitive Earth's atmosphere lacked free O2 prior to oxygenic photosynthesis, and O2 would oxidize and break down newly formed organic monomers",
+      "option_d": "Because electrical sparks cannot pass through any gas mixture unless O2 is absent",
+      "correct_option": "C",
+      "explanation": "C is correct: free O2 accumulated only billions of years later after cyanobacteria evolved oxygenic photosynthesis, and as a strong oxidizer O2 prevents abiotic accumulation of reduced organic molecules. A is wrong because ozone formed AFTER O2 accumulated. B is wrong because amino acid carboxyl groups (-COOH) contain oxygen (sourced from H2O). D is physically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q002",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Which combination accurately lists the gas mixture used in the classic 1953 Miller-Urey experiment and the primary type of biological molecules synthesized?",
+      "option_a": "CH4, NH3, H2, and H2O vapor; simple organic monomers such as amino acids",
+      "option_b": "O2, O3, CO2, and N2; intact living prokaryotic bacteria",
+      "option_c": "CH4, O2, and Ar; double-stranded eukaryotic chromosomes",
+      "option_d": "Pure H2O and O2; functional mitochondria and chloroplasts",
+      "correct_option": "A",
+      "explanation": "A is correct: Miller and Urey circulated methane (CH4), ammonia (NH3), hydrogen (H2), and water vapor past electric sparks and recovered simple organic monomers including amino acids. B, C, and D include free O2 and falsely claim living cells or complex organelles were synthesized.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q003",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Why do many evolutionary biochemists favor the 'RNA World Hypothesis' as an early stage in the origin of life prior to the modern DNA-protein system?",
+      "option_a": "RNA is far more chemically stable against hydrolysis than double-stranded DNA",
+      "option_b": "RNA contains peptide bonds and phospholipid bilayers within its backbone",
+      "option_c": "RNA was the only molecule synthesized directly in the Miller-Urey spark flask",
+      "option_d": "RNA can simultaneously store hereditary nucleotide sequence information and catalyze biochemical reactions as a ribozyme",
+      "correct_option": "D",
+      "explanation": "D is correct: RNA's dual capacity for information storage (base pairing) and enzymatic catalysis (ribozymes, such as rRNA peptidyl transferase) solves the chicken-and-egg problem of needing proteins to replicate DNA and DNA to encode proteins. A is wrong because RNA's 2'-OH makes it LESS stable than DNA. B and C are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q004",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Which sequence most accurately traces the major evolutionary progression of early cellular metabolism and organization on Earth?",
+      "option_a": "Aerobic eukaryotes -> photosynthetic cyanobacteria -> anaerobic heterotrophic prokaryotes -> protocells",
+      "option_b": "Protocells -> anaerobic prokaryotes -> oxygenic photosynthetic prokaryotes (cyanobacteria) -> Great Oxidation Event -> aerobic prokaryotes -> eukaryotes",
+      "option_c": "Multicellular animals -> anaerobic bacteria -> abiotic amino acids -> cyanobacteria",
+      "option_d": "Chloroplast-bearing plants -> free-living mitochondria -> anaerobic archaea -> RNA world",
+      "correct_option": "B",
+      "explanation": "B is correct: lipid-bounded protocells preceded anaerobic prokaryotes; oxygenic cyanobacteria then generated atmospheric O2 (Great Oxidation Event ~2.4 Ga), enabling aerobic respiration and later eukaryotic endosymbiosis. A, C, and D scramble the chronological and metabolic dependencies.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q005",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Which biological innovation directly triggered the Great Oxidation Event (~2.4 billion years ago), ultimately creating Earth's UV-blocking stratospheric ozone (O3) shield?",
+      "option_a": "Lactic acid fermentation by early eukaryotic fungi",
+      "option_b": "Mitotic division of multicellular land plants",
+      "option_c": "Oxygenic photosynthesis (water splitting) evolved by ancient cyanobacteria",
+      "option_d": "Thermal breakdown of amino acids in the Miller-Urey apparatus",
+      "correct_option": "C",
+      "explanation": "C is correct: ancestral cyanobacteria evolved oxygenic photosynthesis using H2O as an electron donor, releasing massive quantities of free O2 that accumulated in the atmosphere and formed the O3 ozone layer. A does not release O2. B occurred nearly 2 billion years later. D is a 1953 lab experiment.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q006",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Under Lynn Margulis's serial endosymbiotic theory, why do biologists conclude that mitochondria entered the eukaryotic lineage BEFORE chloroplasts?",
+      "option_a": "Virtually all eukaryotes (animals, fungi, plants, and protists) contain mitochondria or mitochondrial remnants, whereas chloroplasts are restricted to the photosynthetic algal/plant lineage",
+      "option_b": "Chloroplasts have a single membrane whereas mitochondria have a triple membrane",
+      "option_c": "Mitochondria contain 80S ribosomes whereas chloroplasts contain 70S ribosomes",
+      "option_d": "Mitochondria can perform photosynthesis without sunlight",
+      "correct_option": "A",
+      "explanation": "A is correct: the universal distribution of mitochondria across all major eukaryotic kingdoms versus the restriction of plastids to algae/plants shows an aerobic bacterium was engulfed by the common eukaryotic ancestor first, and a cyanobacterium was engulfed later in one branch. B, C, and D are factually false (both organelles have double membranes and 70S ribosomes).",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q007",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Which observation does NOT serve as evidence supporting the endosymbiotic bacterial origin of mitochondria?",
+      "option_a": "Mitochondria contain a circular, histone-free DNA genome closely related to alpha-proteobacteria",
+      "option_b": "Mitochondria translate proteins using bacterial-type 70S ribosomes",
+      "option_c": "Mitochondria are bounded by a double membrane and replicate by binary fission",
+      "option_d": "Mitochondria divide using a microtubule mitotic spindle and store linear DNA wound around histone octamers",
+      "correct_option": "D",
+      "explanation": "D is correct (i.e., NOT evidence because it is false): mitotic spindles and linear histone-bound chromosomes belong to the eukaryotic nucleus, NOT mitochondria. A, B, and C are all classic pillars of endosymbiotic evidence.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q008",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "Why do modern origin-of-life researchers also highlight alkaline deep-sea hydrothermal vents alongside the classic Miller-Urey atmospheric spark hypothesis?",
+      "option_a": "Because hydrothermal vents contain high concentrations of atmospheric ozone and UV light",
+      "option_b": "Because geochemical evidence suggests early Earth's bulk atmosphere may have been less strongly reducing than Miller-Urey assumed, whereas hydrothermal vents provided locally reducing chemistry, mineral catalysts, and natural proton gradients",
+      "option_c": "Because hydrothermal vents are at 0 degrees C and preserve frozen eukaryotic cells",
+      "option_d": "Because Miller-Urey proved amino acids can never form in aqueous solutions",
+      "correct_option": "B",
+      "explanation": "B is correct: even if early Earth's bulk atmosphere was weakly reducing/neutral (CO2, N2, H2O), deep-sea hydrothermal vents supplied reducing gases (H2, H2S, CH4), iron-sulfur catalytic mineral surfaces, and thermal/proton gradients favoring abiotic synthesis. A, C, and D are physically and historically incorrect.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q009",
+      "outcome_ids": [
+        "O29"
+      ],
+      "stem": "What specific chemical property allowed primitive amphipathic lipid molecules in early oceans to self-assemble spontaneously into protocell membranes (vesicles)?",
+      "option_a": "Hydrophobic tails excluded water and clustered inward while hydrophilic heads faced water, spontaneously forming enclosed bilayers capable of separating an internal microenvironment",
+      "option_b": "Peptide-bond catalysis by 80S ribosomes stitched phospholipids into rigid cellulose boxes",
+      "option_c": "Strong covalent bonding between oxygen gas and nonpolar fatty acid chains",
+      "option_d": "Ionic attraction between positively charged DNA and neutral triglycerides",
+      "correct_option": "A",
+      "explanation": "A is correct: the hydrophobic effect drives amphipathic lipids to self-assemble into bilayer vesicles (liposomes) without enzymes or ATP, creating the physical boundary required for protocell metabolism. B, C, and D are chemically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L007-Q010",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "Which pair of mechanisms formed the core of Jean-Baptiste Lamarck's 1809 evolutionary theory in Philosophie Zoologique?",
+      "option_a": "Random DNA mutation and genetic drift",
+      "option_b": "Natural selection and artificial breeding",
+      "option_c": "Law of Use and Disuse and Inheritance of Acquired Characteristics",
+      "option_d": "Endosymbiosis and continental drift",
+      "correct_option": "C",
+      "explanation": "C is correct: Lamarck proposed that frequent use enlarges/strengthens organs while disuse causes atrophy, and that these lifetime modifications are transmitted directly to offspring. A and B belong to Neo-Darwinism/Darwinism. D belongs to cellular origin and geology.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q011",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "How did Lamarck explain the evolution of the giraffe's elongated neck?",
+      "option_a": "Random mutations created some long-necked giraffes before food ran low, and those survived droughts better",
+      "option_b": "Ancestral short-necked giraffes continually stretched their necks to reach high foliage, elongating them during life and passing that acquired extra length directly to their offspring",
+      "option_c": "Giraffes hybridized with long-necked birds during the Pleistocene",
+      "option_d": "Predators preferentially ate long-necked giraffes, forcing short-necked giraffes to grow taller",
+      "correct_option": "B",
+      "explanation": "B is correct: Lamarck attributed neck elongation to active lifetime stretching (use) followed by direct inheritance of that acquired stretch across generations. A is Darwin's natural-selection explanation. C and D are biologically nonsensical.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q012",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "What did August Weismann's famous experiment—cutting off the tails of laboratory mice across roughly 20–22 consecutive generations—demonstrate?",
+      "option_a": "Mice eventually evolved naturally tailless offspring after 15 generations of surgery",
+      "option_b": "Somatic injuries rapidly rewrite mitochondrial DNA inside sperm cells",
+      "option_c": "Mice only inherit traits acquired by their mothers, never their fathers",
+      "option_d": "Every generation was still born with full-length tails, refuting the inheritance of acquired somatic modifications and supporting the separation of germ plasm from soma",
+      "correct_option": "D",
+      "explanation": "D is correct: Weismann observed zero tail shortening across ~20-22 generations, providing strong empirical evidence against Lamarckian somatic inheritance and establishing the germ-plasm barrier separating body (somatic) cells from reproductive (germline) cells. A, B, and C contradict Weismann's results.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q013",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "A competitive weightlifter trains intensely for 15 years and doubles his biceps muscle cross-sectional area. According to modern genetics, why will his newborn child NOT automatically inherit those training-built muscles?",
+      "option_a": "Hypertrophy occurs in somatic skeletal muscle cells and does not alter the DNA base sequence inside the father's germline cells (sperm)",
+      "option_b": "Skeletal muscle cells lack chromosomes and genes completely",
+      "option_c": "Only beneficial traits acquired by females can be inherited through nuclear DNA",
+      "option_d": "Muscle hypertrophy is caused solely by viral infection rather than exercise",
+      "correct_option": "A",
+      "explanation": "A is correct: heritable traits pass to offspring via germline DNA in gametes; somatic phenotypic changes from exercise cannot rewrite gametic DNA sequences. B, C, and D are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q014",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "Which student statement represents a subtle LAMARCKIAN fallacy disguised in modern medical language?",
+      "option_a": "In a large bacterial culture, rare random DNA mutations conferring penicillin resistance occur before penicillin is added",
+      "option_b": "Penicillin kills susceptible bacteria, allowing pre-existing resistant cells to reproduce and dominate the infection",
+      "option_c": "When exposed to penicillin, individual susceptible bacteria sense the antibiotic and deliberately mutate their own DNA to become resistant so they can survive",
+      "option_d": "Stopping antibiotics early can leave partially resistant variants alive, favoring higher resistance over multiple bacterial generations",
+      "correct_option": "C",
+      "explanation": "C is correct (it is the Lamarckian fallacy): claiming organisms sense a threat and intentionally manufacture an adaptive mutation in response to need is directed acquired-trait evolution, contradicting random mutation + selection. A, B, and D accurately reflect Darwinian natural selection.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q015",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "Although Lamarck's mechanism of inheritance of acquired characteristics was rejected, what lasting historical contribution did he make to biology?",
+      "option_a": "He discovered the double-helical structure of DNA and Chargaff's rules",
+      "option_b": "He broke with the belief in fixed, unchanging species by proposing a systematic theory that species evolve gradually in relation to their environment",
+      "option_c": "He co-authored On the Origin of Species with Charles Darwin in 1859",
+      "option_d": "He proved experimentally that mitochondria originated from cyanobacteria",
+      "correct_option": "B",
+      "explanation": "B is correct: Lamarck pioneered the concept that species are mutable and adapt over long time spans through interaction with environmental conditions—laying intellectual groundwork even though his proposed inheritance mechanism failed. A, C, and D are historically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q016",
+      "outcome_ids": [
+        "O30"
+      ],
+      "stem": "How does modern transgenerational epigenetic inheritance (such as transient DNA methylation marks) differ from classic Lamarckian evolution?",
+      "option_a": "Epigenetics proves that giraffes truly stretched their necks and rewrote their bone-length DNA sequences",
+      "option_b": "Epigenetic marks permanently rewrite every nucleotide of germline DNA in response to conscious effort",
+      "option_c": "Epigenetics occurs exclusively in viruses and never in eukaryotes",
+      "option_d": "Epigenetic marks temporarily modulate gene expression without changing underlying DNA base sequences and typically reset within a few generations, rather than driving directed use-and-disuse organ evolution",
+      "correct_option": "D",
+      "explanation": "D is correct: epigenetic modifications (methylation, histone tags) alter expression without rewriting DNA sequence and are usually erased during gametogenesis/early embryogenesis—very different from Lamarck's directed anatomical remodeling across evolutionary time. A, B, and C misrepresent epigenetics.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q017",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "Which naturalist independently formulated the theory of evolution by natural selection in 1858 from fieldwork in the Malay Archipelago, prompting joint presentation with Charles Darwin?",
+      "option_a": "Alfred Russel Wallace",
+      "option_b": "Jean-Baptiste Lamarck",
+      "option_c": "August Weismann",
+      "option_d": "Stanley Miller",
+      "correct_option": "A",
+      "explanation": "A is correct: Alfred Russel Wallace sent Darwin his 1858 manuscript outlining natural selection independently, leading to their joint Linnean Society presentation in 1858 prior to Darwin's 1859 book. B proposed acquired-trait evolution in 1809. C proposed germ-plasm theory. D ran the 1953 abiogenesis experiment.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q018",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "How did Thomas Malthus's 1798 essay on human population growth influence Charles Darwin's formulation of natural selection?",
+      "option_a": "Malthus demonstrated X-ray diffraction patterns of B-DNA",
+      "option_b": "Malthus showed that all organisms reproduce slowly enough that resources are always unlimited",
+      "option_c": "Malthus observed that populations tend to grow exponentially while food resources grow much more slowly, helping Darwin recognize that overproduction inevitably causes a 'struggle for existence'",
+      "option_d": "Malthus proposed that acquired traits pass directly from muscle to gametes",
+      "correct_option": "C",
+      "explanation": "C is correct: Malthus's insight that reproductive potential vastly outpaces finite resources gave Darwin the ecological engine behind competition and differential survival in all natural populations. A, B, and D are historically inaccurate.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q019",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "In a desert rodent population, Male 1 is large, aggressive, lives 6 years, and sires 2 surviving offspring; Male 2 is small, quiet, lives 2 years, and sires 14 surviving fertile offspring. Which male has higher EVOLUTIONARY FITNESS?",
+      "option_a": "Male 1, because greater body size and physical strength always define higher fitness",
+      "option_b": "Male 1, because longer lifespan automatically equates to higher Darwinian fitness",
+      "option_c": "Both males have identical fitness because they belong to the same species",
+      "option_d": "Male 2, because evolutionary fitness is defined strictly by relative reproductive success (number of viable, fertile offspring contributed to the next generation)",
+      "correct_option": "D",
+      "explanation": "D is correct: Darwinian fitness measures differential reproductive contribution to the next generation's gene pool—Male 2 contributes 7 times as many fertile descendants as Male 1 regardless of body size or longevity. A, B, and C reflect common misconceptions about 'survival of the fittest'.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q020",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "Which statement accurately captures the relationship between individuals, populations, random mutation, and natural selection?",
+      "option_a": "Individual organisms evolve their genotypes during life, and natural selection is a completely random process",
+      "option_b": "Natural selection acts non-randomly on individual phenotypes carrying pre-existing random heritable variations, causing POPULATIONS to evolve over generations",
+      "option_c": "Populations never change allele frequencies; only mutations directed by environmental need cause adaptation",
+      "option_d": "Natural selection actively anticipates future climate shifts 10,000 years in advance",
+      "correct_option": "B",
+      "explanation": "B is correct: mutations arise randomly, natural selection filters individual phenotypes non-randomly based on current reproductive success, and evolution occurs at the population level across generations. A reverses individual/population and randomness. C is Lamarckian. D falsely attributes foresight to natural selection.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q021",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "During 19th-century British industrialization, soot darkened tree bark and the frequency of dark (melanic) peppered moths (Biston betularia) surged from <2% to >90%; after Clean Air laws restored pale lichen-covered bark, light moths rebounded. What key principle of natural selection does this reversal prove?",
+      "option_a": "Whether a heritable trait is advantageous or disadvantageous depends entirely on the current local environment, not on any fixed absolute superiority",
+      "option_b": "Soot directly mutated light-colored adult moths into dark-colored moths during their lifetimes",
+      "option_c": "Dark coloration is inherently superior in every environment on Earth",
+      "option_d": "Evolution cannot reverse direction once a trait reaches high frequency",
+      "correct_option": "A",
+      "explanation": "A is correct: natural selection is context-dependent—dark wings conferred superior camouflage against bird predators on soot-blackened trees, but became conspicuous liabilities once bark lightened again. B is Lamarckian/false. C and D are directly contradicted by the post-Clean Air rebound.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q022",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "Why is INTRASPECIFIC competition (competition among members of the same species) generally the strongest selective pressure in Darwin's 'struggle for existence'?",
+      "option_a": "Because members of different species never share the same habitat",
+      "option_b": "Because members of the same species never compete for mates",
+      "option_c": "Because individuals of the same species occupy the exact same ecological niche and require virtually identical food, shelter, and mates",
+      "option_d": "Because predators only hunt animals that belong to a single species",
+      "correct_option": "C",
+      "explanation": "C is correct: maximal niche overlap means conspecifics compete head-to-head for the exact same limiting resources and breeding opportunities, driving intense differential reproductive success. A, B, and D are ecologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q023",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "What major scientific limitation remained unresolved in Charles Darwin's original 1859 publication of On the Origin of Species, later solved by the 20th-century Modern Synthesis (Neo-Darwinism)?",
+      "option_a": "Darwin had no fossil or biogeographical evidence that species ever changed",
+      "option_b": "Darwin was unaware that domestic breeders practiced artificial selection on pigeons and dogs",
+      "option_c": "Darwin believed natural selection worked only on plants and not on animals",
+      "option_d": "Darwin could not explain the particulate genetic mechanism of heredity or the molecular origin of new heritable variations (mutations and meiotic recombination)",
+      "correct_option": "D",
+      "explanation": "D is correct: Mendel's genetics and DNA mutations were unknown to Darwin in 1859; Neo-Darwinism integrated Mendelian inheritance, random mutation, and meiotic recombination with natural selection. A, B, and C are historically false (Darwin drew heavily on fossils, biogeography, and pigeon breeding).",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q024",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "A soot-darkened woodland contains 500 peppered moths: 300 light-winged (60%) and 200 dark-winged (40%). During one season, bird predators eat 80% of the light moths and 30% of the dark moths. What is the percentage of dark-winged moths among the surviving breeding population?",
+      "option_a": "40%",
+      "option_b": "70%",
+      "option_c": "60%",
+      "option_d": "80%",
+      "correct_option": "B",
+      "explanation": "B is correct: surviving light moths = 20% of 300 = 60; surviving dark moths = 70% of 200 = 140. Total survivors = 60 + 140 = 200 moths. Dark-winged fraction = (140 / 200) x 100% = 70% (rising from 40% to 70% in one season via differential survival). A is the initial dark frequency. C is the initial light frequency. D confuses the light-moth mortality rate with dark survival share.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L007-Q025",
+      "outcome_ids": [
+        "O31"
+      ],
+      "stem": "In the Lederberg replica-plating experiment, bacterial colonies grown on an antibiotic-free master plate are stamped onto two identical streptomycin agar plates, and resistant colonies appear at the EXACT SAME spatial coordinates on both antibiotic plates. What does this prove?",
+      "option_a": "Streptomycin causes identical targeted mutations only after bacteria touch the drug",
+      "option_b": "Bacteria acquire resistance through Lamarckian use of their flagella",
+      "option_c": "Streptomycin-resistant mutant clones already existed spontaneously on the master plate BEFORE antibiotic exposure; the drug merely selected for them",
+      "option_d": "Antibiotic resistance is a non-heritable physiological response that disappears immediately upon cell division",
+      "correct_option": "C",
+      "explanation": "C is correct: matching geometric positions across independent replica plates proves that resistant clones had already arisen by random pre-existing mutation on the drug-free master plate—confirming Darwinian selection over Lamarckian drug-induced adaptation. A and B contradict the matching-coordinate result. D is false because entire clonal colonies inherited the resistance.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 7: Evolution — Outcomes 7.1 to 7.3 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/22-1-prokaryotic-diversity",
+      "title": "OpenStax Biology 2e — Chapters 22 & 23: Origin of Life, Early Prokaryotes, Great Oxidation Event, and Endosymbiosis",
+      "locator": "Sections 22.1 (Early Earth & Prokaryotes) and 23.1 (Eukaryotic Origins & Endosymbiotic Theory)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://openstax.org/books/biology-2e/pages/18-1-understanding-evolution",
+      "title": "OpenStax Biology 2e — Chapter 18: Evolution and the Origin of Species (Section 18.1: Understanding Evolution)",
+      "locator": "Section 18.1 (Lamarck's Inheritance of Acquired Characteristics, Darwin & Wallace's Natural Selection, Galápagos Finches, Modern Synthesis)",
+      "role": "teaching_reference",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": false,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 7 (Outcomes 7.1–7.3) inside S3 require direct full-PDF inspection.",
+    "External teaching references T1 and T2 were not live-browsed in this turn (checked_on is null); verify URLs and section numbering during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}

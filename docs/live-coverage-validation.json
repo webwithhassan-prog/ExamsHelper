@@ -1,0 +1,31 @@
+{
+  "curriculum_versions": 14,
+  "sample_courses_checked": 23,
+  "subject_ids": [
+    527,
+    529,
+    271,
+    279,
+    276,
+    285,
+    287,
+    293,
+    294,
+    296,
+    297,
+    300,
+    302,
+    303,
+    304,
+    306,
+    308,
+    381,
+    382,
+    389,
+    391,
+    419,
+    426
+  ],
+  "export_matches_live": true,
+  "full_coverage_claimed": false
+}

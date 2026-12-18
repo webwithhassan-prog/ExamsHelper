@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Separated traditional fluid-balance arithmetic from revised physiological model",
+    "Capillaries major rather than exclusive exchange site",
+    "Innocent murmurs distinguished from valve pathology",
+    "Intrinsic versus resting SA activity",
+    "Qualified average ventricular output and lymph drainage",
+    "Rebuilt practice and revision sheet"
+  ],
+  "numerical_checks_passed": 14,
+  "remaining": [
+    "Official final syllabus search supports lymphatic outcome 11.4; exact PDF page and remaining outcome text not reverified here. Mappings checked against reconciled manifest.",
+    "Supplementary primary exchange experiment, AHA and OpenStax evidence search indexed; submitted multi-chapter T1/T2 references not fully verified.",
+    "Academic/medical review pending for remaining flow-pressure values, ECG timing, lymph composition, anatomical variations and distractors.",
+    "Roman Urdu requires full language and consistency review."
+  ],
+  "live_database_changed": false
+}

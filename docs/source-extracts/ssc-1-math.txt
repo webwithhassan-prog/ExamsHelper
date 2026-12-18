@@ -1,0 +1,1451 @@
+Page 1 of 2 
+ 
+ 
+FEDERAL BOARD OF INTERMEDIATE  
+AND SECONDARY EDUCATION  
+H-8/4, ISLAMABAD  
+ 
+ 
+No.1-10/FBISE/RES/652                                                               30 August, 2024 
+ 
+Subject: IMPLEMENTATION OF ASSESSMENT FRAMEWORKS AND MODEL QUESTION 
+PAPERS DEVELOPED ON NATIONAL CURRICULUM OF PAKISTAN (NCP) 2022-2023 
+ 
+  In continuation to this office Notifications bearing No.1 -10/FBISE/RES/383 dated 14 
+March 2024 and No.1 -10/FBISE/RES/422 dated 19 March 2024 on the subject of Implementation 
+of National Curriculum of Pakistan (NCP) 2022 -23, Assessment Frameworks, Model Question 
+Papers along with SLOs Alignment Charts and Tables of Specifications (ToS) at SSC -I and  
+HSSC-I levels in the subjects of English Compulsory, Urdu Compulsory, Pakistan Studies (SSC -I), 
+Islamiyat Compulsory (HSSC -I), Physics, Chemistry, Biology, Mathematics and Computer 
+Science are hereby uploaded on FBISE Website www.fbise.edu.pk. The Weblink is 
+https://fbise.edu.pk/curriculum_model_paper.php . 
+ 
+2.  It is important to note that the Assessment Frameworks which contain all the SLOs of 
+the curriculum 2022 -23 will guide students, teachers and paper setters . Students will receive clear 
+instructions on how to prepare for examinations. Teachers will use the Frameworks to understand 
+what to teach in class and to prepare their students for the final examinations. Similarly, paper 
+setters will use these documents for guidance in creating examination papers. It may be noted that 
+the SLOs of Summative Assessment  mentioned in the Assessment Frameworks  will be included in 
+the Final Board Examination s, whereas the SLOs of Formative Assessment will NOT be included 
+in the Final Board Examinations ; however, they will be part of teaching -learning activity in the 
+class. 
+ 
+3. It is reiterated that the examinations of all the above mentioned subjects will be based 
+on Student Learning Outcomes ( SLOs) given in the respective curriculum  (Assessment 
+Frameworks) instead of textbooks. Educational institutions , students and teachers may  consult the  
+books of publishe rs reviewed by National Curriculum Council available on its Weblink  
+https://ncc.gov.pk/SiteImage/Misc/files/Annexures.pdf. Moreover, the institutions are free to rely 
+on any other valid and reliable instructional/reference material to fulfil the instructional 
+requirements of the SLOs of these subjects.  
+                
+                         ( MIRZA ALI ) 
+Director (Research and Academics) 
+Ph: 051-9269504 
+Email: director@fbise.edu.pk 
+Heads of all Institutions affiliated with FBISE  
+at SSC & HSSC levels 
+ 
+Distribution: 
+ 
+1. Director General, Federal Directorate of Education, G-9/4, Islamabad 
+2. Director General, FGEI, Directorate (Cantonments/ Garrisons), Sir Syed Road, Rawalpindi Cantt 
+3. Assistant Chief of the Air Staff (Education), PAF Air Headquarters, Peshawar 
+4. Director General (Schools), Directorate of Education Gilgit-Baltistan 
+5. Director Education, Directorate of Naval Educational Services, Naval HQ, Islamabad 
+6. Deputy Director General (DDG), Army Public Schools and Colleges System Secretariat, GHQ, Rwp  
+7. Director, CB Education Directorate, C/o Chaklala Cantonment Board, Rawalpindi 
+8. Director (Education), Fauji Foundation Head Office, Welfare Division, Chaklala, Rawalpindi 
+9. Director General, OPF Head Office, G-5, Islamabad 
+10. Director Education, PAEC Headquarter, K -Block, Islamabad (with the request to circulate in their 
+educational institutions) 
+11. Director Education, Kahuta Research Laboratory (KRL), Kahuta, District Rawalpindi 
+12. Mrs. Sakina Fowad Bukhari, Principal, City Lyceum School House No.394 St.No.4, Gulraiz-3 near 
+Madina Mall, High Court Road, Rawalpindi 
+13. Mr. Muhammad Ashraf Hiraj, Principal, Startwell Education House No.9, Main Khayban-e-Tanveer 
+Chaklala Scheme-III, Rawalpindi Cantt 
+14. The Director Regional Office (North), Beaconhouse Regional Office (North), Capital View Road, Mohra 
+Nur, Banigala, Islamabad 
+15. The Director, Punjab Group of Colleges, 6th Road, Rawalpindi 
+Page Continue … 
+ 
+
+Page 2 of 2 
+ 
+ 
+ 
+ 
+ 
+ 
+16. The Director Regional Office (North), The City School, Street 7, NPF, Sector E-11/4, Islamabad 
+17. Roots International Schools and Colleges, Head Office, Main Service Road West, Opp. G-13/4, IBD 
+18. Brig Dr. Muhammad Hanif (R), SI(M), Principal, Dr. A Q Khan School & College, Bahria Town,  
+Phase 8, Islamabad 
+19. The Citizen Foundation, Plot No. 20, Sector # 14, Near Brookes Chowrangi, Korangi Industrial 
+Area, Karachi 
+20. All HODs, FBISE, Islamabad 
+21. Director IT (with the request to upload the same on FBISE website and social media)  
+22. Deputy Director (Colleges), Directorate of Education, Sakwar, Gilgit-Baltistan 
+23. Deputy Controller of Exams (Strong Room), FBISE, Islamabad 
+24. Incharge, FBISE, Sub-Office, Gilgit 
+25. Incharge, FBISE, Sub-Office, Skardu 
+26. PA to Chairman, FBISE, Islamabad 
+27. APS to Secretary, FBISE, Islamabad 
+28. Chat Room. FBISE, Islamabad 
+ 
+ 
+FEDERAL BOARD OF
+INTERMEDIATE AND
+SECONDARY EDUCATION,
+ISLAMABAD
+WE WORK FOR
+EXCELLENCE
+MATHEMATICSMATHEMATICS
+ASSESSMENT FRAMEWORK AND MODEL QUESTION PAPER  
+Grade IX
+NATIONAL CURRICULUM 
+2022-23
+ 
+ 
+FEDERAL BOARD OF INTERMEDIATE AND SECONDARY EDUCATION  
+H-8/4, ISLAMABAD 
+ 
+ 
+ 
+ 
+ASSESSMENT FRAMEWORK 
+FOR 
+MATHEMATICS GRADE-IX 
+CURRICULUM 2022-23 
+   
+
+ 
+ACKNOWLEDGEMENT 
+It is a great honour that we, at the Federal Board of Intermediate and Secondary Education, have developed the Assessment Framework (AF) for the subject of 
+Mathematics for Grade-IX. The primary objective of the AF is to opti mize the current curriculum 2022 -23. This comprehensive framework has been crafted 
+meticulously by subject matter and assessment experts who conducted an in-depth review of all learning outcomes for Grade-IX Mathematics curriculum. They 
+evaluated these outcomes in terms of their scope, cognitive level, and progression across the grade. 
+ 
+This significant undertaking was the result of a series of extensive meetings and collaborative efforts of the subject and assessment experts. Their dedication 
+and expertise have been instrumental in bringing this framework to fruition. 
+The Assessment Framework will serve as a guiding document for students, teachers and paper setters . Students will receive clear directions for preparing 
+themselves for the annual examination. Similarly, teachers will use it as a guide to understand what to teach in class and  to prepare students for the final 
+examinations accordingly. Similarly paper setters will also seek guidance from this document.   
+Following subject as well as assessment experts/committee members remained constantly engaged in the development of the AF: 
+1. Dr. Muhammad Anwar Assistant Professor, Islamabad Model College for Boys, G-10/4, Islamabad 
+2. Dr. Javed Iqbal, Vice Principal, OPF Boys College, H-8/4, Islamabad 
+3. Mr. Anwar ul Haq, Assistant Professor, Bahria College, Naval Complex, E-8, Islamabad 
+4. Mrs. Zohra Yousaf, HOD Math, Army Public School & College, Hamza Camp Rawalpindi 
+5. Mr. Ali Raza, Assistant Professor, Islamabad Model College for Boys, F-8/4, Islamabad 
+The whole work was successfully accomplished under the able supervision and guidance of Syed Junaid Akhlaq, Chairman, FBISE and due to the hard work 
+and dedication of the staff of Research Section of FBISE, in particular, Syed Zulfiqar Shah, Deputy Secretary, Research and Academics who played a pivotal 
+and leading role in finalizing the AF. 
+ 
+ 
+MIRZA ALI 
+ Director (Research & Academics) 
+FBISE, Islamabad 
+  
+ 
+ 
+ASSESSMENT FRAMEWORK FOR MATHEMATICS GRADE-IX, CURRICULUM 2022-23 
+ 
+To ensure clarity and precision in assessment, the learning outcomes have been categorized into two distinct groups: formativ e and summative. This 
+classification helps in effectively measuring student progress and understanding. Each Student learning outcome (SLO) has been carefully marked as either 
+formative or summative within the newly developed Assessment Framework. SLOs of Summative Assessment Format will be part of the Final Examination 
+while SLOs of Formative Assessment will although be part of the t eaching-learning activity but they will NOT be part of Final Examinations. Estimated 
+cognitive levels i.e Knowledge (K), Understanding (U) and Application (A) of all the SLOs have also been indicated. It may be noted that all the higher cognitive 
+levels have been collectively accumulated in the cognitive level of 'Application'. In subjects involving Practicals (Lab work), it has been mentioned categorically 
+whether an SLO is summative for theory or summative for Practical Based Assessment (PBA). If an SLO is summative for PBA, it means that Laboratory work 
+is required in the teaching-learning activity and it will be part of the Practical Examination/ Practical Based Assessment. 
+ 
+The Assessment Framework will act as a comprehensive guide for students, teachers and paper setters. Students will have clear instructions on how to prepare 
+for the annual examinations. Teachers will use the framework to understand the curriculum and effectively prepare th eir students for the final examination. 
+Additionally, paper setters will refer to this document for guidance in setting examination papers. 
+A model question paper has also been developed to provide a clear structure and format for upcoming examina tions. The  model question paper ensures 
+consistency and fairness,  offering students a comprehensive understanding of what to expect in their examinations. By aligning the paper with the Student 
+Learning Outcomes (SLOs) of the curriculum, we ensured that the questions accurately reflect the skills and knowledge that students are expected to acquire. 
+A detailed Table of Specifications (ToS) has been created to ensure equitable coverage of cognitive levels and content domains in order to generate a balanced 
+question paper. The ToS serves as drawing scale and action plan for the question paper, ensuring that all important areas of the curriculum are adequately  and 
+proportionately assessed.  
+  
+ 
+FORMATIVE ASSESSMENT: AN ESSENTIAL COMPONENT OF EFFECTIVE LEARNING 
+Formative assessment is a pivotal element in the educational process, distinguished by its role in providing ongoing feedback  to both students and 
+educators. Unlike summative assessments, which evaluate student learning at the end of an instructional period, formative assessments are integrated 
+into the learning process to monitor student understanding and guide instructional decisions. 
+The primary objective of formative assessment is to identify learning gaps and misunderstandings as they occur, enabling timely interventions. This 
+dynamic approach allows teachers to adjust their teaching strategies to better meet the needs of their students. For instance, if a teacher notices 
+through a quick quiz or class discussion that a significant portion of the class struggles with a particular concept, they can revisit that topic, providing 
+additional explanations or alternative methods of instruction. This adaptability is crucial for fostering a deeper understanding of the material. 
+Formative assessments come in various forms, ranging from informal methods like classroom discussions, observations, and ques tioning, to more 
+structured approaches such as quizze s, peer assessments, and self -reflections. These methods are not limited to paper -and-pencil tasks but can 
+include digital tools that provide instant feedback. The versatility of formative assessments allows educators to cater to di verse learning styles and 
+preferences, ensuring that all students are engaged and supported in their learning journey. 
+Formative assessment plays a significant role in creating a supportive classroom environment. It shifts the focus from merely  achieving grades to 
+understanding the learning process. This approach reduces the pressure on students, as they perceive assessments not as a final judgment of their 
+abilities but as a part of their learning journey. Consequently, formative assessment can lead to increased student motivatio n and engagement. 
+In conclusion, formative assessment is a powerful tool that, when effectively implemented, can significantly enhance the lear ning experience. It 
+provides invaluable insights for both teachers and students, promotes a growth -oriented learn ing environment, and supports the continuous 
+development of essential skills. As education evolves, the role of formative assessment will undoubtedly continue to be centr al in fostering 
+successful and meaningful learning experiences.  
+ 
+SUMMATIVE ASSESSMENT: EVALUATING LEARNING OUTCOMES IN THE FORM OF 
+TERMINAL/FINAL EXAMINATION 
+ 
+Summative assessment is a fundamental component of the educational process, designed to evaluate student learning at the conc lusion of an 
+instructional period. Unlike formative assessment, which provides ongoing feedback during the learning process, summative assessment serves as 
+a final measure of what students have learned. Typically administered at the end of a unit, course, or academic year. Summati ve assessment aims 
+to determine the extent to which educational objectives have been achieved. 
+The primary purpose of summative assessment is to assess the overall effectiveness of instruction and learning. It provides a conclusive evaluation 
+of student performance, often in the form of tests, final projects, or standardized exams. These assessments generate grades or scores that reflect a 
+student’s achievement in a given subject area over a specific period or time duration. 
+Summative assessment is often used to make critical decisions regarding student progression, certification, or placement in subsequent educational 
+levels. Additionally, summative assessments provide valuable data that inform curriculum development and instructional strate gies. By analyzing 
+summative assessment results,  educators can identify trends, strengths, and weaknesses within their instructional approaches, allowing for 
+improvements in future teaching. 
+In conclusion, summative assessment plays a critical role in the educational process by providing a final evaluat ion of student learning. While it 
+differs from formative assessment in its focus and application, it is an essential tool for measuring academic achievement. W hen balanced with 
+formative assessments, summative assessments contribute to a well-rounded and effective approach to evaluating and supporting student learning. 
+ 
+ 
+ 
+Page 1 of 8 
+ 
+National Curriculum of Pakistan 2022-23  
+Assessment Framework 
+MATHEMATICS   Grade-IX (SSC-I)     
+Details of Content Areas/ SLOs  
+Content 
+Domain 
+/ Area 
+Topics SLO No./ Description 
+ 
+Form of 
+Assessment 
+Cognitive Level 
+(Knowledge, 
+Understanding, 
+Application) 
+Remarks 
+Number of 
+Periods 
+required          
+(1 period= 
+40 minutes) 
+Domain A: Numbers and Algebra 
+Real Numbers [SLO: M-09-A-01]: Explain, with examples, that 
+civilizations throughout history have systematically 
+studied living things [e.g., the history of numbers 
+from Sumerians and its development to the present 
+Arabic system. 
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+12 
+[SLO: M-09-A-02]: Describe the set of real numbers 
+as a combination of rational and irrational 
+numbers. 
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-A-03]: Demonstrate and verify the 
+properties of equality and inequality of real 
+numbers.  
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-A-04]: Apply laws of indices to simplify 
+radical expressions.  Summative A Question(s) will be asked in 
+the annual examination. 
+[SLO: M-09-A-05]: Express a number in scientific 
+notations and vice versa.  Summative U Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-06]: Describe logarithm of a 
+number.  Formative K Question(s) will not be asked 
+in the annual examination; 
+ 
+Page 2 of 8 
+ 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-A-07]: Differentiate between common 
+and natural logarithm. Summative K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-08]: Apply laws of logarithm to real 
+life situations such as growth and decay, loudness of 
+sound.  
+Summative A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-09]: Apply concepts of rational 
+numbers to real word problems (such as inventory 
+(stock taking), temperature, banking, measures of gain 
+and loss, sources of income and expenditure). 
+Summative A Question(s) will be asked in 
+the annual examination 
+Sets and 
+Functions 
+[SLO: M-09-A-10]: Describe mathematics as the 
+study of pattern, structure, and relationships.  Summative U Question(s) will be asked in 
+the annual examination 
+15 
+[SLO: M-09-A-11]: Identify sets and apply operations 
+on three sets (Subsets, overlapping sets and disjoint 
+sets), using Venn diagrams 
+Summative A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-12]: Solve problems on classification 
+and cataloguing by using Venn diagrams for 
+Scenarios involving two sets and three sets. Further 
+application of sets. 
+Formative U 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-A-13]: Verify and apply properties/laws 
+of union and intersection of three sets through 
+analytical and Venn diagram method. 
+ 
+[SLO: M-09-A-14]: Apply concepts from set theory to 
+real world problems (such as in demographic 
+classification, categorizing products in shopping malls 
+and music playlist by genre) Relation. 
+Summative A Question(s) will be asked in 
+the annual examination 
+Summative A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-15]: Explain product, Binary Relations 
+and its domain and range.  
+ 
+[SLO: M-09-A-16]: Recognize that a relation can be 
+represented by table, order pair and graphs. 
+Summative K Question(s) will be asked in 
+the annual examination 
+Summative A Question(s) will be asked in 
+the annual examination 
+ 
+Page 3 of 8 
+ 
+Factorization [SLO: M-09-A-17]: Identify common factors, 
+trinomial factoring, concretely, pictorially and 
+symbolically. 
+ 
+Formative 
+K 
+ 
+ 
+ 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+15 
+[SLO: M-09-A-18]: Factorize quadratic and cubic 
+algebraic expressions.  
+ 𝑎4 + 𝑎2𝑏2 + 𝑏4 or  𝑎4 + 𝑏4 
+ 𝑥2 + 𝑝𝑥 + 𝑞 
+ 𝑎𝑥2 + 𝑏𝑥 + 𝑐 
+ (𝑎𝑥2 + 𝑏𝑥 + 𝑐)(𝑎𝑥2 + 𝑏𝑥 + 𝑑) + 𝑘 
+ (𝑥 + 𝑎)(𝑥 + 𝑏)(𝑥 + 𝑐) + 𝑘 
+ (𝑥 + 𝑎)(𝑥 + 𝑏)(𝑥 + 𝑐)(𝑥 + 𝑑) + 𝑘𝑥2 
+ 𝑎3 + 3𝑎2𝑏 + 3𝑎𝑏2 + 𝑏3 
+ 𝑎3 − 3𝑎2𝑏 + 3𝑎𝑏2 − 𝑏3 
+ 𝑎3 ± 𝑏3 
+ 
+Summative U 
+ 
+Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-19]: Find highest common factor and 
+least common multiple of algebraic expressions and 
+know relationship of LCM and HCF.  
+Summative 
+U/K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-20]: Find square root of algebraic 
+expression by factorization and division.  
+Summative 
+U/K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-A-21]: Apply the concepts of 
+factorization of quadratic and cubic algebraic 
+expressions to real world problems (such as 
+engineering, physics, and finance.)  
+Summative 
+A Question(s) will be asked in 
+the annual examination 
+ 
+Linear 
+Equations and 
+Inequalities in 
+one variable 
+[SLO: M-09-A-22]: Solve linear equations and 
+inequalities with rational coefficients and represent the 
+solution set on a real line. 
+Summative U Question(s) will be asked in 
+the annual examination 10 
+ 
+Page 4 of 8 
+ 
+[SLO: M-10-A-23]: Solve two linear inequalities with 
+two unknowns simultaneously Formative U 
+Question(s) will not be asked 
+in the annual examination 
+(This SLO will be taught in 
+Class X) 
+ 
+Domain B: Geometry 
+Coordinate 
+Geometry [SLO: M-09-B-01]: Derive distance formula by 
+locating the position of two points in coordinate plane  
+ 
+Summative U Question(s) will be asked in 
+the annual examination 
+15 
+[SLO: M-09-B-02]: Calculate the midpoint of a line 
+segment  
+ 
+Summative K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-03]: Find the gradient of a straight line 
+when coordinates of two points are given.  
+ 
+Summative 
+K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-04]: Find the equation of a straight 
+line in the form 𝒚 = 𝒎𝒙 +  𝒄  
+Summative 
+K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-05]: Find the gradient of parallel and 
+perpendicular lines. 
+Summative 
+U Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-06]: Apply distance and midpoint 
+formulas to solve real life situations such as physical 
+measurements or distances between locations.  
+Summative 
+A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-07]: Apply concepts from coordinate 
+Geometry to real world problems (such as, aviation and 
+navigation, landscaping, map reading, longitude and 
+latitude).  
+Summative 
+A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-08]: Derive equation of a straight line 
+in slope-intercept form, point-slope form, two-point 
+form, intercepts form, symmetric form, normal form.  
+Summative 
+U Question(s) will be asked in 
+the annual examination 
+ 
+Page 5 of 8 
+ 
+[SLO: M-09-B-09]: Show that a linear equation in two 
+variables represents a straight line and reduce the 
+general form of the equation of a straight line to the 
+other standard forms.  
+Summative 
+U Question(s) will be asked in 
+the annual examination 
+Angle Between 
+Lines [SLO: M-09-B-10]: Find the angle between two 
+coplanar intersecting straight lines.  Summative K Question(s) will be asked in 
+the annual examination 
+07 
+[SLO: M-09-B-11]: Find the equation of the family of 
+lines passing through the point of intersection of two 
+given lines.  
+Summative U/K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-12]: Calculate angles of the triangle 
+when the slopes of the sides are given. Summative K Question(s) will be asked in 
+the annual examination 
+Logic [SLO: M-09-B-13]: Differentiate between a 
+mathematical statement and its proof.  
+ 
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+05 
+[SLO: M-09-B-14]: Differentiate between an axiom, 
+conjecture and theorem. 
+ 
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-B-15]: Formulate simple deductive 
+proofs [algebraic proofs that require showing the 
+LHS to be equal to the RHS. E.g., showing (𝒙 −
+𝟑)𝟐 + 𝟓 = 𝒙𝟐—  𝟔𝒙 
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+Similar Figures [SLO: M-09-B-16]: Identify similarity of polygons. 
+Area and V olume of Similar Figures  
+ 
+ 
+Summative K Question(s) will be asked in 
+the annual examination 
+05 
+[SLO: M-09-B-17]: Solve problems using the 
+relationship between areas of similar figures and 
+volume of different solids  
+Summative U Question(s) will be asked in 
+the annual examination 
+Geometrical 
+Properties of 
+regular 
+[SLO: M-09-B-18]: Solve real life problems that 
+involve the properties of regular polygons, triangles Summative A Question(s) will be asked in 
+the annual examination 10 
+ 
+Page 6 of 8 
+ 
+Polygons, 
+Triangles and 
+Parallelograms 
+and parallelograms (such as building architectural 
+structures, fencing, tiling, painting, carpeting a room).  
+ 
+Loci [SLO: M-09-B-19]: Solve real life problems using the 
+following loci and the method of intersecting loci for 
+sets of points in two dimensions which are: at a given 
+distance from a given point, at a given distance from a 
+given straight line, equidistant from two given points 
+equidistant from two given intersecting straight lines.  
+Summative A  Question(s) will be asked in 
+the annual examination 05 
+Trigonometry [SLO: M-09-B-20]: Identify angles in standard 
+position, expressed in degrees and radians.  Summative K Question(s) will be asked in 
+the annual examination 
+10 
+[SLO: M-09-B-21]: Apply Pythagoras’ theorem and 
+the sine, cosine and tangent ratios for acute angles to 
+find a side or of an angle of a right-angled triangle.  
+Summative A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-22]: Solve real life trigonometric 
+problems in two dimensions involving angles of 
+elevation and depression.  
+Summative A Question(s) will be asked in 
+the annual examination 
+Trigonometric 
+Identities 
+[SLO: M-09-B-23]: Prove the trigonometric identities 
+and apply them to show different trigonometric 
+relations.  
+Summative K/A Question(s) will be asked in 
+the annual examination 
+05 
+[SLO: M-09-B-24]: Solve real life problems involving 
+trigonometric identities.  Summative A Question(s) will be asked in 
+the annual examination 
+Bearing [SLO: M-09-B-25]: Interpret and use three figure 
+bearings.  Summative K Question(s) will be asked in 
+the annual examination 
+07 [SLO: M-09-B-26]: Solve problems involving bearing.  
+ Summative U Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-B-27]: Apply the concepts of 
+trigonometry  Summative A Question(s) will be asked in 
+the annual examination 
+Construction of 
+Triangle [SLO: M-09-B-28]: Construct a triangle having 
+given two sides and the included angle.  Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+10 
+ 
+Page 7 of 8 
+ 
+[SLO: M-09-B-29]: Construct a triangle having 
+given one side and two of the angles.  Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-B-30]: Construct a triangle having 
+given two of its sides and the angle opposite to one 
+of them (with all the three possibilities).  
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+[SLO: M-09-B-31]: Draw angle bisectors, 
+perpendicular bisectors, medians, altitudes of a given 
+triangle and verify their concurrency. 
+ 
+Summative U Question(s) will be asked in 
+the annual examination 
+Domain C: Information Handling 
+Frequency 
+Distribution [SLO: M-09-C -01]: Construct a grouped frequency 
+table, histogram (with unequal class intervals) and 
+frequency polygon. 
+Formative K 
+Question(s) will not be asked 
+in the annual examination; 
+however, it will be part of 
+regular teaching practice. 
+05 
+Measure of 
+Central 
+Tendency 
+[SLO: M-09-C -02]: Calculate the mean modal class 
+and median of a grouped frequency distribution. Summative U Question(s) will be asked in 
+the annual examination 
+10 [SLO: M-09-C -03]: Solve real life situations 
+involving mean, weighted mean, median, and mode for 
+given data (such as allocation of funds in different 
+projects, forecasting future demographics, marketing, 
+forecasting government budgets).  
+Summative A Question(s) will be asked in 
+the annual examination 
+Probability [SLO: M-09-C -04]: Calculate the probability of a 
+single event and the probability of event not occurring  Summative K Question(s) will be asked in 
+the annual examination 
+07 
+[SLO: M-09-C -05]: Solve real life problems 
+involving probability  Summative A Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-C -06]: Calculate relative frequency as an 
+estimate of probability.  Summative K Question(s) will be asked in 
+the annual examination 05 
+ 
+Page 8 of 8 
+ 
+Relative and 
+expected 
+frequencies 
+[SLO: M-09-C -07]: Calculate expected frequencies.  Summative U/K Question(s) will be asked in 
+the annual examination 
+[SLO: M-09-C -08]: Solve real life problems 
+involving relative and expected frequencies.  Summative A Question(s) will be asked in 
+the annual examination 
+ 
+Federal Board SSC-I Examination  
+Model Question Paper Mathematics  
+(Curriculum 2022-23) 
+ 
+ 
+Section - A (Marks 15)  
+ 
+Time Allowed: 20 minutes 
+ 
+Section – A is compulsory. All 
+parts of this section are to be 
+answered on this page and 
+handed over to the Centre 
+Superintendent. 
+Deleting/overwriting is not 
+allowed. Do not use lead pencil. 
+ROLL NUMBER  Version No. 
+           
+⓪ ⓪   ⓪   ⓪ ⓪   ⓪      ⓪   ⓪ ⓪   ⓪   
+① ① ① ① ① ①  ① ① ① ① 
+② ②  ②  ②  ②  ②  ②  ② ②  ②  
+③  ③  ③  ③  ③  ③   ③  ③  ③  ③  
+④  ④  ④  ④  ④  ④   ④  ④  ④  ④  
+⑤  ⑤  ⑤  ⑤  ⑤  ⑤   ⑤  ⑤  ⑤  ⑤  
+⑥  ⑥  ⑥  ⑥  ⑥  ⑥   ⑥  ⑥  ⑥  ⑥  
+⑦  ⑦  ⑦  ⑦  ⑦  ⑦   ⑦  ⑦  ⑦  ⑦  
+⑧  ⑧  ⑧  ⑧  ⑧  ⑧   ⑧  ⑧  ⑧  ⑧  
+⑨  ⑨  ⑨  ⑨  ⑨  ⑨   ⑨  ⑨  ⑨  ⑨  
+             Invigilator Sign. ____________         Candidate Sign. _________ 
+      Q1. Fill the relevant bubble against each question. Each part carries one mark. 
+Sr 
+no. Question A B C D A B C D 
+i.  The radical form of 𝑥−3
+2 is: √𝑥23
+ 
+1
+√𝑥3
+ √𝑥3 
+1
+√𝑥23  
+ 
+    
+ii.  
+Which of the given options 
+represents the scientific 
+notation of  0.252 ? 
+625 × 10−4 62.5 × 10−3 6.25 × 10−2 0.625 × 10−1     
+iii.  
+If 𝐴 = {2,4,6} and 𝐵 = {0,1}, 
+then find number of elements 
+in 𝐴 × 𝐵. 
+5 6 8 9     
+iv.  
+What is the least common 
+multiple of 7𝑥 − 6𝑥𝑦 and 
+5𝑥𝑦3 − 3𝑥2? 
+(7 − 6𝑦) × 
+(5𝑥3 − 3𝑥) 
+(7𝑥 − 6𝑥𝑦) × 
+(5𝑦3𝑥 − 3𝑥2) 𝑥(7 − 6𝑦) 𝑥(7 − 6𝑦) × 
+(5𝑦3 − 3𝑥)     
+v.  
+Solution of inequality 
+−2𝑥 −
+1
+2 ≤
+3
+2  is: 𝑥 > −1 𝑥 < −1 𝑥 ≥ −1 𝑥 ≤ −1     
+vi.  
+What is the radian measure of 
+15𝑜50′ ? 
+19𝜋
+216 19𝜋
+36  19𝜋
+180 216𝜋
+19      
+vii.  
+If a navigator gives bearing 
+0°, in which direction should 
+he travel? 
+North South East West     
+viii.  
+In the figure, if 𝛼 = 𝛽 then 
+what is the value of 𝑏? 
+ 
+𝑐𝑑
+𝑎  
+𝑐
+𝑎𝑑 𝑎𝑑
+𝑐  
+𝑎𝑐
+𝑑      
+
+ 
+ 
+ 
+  
+ix.  
+ What is the value of  
+−3 − 3 tan2 𝜃 in a single 
+trigonometric function? 
+3𝑐𝑜𝑠𝑒𝑐2𝜃 −3 sec2 𝜃 3 sec2 𝜃 −3𝑐𝑜𝑠𝑒𝑐2𝜃     
+x.  
+Which of the following points 
+is the intersection of the angle 
+bisectors of a triangle? 
+circumcenter orthocenter incentre centroid     
+xi.  Each of the internal angle of a 
+regular hexagon is: 60𝑜 72𝑜 108𝑜 120𝑜     
+xii.  Locus of points equidistant 
+from 𝑃(5,4) and 𝑄(5, −6) is: 𝑥 = 0 𝑥 = 5 𝑦 = −1 𝑦 = 1     
+xiii.  
+The mean of 11 numbers is 7. 
+One of the numbers 13 is 
+deleted. What is the mean of 
+the remaining 10 numbers? 
+7.7 6.4 6.0 5.8     
+xiv.  
+What is the probability of 
+picking a king from well-
+shuffled 52 playing cards? 
+1
+52 1
+13 4
+13 1
+26     
+xv.  
+A fair coin is tossed twice, 
+then the frequency of 
+appearing head twice is:  
+1
+4 1
+3 
+1
+2 3
+4     
+Federal Board SSC-I Examination 
+Model Question Paper Mathematics 
+(Curriculum 2022-23) 
+Time allowed: 2.40 hours Total Marks: 60 
+ 
+Note: Answer all parts from Section ‘B’ and all questions from Section ‘C’ on the E-sheet. 
+ Write your answers on the allotted/given spaces.  
+SECTION – B (Marks 36)  
+(9 × 4 = 36) 
+Q.2 Question Marks Question Marks 
+i. Simplify the expression 
+[(125)
+1
+3  × (25)
+1
+2 + (64)
+2
+3 × 6 + (8)
+2
+3]
+−2
+3
+ 
+4 
+OR 
+If 𝑋 = {1,3,9}, 𝑌 = {3,5,7} and 
+𝑍 = {3,5,7,9,11} then using Venn 
+diagram, prove that 
+𝑋 ∪ (𝑌 ∩ 𝑍) = (𝑋 ∪ 𝑌) ∩ (𝑋 ∪ 𝑍) 
+4 
+ii. The attached figure shows the position 
+of three points 𝐴, 𝐵, and 𝐶. 
+State the bearing of: 
+𝐵 from 𝐴; 𝐴 from 𝐵; 𝐵 from 𝐶, and  
+𝐶 from 𝐵. 
+ 
+ 
+ 
+ 
+4 
+OR 
+For 𝐴 =  {1,2,3}, 𝐵 =  {3,4} 
+(a) List all the ordered pairs of the 
+Cartesian Product 𝐴 × 𝐵, 
+(b) List all the ordered pairs of a 
+relation 
+𝑅 =  {(𝑥, 𝑦)|𝑥𝜖𝐴, 𝑦𝜖𝐵 ∧ 𝑥 < 𝑦}, 
+(c) Find domain and range of the 
+relation R. 
+4 
+iii. Bani Gala had a population of 10,000 
+people in the year 2015. The population 
+has been growing exponentially at a 
+rate of 2.5% per year. Using the 
+exponential growth formula 
+𝑃(𝑡) = 𝑃o𝑒𝑟𝑡, apply laws of logarithm to 
+determine the year when population 
+reaches up to 25,000. 
+4 
+OR 
+Find equation of the family of lines 
+passing through a point (5,2) and 
+through the intersection of lines 
+𝑥 + 2𝑦 − 10 = 0 and  
+2𝑥 + 𝑦 − 2 = 0. 
+4 
+iv. Solve the linear equation 
+1
+3 (𝑥 − 2) + 2 − 3𝑥
+2 = 𝑥 + 5
+6  
+4 
+OR 
+Simplify 
+5
+5 + 𝑝 − 18𝑝2 − 2
+2 + 5𝑝 + 2𝑝2 
+4 
+v. Prove that: 
+1
+1 + 𝑐𝑜𝑠𝑥 + 1
+1 − 𝑐𝑜𝑠𝑥 = 2 + 2 cot2 𝑥 
+4 
+OR 
+In the given figure, find area of a 
+regular hexagonal roof of a building 
+shown below. 
+ 
+4 
+
+vi. A hiking trail rises 500 meters over a 
+horizontal distance of 2 kilometers. 
+What is the slope of a trail?  
+Express the slope in percentage. 
+4 
+OR 
+A decagonal die labeled 
+4,4,4,4,5,5,6,7,8,8 is rolled once. Find 
+the probability of an odd number, an 
+even number, and a factor of 12. 
+4 
+vii. A triangular garden 𝑋𝑌𝑍 shows corners 
+𝑋(−4, −4), 𝑌(12,0) and 𝑍(4,8) 
+geometrically. Find locus of the corners 
+equidistant from 𝑋𝑍 and 𝑌𝑍. 
+4 
+OR 
+Given the equation of a line 
+𝑦 = 4𝑥 − 2 and a point (1, 2), how 
+would you determine the equation of a 
+line that passes through this point and 
+is perpendicular to the given line? 
+Express your final answer in the form 
+𝑦 = 𝑚𝑥 + 𝑐 
+4 
+viii. In the adjacent similar figures, 
+ 
+find the value of 𝑥 and the ratio of 
+volumes 𝑣1 and 𝑣2. 
+4 
+OR 
+A fair die is rolled 75 times and 5 
+appears up 20 times, what is the 
+relative frequency of appearing any 
+number up except 5. 
+4 
+ix. Find the HCF of the polynomials 
+𝑥3 + 2𝑥2 − 4𝑥 − 8 and 
+2𝑥3 + 7𝑥2 + 4𝑥 − 4 
+4 
+OR 
+In a 50-over cricket match, average 
+runs scored by Pakistani team for 
+different sessions of the innings is 
+given below:  
+The score in 
+01 to 10 overs:   12 runs per over,  
+11 to 35 overs:   06 runs per over,  
+36 to 50 overs:   13 runs per over. 
+Find average runs scored by the team 
+in an innings. 
+4 
+ 
+SECTION – C (Marks 24) 
+(3 × 8 = 24) 
+Note: Attempt all questions. Marks of each question are given.               
+ 
+Q. 
+No. 
+Question Marks Question Marks 
+Q3 For what value of 𝑘, the expression 
+𝑦4 + 4𝑦2 + 𝑘 +
+8
+𝑦2 +
+4
+𝑦4  
+becomes a perfect square. 
+8 
+OR 
+Slopes of the sides of a triangle 𝐴𝐵𝐶 are 
+given as 𝑚1 =
+3
+2  , 𝑚2 = −
+3
+2  and  𝑚3 = 2. 
+Find interior angles of the triangle 𝐴𝐵𝐶. 
+8 
+Q4 The height 𝐻 of the tide at a coastal 
+location varies over a day, modeled 
+by 𝐻 = 𝐻𝑜 + 𝐴 ∙ 𝑠𝑖𝑛 (
+2𝜋𝑡
+𝑇 ), with 
+𝐻𝑜: the average tide height, 
+𝐴: the amplitude of tidal variation, 
+𝑡: the time in hours, and  
+𝑇: the period of tidal cycle in hours. 
+If 𝐻𝑜 = 2𝑚, 𝐴 = 1𝑚, 𝑇 =  24ℎ𝑜𝑢𝑟𝑠       
+use trigonometry to find the tide’s 
+height at 𝑡 = 0, 6, 18 hours.  
+8 
+OR 
+Transform −2𝑥 + 5𝑦 = 10 in the following: 
+(i) Two points form  
+ (ii) Two Intercepts form 
+(iii) Symmetric form and 
+(iv) Normal form 
+ 
+8 
+
+Q5 Construct altitudes of triangle 𝐴𝐵𝐶 
+with side measures 𝑚𝐴𝐵̅̅̅̅ = 4.8𝑐𝑚,  
+𝑚𝐵𝐶̅̅̅̅ = 3.5𝑐𝑚, 𝑚𝐴𝐶̅̅̅̅ = 4𝑐𝑚 and 
+show that the altitudes are concurrent. 
+Write down the construction steps 
+also. 
+ 
+ 
+8 
+OR 
+The grouped data for a company’s monthly 
+expense (in million rupees) is given as: 
+C-I 140 – 149 150 – 159 160 – 169 170 – 179 
+𝑓 3 7 5 9 
+Calculate the median and mode expense for 
+24 months. 
+8 
+ 
+ 
+  
+Federal Board SSC-I Examination 
+Mathematics Model Question Paper 
+ 
+(Curriculum 2022-23) 
+Alignment of Questions with Student Learning Outcomes 
+OBJECTIVE PART 
+SECTION A 
+Q. No. 
+(Part 
+no.) 
+Content Area/ 
+Domain 
+ 
+Student Learning Outcomes  
+Cognitive 
+Level * 
+Allocated 
+Marks 
+Q1(i) Domain A [SLO M-09-A-04]: Apply laws of indices to simplify 
+radical expressions. K 1 
+  Q1(ii) Domain A [SLO: M-09-A-05]: Express a number in scientific 
+notations and vice versa. K 1 
+Q1(iii) Domain A [SLO M-09-A-15]: Explain product, Binary Relations 
+and its domain and range. U 1 
+Q1(iv) Domain A [SLO: M-09-A-19]: Find highest common factor 
+and least common multiple of algebraic expressions 
+and know relationship of LCM and HCF. 
+K 1 
+Q1(v) Domain A [SLO: M-09-A-22]: Solve linear equations and 
+inequalities with rational coefficients and represent the 
+solution set on a real line. 
+U 1 
+Q1(vi) Domain B [SLO: M-09-B-20]: Identify angles in standard 
+position, expressed in degrees and radians. K 1 
+Q1(vii) Domain B [SLO: M-09-B-26]: Solve problems involving bearing. A 1 
+Q1(viii) Domain B [SLO: M-09-B-16]: Identify similarity of polygons. 
+Area and volume of similar figures. U 1 
+Q1(ix) Domain B [SLO: M-09-B-23]: Prove the trigonometric identities 
+and apply them to show different trigonometric 
+relations. 
+K 1 
+Q1(x) Domain B [SLO: M-09-B-31]:  Draw angle bisectors, 
+perpendicular bisectors, medians, altitudes of a given 
+triangle and verify their concurrency. 
+K 1 
+Q1(xi) Domain B [SLO: M-09-B-18]: Solve real life problems that 
+involve the properties of regular polygons, triangles 
+and parallelograms 
+(such as building architectural structures, fencing, 
+tiling, painting, carpeting a room).  
+A 1 
+Q1(xii) Domain B [SLO: M-09-B-19]: Solve real life problems using the 
+following loci and the method of intersecting loci for 
+sets of points in two dimensions which are: at a given 
+distance from 
+a given point, at a given distance from a given straight 
+line, equidistant from two given points equidistant from 
+two given intersecting straight lines. 
+A 1 
+Q1(xiii) Domain C [SLO: M-09-C -02]: Calculate the mean modal 
+class and median of a grouped frequency 
+distribution. 
+K 1 
+Q1(xiv) Domain C [SLO: M-09-C -04]: Calculate the probability of a 
+single event and the probability of event not occurring. K 1 
+Q1(xv) Domain C [SLO: M-09-C -06]: Calculate relative frequency as 
+an estimate of probability. U 1 
+ 
+SUBJECTIVE PART 
+SECTION B & C 
+Q. No. 
+(Part no.) 
+Content 
+Area/ 
+Domain 
+Description of 
+Student 
+Learning 
+Outcomes 
+Cognitive 
+Level * OR 
+Content 
+Area/ 
+Domain 
+Description of 
+Student 
+Learning 
+Outcomes 
+Cognitive 
+Level * 
+Allocat
+ed 
+Marks 
+Q2(i) Domain 
+A 
+[SLO: M-09-A-
+04] Apply laws 
+of indices to 
+simplify radical 
+expressions. 
+ 
+U OR Domain 
+A 
+[SLO: M-09-A-13] 
+Verify and apply 
+properties/laws of 
+union and 
+intersection of 
+three sets through 
+analytical and 
+Venn diagram 
+method. 
+K 4 
+Q2(ii) Domain 
+B 
+[SLO: M-09-B-
+26] Solve 
+problems 
+involving 
+bearing. 
+K OR Domain 
+A 
+[SLO: M-09-A-15] 
+Explain product, 
+Binary Relations 
+and its domain 
+and range.  
+K 4 
+Q2(iii) Domain 
+A 
+[SLO: M-09-A-
+08] Apply laws 
+of logarithm to 
+real life 
+situations such as 
+growth and 
+decay, loudness 
+of sound. 
+K OR  Domain 
+B 
+[SLO: M-09-B-11] 
+Find the equation 
+of the family of 
+lines passing 
+through the point 
+of intersection of 
+given two lines. 
+K 4 
+Q2(iv) Domain 
+A 
+[SLO: M-09-A-
+22] Solve linear 
+equations and 
+inequalities with 
+rational 
+coefficients and 
+represent the 
+solution set on a 
+real line. 
+U OR Domain 
+A 
+[SLO: M-09-A-18] 
+Factorize 
+quadratic and 
+cubic algebraic 
+expressions. K 4 
+Q2(v) Domain 
+B 
+[SLO: M-09-B-
+23] Prove the 
+trigonometric 
+identities and 
+apply them to 
+show different 
+trigonometric 
+relations. U OR Domain 
+B 
+[SLO: M-09-B-18] 
+Solve real life 
+problems that 
+involve the 
+properties of 
+regular polygons, 
+triangles and 
+parallelograms 
+(such as building 
+architectural 
+structures, 
+fencing, tiling, 
+painting, 
+carpeting a 
+room). 
+A 4 
+Q2(vi) Domain 
+B 
+[SLO: M-09-B-
+03] Find the A OR Domain 
+C 
+[SLO:M-09-C-04] 
+Calculate the K 4 
+gradient of a 
+straight line 
+when coordinates 
+of two points are 
+given. 
+probability of a 
+single event and 
+the probability of 
+event not 
+occurring. 
+Q2(vii) Domain 
+B 
+[SLO: M-09-B-
+19] Solve real 
+life problems 
+using the 
+following loci 
+and the method 
+of intersecting 
+loci for sets of 
+points in two 
+dimensions 
+which are: at a 
+given distance 
+from a given 
+point, at a given 
+distance from a 
+given straight 
+line, equidistant 
+from two given 
+points 
+equidistant from 
+two given 
+intersecting 
+straight lines.  
+A OR Domain 
+B 
+[SLO: M-09-B-04] 
+Find the equation 
+of a straight line 
+in the form 
+𝑦 = 𝑚𝑥 +  𝑐. 
+K 4 
+Q2(viii) Domain 
+B 
+[SLO: M-09-B-17] 
+Solve problems 
+using the 
+relationship 
+between areas of 
+similar figures 
+and volume of 
+different solids. 
+U OR Domain 
+C 
+[SLO: M-09-C-06] 
+Calculate relative 
+frequency as an 
+estimate of 
+probability. U 4 
+Q2(ix) Domain 
+A 
+[SLO:M-09-A-19] 
+Find highest 
+common factor 
+and least 
+common 
+multiple of 
+algebraic 
+expressions and 
+know 
+relationship of 
+LCM and HCF. 
+ 
+U OR Domain 
+C 
+[SLO: M-09-C -
+03] Solve real 
+life situations 
+involving mean, 
+weighted mean, 
+median, and 
+mode for given 
+data (such as 
+allocation of 
+funds in 
+different 
+projects, 
+forecasting 
+future 
+demographics, 
+marketing, 
+forecasting 
+government 
+budgets). 
+A 4 
+Q3 Domain 
+A 
+[SLO: M-09-A-
+20] Find square 
+root of algebraic 
+expression by 
+U OR Domain 
+B 
+[SLO: M-09-B-12] 
+Calculate angles 
+of the triangle 
+when the slopes 
+U 8 
+factorization and 
+division. 
+of the sides are 
+given. 
+Q4 Domain 
+B 
+[SLO: M-09-B-
+22] Solve real 
+life trigonometric 
+problems in two 
+dimensions 
+involving angles 
+of elevation and 
+depression. 
+U OR Domain 
+B 
+[SLO: M-09-B-09] 
+Show that a linear 
+equation in two 
+variables 
+represents a 
+straight line and 
+reduce the 
+general form of 
+the equation of a 
+straight line to the 
+other standard 
+forms. 
+U 8 
+Q5 Domain 
+B 
+[SLO: M-09-B-
+31] Draw angle 
+bisectors, 
+perpendicular 
+bisectors, 
+medians,     
+altitudes of a 
+given triangle 
+and verify their 
+concurrency. 
+U OR Domain 
+C 
+[SLO: M-09-C -
+03] Solve real life 
+situations 
+involving mean, 
+weighted mean, 
+median, and 
+mode for given 
+data (such as 
+allocation of 
+funds in different 
+projects, 
+forecasting future 
+demographics, 
+marketing, 
+forecasting 
+government 
+budgets). 
+A 8 
+ 
+*Cognitive Level 
+K: Knowledge 
+U: Understanding 
+A: Application 
+Table of Specification  
+ 
+Model Question Paper Mathematics – Grade IX (SSC-I) 
+Domain Title/ 
+Content Area Domain A 
+Numbers and Algebra 
+Domain B 
+Geometry 
+Domain C 
+Information Handling Total Marks 
+Percentage 
+of Cognitive 
+Level Cognitive Level 
+Knowledge  
+Q1(i)1, Q1(ii)1, Q1(iv)1, 
+Q2(i/s)4, Q2(ii/f)4, 
+Q2(iii/f)4, Q2(ii/s)4 
+ 
+(19 marks) 
+Q1(vi)1, Q1(ix)1, Q1(x)1, 
+Q2(iii/s)4, Q2(vi/f)4, 
+Q2(vii/s)4 
+ 
+(15 marks) 
+Q1(xiii)1, Q1(xiv)1, 
+Q2(vi/s)4 
+ 
+ 
+(06 marks) 
+ 
+40 
+ 
+30% 
+Understanding 
+Q1(iii)1, Q1(v)1, Q2(i/f)4, 
+Q2(iv/f)4, Q2(iv/s)4, Q3(f)8 
+ 
+(22 marks) 
+Q1(viii)1, Q2(v/f)4, 
+Q2(ix/f)4, Q3(s)8, Q4(f)8, 
+Q4(s)8, Q5(f)8 
+ 
+(41 marks) 
+Q1(xv)1, Q2(viii/s)4 
+ 
+ 
+ 
+(05 marks) 
+ 
+ 
+68 
+ 
+ 
+50% 
+Application 
+ 
+ 
+ 
+Q1(vii)1, Q1(xi)1, Q1(xii)1, 
+Q2(v/s)4, Q2(vii/f)4, 
+Q2(viii/f)4,  
+ 
+(15 marks) 
+Q2(ix/s)4 
+Q5(s)8 
+ 
+ 
+(12 marks) 
+27 20% 
+Total Marks 41 71 23 135 - 
+Total Percentages 30% 53% 17% - 100% 
+ 
+       Note:  
+1 This TOS does not reflect policy, but it is particular to this model question paper. 
+2 Proportionate / equitable representation of the content areas may be ensured.  
+3 The percentage of cognitive level is 20%, 50%, and 30% for knowledge, understanding, and application, respectively with ± 5% variation. 
+4 While selecting alternative questions for Short Response Questions (SRQs) and Extended Response Questions (ERQs), it must be kept in 
+mind that: 
+  Difficulty levels of both questions should also be same 
+  SLOs of both the alternative questions must be different  
+Key:  Question Number (part/ first choice) marks               example: Q2 (i / f) 4   
+            Question Number (part/ second choice) marks             example: Q2 (i / s) 4  
+111 032 473
+For more information,  please visit 
+ www.fbise.edu.pk
+/ fbise.official/ FBISEOfficial/ Federal.BISE.Official

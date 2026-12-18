@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-27",
+  "repairs": [
+    "Vaccine platform scope",
+    "Antibody specificity and diagnostic limitations",
+    "Insulin allergy and therapeutic risk claims",
+    "Compatible cloning ends and intron expression outcomes",
+    "HAT screening, host processing and digest-model boundaries",
+    "Synchronized assessments and outcome mappings"
+  ],
+  "numerical_checks_passed": 10,
+  "remaining": [
+    "Official PMDC PDF retrieval timed out; O67-O69 checked against existing manifest, exact Unit 16 page and 2026 applicability not reverified.",
+    "ED3/ED4 sections directly read; ED1/ED2/ED5 indexed excerpts checked. Broad submitted T1-T3 source claims not fully verified.",
+    "Qualified academic/clinical review still required for vaccine formulations, HAT pathway details, therapeutic indications and product-specific safety; general platform descriptions are not prescribing guidance.",
+    "Review remaining diagrams, condensed tables, distractors and Roman Urdu for consistency. Complete mapped coverage is not evidence of adequate teaching depth or publication readiness."
+  ],
+  "live_database_changed": false
+}

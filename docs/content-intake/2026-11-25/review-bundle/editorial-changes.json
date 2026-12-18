@@ -1,0 +1,37 @@
+{
+  "changed_fields": [
+    "L001/notes_markdown",
+    "L002/notes_markdown",
+    "L002/practice_markdown",
+    "L003/notes_markdown",
+    "L004/notes_markdown",
+    "L004/cheat_sheet_markdown",
+    "L004/roman_urdu_support_markdown",
+    "L005/notes_markdown",
+    "L006/notes_markdown",
+    "L007/notes_markdown",
+    "L008/notes_markdown",
+    "L009/notes_markdown",
+    "L010/notes_markdown",
+    "L010/roman_urdu_support_markdown",
+    "L011/notes_markdown",
+    "L012/notes_markdown",
+    "L013/notes_markdown",
+    "L013/cheat_sheet_markdown",
+    "L014/notes_markdown",
+    "L015/notes_markdown",
+    "L016/notes_markdown"
+  ],
+  "added_exercise": "L003-E006",
+  "independent_review": false,
+  "source_evidence": [
+    {
+      "file": "official-syllabus.pdf",
+      "sha256": "ab6c0c1e045af5652ae331af09a8f9870683fd99fa74b5f2b35c738c23b4738a"
+    },
+    {
+      "file": "official-2026-notice.pdf",
+      "sha256": "1c9ceda416340f067e20314ef1395bd7037a6f41ceb50a86d63358ba353e98e2"
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "format": "prepvault-bsn-editorial-package-manifest-v1",
+  "package_filename": "prepvault_bsn_LOCAL-UHS-006_Q000221-Q000270_package_v1.zip",
+  "created_on": "2026-12-02",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "course_code": "LOCAL-UHS-006",
+  "subject": "Basic Anatomy",
+  "semester": 1,
+  "official_exam_blueprint_verified": false,
+  "publication_status": "review_required",
+  "independent_review_completed": false,
+  "counts": {
+    "prior_locally_saved_by_user_not_regenerated": {
+      "batches": "1 to 9",
+      "id_range": "LOCAL-UHS-006__Q000001 to LOCAL-UHS-006__Q000220",
+      "user_reported_count": 220,
+      "visible_in_this_session_count": 195,
+      "unseen_in_this_session_id_range": "LOCAL-UHS-006__Q000171 to LOCAL-UHS-006__Q000195 (Batch 8, 25 items saved externally)"
+    },
+    "packaged_in_this_zip": {
+      "question_batches_count": 2,
+      "question_items_total": 50,
+      "question_id_range": "LOCAL-UHS-006__Q000221 to LOCAL-UHS-006__Q000270",
+      "batch_10_count": 25,
+      "batch_10_id_range": "LOCAL-UHS-006__Q000221 to LOCAL-UHS-006__Q000245",
+      "batch_11_count": 25,
+      "batch_11_id_range": "LOCAL-UHS-006__Q000246 to LOCAL-UHS-006__Q000270",
+      "detailed_lessons_count": 6,
+      "source_registry_entries_total": 46,
+      "source_registry_verified_count": 36,
+      "source_registry_unverified_count": 10
+    },
+    "cumulative_basic_anatomy_totals": {
+      "draft_items_including_user_saved_batches_1_to_9": 270,
+      "draft_items_directly_visible_in_session": 245,
+      "independently_approved_items": 0,
+      "next_unused_item_id": "LOCAL-UHS-006__Q000271",
+      "program_target_per_subject": 10000,
+      "defensible_conceptual_scope_estimate_for_basic_anatomy": "800 to 1,500 distinct conceptual MCQs",
+      "estimated_conceptual_shortfall_vs_10000_target": "8,500 to 9,200 items (cannot be filled without duplication, trivia padding, or exceeding Semester 1 Basic Anatomy curriculum)"
+    }
+  },
+  "deduplication_status": {
+    "within_package_Q000221_to_Q000270_unique_fingerprints": 50,
+    "global_deduplication_verified": false,
+    "note": "All 50 packaged items (Q000221-Q000270) have unique IDs and unique conceptual fingerprints and do not duplicate visible Batches 1-7 or 9. Global deduplication across locally saved Batch 8 (Q000171-Q000195) and any external cross-subject ledgers cannot be certified until those ledgers are provided."
+  },
+  "files": [
+    {
+      "path": "manifest.json",
+      "role": "Package manifest with actual counts, ID ranges, validation summary, and unfinished work"
+    },
+    {
+      "path": "README.md",
+      "role": "Human-readable editorial review package overview and integration notes"
+    },
+    {
+      "path": "sources/source_registry.json",
+      "role": "Master source registry resolving S1 through S46 (all Batch 10-11 source_ids plus prior visible S1-S27)",
+      "entries_count": 46
+    },
+    {
+      "path": "questions/LOCAL-UHS-006__batch_10__Q000221-Q000245.json",
+      "role": "Complete prepvault-bsn-editorial-review-v1 question batch 10",
+      "actual_item_count": 25,
+      "id_range": "LOCAL-UHS-006__Q000221 to LOCAL-UHS-006__Q000245",
+      "summary": {
+        "correct_option": {
+          "A": 7,
+          "B": 6,
+          "C": 6,
+          "D": 6
+        },
+        "difficulty": {
+          "Easy": 6,
+          "Medium": 12,
+          "Hard": 7
+        },
+        "cognitive_level": {
+          "recall": 6,
+          "application": 12,
+          "reasoning": 7
+        },
+        "missing_lesson_mapping_count": 22,
+        "clinical_review_required_count": 9
+      }
+    },
+    {
+      "path": "questions/LOCAL-UHS-006__batch_11__Q000246-Q000270.json",
+      "role": "Complete prepvault-bsn-editorial-review-v1 question batch 11",
+      "actual_item_count": 25,
+      "id_range": "LOCAL-UHS-006__Q000246 to LOCAL-UHS-006__Q000270",
+      "summary": {
+        "correct_option": {
+          "A": 6,
+          "B": 6,
+          "C": 7,
+          "D": 6
+        },
+        "difficulty": {
+          "Easy": 6,
+          "Medium": 11,
+          "Hard": 8
+        },
+        "cognitive_level": {
+          "recall": 6,
+          "application": 11,
+          "reasoning": 8
+        },
+        "missing_lesson_mapping_count": 21,
+        "clinical_review_required_count": 5
+      }
+    },
+    {
+      "path": "lessons/lesson_mapping.json",
+      "role": "Question-to-lesson crosswalk mapping Q000221-Q000270 to L01-L06",
+      "mapped_questions_count": 50
+    },
+    {
+      "path": "lessons/L01_regional_topographical_spaces.md",
+      "role": "Detailed nursing study lesson covering LOCAL-UHS-006__Q000221 to LOCAL-UHS-006__Q000230",
+      "covered_questions_count": 10,
+      "title": "Regional Topographical Anatomy: Neck Triangles, Axilla, Cubital Fossa, Femoral Triangle, Adductor Canal, and Popliteal Fossa"
+    },
+    {
+      "path": "lessons/L02_peripheral_nerve_plexuses.md",
+      "role": "Detailed nursing study lesson covering LOCAL-UHS-006__Q000231 to LOCAL-UHS-006__Q000237",
+      "covered_questions_count": 7,
+      "title": "Peripheral Nerve Plexuses of the Limbs: Brachial, Lumbar, and Sacral Plexuses"
+    },
+    {
+      "path": "lessons/L03_gi_and_cutaneous_microscopy.md",
+      "role": "Detailed nursing study lesson covering LOCAL-UHS-006__Q000238 to LOCAL-UHS-006__Q000245",
+      "covered_questions_count": 8,
+      "title": "Digestive Tract and Cutaneous Membrane Microscopy Differentials"
+    },
+    {
+      "path": "lessons/L04_cranial_nerves_and_autonomic_layout.md",
+      "role": "Detailed nursing study lesson covering LOCAL-UHS-006__Q000246 to LOCAL-UHS-006__Q000251",
+      "covered_questions_count": 6,
+      "title": "Cranial Nerves I-XII Modalities, Extraocular Motor Control, and Autonomic Nervous System Gross Layout"
+    },
+    {
+      "path": "lessons/L05_brain_subregions_tracts_and_neuroglia.md",
+      "role": "Detailed nursing study lesson covering LOCAL-UHS-006__Q000252 to LOCAL-UHS-006__Q000259",
+      "covered_questions_count": 8,
+      "title": "Brain Subregions, Functional Cortex, Spinal Tracts, Blood-Brain Barrier, and Neuroglia"
+    },
+    {
+      "path": "lessons/L06_specialized_organ_and_musculoskeletal_histology.md",
+      "role": "Detailed nursing study lesson covering LOCAL-UHS-006__Q000260 to LOCAL-UHS-006__Q000270",
+      "covered_questions_count": 11,
+      "title": "Specialized Organ and Musculoskeletal Histology: Sarcomeres, Ossification, Joints, Airways, Liver, Pancreas, Kidney, and Lymphatics"
+    }
+  ],
+  "unfinished_work": {
+    "official_source_verification_gaps": [
+      "Direct full-text inspection of compasscurriculumv113062025.pdf is required to verify exact PDF page locators and official UHS learning outcome codes across all Basic Anatomy units (official_outcome_code and official_outcome_locator currently null on all items).",
+      "Direct full-text inspection of UHSNewsletter,November2025.pdf and controlling UHS examination regulations is required to verify BSN written-exam question count, duration, negative marking, weighting, and cohort applicability (official_exam_blueprint_verified remains false).",
+      "Direct full-text inspection of PNMC 4-Year Generic BSN curriculum PDF is pending.",
+      "Batch 11 textbook reference S46 (and prior Batches 2-7 references S11-S16) require live chapter/section verification to replace null locators and clear source_unverified flags."
+    ],
+    "editorial_and_clinical_review_gaps": [
+      "All 270 Basic Anatomy drafts (220 prior local + 50 packaged here) and all 6 detailed lessons remain publication_status: review_required with independent_review_completed: false.",
+      "Items marked clinical_review_required: true require qualified nursing/clinical educator sign-off prior to any production import."
+    ],
+    "lesson_catalog_mapping_gaps": [
+      "43 of the 50 packaged items (22 in Batch 10, 21 in Batch 11) have lesson_title: null and missing_lesson_mapping because the existing LOCAL-UHS-006 app catalog contains only 3 general lessons. Six proposed lesson modules (L01-L06) are included in lessons/ for editorial adoption.",
+      "Detailed study lessons have not yet been authored for locally saved Batches 1-9 (Q000001-Q000220)."
+    ],
+    "remaining_subject_and_catalog_scope": [
+      "Basic Anatomy (LOCAL-UHS-006): 270 drafts exist (next_id: LOCAL-UHS-006__Q000271); additional distinct conceptual topics remain within defensible scope (~800-1,500 items total), such as intrinsic hand/foot anatomy, cavernous sinus/cranial venous relations, facial/pharyngeal muscles, and surface palpation landmarks.",
+      "Other 83 catalog courses (Semesters 1 to 8): 0 items authored in this package. Note that Lab, Clinical Training, COMPASS, PERLS, Internship, and Capstone courses assess practical/clinical competencies that must not be relabeled as MCQ competence."
+    ]
+  }
+}

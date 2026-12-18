@@ -1,0 +1,1556 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "course_name": "Biology",
+  "batch": "PMDC MDCAT 2026 (Exam date: 15 August 2026; PMDC Public Notice dated 19 May 2026 explicitly applies Uniform Curriculum MDCAT-2025 Final)",
+  "material_status": "draft_requires_review",
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2026%20Date%20Announcement.pdf",
+      "title": "Public Notice Regarding MDCAT-2026 Date Announcement (Dated 19 May 2026)",
+      "authority": "Pakistan Medical and Dental Council (PMDC)",
+      "locator": "Page 1 (Full notice)",
+      "checked_on": "2026-11-25",
+      "role": "syllabus"
+    },
+    {
+      "id": "S2",
+      "url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20Opening%20of%20Online%20Registration%20Portal%20for%20MDCAT-2026.pdf",
+      "title": "Public Notice Regarding Opening of Online Registration Portal for MDCAT-2026 (Unverified)",
+      "authority": "Pakistan Medical and Dental Council (PMDC)",
+      "locator": "UNVERIFIED — not retrieved directly",
+      "checked_on": null,
+      "role": "syllabus"
+    },
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "authority": "Pakistan Medical and Dental Council (PMDC)",
+      "locator": "Section 1: Biology, Units 1-16 (pp. 1-5)",
+      "checked_on": "2026-11-25",
+      "role": "syllabus"
+    },
+    {
+      "id": "S4",
+      "url": "https://www.pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2025.pdf",
+      "title": "Public Notice Regarding MDCAT-2025",
+      "authority": "Pakistan Medical and Dental Council (PMDC)",
+      "locator": "Syllabus & Structure Table (p. 1)",
+      "checked_on": "2026-11-25",
+      "role": "syllabus"
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "O1",
+      "official_code": "1.1",
+      "description": "Classify viruses by structure, nucleic acid strand type/number, diseases caused, and host range.",
+      "source_id": "S3",
+      "locator": "Unit 1: Acellular Life (1.1)",
+      "lesson_ids": [
+        "L001"
+      ],
+      "assessment_ids": [
+        "L001-Q001",
+        "L001-Q002",
+        "L001-Q003",
+        "L001-Q004",
+        "L001-Q005",
+        "L001-Q006",
+        "L001-Q007",
+        "L001-Q008",
+        "L001-Q009",
+        "L001-Q010",
+        "L001-Q011",
+        "L001-Q012",
+        "L001-Q023",
+        "L001-E001",
+        "L001-E002"
+      ]
+    },
+    {
+      "id": "O2",
+      "official_code": "1.2",
+      "description": "Identify the causative agent (HIV), modes of transmission, and clinical symptoms of AIDS.",
+      "source_id": "S3",
+      "locator": "Unit 1: Acellular Life (1.2)",
+      "lesson_ids": [
+        "L001"
+      ],
+      "assessment_ids": [
+        "L001-Q013",
+        "L001-Q014",
+        "L001-Q015",
+        "L001-Q016",
+        "L001-Q017",
+        "L001-Q018",
+        "L001-Q019",
+        "L001-Q020",
+        "L001-Q021",
+        "L001-Q022",
+        "L001-Q024",
+        "L001-Q025",
+        "L001-Q026",
+        "L001-E003",
+        "L001-E004",
+        "L001-E005"
+      ]
+    },
+    {
+      "id": "O3",
+      "official_code": "2.1",
+      "description": "Outline cellular respiration of proteins and fats and correlate these pathways with glucose respiration.",
+      "source_id": "S3",
+      "locator": "Unit 2: Bioenergetics, 2.1",
+      "lesson_ids": [
+        "L002"
+      ],
+      "assessment_ids": [
+        "L002-Q001",
+        "L002-Q002",
+        "L002-Q003",
+        "L002-Q004",
+        "L002-Q005",
+        "L002-Q006",
+        "L002-Q007",
+        "L002-Q008",
+        "L002-Q009",
+        "L002-Q010",
+        "L002-Q011",
+        "L002-Q012",
+        "L002-Q013",
+        "L002-Q014",
+        "L002-Q015",
+        "L002-Q016",
+        "L002-Q017",
+        "L002-Q018",
+        "L002-Q019",
+        "L002-Q020",
+        "L002-Q021",
+        "L002-Q022",
+        "L002-Q023",
+        "L002-Q024",
+        "L002-Q025",
+        "L002-E001",
+        "L002-E002",
+        "L002-E003",
+        "L002-E004",
+        "L002-E005"
+      ]
+    },
+    {
+      "id": "O4",
+      "official_code": "3.1",
+      "description": "Define and classify biological molecules.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.1",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q001",
+        "L003-Q002",
+        "L003-E002"
+      ]
+    },
+    {
+      "id": "O5",
+      "official_code": "3.2",
+      "description": "Discuss the biological importance of biological molecules.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.2",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q003"
+      ]
+    },
+    {
+      "id": "O6",
+      "official_code": "3.3",
+      "description": "Describe biologically important properties of water: polarity, hydrolysis, specific heat, solvent and reagent roles, density, cohesion, and ionization.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.3",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q004",
+        "L003-Q005",
+        "L003-Q006",
+        "L003-Q007",
+        "L003-E001"
+      ]
+    },
+    {
+      "id": "O7",
+      "official_code": "3.4",
+      "description": "Discuss carbohydrates including monosaccharides (glucose), oligosaccharides (sucrose/cane sugar, lactose), and polysaccharides (starches, cellulose, glycogen).",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.4",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q008",
+        "L003-Q009",
+        "L003-Q010",
+        "L003-Q011",
+        "L003-E003"
+      ]
+    },
+    {
+      "id": "O8",
+      "official_code": "3.5",
+      "description": "Describe proteins, including amino acids and levels of protein structure.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.5",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q012",
+        "L003-Q013",
+        "L003-Q014",
+        "L003-Q015",
+        "L003-E002",
+        "L003-E005"
+      ]
+    },
+    {
+      "id": "O9",
+      "official_code": "3.6",
+      "description": "Describe lipids including phospholipids, triglycerides (acylglycerols), alcohols, and esters.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.6",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q016",
+        "L003-Q017",
+        "L003-Q018",
+        "L003-E002"
+      ]
+    },
+    {
+      "id": "O10",
+      "official_code": "3.7",
+      "description": "Give an account of the structure and function of ribonucleic acid (RNA).",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.7",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q019",
+        "L003-Q020",
+        "L003-E005"
+      ]
+    },
+    {
+      "id": "O11",
+      "official_code": "3.8",
+      "description": "Discuss conjugated molecules such as glycolipids and glycoproteins.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.8",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q021",
+        "L003-Q022",
+        "L003-E003"
+      ]
+    },
+    {
+      "id": "O12",
+      "official_code": "3.9",
+      "description": "Explain the Watson and Crick double-helical model of DNA structure.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.9",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q023",
+        "L003-Q024",
+        "L003-Q025",
+        "L003-E004"
+      ]
+    },
+    {
+      "id": "O13",
+      "official_code": "3.10",
+      "description": "Define a gene as a DNA nucleotide sequence that codes for the formation of a polypeptide.",
+      "source_id": "S3",
+      "locator": "Unit 3: Biological Molecules, 3.10",
+      "lesson_ids": [
+        "L003"
+      ],
+      "assessment_ids": [
+        "L003-Q026",
+        "L003-E005"
+      ]
+    },
+    {
+      "id": "O14",
+      "official_code": "4.1",
+      "description": "Compare the structure of a typical animal cell and a typical plant cell.",
+      "source_id": "S3",
+      "locator": "Unit 4: Cell Structure & Function, 4.1",
+      "lesson_ids": [
+        "L004"
+      ],
+      "assessment_ids": [
+        "L004-Q001",
+        "L004-Q002",
+        "L004-Q003",
+        "L004-Q004",
+        "L004-Q005",
+        "L004-E001"
+      ]
+    },
+    {
+      "id": "O15",
+      "official_code": "4.2",
+      "description": "Compare and contrast the structure of prokaryotic cells with eukaryotic cells.",
+      "source_id": "S3",
+      "locator": "Unit 4: Cell Structure & Function, 4.2",
+      "lesson_ids": [
+        "L004"
+      ],
+      "assessment_ids": [
+        "L004-Q006",
+        "L004-Q007",
+        "L004-Q008",
+        "L004-Q009",
+        "L004-Q010",
+        "L004-Q011",
+        "L004-E002"
+      ]
+    },
+    {
+      "id": "O16",
+      "official_code": "4.3",
+      "description": "Outline the structure and function of key cytoplasmic organelles: nucleus, endoplasmic reticulum, Golgi apparatus, and mitochondria.",
+      "source_id": "S3",
+      "locator": "Unit 4: Cell Structure & Function, 4.3",
+      "lesson_ids": [
+        "L004"
+      ],
+      "assessment_ids": [
+        "L004-Q012",
+        "L004-Q013",
+        "L004-Q014",
+        "L004-Q015",
+        "L004-Q016",
+        "L004-Q017",
+        "L004-Q018",
+        "L004-E002",
+        "L004-E003",
+        "L004-E004"
+      ]
+    },
+    {
+      "id": "O17",
+      "official_code": "4.4",
+      "description": "Describe the structure, chemical composition, and function of chromosomes.",
+      "source_id": "S3",
+      "locator": "Unit 4: Cell Structure & Function, 4.4",
+      "lesson_ids": [
+        "L004"
+      ],
+      "assessment_ids": [
+        "L004-Q019",
+        "L004-Q020",
+        "L004-Q021",
+        "L004-Q022",
+        "L004-Q023",
+        "L004-Q024",
+        "L004-Q025",
+        "L004-E005"
+      ]
+    },
+    {
+      "id": "O18",
+      "official_code": "5.1",
+      "description": "Recognize receptors as biological transducers sensitive to specific stimuli.",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.1",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q001",
+        "L005-Q002",
+        "L005-Q003",
+        "L005-E001"
+      ]
+    },
+    {
+      "id": "O19",
+      "official_code": "5.2",
+      "description": "Explain the structure of a typical neuron including cell body, dendrites, axon, and myelin sheath.",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.2",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q004",
+        "L005-Q005",
+        "L005-Q006",
+        "L005-Q007",
+        "L005-E002"
+      ]
+    },
+    {
+      "id": "O20",
+      "official_code": "5.3",
+      "description": "Define nerve impulse.",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.3",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q008",
+        "L005-Q009",
+        "L005-Q010",
+        "L005-Q011",
+        "L005-Q012",
+        "L005-Q013",
+        "L005-Q014",
+        "L005-E001",
+        "L005-E002",
+        "L005-E003"
+      ]
+    },
+    {
+      "id": "O21",
+      "official_code": "5.4",
+      "description": "Classify reflexes.",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.4",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q015",
+        "L005-Q016",
+        "L005-E004"
+      ]
+    },
+    {
+      "id": "O22",
+      "official_code": "5.5",
+      "description": "Briefly explain the functions of the components of a reflex arc.",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.5",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q017",
+        "L005-Q018",
+        "L005-Q019",
+        "L005-E004"
+      ]
+    },
+    {
+      "id": "O23",
+      "official_code": "5.6",
+      "description": "Discuss the main parts of the human brain (brain stem components, midbrain, cerebellum, cerebrum).",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.6",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q020",
+        "L005-Q021",
+        "L005-E005"
+      ]
+    },
+    {
+      "id": "O24",
+      "official_code": "5.7",
+      "description": "Describe the functions of each major part of the human brain.",
+      "source_id": "S3",
+      "locator": "Unit 5: Coordination & Control, 5.7",
+      "lesson_ids": [
+        "L005"
+      ],
+      "assessment_ids": [
+        "L005-Q022",
+        "L005-Q023",
+        "L005-Q024",
+        "L005-Q025",
+        "L005-Q026",
+        "L005-E005"
+      ]
+    },
+    {
+      "id": "O25",
+      "official_code": "6.1",
+      "description": "Describe the distinguishing characteristics of enzymes.",
+      "source_id": "S3",
+      "locator": "Unit 6: Enzymes, 6.1",
+      "lesson_ids": [
+        "L006"
+      ],
+      "assessment_ids": [
+        "L006-Q001",
+        "L006-Q002",
+        "L006-Q003",
+        "L006-Q004",
+        "L006-Q005",
+        "L006-Q006",
+        "L006-E001"
+      ]
+    },
+    {
+      "id": "O26",
+      "official_code": "6.2",
+      "description": "Explain the mechanism of enzyme action.",
+      "source_id": "S3",
+      "locator": "Unit 6: Enzymes, 6.2",
+      "lesson_ids": [
+        "L006"
+      ],
+      "assessment_ids": [
+        "L006-Q007",
+        "L006-Q008",
+        "L006-Q009",
+        "L006-Q010",
+        "L006-Q011",
+        "L006-E002"
+      ]
+    },
+    {
+      "id": "O27",
+      "official_code": "6.3",
+      "description": "Describe the effects of temperature, pH, and concentration on the rate of enzyme reactions.",
+      "source_id": "S3",
+      "locator": "Unit 6: Enzymes, 6.3",
+      "lesson_ids": [
+        "L006"
+      ],
+      "assessment_ids": [
+        "L006-Q012",
+        "L006-Q013",
+        "L006-Q014",
+        "L006-Q015",
+        "L006-Q016",
+        "L006-Q017",
+        "L006-Q018",
+        "L006-Q026",
+        "L006-E003",
+        "L006-E004"
+      ]
+    },
+    {
+      "id": "O28",
+      "official_code": "6.4",
+      "description": "Describe enzyme inhibitors and how they affect catalysis.",
+      "source_id": "S3",
+      "locator": "Unit 6: Enzymes, 6.4",
+      "lesson_ids": [
+        "L006"
+      ],
+      "assessment_ids": [
+        "L006-Q019",
+        "L006-Q020",
+        "L006-Q021",
+        "L006-Q022",
+        "L006-Q023",
+        "L006-Q024",
+        "L006-Q025",
+        "L006-E005"
+      ]
+    },
+    {
+      "id": "O29",
+      "official_code": "7.1",
+      "description": "Explain the origin of life according to the concept of evolution.",
+      "source_id": "S3",
+      "locator": "Unit 7: Evolution, 7.1",
+      "lesson_ids": [
+        "L007"
+      ],
+      "assessment_ids": [
+        "L007-Q001",
+        "L007-Q002",
+        "L007-Q003",
+        "L007-Q004",
+        "L007-Q005",
+        "L007-Q006",
+        "L007-Q007",
+        "L007-Q008",
+        "L007-Q009",
+        "L007-E001",
+        "L007-E002"
+      ]
+    },
+    {
+      "id": "O30",
+      "official_code": "7.2",
+      "description": "Describe Lamarck's theory of inheritance of acquired characters.",
+      "source_id": "S3",
+      "locator": "Unit 7: Evolution, 7.2",
+      "lesson_ids": [
+        "L007"
+      ],
+      "assessment_ids": [
+        "L007-Q010",
+        "L007-Q011",
+        "L007-Q012",
+        "L007-Q013",
+        "L007-Q014",
+        "L007-Q015",
+        "L007-Q016",
+        "L007-E003",
+        "L007-E005"
+      ]
+    },
+    {
+      "id": "O31",
+      "official_code": "7.3",
+      "description": "Explain Darwin's theory of natural selection.",
+      "source_id": "S3",
+      "locator": "Unit 7: Evolution, 7.3",
+      "lesson_ids": [
+        "L007"
+      ],
+      "assessment_ids": [
+        "L007-Q017",
+        "L007-Q018",
+        "L007-Q019",
+        "L007-Q020",
+        "L007-Q021",
+        "L007-Q022",
+        "L007-Q023",
+        "L007-Q024",
+        "L007-Q025",
+        "L007-E004",
+        "L007-E005"
+      ]
+    },
+    {
+      "id": "O32",
+      "official_code": "8.1",
+      "description": "Describe the functions of the parts of the human male and female reproductive systems and their regulating hormones.",
+      "source_id": "S3",
+      "locator": "Unit 8: Reproduction, 8.1",
+      "lesson_ids": [
+        "L008"
+      ],
+      "assessment_ids": [
+        "L008-Q001",
+        "L008-Q002",
+        "L008-Q003",
+        "L008-Q004",
+        "L008-Q005",
+        "L008-Q006",
+        "L008-Q007",
+        "L008-Q008",
+        "L008-Q009",
+        "L008-E001",
+        "L008-E002"
+      ]
+    },
+    {
+      "id": "O33",
+      "official_code": "8.2",
+      "description": "Describe the human menstrual cycle, emphasizing the roles of pituitary and ovarian hormones.",
+      "source_id": "S3",
+      "locator": "Unit 8: Reproduction, 8.2",
+      "lesson_ids": [
+        "L008"
+      ],
+      "assessment_ids": [
+        "L008-Q010",
+        "L008-Q011",
+        "L008-Q012",
+        "L008-Q013",
+        "L008-Q014",
+        "L008-Q015",
+        "L008-Q016",
+        "L008-Q017",
+        "L008-Q018",
+        "L008-Q019",
+        "L008-E003",
+        "L008-E004"
+      ]
+    },
+    {
+      "id": "O34",
+      "official_code": "8.3",
+      "description": "List common sexually transmitted diseases along with their causative agents and main symptoms.",
+      "source_id": "S3",
+      "locator": "Unit 8: Reproduction, 8.3",
+      "lesson_ids": [
+        "L008"
+      ],
+      "assessment_ids": [
+        "L008-Q020",
+        "L008-Q021",
+        "L008-Q022",
+        "L008-Q023",
+        "L008-Q024",
+        "L008-Q025",
+        "L008-Q026",
+        "L008-E005"
+      ]
+    },
+    {
+      "id": "O35",
+      "official_code": "9.1",
+      "description": "Describe cartilage, muscle, and bone.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.1",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q001",
+        "L009-Q002",
+        "L009-Q007",
+        "L009-E001"
+      ]
+    },
+    {
+      "id": "O36",
+      "official_code": "9.2",
+      "description": "Explain the main characteristics and functions of cartilage and bone.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.2",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q001",
+        "L009-Q002",
+        "L009-Q003",
+        "L009-Q004",
+        "L009-Q005",
+        "L009-Q006",
+        "L009-Q007",
+        "L009-E001"
+      ]
+    },
+    {
+      "id": "O37",
+      "official_code": "9.3",
+      "description": "Compare the structural and functional characteristics of smooth, cardiac, and skeletal muscles.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.3",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q008",
+        "L009-Q009",
+        "L009-Q010",
+        "L009-Q011",
+        "L009-E002"
+      ]
+    },
+    {
+      "id": "O38",
+      "official_code": "9.4",
+      "description": "Explain the ultrastructure of skeletal muscles.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.4",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q012",
+        "L009-Q013",
+        "L009-Q014",
+        "L009-Q015",
+        "L009-E003"
+      ]
+    },
+    {
+      "id": "O39",
+      "official_code": "9.5",
+      "description": "Briefly describe the process of skeletal muscle contraction.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.5",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q015",
+        "L009-Q016",
+        "L009-Q017",
+        "L009-Q018",
+        "L009-Q019",
+        "L009-Q020",
+        "L009-E003",
+        "L009-E004"
+      ]
+    },
+    {
+      "id": "O40",
+      "official_code": "9.6",
+      "description": "Classify human joints.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.6",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q021",
+        "L009-Q022",
+        "L009-Q023",
+        "L009-E005"
+      ]
+    },
+    {
+      "id": "O41",
+      "official_code": "9.7",
+      "description": "Define arthritis.",
+      "source_id": "S3",
+      "locator": "Unit 9: Support & Movement, 9.7",
+      "lesson_ids": [
+        "L009"
+      ],
+      "assessment_ids": [
+        "L009-Q024",
+        "L009-Q025",
+        "L009-Q026",
+        "L009-E005"
+      ]
+    },
+    {
+      "id": "O42",
+      "official_code": "10.1",
+      "description": "Associate patterns of inheritance with Mendel's laws.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.1",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q001",
+        "L010-Q002",
+        "L010-Q003",
+        "L010-Q004",
+        "L010-E001"
+      ]
+    },
+    {
+      "id": "O43",
+      "official_code": "10.2",
+      "description": "Explain the law of independent assortment using a suitable dihybrid cross example.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.2",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q005",
+        "L010-Q006",
+        "L010-Q007",
+        "L010-Q008",
+        "L010-Q009",
+        "L010-E001",
+        "L010-E002"
+      ]
+    },
+    {
+      "id": "O44",
+      "official_code": "10.3",
+      "description": "Describe the concepts of gene linkage and crossing over.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.3",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q010",
+        "L010-Q011",
+        "L010-Q012",
+        "L010-E002",
+        "L010-E003"
+      ]
+    },
+    {
+      "id": "O45",
+      "official_code": "10.4",
+      "description": "Explain how gene linkage counters independent assortment and how crossing over modifies progeny ratios.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.4",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q013",
+        "L010-Q014",
+        "L010-Q015",
+        "L010-Q016",
+        "L010-Q017",
+        "L010-E002",
+        "L010-E003",
+        "L010-E004"
+      ]
+    },
+    {
+      "id": "O46",
+      "official_code": "10.5",
+      "description": "Describe the concept of sex-linkage.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.5",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q018",
+        "L010-Q019",
+        "L010-E005"
+      ]
+    },
+    {
+      "id": "O47",
+      "official_code": "10.6",
+      "description": "Briefly describe the inheritance of sex-linked traits.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.6",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q019",
+        "L010-Q020",
+        "L010-Q021",
+        "L010-Q022",
+        "L010-E005"
+      ]
+    },
+    {
+      "id": "O48",
+      "official_code": "10.7",
+      "description": "Analyze the X-linked recessive inheritance of hemophilia.",
+      "source_id": "S3",
+      "locator": "Unit 10: Inheritance, 10.7",
+      "lesson_ids": [
+        "L010"
+      ],
+      "assessment_ids": [
+        "L010-Q023",
+        "L010-Q024",
+        "L010-Q025",
+        "L010-Q026",
+        "L010-E005"
+      ]
+    },
+    {
+      "id": "O49",
+      "official_code": "11.1",
+      "description": "Discuss the general structure of the human heart.",
+      "source_id": "S3",
+      "locator": "Unit 11: Circulation, 11.1",
+      "lesson_ids": [
+        "L011"
+      ],
+      "assessment_ids": [
+        "L011-Q001",
+        "L011-Q002",
+        "L011-Q003",
+        "L011-Q004",
+        "L011-Q005",
+        "L011-Q006",
+        "L011-Q007",
+        "L011-E001"
+      ]
+    },
+    {
+      "id": "O50",
+      "official_code": "11.2",
+      "description": "Describe the cardiac cycle and phases of the heartbeat.",
+      "source_id": "S3",
+      "locator": "Unit 11: Circulation, 11.2",
+      "lesson_ids": [
+        "L011"
+      ],
+      "assessment_ids": [
+        "L011-Q008",
+        "L011-Q009",
+        "L011-Q010",
+        "L011-Q011",
+        "L011-Q012",
+        "L011-Q013",
+        "L011-Q014",
+        "L011-E002",
+        "L011-E003"
+      ]
+    },
+    {
+      "id": "O51",
+      "official_code": "11.3",
+      "description": "List the structural differences and functions of arteries, veins, and capillaries.",
+      "source_id": "S3",
+      "locator": "Unit 11: Circulation, 11.3",
+      "lesson_ids": [
+        "L011"
+      ],
+      "assessment_ids": [
+        "L011-Q015",
+        "L011-Q016",
+        "L011-Q017",
+        "L011-Q018",
+        "L011-Q019",
+        "L011-Q020",
+        "L011-E004"
+      ]
+    },
+    {
+      "id": "O52",
+      "official_code": "11.4",
+      "description": "Describe the lymphatic system including lymph nodes, vessels, and lymphoid organs.",
+      "source_id": "S3",
+      "locator": "Unit 11: Circulation, 11.4",
+      "lesson_ids": [
+        "L011"
+      ],
+      "assessment_ids": [
+        "L011-Q021",
+        "L011-Q022",
+        "L011-Q023",
+        "L011-Q024",
+        "L011-Q025",
+        "L011-Q026",
+        "L011-E005"
+      ]
+    },
+    {
+      "id": "O53",
+      "official_code": "12.1",
+      "description": "Define and discuss the functions and importance of specific (adaptive) defense mechanisms.",
+      "source_id": "S3",
+      "locator": "Unit 12: Immunity, 12.1",
+      "lesson_ids": [
+        "L012"
+      ],
+      "assessment_ids": [
+        "L012-Q001",
+        "L012-Q002",
+        "L012-Q003",
+        "L012-Q004",
+        "L012-Q005",
+        "L012-Q006",
+        "L012-Q007",
+        "L012-Q008",
+        "L012-Q009",
+        "L012-Q010",
+        "L012-Q011",
+        "L012-Q012",
+        "L012-Q013",
+        "L012-Q014",
+        "L012-Q015",
+        "L012-Q016",
+        "L012-Q017",
+        "L012-Q018",
+        "L012-Q019",
+        "L012-Q020",
+        "L012-Q021",
+        "L012-Q022",
+        "L012-Q023",
+        "L012-Q024",
+        "L012-Q025",
+        "L012-Q026",
+        "L012-E001",
+        "L012-E002",
+        "L012-E003",
+        "L012-E004",
+        "L012-E005"
+      ]
+    },
+    {
+      "id": "O54",
+      "official_code": "13.1",
+      "description": "Discuss the functions of the main parts of the human respiratory system.",
+      "source_id": "S3",
+      "locator": "Unit 13: Respiration, 13.1",
+      "lesson_ids": [
+        "L013"
+      ],
+      "assessment_ids": [
+        "L013-Q001",
+        "L013-Q002",
+        "L013-Q003",
+        "L013-Q004",
+        "L013-Q005",
+        "L013-Q006",
+        "L013-Q007",
+        "L013-Q008",
+        "L013-Q009",
+        "L013-E001",
+        "L013-E002"
+      ]
+    },
+    {
+      "id": "O55",
+      "official_code": "13.2",
+      "description": "Discuss the process of gas exchange in human lungs.",
+      "source_id": "S3",
+      "locator": "Unit 13: Respiration, 13.2",
+      "lesson_ids": [
+        "L013"
+      ],
+      "assessment_ids": [
+        "L013-Q010",
+        "L013-Q011",
+        "L013-Q012",
+        "L013-Q013",
+        "L013-Q014",
+        "L013-Q015",
+        "L013-Q016",
+        "L013-Q017",
+        "L013-Q018",
+        "L013-Q025",
+        "L013-E003",
+        "L013-E004"
+      ]
+    },
+    {
+      "id": "O56",
+      "official_code": "13.3",
+      "description": "Discuss the effects of smoking on the human respiratory system.",
+      "source_id": "S3",
+      "locator": "Unit 13: Respiration, 13.3",
+      "lesson_ids": [
+        "L013"
+      ],
+      "assessment_ids": [
+        "L013-Q019",
+        "L013-Q020",
+        "L013-Q021",
+        "L013-Q022",
+        "L013-Q023",
+        "L013-Q024",
+        "L013-Q025",
+        "L013-Q026",
+        "L013-E005"
+      ]
+    },
+    {
+      "id": "O57",
+      "official_code": "14.1",
+      "description": "Describe the parts of the human digestive system.",
+      "source_id": "S3",
+      "locator": "Unit 14: Digestion, 14.1",
+      "lesson_ids": [
+        "L014"
+      ],
+      "assessment_ids": [
+        "L014-Q001",
+        "L014-Q002",
+        "L014-Q003",
+        "L014-Q004",
+        "L014-Q005",
+        "L014-Q006",
+        "L014-Q007",
+        "L014-Q008",
+        "L014-Q009",
+        "L014-Q010",
+        "L014-E001",
+        "L014-E002"
+      ]
+    },
+    {
+      "id": "O58",
+      "official_code": "14.2",
+      "description": "Explain the functions of the main parts of the digestive system including associated structures and glands.",
+      "source_id": "S3",
+      "locator": "Unit 14: Digestion, 14.2",
+      "lesson_ids": [
+        "L014"
+      ],
+      "assessment_ids": [
+        "L014-Q011",
+        "L014-Q012",
+        "L014-Q013",
+        "L014-Q014",
+        "L014-Q015",
+        "L014-Q016",
+        "L014-Q017",
+        "L014-Q018",
+        "L014-Q019",
+        "L014-Q020",
+        "L014-Q021",
+        "L014-Q022",
+        "L014-Q023",
+        "L014-Q024",
+        "L014-Q025",
+        "L014-Q026",
+        "L014-E002",
+        "L014-E003",
+        "L014-E004",
+        "L014-E005"
+      ]
+    },
+    {
+      "id": "O59",
+      "official_code": "15.1",
+      "description": "Explain the organs of the human urinary system and relate kidney structure to its function.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.1",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q001",
+        "L015-Q002",
+        "L015-Q003",
+        "L015-Q004",
+        "L015-E001"
+      ]
+    },
+    {
+      "id": "O60",
+      "official_code": "15.2",
+      "description": "Explain glomerular filtration, selective reabsorption, and tubular secretion in kidney functioning.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.2",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q005",
+        "L015-Q006",
+        "L015-Q007",
+        "L015-Q008",
+        "L015-Q012",
+        "L015-E002"
+      ]
+    },
+    {
+      "id": "O61",
+      "official_code": "15.3",
+      "description": "Justify the role of kidneys in both excretion and osmoregulation.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.3",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q009",
+        "L015-Q010",
+        "L015-Q011",
+        "L015-E003"
+      ]
+    },
+    {
+      "id": "O62",
+      "official_code": "15.4",
+      "description": "Compare the functions of the two major capillary beds in the kidney: glomerular capillaries and peritubular capillaries.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.4",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q013",
+        "L015-Q014",
+        "L015-Q015",
+        "L015-E001"
+      ]
+    },
+    {
+      "id": "O63",
+      "official_code": "15.5",
+      "description": "Explain the causes and treatments of kidney stones.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.5",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q016",
+        "L015-Q017",
+        "L015-Q018",
+        "L015-E004"
+      ]
+    },
+    {
+      "id": "O64",
+      "official_code": "15.6",
+      "description": "Outline the causes of kidney failure.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.6",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q019",
+        "L015-Q020",
+        "L015-Q021",
+        "L015-E004"
+      ]
+    },
+    {
+      "id": "O65",
+      "official_code": "15.7",
+      "description": "Describe thermoregulation and explain its physiological necessity.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.7",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q022",
+        "L015-Q023",
+        "L015-Q024",
+        "L015-E005"
+      ]
+    },
+    {
+      "id": "O66",
+      "official_code": "15.8",
+      "description": "List the major nitrogenous compounds excreted during excretion.",
+      "source_id": "S3",
+      "locator": "Unit 15: Homeostasis, 15.8",
+      "lesson_ids": [
+        "L015"
+      ],
+      "assessment_ids": [
+        "L015-Q025",
+        "L015-Q026",
+        "L015-E005"
+      ]
+    },
+    {
+      "id": "O67",
+      "official_code": "16.1",
+      "description": "Describe how biotechnologists combat health problems by producing vaccines.",
+      "source_id": "S3",
+      "locator": "Unit 16: Biotechnology, 16.1",
+      "lesson_ids": [
+        "L016"
+      ],
+      "assessment_ids": [
+        "L016-Q001",
+        "L016-Q002",
+        "L016-Q003",
+        "L016-Q004",
+        "L016-Q005",
+        "L016-Q006",
+        "L016-Q007",
+        "L016-Q008",
+        "L016-E001"
+      ]
+    },
+    {
+      "id": "O68",
+      "official_code": "16.2",
+      "description": "State the role of biotechnology in disease diagnosis, including DNA/RNA probes and monoclonal antibodies.",
+      "source_id": "S3",
+      "locator": "Unit 16: Biotechnology, 16.2",
+      "lesson_ids": [
+        "L016"
+      ],
+      "assessment_ids": [
+        "L016-Q009",
+        "L016-Q010",
+        "L016-Q011",
+        "L016-Q012",
+        "L016-Q013",
+        "L016-Q014",
+        "L016-Q015",
+        "L016-Q016",
+        "L016-Q017",
+        "L016-E002",
+        "L016-E003"
+      ]
+    },
+    {
+      "id": "O69",
+      "official_code": "16.3",
+      "description": "Describe biotechnological products obtained for use in disease treatment.",
+      "source_id": "S3",
+      "locator": "Unit 16: Biotechnology, 16.3",
+      "lesson_ids": [
+        "L016"
+      ],
+      "assessment_ids": [
+        "L016-Q018",
+        "L016-Q019",
+        "L016-Q020",
+        "L016-Q021",
+        "L016-Q022",
+        "L016-Q023",
+        "L016-Q024",
+        "L016-Q025",
+        "L016-Q026",
+        "L016-E004",
+        "L016-E005"
+      ]
+    }
+  ],
+  "planned_lessons": [
+    {
+      "id": "L001",
+      "title": "Unit 1: Acellular Life (Viruses, HIV, and AIDS)",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L001.json"
+    },
+    {
+      "id": "L002",
+      "title": "Unit 2: Bioenergetics (Cellular Respiration of Proteins, Fats, and Glucose)",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L002.json"
+    },
+    {
+      "id": "L003",
+      "title": "Unit 3: Biological Molecules",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L003.json"
+    },
+    {
+      "id": "L004",
+      "title": "Unit 4: Cell Structure and Function",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L004.json"
+    },
+    {
+      "id": "L005",
+      "title": "Unit 5: Coordination and Control (Nervous and Chemical Coordination)",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L005.json"
+    },
+    {
+      "id": "L006",
+      "title": "Unit 6: Enzymes",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L006.json"
+    },
+    {
+      "id": "L007",
+      "title": "Unit 7: Evolution",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L007.json"
+    },
+    {
+      "id": "L008",
+      "title": "Unit 8: Reproduction",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L008.json"
+    },
+    {
+      "id": "L009",
+      "title": "Unit 9: Support and Movement",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L009.json"
+    },
+    {
+      "id": "L010",
+      "title": "Unit 10: Inheritance",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L010.json"
+    },
+    {
+      "id": "L011",
+      "title": "Unit 11: Circulation",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L011.json"
+    },
+    {
+      "id": "L012",
+      "title": "Unit 12: Immunity (Specific Defense Mechanisms)",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L012.json"
+    },
+    {
+      "id": "L013",
+      "title": "Unit 13: Respiration",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L013.json"
+    },
+    {
+      "id": "L014",
+      "title": "Unit 14: Digestion",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L014.json"
+    },
+    {
+      "id": "L015",
+      "title": "Unit 15: Homeostasis (Urinary System, Thermoregulation, and Excretion)",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L015.json"
+    },
+    {
+      "id": "L016",
+      "title": "Unit 16: Biotechnology and Health Care",
+      "filename": "PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L016.json"
+    }
+  ],
+  "unresolved_requirements": [
+    "Source S2 (Public Notice Regarding Opening of Online Registration Portal for MDCAT-2026) was not retrieved directly; verify administrative registration dates and any 2026-specific exam-day rules.",
+    "Unit 2 (Bioenergetics) in the indexed Final 26-05-2025 PDF shows only outcome 2.1 (respiration of proteins/fats correlated with glucose), whereas an earlier draft included photosynthesis outcomes (2.1-2.3). Visually inspect the official PDF page 2 of S3 to confirm whether photosynthesis was intentionally omitted in the final 26-05-2025 release.",
+    "Unit 5 (Coordination & Control) heading mentions 'Nervous & Chemical Coordination', while indexed outcomes 5.1-5.7 list receptors, neurons, nerve impulse, reflexes, and brain. Visually inspect S3 page 3 to confirm whether any endocrine/hormone outcomes (5.8+) appear in the final PDF.",
+    "Exact full difficulty split (Easy/Moderate/Hard percentages) in S4 was partially truncated in search snippets (~15% hard verified); confirm exact Easy and Moderate percentages directly from S4."
+  ],
+  "coverage_audit": {
+    "official_outcomes_identified": 69,
+    "outcomes_with_teaching_and_assessment": 69,
+    "missing_outcome_ids": [],
+    "self_checked": true,
+    "independently_reviewed": false
+  },
+  "mock_blueprint": {
+    "mock_ready": false,
+    "rules": [
+      {
+        "rule": "Total MCQs: 180 (Paper-based OMR)",
+        "source_id": "S3"
+      },
+      {
+        "rule": "Duration: 3 hours (180 minutes)",
+        "source_id": "S3"
+      },
+      {
+        "rule": "Biology section weightage: 45% (81 MCQs)",
+        "source_id": "S3"
+      },
+      {
+        "rule": "Other sections: Chemistry 25% (45), Physics 20% (36), English 5% (9), Logical Reasoning 5% (9)",
+        "source_id": "S3"
+      },
+      {
+        "rule": "Negative marking: None (0 deduction for wrong/blank answers)",
+        "source_id": "S3"
+      },
+      {
+        "rule": "Minimum pass marks: 55% for Medical College Admission (MBBS), 50% for Dental College Admission (BDS)",
+        "source_id": "S3"
+      },
+      {
+        "rule": "Difficulty mix includes ~15% hard questions (exact Easy/Moderate split pending full S4 check)",
+        "source_id": "S4"
+      }
+    ],
+    "remaining_requirements": [
+      "Confirm exact Easy and Moderate difficulty percentages directly from S4.",
+      "Deliver and independently review all 16 Biology lessons (L001-L016) with complete outcome-mapped MCQ banks.",
+      "Deliver and independently review the other four PMDC_MDCAT_2026 courses (Chemistry, Physics, English, Logical Reasoning) for full 180-MCQ mock assembly."
+    ]
+  },
+  "continuation": {
+    "completed_lesson_ids": [
+      "L001",
+      "L002",
+      "L003",
+      "L004",
+      "L005",
+      "L006",
+      "L007",
+      "L008",
+      "L009",
+      "L010",
+      "L011",
+      "L012",
+      "L013",
+      "L014",
+      "L015",
+      "L016"
+    ],
+    "next_lesson_id": null,
+    "course_finished": false,
+    "draft_intake_complete": true,
+    "next_action": "Cross-lesson academic review, source reconciliation and publication-readiness checks"
+  }
+}

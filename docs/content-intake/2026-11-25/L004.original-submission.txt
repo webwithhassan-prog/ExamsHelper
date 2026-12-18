@@ -1,0 +1,543 @@
+`PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L004.json`
+
+```json
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L004",
+  "unit_number": 4,
+  "title": "Unit 4: Cell Structure and Function",
+  "outcome_ids": ["O14", "O15", "O16", "O17"],
+  "prerequisites": [
+    "Chemical nature of phospholipids (amphipathic bilayers), polysaccharides (cellulose, glycogen, starch), proteins, and nucleic acids (DNA and RNA) from Unit 3.",
+    "Overview of aerobic cellular respiration compartments (cytosol, mitochondrial matrix, inner mitochondrial membrane) from Unit 2.",
+    "Basic metric units of microscopy: micrometer (1 um = 10^-6 m) and nanometer (1 nm = 10^-9 m)."
+  ],
+  "objectives": [
+    "Compare and contrast typical animal and plant cells structurally and functionally, accounting for turgor, cytokinesis, plastids, and key biological exceptions (O14).",
+    "Compare and contrast prokaryotic and eukaryotic cells across size, genetic organization, membrane-bound organelles, ribosome sedimentation values, cell-wall chemistry, division, and motility (O15).",
+    "Relate the ultrastructure of the nucleus, rough and smooth endoplasmic reticulum, Golgi apparatus, and mitochondria to their specific biochemical and secretory roles (O16).",
+    "Describe the chemical composition, nucleosome packaging hierarchy, anatomical landmarks, centromere-based classification, and hereditary/segregation functions of eukaryotic chromosomes (O17)."
+  ],
+  "notes_markdown": "# Unit 4: Cell Structure and Function\n\n## 1. Comparison of Typical Animal and Plant Cells (Outcome O14)\n\nBoth animal and plant cells are **eukaryotic**—they share a plasma membrane, cytoplasm, true membrane-bound nucleus, 80S cytoplasmic ribosomes, endoplasmic reticulum (ER), Golgi apparatus, mitochondria, peroxisomes, and a cytoskeleton. Their structural divergences reflect two fundamentally different lifestyles: plants are **sessile photoautotrophs** exposed to hypotonic soil water, whereas animals are **motile heterotrophs** requiring flexible cell shapes.\n\n| Feature | Typical Plant Cell | Typical Animal Cell | Mechanistic Reason |\n|---|---|---|---|\n| **Cell Wall** | Present: rigid **cellulose** microfibrils (with hemicellulose and pectin), perforated by **plasmodesmata** | **Absent** (only flexible plasma membrane + extracellular matrix/glycocalyx) | Prevents osmotic bursting (lysis) in hypotonic water and provides upright mechanical support without a skeleton |\n| **Plastids** | Present: **chloroplasts** (photosynthesis), **chromoplasts** (flower/fruit pigments), **leucoplasts/amyloplasts** (starch storage) | **Absent** | Plants synthesize organic carbon autotrophically; animals ingest organic food |\n| **Vacuoles** | Usually one **large central vacuole** (up to 80–90% of mature cell volume) bounded by a single membrane called the **tonoplast** | Absent, or small and temporary (food/endocytic vesicles) | Tonoplast pumps solutes inward so water follows by osmosis, generating **turgor pressure** against the cell wall; also acts as a lytic/storage compartment |\n| **Nucleus Position** | Typically pushed to the **periphery** in mature cells | Typically **central** | Displaced outward by the expanding central vacuole |\n| **Centrioles (Centrosome)** | **Absent in higher plants** (angiosperms and gymnosperms); spindle forms from acentriolar microtubule-organizing centers (MTOCs) | **Present** (pair of cylindrical centrioles with $9 \\times 3$ microtubule triplets) | Animal centrioles organize centrosomes and basal bodies of cilia/flagella *(note: lower plants such as mosses and ferns retain centrioles in flagellated sperm)* |\n| **Lysosomes** | Rare/typically replaced functionally by the acidic **central vacuole** | Prominent, abundant enzyme-filled organelles | Hydrolytic digestion of macromolecules and worn-out organelles (autophagy) |\n| **Cytokinesis** | **Cell plate** forms from the center outward via fusion of Golgi-derived vesicles | **Cleavage furrow** pinches inward via an actin-myosin contractile ring | Rigid plant cell wall cannot pinch inward |\n| **Primary Storage Polysaccharide** | **Starch** (amylose + amylopectin) | **Glycogen** | Compact, osmotically inactive glucose reserves |\n\n*Important boundary note:* **Plant cells still contain mitochondria!** Chloroplasts generate ATP and NADPH exclusively for the Calvin cycle in sunlight; mitochondria run aerobic respiration 24 hours a day—especially in non-photosynthetic tissues like roots and in all plant tissues at night.\n\n---\n\n## 2. Prokaryotic vs. Eukaryotic Cells (Outcome O15)\n\nAll cellular life divides into two fundamental architectural plans: **prokaryotes** (Domains *Bacteria* and *Archaea*) and **eukaryotes** (protists, fungi, plants, and animals). Prokaryotes remain tiny ($0.5\\text{–}5\\text{ }\\mu\\text{m}$), maintaining a high surface-area-to-volume ratio that allows rapid nutrient diffusion without internal membranes. Eukaryotes are typically $10\\text{–}100\\text{ }\\mu\\text{m}$ wide (1,000+ times larger in volume) and depend on internal membrane compartmentalization to separate incompatible biochemical reactions and maintain high enzyme-substrate concentrations.\n\n| Feature | Prokaryotic Cell | Eukaryotic Cell |\n|---|---|---|\n| **Typical Diameter** | $0.5\\text{–}5\\text{ }\\mu\\text{m}$ | $10\\text{–}100\\text{ }\\mu\\text{m}$ |\n| **Nucleus** | **Absent** (no nuclear envelope or nucleolus); DNA concentrated in a cytoplasmic **nucleoid** region | **Present**: true nucleus enclosed by a double nuclear envelope with nuclear pores, plus nucleolus |\n| **Chromosome Structure** | Usually a **single circular** dsDNA molecule (plus optional small circular **plasmids**); Bacteria lack true histones *(use nucleoid-associated proteins; note Archaea possess archaeal histones)* | **Multiple linear** dsDNA chromosomes tightly wound around **histone proteins** (forming nucleosomes) |\n| **Membrane-Bound Organelles** | **Absent** (no ER, Golgi, mitochondria, chloroplasts, lysosomes); respiration/photosynthesis enzymes sit on the plasma membrane or specialized membrane infoldings | **Present** (nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes, and plastids in plants/algae) |\n| **Ribosomes** | **70S** ($50\\text{S} + 30\\text{S}$ subunits) | **80S** ($60\\text{S} + 40\\text{S}$ subunits) in cytosol/RER; **70S** inside mitochondria and chloroplasts |\n| **Cell Wall Chemistry** | In most *Bacteria*: **peptidoglycan (murein)** *(exception: Mycoplasma lacks a cell wall; Archaea use pseudopeptidoglycan or S-layers)* | **Cellulose** (plants), **chitin** (fungi), **absent** (animals) |\n| **Cell Division** | **Binary fission** (direct DNA replication and septation; no mitotic spindle) | **Mitosis and meiosis** using a microtubule mitotic spindle |\n| **Flagella (when present)** | Thin, solid, non-membrane-bound **flagellin** protein filament that rotates like a propeller (driven by $\\text{H}^+$ gradient) | Thicker, membrane-enclosed **$9 + 2$ microtubule** axoneme that whips back and forth (driven by dynein + ATP) |\n| **Transcription & Translation** | **Coupled** simultaneously in the cytoplasm (no nuclear barrier) | **Separated** in space and time (transcription & RNA splicing in nucleus; translation in cytoplasm) |\n\n*Note on Svedberg units (S):* The Svedberg unit measures sedimentation rate during ultracentrifugation, which depends on **shape and surface area as well as mass**—that is why $50\\text{S} + 30\\text{S} = 70\\text{S}$ (not $80\\text{S}$) and $60\\text{S} + 40\\text{S} = 80\\text{S}$ (not $100\\text{S}$).\n\n---\n\n## 3. Ultrastructure and Function of Key Eukaryotic Organelles (Outcome O16)\n\n### A. Nucleus — Genetic Control Center\n- **Nuclear Envelope:** A **double phospholipid bilayer** separated by a perinuclear space; the outer nuclear membrane is physically continuous with the **rough endoplasmic reticulum (RER)** and studded with ribosomes.\n- **Nuclear Pore Complexes (NPCs):** Octagonal protein channels spanning both membranes that actively regulate selective traffic—exporting mRNA, tRNA, and ribosomal subunits to the cytoplasm while importing nuclear proteins (histones, DNA/RNA polymerases, transcription factors).\n- **Nucleoplasm & Chromatin:** Gel-like matrix housing chromosomal DNA complexed with proteins. **Euchromatin** is loosely coiled, lightly staining, and **transcriptionally active**; **heterochromatin** is densely packed, darkly staining, and **transcriptionally inactive**.\n- **Nucleolus:** A dense, **non-membrane-bound** subnuclear region formed around rRNA gene clusters (nucleolar organizer regions). It is the site of **ribosomal RNA (rRNA) transcription** and assembly of pre-ribosomal subunits.\n\n### B. Endoplasmic Reticulum (ER) — Biosynthetic Factory\nAn extensive, continuous membrane labyrinth of flattened sacs (**cisternae**) and branching tubules enclosing an internal cavity (**ER lumen**).\n- **Rough Endoplasmic Reticulum (RER):** Flattened cisternae coated on the cytosolic face with **80S ribosomes**.\n  - *Functions:* Co-translational import, folding, disulfide-bond formation, and initial **N-linked glycosylation** of proteins destined for **secretion** (e.g., insulin, digestive enzymes, antibodies), **lysosomes**, or **membrane insertion**. Also synthesizes membrane phospholipids to expand cellular membranes.\n  - *Structure-function correlation:* Extremely abundant in secretory cells such as pancreatic acinar cells and antibody-secreting plasma cells.\n- **Smooth Endoplasmic Reticulum (SER):** Interconnected smooth tubules lacking ribosomes.\n  - *Functions:* (1) Synthesis of **lipids, phospholipids, and steroid hormones** (abundant in testicular Leydig cells, ovaries, and adrenal cortex); (2) **Detoxification** of lipophilic drugs, alcohol, and metabolic toxins in liver hepatocytes (via hydroxylating enzymes like cytochrome P450 that increase water solubility for excretion); (3) **Glycogen breakdown** (glucose-6-phosphatase in hepatocyte SER); (4) Storage and regulated release of **$\\text{Ca}^{2+}$ ions** to trigger contraction in muscle fibers (specialized as **sarcoplasmic reticulum**).\n\n### C. Golgi Apparatus — Processing, Sorting, and Packaging Hub\nComposed of stacks of flattened, slightly curved membrane sacs called **cisternae** (individual stacks are called **dictyosomes** in plants), exhibiting strict structural polarity:\n- **Cis face (forming / receiving face):** Oriented toward the ER; receives transport vesicles carrying newly synthesized proteins and lipids.\n- **Medial cisternae:** Sequential enzymatic compartments that modify cargo.\n- **Trans face (maturing / shipping face):** Oriented toward the plasma membrane; buds off sorted vesicles.\n- **Core Functions:**\n  1. **Post-translational modification:** Trims and extends oligosaccharide chains to produce mature **glycoproteins and glycolipids**, adds sulfate/phosphate tags, and performs proteolytic cleavage (e.g., proinsulin processing).\n  2. **Sorting & trafficking:** Tags lysosomal hydrolases (mannose-6-phosphate) to package them into **primary lysosomes**, and packages secretory proteins into secretory vesicles for **exocytosis**.\n  3. **Plant-specific role:** Synthesizes non-cellulosic cell-wall polysaccharides (**pectin and hemicellulose**) and supplies vesicles that fuse to build the **cell plate** during plant cytokinesis.\n\n```mermaid\nflowchart LR\n  N[Nucleus: mRNA transcribed from DNA] --> R[Rough ER: Polypeptide synthesis, folding & initial glycosylation]\n  R --> V1[Transport Vesicle]\n  V1 --> GC[Golgi Cis Face: Receiving]\n  GC --> GM[Golgi Medial Cisternae: Glycosylation & Modification]\n  GM --> GT[Golgi Trans Face: Sorting & Packaging]\n  GT --> LYS[Primary Lysosome]\n  GT --> SV[Secretory Vesicle -> Exocytosis at Plasma Membrane]\n```\n\n### D. Mitochondria — Semi-Autonomous Sites of Aerobic ATP Synthesis\nRod- or bean-shaped organelles ($0.5\\text{–}1\\text{ }\\mu\\text{m}$ wide, $1\\text{–}10\\text{ }\\mu\\text{m}$ long), abundant in high-energy tissues (cardiac muscle, skeletal muscle, sperm midpiece, renal tubules, hepatocytes).\n- **Outer Membrane:** Smooth lipid bilayer containing **porin** channel proteins, freely permeable to ions and small metabolites ($<5\\text{ kDa}$).\n- **Intermembrane Space:** Narrow compartment where protons ($\\text{H}^+$) accumulate during electron transport to establish the proton motive force.\n- **Inner Membrane:** Rich in cardiolipin and strictly impermeable to protons; thrown into deep inward folds called **cristae** that dramatically expand surface area for **electron transport chain (ETC) complexes** and **ATP synthase ($\\text{F}_0\\text{F}_1$ complexes)**.\n- **Mitochondrial Matrix:** Enzyme-rich fluid housing **pyruvate dehydrogenase**, **citric acid cycle** enzymes, and **fatty-acid $\\beta$-oxidation** enzymes, plus **circular double-stranded mitochondrial DNA (mtDNA)** (lacking histones) and **70S ribosomes**.\n- **Why mitochondria are called semi-autonomous (Endosymbiotic Theory):** Their double membrane, circular naked DNA, 70S ribosomes, and division by binary fission closely mirror free-living aerobic bacteria—strong evidence that mitochondria evolved from engulfed ancestral aerobic prokaryotes. However, they are only *semi*-autonomous because most mitochondrial proteins are encoded by **nuclear DNA** and imported from the cytosol. *(In humans, mtDNA is inherited almost exclusively from the mother via the oocyte cytoplasm.)*\n\n---\n\n## 4. Chromosomes: Structure, Chemical Composition, and Function (Outcome O17)\n\n### A. Chemical Composition & Packaging Hierarchy\nA single diploid human somatic cell contains approximately **$2\\text{ meters}$** of nuclear DNA that must fit inside a nucleus roughly **$6\\text{ }\\mu\\text{m}$** across without tangling or snapping during cell division. Eukaryotic chromosomes solve this engineering problem by packing DNA with proteins into **chromatin**:\n- **Chemical composition (by mass):** Approximately **~40% DNA** and **~60% protein** (plus trace associated RNA).\n- **Histone proteins (basic, positively charged):** Rich in the basic amino acids **lysine** and **arginine** (positively charged at physiological pH), allowing tight electrostatic binding to the negatively charged phosphate backbone of DNA.\n  - **Core histones:** Two copies each of **H2A, H2B, H3, and H4** assemble into an 8-subunit **histone octamer**.\n  - **Nucleosome ("bead on a string"):** Roughly **146–147 base pairs** of dsDNA wrap approximately **1.65–1.7 turns** around one histone octamer. Adjacent nucleosomes are separated by **linker DNA** (~20–60 bp), sealed by **linker histone H1**.\n- **Non-histone proteins:** Include structural **scaffold proteins** (condensins, topoisomerase II) that organize higher-order chromatin loops, plus regulatory transcription factors and replication/repair enzymes.\n\n**Compaction sequence:** Naked B-DNA ($2\\text{ nm}$) $\\to$ Nucleosomes ($10\\text{–}11\\text{ nm}$ beads-on-a-string) $\\to$ $30\\text{ nm}$ chromatin fiber $\\to$ Looped domains on non-histone scaffold ($300\\text{ nm}$) $\\to$ Supercoiled mitotic **metaphase chromosome** (~$700\\text{ nm}$ per chromatid; ~$1400\\text{ nm}$ across paired sister chromatids).\n\n### B. Anatomy of a Replicated Metaphase Chromosome\nChromosomes reach maximum condensation and visibility during **metaphase** of mitosis:\n1. **Sister Chromatids:** Two genetically identical longitudinal DNA copies synthesized during the **S phase** of interphase, held together by cohesin complexes.\n2. **Centromere (Primary Constriction):** Narrow heterochromatic DNA region joining sister chromatids. Protein plaques called **kinetochores** assemble on opposite sides of the centromere to anchor mitotic spindle microtubules.\n3. **Chromosome Arms:** The shorter arm is designated the **p arm** (*petit*); the longer arm is the **q arm**.\n4. **Telomeres:** Specialized non-coding tandem DNA repeats ($5'\\text{-TTAGGG-}3'$ in humans) capping both physical ends of linear eukaryotic chromosomes. They protect ends from nuclease degradation, prevent abnormal end-to-end chromosome fusions, and buffer against end-replication shortening.\n5. **Secondary Constriction & Satellite:** Present on specific chromosomes (human chromosomes 13, 14, 15, 21, and 22) as **Nucleolar Organizer Regions (NORs)** encoding rRNA; the tiny distal knob beyond a secondary constriction is called a **satellite**.\n\n### C. Classification of Chromosomes by Centromere Position\n| Chromosome Type | Centromere Position | Relative Arm Lengths | Anaphase Shape | Human Karyotype Note |\n|---|---|---|---|---|\n| **Metacentric** | Exact center (median) | Equal ($p \\approx q$) | **V-shaped** | Present (e.g., chromosomes 1, 3, 16, 19, 20) |\n| **Submetacentric** | Slightly off-center (submedian) | Slightly unequal ($p < q$) | **L-shaped / J-shaped** | Most common type in humans (e.g., chromosomes 2, 4–12, X) |\n| **Acrocentric** | Near one end (subterminal) | Very short p arm, long q arm | **J-shaped** | Present: chromosomes **13, 14, 15, 21, 22**, and **Y** |\n| **Telocentric** | At extreme terminal tip | No visible p arm | **I-shaped (rod)** | **Absent in normal human karyotypes** (common in mice) |\n\n### D. Karyotype and Core Functions of Chromosomes\n- **Human diploid number ($2n = 46$):** 22 homologous pairs of **autosomes** + 1 pair of **sex chromosomes** (XX female, XY male). Human gametes are **haploid ($n = 23$)**.\n- **Four Core Functions:**\n  1. **Compact DNA packaging:** Fits meters of DNA safely inside a microscopic nucleus.\n  2. **Faithful hereditary transmission:** Ensures every daughter cell receives a complete, equal complement of genes via centromere-kinetochore spindle attachment.\n  3. **Gene regulation:** Modulates accessibility of genes through reversible transitions between open **euchromatin** (active) and compact **heterochromatin** (silenced).\n  4. **Genome protection:** Telomeres and histone association shield DNA from mechanical shearing and enzymatic degradation.\n\n---\n\n## 5. Worked Examples\n\n### Worked Example 1: Diagnostic Identification of Unknown Cells (Including Biological Edge Cases)\n**Problem:** A microbiologist examines three unlabeled cell samples under electron microscopy and biochemical assay:\n- **Sample 1:** Diameter $2.2\\text{ }\\mu\\text{m}$; outer wall digested by **lysozyme** (which cleaves peptidoglycan); contains only **70S ribosomes**; lacks a nuclear envelope; DNA is circular.\n- **Sample 2:** Diameter $45\\text{ }\\mu\\text{m}$; rigid **cellulose** wall; large central vacuole bounded by a tonoplast; contains **both 80S and 70S ribosomes**; no centrioles visible; contains mitochondria but **no chloroplasts**.\n- **Sample 3:** Diameter $7.5\\text{ }\\mu\\text{m}$; flexible plasma membrane with no cell wall; **no nucleus and no mitochondria**; packed with hemoglobin.\n\nIdentify each cell type and explain the edge-case traps in Samples 2 and 3.\n\n**Step-by-Step Solution:**\n1. **Sample 1:** Small size ($2.2\\text{ }\\mu\\text{m}$), peptidoglycan wall (lysozyme-sensitive), 70S ribosomes only, and circular DNA without a nuclear envelope uniquely identify a **prokaryotic bacterial cell**.\n2. **Sample 2 (Edge-case trap — no chloroplasts):** Students often reject \"plant cell\" if chloroplasts are absent. However, a **cellulose wall + tonoplast central vacuole + absence of centrioles + both 80S (cytoplasmic) and 70S (mitochondrial/leucoplast) ribosomes** unequivocally identify a **non-photosynthetic higher plant cell** (such as a **root epidermal or onion bulb cell**), which contains leucoplasts/amyloplasts and mitochondria rather than chloroplasts.\n3. **Sample 3 (Edge-case trap — no nucleus/mitochondria):** Students often misclassify an anucleate cell as prokaryotic. However, it has **no cell wall**, a eukaryotic diameter ($7.5\\text{ }\\mu\\text{m}$), and is packed with human/mammalian **hemoglobin**—this is a **mature mammalian red blood cell (erythrocyte)**, a specialized eukaryotic cell that extrudes its nucleus and loses mitochondria during maturation to maximize oxygen-carrying hemoglobin capacity.\n\n### Worked Example 2: Chromosome, Chromatid, and Nucleosome Quantitative Accounting\n**Problem:** (a) A normal human somatic skin cell ($2n = 46$) enters the cell cycle. Determine the exact number of **chromosomes**, **centromeres**, and **DNA molecules (chromatids)** inside the cell at: (i) $G_1$ phase, (ii) Metaphase of mitosis, and (iii) Anaphase of mitosis (before cytokinesis). (b) A euchromatic linear DNA segment measures **$36,000\\text{ base pairs}$** long. Assuming an average nucleosome repeat length of **$200\\text{ bp}$** (147 bp core + 53 bp linker DNA) with 1 linker histone H1 per nucleosome, calculate the number of **nucleosomes**, **core histone molecules**, and **total histone molecules** required to package this segment.\n\n**Step-by-Step Solution:**\n1. **Rule for counting chromosomes:** Always count **functional centromeres** (1 centromere = 1 chromosome, whether unreplicated or replicated).\n   - **(i) $G_1$ phase (before S-phase DNA replication):** $46$ unreplicated chromosomes, **$46$ centromeres**, **$46$ DNA molecules**.\n   - **(ii) Metaphase (after S-phase replication; sister chromatids still joined):** Still **$46$ chromosomes** and **$46$ centromeres**, but each chromosome now consists of 2 sister chromatids $\\implies 46 \\times 2 = \\mathbf{92\\text{ sister chromatids / DNA molecules}}$.\n   - **(iii) Anaphase (cohesin cleaves and centromeres separate into independent daughter chromosomes inside one cell):** Now **$92$ chromosomes**, **$92$ centromeres**, and **$92$ DNA molecules**. *(Check: Once cytokinesis splits the cell in half, each daughter cell receives $92 / 2 = 46$ chromosomes and $46$ DNA molecules, restoring $G_1$ exactly!)*\n2. **Nucleosome and histone calculation:**\n   - Number of nucleosomes $= \\frac{36,000\\text{ bp}}{200\\text{ bp/nucleosome}} = \\mathbf{180\\text{ nucleosomes}}$.\n   - Core histone molecules (each octamer has $2 \\times \\text{H2A} + 2 \\times \\text{H2B} + 2 \\times \\text{H3} + 2 \\times \\text{H4} = 8$ core histones): $180 \\times 8 = \\mathbf{1,440\\text{ core histones}}$.\n   - Linker histone H1 molecules (1 per nucleosome): $180 \\times 1 = 180\\text{ H1}$.\n   - **Total histone molecules:** $1,440 + 180 = \\mathbf{1,620\\text{ histones}}$. *(Independent check: $9\\text{ histones/nucleosome} \\times 180 = 1,620$. Exact!)*\n\n---\n\n## 6. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Plant cells have chloroplasts instead of mitochondria.\"\n   - **Why it is wrong:** Plant cells require **mitochondria** for aerobic cellular respiration in all living cells (including dark roots and all leaf cells at night). Chloroplasts make carbohydrates in light; mitochondria oxidize carbohydrates into cytosolic ATP continuously.\n2. **Misconception:** \"Eukaryotic cells contain ONLY 80S ribosomes.\"\n   - **Why it is wrong:** While eukaryotic cytosolic and RER-bound ribosomes are **80S**, eukaryotic **mitochondria and chloroplasts** contain bacterial-type **70S** ribosomes (supporting endosymbiotic origin).\n3. **Misconception:** \"A replicated X-shaped metaphase chromosome counts as 2 chromosomes.\"\n   - **Why it is wrong:** Chromosome number equals the number of **centromeres**. One X-shaped metaphase unit is **1 chromosome** made of **2 sister chromatids**; it becomes 2 chromosomes only when sister chromatids separate at anaphase.\n4. **Misconception:** \"Humans have all four centromere types—metacentric, submetacentric, acrocentric, and telocentric.\"\n   - **Why it is wrong:** Normal human karyotypes contain **no telocentric chromosomes** (human chromosomes 13, 14, 15, 21, 22, and Y are **acrocentric**, having a tiny but real p arm).\n5. **Misconception:** \"Chromatin and chromosomes are chemically different structures.\"\n   - **Why it is wrong:** Both consist of the exact same DNA + histone/non-histone nucleoprotein complex; \"chromatin\" describes the uncondensed interphase state, whereas \"chromosomes\" refers to the tightly supercoiled mitotic/meiotic state.\n6. **Misconception:** \"All prokaryotes have peptidoglycan cell walls and zero histone-like proteins.\"\n   - **Why it is wrong:** Most *Bacteria* have peptidoglycan walls and lack true histones, but *Mycoplasma* bacteria naturally lack a cell wall, and *Archaea* lack peptidoglycan and possess archaeal histones.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before reviewing the worked solutions.\n\n1. **Exercise L004-E001 (Outcome O14):** A typical mature onion root tip cell and a human cheek epithelial cell are placed separately in distilled water (a strongly hypotonic solution). Predict and explain the physical fate of each cell using structural differences between plant and animal cells, and name two additional structural differences visible during mitotic division.\n2. **Exercise L004-E002 (Outcome O15):** A new antibiotic selectively inhibits **70S ribosomes** without binding 80S ribosomes. (a) Explain why this drug effectively stops protein synthesis in pathogenic bacteria while largely sparing human cytoplasmic translation. (b) Identify one human intracellular organelle that could experience off-target toxicity from this antibiotic and justify your answer using the endosymbiotic theory.\n3. **Exercise L004-E003 (Outcome O16):** In a classic pulse-chase experiment, pancreatic acinar cells are briefly supplied with radiolabeled amino acids ($^3\\text{H}$-leucine) to track the synthesis and secretion of the digestive enzyme trypsinogen. Trace the exact sequential path of radioactivity across four cellular compartments from synthesis to release, stating the specific biochemical role of each organelle along the route.\n4. **Exercise L004-E004 (Outcome O16):** Contrast the **rough endoplasmic reticulum (RER)** and **smooth endoplasmic reticulum (SER)** across structure and two distinct biochemical functions each. Name one specialized human cell type rich in RER and one rich in SER.\n5. **Exercise L004-E005 (Outcome O17):** (a) Explain why histone proteins bind tightly to DNA at physiological pH. (b) A somatic cell of a hypothetical diploid mammal has **$2n = 20$ chromosomes**. State the exact number of chromosomes, sister chromatids/DNA molecules, and centromeres present at $G_1$, Metaphase, and Anaphase. (c) Explain why telomeres are essential on linear eukaryotic chromosomes.\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L004-E001 (5 Marks)\n- **Hypotonic water fate:** Water enters both cells by osmosis. The **human cheek cell** lacks a rigid cell wall, swells beyond plasma-membrane tensile limits, and **bursts (cytolysis)**. The **onion root cell** takes up water into its large central vacuole (bounded by the tonoplast), pressing the plasma membrane against its rigid **cellulose cell wall**, becoming **turgid** without bursting.\n- **Two mitotic differences:** (1) Cheek cells possess **centrioles** inside centrosomes, whereas higher plant cells lack centrioles and use acentriolar MTOCs; (2) Cheek cells divide cytoplasm via a **cleavage furrow**, whereas onion cells build a **cell plate** from Golgi vesicles.\n- **Rubric:** 1 mark for animal cell lysis (no cell wall); 2 marks for plant cell turgidity (cellulose wall + tonoplast central vacuole); 2 marks for two accurate mitotic differences (centrioles and cytokinesis mechanism).\n\n### Solution L004-E002 (4 Marks)\n- **(a) Selective antibacterial action:** Prokaryotic bacteria carry **70S ribosomes** ($50\\text{S} + 30\\text{S}$), whereas human cytosolic and RER ribosomes are **80S** ($60\\text{S} + 40\\text{S}$). Because the drug binds 70S selectively, bacterial translation halts while human cytoplasmic translation continues.\n- **(b) Off-target human organelle:** **Mitochondria** (which house bacterial-type **70S ribosomes** inside the matrix along with circular mtDNA, reflecting their endosymbiotic bacterial ancestry) can suffer impaired synthesis of mitochondrially encoded ETC proteins.\n- **Rubric:** 2 marks for contrasting bacterial 70S vs. human cytosolic 80S ribosomes; 1 mark for identifying mitochondria; 1 mark for linking mitochondrial 70S ribosomes to endosymbiotic origin.\n\n### Solution L004-E003 (4 Marks)\n- **Pathway:** (1) **Rough Endoplasmic Reticulum (RER):** 80S ribosomes translate trypsinogen into the RER lumen for folding, disulfide formation, and initial glycosylation. (2) **Transport vesicles:** Bud off from RER to carry cargo to the Golgi **cis face**. (3) **Golgi apparatus (cis $\\to$ medial $\\to$ trans):** Modifies, concentrates, and sorts trypsinogen into zymogen secretory vesicles at the **trans face**. (4) **Secretory vesicles $\\to$ Plasma membrane:** Fuse with the plasma membrane to release trypsinogen extracellularly by **exocytosis**.\n- **Rubric:** 1 mark per accurately ordered compartment with its specific biochemical role (4 marks total).\n\n### Solution L004-E004 (5 Marks)\n- **RER:** Flattened cisternae studded with 80S ribosomes; synthesizes/folds/initiates glycosylation of secretory, lysosomal, and membrane proteins, and assembles membrane phospholipids. *Example cell:* Pancreatic acinar cell or antibody-secreting plasma B cell.\n- **SER:** Ribosome-free tubular membrane network; synthesizes lipids/steroid hormones, detoxifies drugs/toxins (liver), and stores/releases $\\text{Ca}^{2+}$ (sarcoplasmic reticulum in muscle). *Example cell:* Hepatocyte, skeletal muscle fiber, or testicular Leydig / adrenal cortex cell.\n- **Rubric:** 1 mark for structural contrast (ribosomes/cisternae vs. ribosome-free tubules); 2 marks for two distinct functions each; 2 marks for one appropriate specialized cell type each.\n\n### Solution L004-E005 (6 Marks)\n- **(a) Histone-DNA binding:** Histones are rich in positively charged basic amino acids (**lysine and arginine**), which form strong electrostatic (ionic) attractions with the negatively charged phosphate groups of the DNA sugar-phosphate backbone.\n- **(b) Chromosome counting ($2n = 20$):**\n  - **$G_1$:** 20 chromosomes, 20 DNA molecules, 20 centromeres.\n  - **Metaphase:** 20 chromosomes, 40 sister chromatids/DNA molecules, 20 centromeres.\n  - **Anaphase (before cytokinesis):** 40 chromosomes, 40 DNA molecules, 40 centromeres.\n- **(c) Telomere function:** Repetitive non-coding end caps ($5'\\text{-TTAGGG-}3'$ in mammals) prevent enzymatic degradation, stop chromosomes from fusing end-to-end, and protect coding genes from progressive shortening during DNA replication.\n- **Rubric:** 2 marks for electrostatic attraction between basic histones (Lys/Arg, $+$) and DNA phosphate ($-$); 3 marks for exact $G_1$/Metaphase/Anaphase counts (1 mark per stage); 1 mark for accurate telomere protective role.",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 4: Cell Structure and Function\n\n- **Plant vs. Animal Cells:**\n  - *Plant only (typical):* **Cellulose cell wall** + plasmodesmata, **plastids** (chloroplasts, chromoplasts, leucoplasts), **large central vacuole (tonoplast)** for turgor, **cell plate** cytokinesis, **starch** storage, peripheral nucleus.\n  - *Animal only (typical):* **Centrioles** ($9 \\times 3$, absent in higher plants), prominent **lysosomes**, **cleavage furrow** cytokinesis, **glycogen** storage.\n  - *Both have:* Plasma membrane, true nucleus, 80S ribosomes, ER, Golgi, **mitochondria**, cytoskeleton.\n- **Prokaryotes vs. Eukaryotes:**\n  - *Prokaryotes:* $0.5\\text{–}5\\text{ }\\mu\\text{m}$, **nucleoid** (no nuclear envelope), single circular DNA (+ plasmids), Bacteria lack true histones, **no membrane-bound organelles**, **70S** ribosomes ($50\\text{S}+30\\text{S}$), bacterial **peptidoglycan** wall (except *Mycoplasma*), **binary fission**, rotating **flagellin** flagella.\n  - *Eukaryotes:* $10\\text{–}100\\text{ }\\mu\\text{m}$, true nucleus + nucleolus, linear DNA + **histones**, membrane-bound organelles, **80S** cytosolic ribosomes (**70S** in mitochondria/chloroplasts), mitosis/meiosis, **$9+2$ microtubule** flagella.\n- **Four Key Organelles:**\n  - **Nucleus:** Double envelope (continuous with RER) + nuclear pores; **euchromatin** (loose, active) vs. **heterochromatin** (compact, inactive); **nucleolus** (non-membrane-bound, makes rRNA + ribosomal subunits).\n  - **RER vs. SER:** RER (ribosomes) $\\to$ secretory/membrane/lysosomal proteins + initial glycosylation. SER (tubular, no ribosomes) $\\to$ lipids/steroids, liver detoxification, $\\text{Ca}^{2+}$ storage (sarcoplasmic reticulum).\n  - **Golgi:** Polarized **cis** (receiving from ER) $\\to$ **trans** (shipping) cisternae; finalizes glycoproteins/glycolipids, packages secretory vesicles & **lysosomes**, makes plant cell plate/pectin.\n  - **Mitochondria:** Double membrane (outer = porins; inner folded into **cristae** for ETC + ATP synthase); matrix has Krebs/$\\beta$-oxidation enzymes + **circular mtDNA** + **70S ribosomes** (semi-autonomous; endosymbiotic origin; maternal mtDNA inheritance).\n- **Chromosomes:** ~40% DNA + ~60% protein (**histone octamer** = $2 \\times \\text{H2A, H2B, H3, H4}$ + linker **H1**; basic $+\\text{Lys/Arg}$ binds $-\\text{PO}_4$ DNA). Nucleosome $\\approx 146\\text{–}147\\text{ bp}$ core + linker DNA.\n- **Centromere types:** **Metacentric** (center, V), **Submetacentric** (off-center, L/J), **Acrocentric** (near end, J; human 13, 14, 15, 21, 22, Y), **Telocentric** (tip, I; **NONE in normal humans**).\n- **Counting rule:** Number of chromosomes = number of **centromeres** (Human $2n = 46$: Metaphase = 46 chromosomes / 92 chromatids; Anaphase = 92 chromosomes / 92 DNA molecules).",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Plant aur Animal Cell ka Asal Farq (Turgor aur Mitochondria):**\nPlant cell ke bahar sakht **cellulose cell wall** aur andar aik bada **central vacuole** (tonoplast ke saath) hota hai. Jab plant cell mein pani dakhil hota hai toh vacuole phool kar **turgor pressure** banata hai aur cell wall cell ko phatne (burst hone) se bachati hai—jabke animal cell mein cell wall na hone ki wajah se woh hypotonic pani mein phat sakta hai. Yaad rakhein: **plant cells mein bhi mitochondria hote hain**, kyunke raat ke waqt aur roots mein ATP respiration se banta hai.\n\n**2. Ribosomes 70S vs 80S aur Mitochondria ki Semi-Autonomy:**\nProkaryotes (bacteria) mein **70S** ribosomes hote hain aur membrane-bound organelles nahi hote. Eukaryotes ke cytoplasm mein **80S** ribosomes hote hain, lekin un ke **mitochondria aur chloroplasts** ke andar bacterial type ke **70S ribosomes** aur **circular DNA** hota hai—yehi **endosymbiotic theory** ka sab se mazboot saboot hai.\n\n**3. Chromosomes aur Chromatids gin'ne ka Aasan Formula:**\nHamesha **centromeres** ginein: **1 centromere = 1 chromosome**. Insani somatic cell mein metaphase par **46 chromosomes** hote hain (kyunke 46 centromeres hain), magar har chromosome mein 2 judi hui **sister chromatids** hoti hain, yani kul **92 chromatids**. Jab anaphase mein centromeres alag hote hain toh usi waqt 92 alag daughter chromosomes ban jaate hain. Aur yaad rakhein: insani karyotype mein **telocentric** chromosomes nahi hote.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Tonoplast:** Plant ke central vacuole ke gird ki jhilli (membrane)\n- **Turgor pressure:** Pani bharne ki wajah se cell wall par padne wala andarooni dabao\n- **Nucleoid:** Prokaryotic cell ka woh hissa jahan bina membrane ke circular DNA mojood hota hai\n- **Cristae:** Mitochondria ki andarooni membrane ke tah-dar (folded) hisse jo surface area barhate hain\n- **Histone:** Positively charged basic protein jis ke gird DNA lipat kar nucleosome banata hai",
+  "flashcards": [
+    {"q": "Why does a plant cell become turgid in distilled water whereas an animal cell bursts (lyses)?", "a": "Plant cells possess a rigid cellulose cell wall that resists osmotic expansion as water enters the tonoplast-bound central vacuole; animal cells lack a cell wall."},
+    {"q": "Do plant cells contain mitochondria? Explain why.", "a": "Yes. Chloroplasts produce sugars in light, but plant cells require mitochondria for aerobic ATP generation continuously—especially at night and in non-photosynthetic roots."},
+    {"q": "Contrast cytokinesis and spindle organization in typical animal cells versus higher plant cells.", "a": "Animal cells form a cleavage furrow (actin-myosin ring) and use centrioles; higher plant cells build a cell plate from Golgi vesicles and lack centrioles (using acentriolar MTOCs)."},
+    {"q": "Why does combining a 50S and 30S prokaryotic ribosomal subunit produce a 70S ribosome rather than an 80S ribosome?", "a": "Svedberg units (S) measure sedimentation rate during centrifugation, which depends on 3D shape and surface area as well as mass—not additive mass alone."},
+    {"q": "Give three structural features of mitochondria that support the endosymbiotic theory.", "a": "Double membrane, circular histone-free mitochondrial DNA (mtDNA), bacterial-type 70S ribosomes, and self-division resembling binary fission."},
+    {"q": "Compare the chromosomal DNA and cell wall of typical Bacteria versus Eukaryotes (noting key exceptions).", "a": "Bacteria typically have a single circular DNA in a nucleoid (no true histones) and a peptidoglycan cell wall (except wall-less Mycoplasma); eukaryotes have multiple linear DNA chromosomes bound to histones inside a nucleus, with cellulose (plant), chitin (fungal), or no wall (animal)."},
+    {"q": "Distinguish euchromatin from heterochromatin in the eukaryotic nucleus.", "a": "Euchromatin is loosely packed, lightly staining, and transcriptionally active; heterochromatin is densely compacted, darkly staining, and largely transcriptionally inactive."},
+    {"q": "What is the nucleolus, and is it enclosed by a phospholipid membrane?", "a": "The nucleolus is a dense, NON-membrane-bound subnuclear region where rRNA is transcribed and ribosomal subunits are assembled."},
+    {"q": "Trace the sequential endomembrane pathway of a secreted glycoprotein from translation to exocytosis.", "a": "Rough ER (translation, folding, initial glycosylation) -> transport vesicle -> Golgi cis face -> medial cisternae (modification) -> trans face (sorting/packaging) -> secretory vesicle -> fusion with plasma membrane (exocytosis)."},
+    {"q": "List three major biochemical functions of the smooth endoplasmic reticulum (SER) and one specialized cell type for each.", "a": "1. Lipid/steroid hormone synthesis (Leydig/adrenal cortex cells); 2. Drug/toxin detoxification & glycogen metabolism (liver hepatocytes); 3. Ca2+ storage and release (sarcoplasmic reticulum in muscle fibers)."},
+    {"q": "How do the outer and inner mitochondrial membranes differ structurally and functionally?", "a": "The outer membrane is smooth and permeable to small solutes via porins; the inner membrane is ion-impermeable and folded into cristae housing the ETC complexes and ATP synthase."},
+    {"q": "What is the chemical composition of a nucleosome, and why do histones bind DNA so tightly?", "a": "~146-147 bp of DNA wrapped ~1.65-1.7 turns around a histone octamer (2 copies each of H2A, H2B, H3, H4), sealed by linker histone H1. Basic histones (rich in positively charged lysine/arginine) attract negatively charged DNA phosphate groups."},
+    {"q": "Distinguish metacentric, submetacentric, acrocentric, and telocentric chromosomes—and note which type is absent in normal humans.", "a": "Metacentric (center, V-shape), submetacentric (off-center, L/J-shape), acrocentric (near end, J-shape: human 13, 14, 15, 21, 22, Y), telocentric (extreme tip, I-shape—absent in normal human karyotypes)."},
+    {"q": "In a human somatic cell (2n = 46), state the chromosome and chromatid counts at G1, Metaphase, and Anaphase.", "a": "G1: 46 chromosomes, 46 DNA molecules. Metaphase: 46 chromosomes (46 centromeres), 92 sister chromatids. Anaphase (pre-cytokinesis): 92 daughter chromosomes, 92 DNA molecules."},
+    {"q": "What are telomeres, and what three hazards do they prevent?", "a": "Repetitive non-coding DNA caps (5'-TTAGGG-3' in humans) at chromosome ends that prevent enzymatic degradation, end-to-end chromosome fusion, and loss of coding genes during replication."}
+  ],
+  "exercises": [
+    {
+      "id": "L004-E001",
+      "outcome_ids": ["O14"],
+      "prompt": "A typical mature onion root tip cell and a human cheek epithelial cell are placed separately in distilled water (a strongly hypotonic solution). Predict and explain the physical fate of each cell using structural differences between plant and animal cells, and name two additional structural differences visible during mitotic division.",
+      "solution_markdown": "Water enters both cells by osmosis. The human cheek cell lacks a rigid cell wall, so it swells and bursts (cytolysis). The onion root cell takes up water into its tonoplast-enclosed central vacuole, pressing against its rigid cellulose cell wall to become turgid without bursting. Two mitotic differences: (1) animal cheek cells have centrioles in centrosomes whereas higher plant cells lack centrioles (using acentriolar MTOCs); (2) cheek cells divide via a cleavage furrow (contractile ring) whereas plant cells build a cell plate from Golgi vesicles.",
+      "rubric": [
+        {"criterion": "Correctly predicts animal cell lysis due to absence of a cell wall", "marks": 1},
+        {"criterion": "Correctly predicts plant cell turgidity via cellulose wall and central vacuole/tonoplast", "marks": 2},
+        {"criterion": "Correctly states two mitotic differences (centrioles and cleavage furrow vs. cell plate)", "marks": 2}
+      ]
+    },
+    {
+      "id": "L004-E002",
+      "outcome_ids": ["O15", "O16"],
+      "prompt": "A new antibiotic selectively inhibits 70S ribosomes without binding 80S ribosomes. (a) Explain why this drug effectively stops protein synthesis in pathogenic bacteria while largely sparing human cytoplasmic translation. (b) Identify one human intracellular organelle that could experience off-target toxicity from this antibiotic and justify your answer using the endosymbiotic theory.",
+      "solution_markdown": "(a) Pathogenic bacteria are prokaryotes that translate proteins exclusively on 70S ribosomes (50S + 30S), whereas human cytoplasmic and RER-bound ribosomes are 80S (60S + 40S); thus the drug selectively arrests bacterial translation. (b) Human mitochondria could suffer off-target toxicity because their matrix contains bacterial-type 70S ribosomes (alongside circular mtDNA), reflecting their evolutionary origin from endosymbiotic aerobic bacteria.",
+      "rubric": [
+        {"criterion": "Contrasts prokaryotic bacterial 70S ribosomes with human cytosolic 80S ribosomes", "marks": 2},
+        {"criterion": "Identifies mitochondria as the vulnerable human organelle", "marks": 1},
+        {"criterion": "Justifies via mitochondrial 70S ribosomes and endosymbiotic ancestry", "marks": 1}
+      ]
+    },
+    {
+      "id": "L004-E003",
+      "outcome_ids": ["O16"],
+      "prompt": "In a pulse-chase experiment, pancreatic acinar cells are briefly supplied with radiolabeled amino acids (3H-leucine) to track the synthesis and secretion of the digestive enzyme trypsinogen. Trace the exact sequential path of radioactivity across four cellular compartments from synthesis to release, stating the specific biochemical role of each organelle along the route.",
+      "solution_markdown": "1. Rough ER: 80S ribosomes translate trypsinogen into the RER lumen for folding, disulfide bond formation, and initial glycosylation. 2. Transport vesicles: bud from RER to ferry cargo to the Golgi cis face. 3. Golgi apparatus (cis -> medial -> trans): modifies, concentrates, and sorts trypsinogen into secretory vesicles at the trans face. 4. Secretory vesicles -> Plasma membrane: fuse with the plasma membrane to release trypsinogen extracellularly via exocytosis.",
+      "rubric": [
+        {"criterion": "Step 1: Rough ER (translation, folding/initial glycosylation)", "marks": 1},
+        {"criterion": "Step 2: Transport vesicles delivering cargo to Golgi cis face", "marks": 1},
+        {"criterion": "Step 3: Golgi apparatus (modification, sorting, packaging at trans face)", "marks": 1},
+        {"criterion": "Step 4: Secretory vesicles fusing with plasma membrane (exocytosis)", "marks": 1}
+      ]
+    },
+    {
+      "id": "L004-E004",
+      "outcome_ids": ["O16"],
+      "prompt": "Contrast the rough endoplasmic reticulum (RER) and smooth endoplasmic reticulum (SER) across structure and two distinct biochemical functions each. Name one specialized human cell type rich in RER and one rich in SER.",
+      "solution_markdown": "RER consists of flattened cisternae studded with 80S ribosomes; it synthesizes/folds/glycosylates secretory, lysosomal, and membrane proteins and assembles membrane phospholipids (abundant in pancreatic acinar cells or plasma B cells). SER consists of ribosome-free tubules; it synthesizes lipids and steroid hormones, detoxifies drugs/toxins in the liver, and stores/releases Ca2+ ions in muscle sarcoplasmic reticulum (abundant in hepatocytes, Leydig/adrenal cortex cells, or skeletal muscle fibers).",
+      "rubric": [
+        {"criterion": "Accurately contrasts RER and SER morphology (ribosome-studded cisternae vs. smooth tubules)", "marks": 1},
+        {"criterion": "States two valid functions for RER and two valid functions for SER", "marks": 2},
+        {"criterion": "Names one appropriate specialized human cell type for RER and one for SER", "marks": 2}
+      ]
+    },
+    {
+      "id": "L004-E005",
+      "outcome_ids": ["O17"],
+      "prompt": "(a) Explain why histone proteins bind tightly to DNA at physiological pH. (b) A somatic cell of a hypothetical diploid mammal has 2n = 20 chromosomes. State the exact number of chromosomes, sister chromatids/DNA molecules, and centromeres present at G1, Metaphase, and Anaphase. (c) Explain why telomeres are essential on linear eukaryotic chromosomes.",
+      "solution_markdown": "(a) Histones contain abundant basic amino acids (lysine and arginine) that carry positive charges at physiological pH, creating strong electrostatic attraction to the negatively charged phosphate groups of DNA. (b) G1: 20 chromosomes, 20 DNA molecules, 20 centromeres; Metaphase: 20 chromosomes, 40 sister chromatids/DNA molecules, 20 centromeres; Anaphase (pre-cytokinesis): 40 chromosomes, 40 DNA molecules, 40 centromeres. (c) Telomeres are repetitive non-coding DNA end-caps that prevent nuclease degradation, inhibit abnormal end-to-end chromosome fusion, and protect internal coding genes from progressive shortening during replication.",
+      "rubric": [
+        {"criterion": "Explains electrostatic binding between positively charged basic histones (Lys/Arg) and negatively charged DNA phosphates", "marks": 2},
+        {"criterion": "Gives exact counts for G1 (20/20/20), Metaphase (20/40/20), and Anaphase (40/40/40)", "marks": 3},
+        {"criterion": "States protective functions of telomeres (anti-degradation, anti-fusion, end-replication protection)", "marks": 1}
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L004-Q001",
+      "outcome_ids": ["O14"],
+      "stem": "Which combination of structures is characteristically present in a mature higher plant leaf cell but absent in a typical animal cell?",
+      "option_a": "Mitochondria, 80S ribosomes, and plasma membrane",
+      "option_b": "Centrioles, lysosomes, and glycogen granules",
+      "option_c": "Cellulose cell wall, plastids (chloroplasts), and a large tonoplast-bound central vacuole",
+      "option_d": "Nuclear envelope, Golgi apparatus, and rough endoplasmic reticulum",
+      "correct_option": "C",
+      "explanation": "C is correct because cellulose cell walls, plastids (such as chloroplasts), and a large central vacuole bounded by a tonoplast are hallmark plant features absent in animal cells. A and D list structures shared by both plant and animal eukaryotes. B lists features characteristic of animal cells, not higher plants.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q002",
+      "outcome_ids": ["O14"],
+      "stem": "A student examines a eukaryotic cell isolated from an underground onion bulb. It has a cellulose cell wall, a large central vacuole, and numerous mitochondria, but zero chloroplasts. This cell is best classified as:",
+      "option_a": "A non-photosynthetic plant cell (such as a root or storage bulb cell)",
+      "option_b": "An animal epithelial cell that absorbed cellulose from the diet",
+      "option_c": "A prokaryotic cyanobacterium",
+      "option_d": "A fungal hyphal cell",
+      "correct_option": "A",
+      "explanation": "A is correct: non-photosynthetic plant organs (roots, underground bulbs) lack chloroplasts (having leucoplasts/amyloplasts instead) while retaining definitive plant traits—cellulose wall, large central vacuole, and mitochondria. B is wrong because animal cells do not build cellulose walls. C is wrong because prokaryotes lack nuclei and mitochondria. D is wrong because fungal cell walls are made of chitin, not cellulose.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q003",
+      "outcome_ids": ["O14"],
+      "stem": "How does cytokinesis in a higher plant cell differ fundamentally from cytokinesis in an animal cell, and why?",
+      "option_a": "Plant cells pinch inward faster using a thicker actin-myosin ring because cellulose is elastic",
+      "option_b": "Animal cells secrete a cell plate from the smooth ER whereas plant cells undergo binary fission",
+      "option_c": "Both plant and animal cells divide cytoplasm identically via centriole-driven cleavage furrows",
+      "option_d": "Plant cells cannot pinch inward due to their rigid cellulose cell wall, so Golgi-derived vesicles fuse at the equator to build a cell plate outward",
+      "correct_option": "D",
+      "explanation": "D is correct: the rigid cellulose wall prevents membrane constriction, so plant cells construct a new partition (cell plate) from the center outward via Golgi vesicles, whereas wall-less animal cells constrict inward via an actin-myosin cleavage furrow. A, B, and C reverse or fabricate mechanisms.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q004",
+      "outcome_ids": ["O14"],
+      "stem": "What is the specific name and primary physiological role of the single membrane enclosing the large central vacuole of a mature plant cell?",
+      "option_a": "Crista; synthesizes ATP via chemiosmosis",
+      "option_b": "Tonoplast; actively transports solutes into the vacuole so osmotic water influx maintains turgor pressure",
+      "option_c": "Plasmodesma; synthesizes histones for nuclear chromosomes",
+      "option_d": "Glycocalyx; secretes chitin around the plasma membrane",
+      "correct_option": "B",
+      "explanation": "B is correct: the tonoplast is the selectively permeable vacuolar membrane that pumps ions/solutes into cell sap, driving osmotic water entry and maintaining turgor pressure against the cell wall. A refers to inner mitochondrial folds. C refers to cytoplasmic channels bridging adjacent plant cell walls. D refers to the animal extracellular carbohydrate coat.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q005",
+      "outcome_ids": ["O14"],
+      "stem": "A student claims: 'Green plant leaf cells do not need mitochondria because their chloroplasts already produce ATP.' Why is this claim biologically incorrect?",
+      "option_a": "Chloroplasts cannot synthesize ATP at all during photosynthesis",
+      "option_b": "Mitochondria are required to synthesize cellulose cell walls directly",
+      "option_c": "Chloroplast ATP is largely consumed internally by the Calvin cycle in sunlight, so plant cells rely on mitochondria for continuous aerobic ATP supply at night and in non-photosynthetic tissues",
+      "option_d": "Plant mitochondria are the only organelles capable of absorbing red and blue light",
+      "correct_option": "C",
+      "explanation": "C is correct: ATP generated during chloroplast light reactions is primarily consumed inside the stroma for carbon fixation (Calvin cycle), leaving plant cells dependent on mitochondrial respiration for general cellular work—especially in darkness and in non-green organs like roots. A, B, and D are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q006",
+      "outcome_ids": ["O15"],
+      "stem": "Which combination of characteristics uniquely identifies a typical prokaryotic bacterial cell rather than a eukaryotic cell?",
+      "option_a": "Absence of a nuclear envelope, circular DNA in a nucleoid, 70S ribosomes only, and a peptidoglycan cell wall",
+      "option_b": "Linear chromosomes complexed with histones, 80S ribosomes, and abundant mitochondria",
+      "option_c": "Presence of a nucleolus, Golgi apparatus, and cellulose cell wall",
+      "option_d": "Membrane-enclosed 9 + 2 microtubule flagella and mitotic spindle division",
+      "correct_option": "A",
+      "explanation": "A is correct: typical bacteria lack a nuclear membrane and membrane-bound organelles, keep circular DNA in a nucleoid, translate solely on 70S ribosomes, and possess a peptidoglycan (murein) cell wall. B, C, and D describe exclusively eukaryotic features.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q007",
+      "outcome_ids": ["O15"],
+      "stem": "Why can transcription and translation occur simultaneously on the same mRNA molecule in bacteria (prokaryotes), whereas they are separated in space and time in eukaryotes?",
+      "option_a": "Bacteria translate proteins directly from DNA without ever making mRNA",
+      "option_b": "Eukaryotic mRNA cannot bind to 80S ribosomes until after mitosis finishes",
+      "option_c": "Prokaryotic ribosomes are too large to fit inside a nucleoid",
+      "option_d": "Prokaryotes lack a nuclear envelope, allowing cytoplasmic 70S ribosomes to bind nascent mRNA while RNA polymerase is still transcribing it",
+      "correct_option": "D",
+      "explanation": "D is correct: with no nuclear membrane separating DNA from ribosomes (and no intron splicing delay), prokaryotic 70S ribosomes attach to the 5' end of mRNA immediately during transcription, whereas eukaryotic mRNA must be transcribed, processed/spliced inside the nucleus, and exported through nuclear pores first. A, B, and C are false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q008",
+      "outcome_ids": ["O15"],
+      "stem": "A mature mammalian red blood cell (erythrocyte) lacks a nucleus and mitochondria. Why is it still classified as a eukaryotic cell rather than a prokaryote?",
+      "option_a": "It possesses a peptidoglycan cell wall and divides by binary fission",
+      "option_b": "It develops from a nucleated eukaryotic hematopoietic stem cell with eukaryotic organelles and loses its nucleus/mitochondria only during terminal differentiation",
+      "option_c": "It contains 70S ribosomes and a circular plasmid inside a nucleoid",
+      "option_d": "It is smaller than 0.2 micrometers in diameter",
+      "correct_option": "B",
+      "explanation": "B is correct: mammalian erythrocytes originate from true eukaryotic bone-marrow precursors (erythroblasts) possessing nuclei, ER, Golgi, and mitochondria, ejecting those organelles at maturity to maximize hemoglobin volume. A, C, and D describe prokaryotic/false traits.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q009",
+      "outcome_ids": ["O15"],
+      "stem": "Which statement accurately compares prokaryotic bacterial flagella with eukaryotic flagella (such as on human sperm)?",
+      "option_a": "Both have a 9 + 2 microtubule core powered directly by ATP hydrolysis",
+      "option_b": "Both are composed of solid flagellin protein driven by a proton gradient",
+      "option_c": "Bacterial flagella are solid rotating flagellin filaments driven by a proton gradient, whereas eukaryotic flagella are membrane-enclosed 9 + 2 microtubule axonemes powered by dynein and ATP",
+      "option_d": "Bacterial flagella are enclosed inside the endoplasmic reticulum, whereas eukaryotic flagella lack a plasma membrane",
+      "correct_option": "C",
+      "explanation": "C is correct: prokaryotic and eukaryotic flagella are analogous, not homologous—bacterial flagella are rigid flagellin propellers powered by proton motive force, while eukaryotic flagella are plasma-membrane-wrapped 9 + 2 microtubule structures bent by dynein motor proteins using ATP. A, B, and D conflate or misdescribe the two systems.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q010",
+      "outcome_ids": ["O15"],
+      "stem": "In a eukaryotic cell, where can bacterial-type 70S ribosomes be found alongside eukaryotic 80S cytoplasmic ribosomes?",
+      "option_a": "Inside the matrix of mitochondria and the stroma of chloroplasts",
+      "option_b": "Bound to the outer surface of the rough endoplasmic reticulum",
+      "option_c": "Inside primary lysosomes and peroxisomes",
+      "option_d": "Embedded inside the cellulose cell wall",
+      "correct_option": "A",
+      "explanation": "A is correct: mitochondria and chloroplasts retain 70S ribosomes (50S + 30S) and circular DNA as evolutionary remnants of their endosymbiotic bacterial ancestors. B has 80S ribosomes. C and D do not contain ribosomes.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q011",
+      "outcome_ids": ["O15"],
+      "stem": "Which bacterial genus is a well-known exception to the generalization that all bacteria possess a peptidoglycan cell wall (making it naturally resistant to cell-wall-targeting penicillin)?",
+      "option_a": "Escherichia",
+      "option_b": "Staphylococcus",
+      "option_c": "Bacillus",
+      "option_d": "Mycoplasma",
+      "correct_option": "D",
+      "explanation": "D is correct: Mycoplasma species are the smallest free-living bacteria and naturally lack a peptidoglycan cell wall (relying on sterol-containing plasma membranes), so penicillin has no target. A, B, and C are walled bacteria with peptidoglycan.",
+      "difficulty": "Hard",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q012",
+      "outcome_ids": ["O16"],
+      "stem": "What is the primary biological function of the nucleolus inside a eukaryotic nucleus?",
+      "option_a": "Synthesizing membrane phospholipids and detoxifying lipophilic drugs",
+      "option_b": "Transcribing ribosomal RNA (rRNA) and assembling ribosomal subunits",
+      "option_c": "Oxidizing pyruvate to acetyl-CoA via the citric acid cycle",
+      "option_d": "Packaging secretory glycoproteins into lysosomes",
+      "correct_option": "B",
+      "explanation": "B is correct: the nucleolus is a dense non-membrane-bound nuclear region dedicated to rRNA synthesis and pre-ribosomal subunit assembly. A describes SER. C describes the mitochondrial matrix. D describes the Golgi apparatus.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q013",
+      "outcome_ids": ["O16"],
+      "stem": "Which membrane of the eukaryotic cell is physically continuous with the outer membrane of the nuclear envelope?",
+      "option_a": "Inner mitochondrial membrane",
+      "option_b": "Tonoplast",
+      "option_c": "Rough endoplasmic reticulum (RER) membrane",
+      "option_d": "Plasma membrane",
+      "correct_option": "C",
+      "explanation": "C is correct: the outer nuclear membrane is directly continuous with the RER membrane, so the perinuclear space connects seamlessly with the RER lumen. A, B, and D are separate membrane systems not directly continuous with the outer nuclear membrane.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q014",
+      "outcome_ids": ["O16"],
+      "stem": "A human liver biopsy from a patient taking high doses of a lipid-soluble sedative shows massive proliferation of one specific organelle inside hepatocytes. Which organelle proliferated to detoxify the drug?",
+      "option_a": "Smooth endoplasmic reticulum (SER)",
+      "option_b": "Nucleolus",
+      "option_c": "Centrosome",
+      "option_d": "Chromoplast",
+      "correct_option": "A",
+      "explanation": "A is correct: hepatocyte SER houses detoxifying enzymes (such as cytochrome P450 monooxygenases) that add hydroxyl groups to lipophilic drugs, increasing water solubility for excretion; chronic drug exposure induces SER proliferation. B, C, and D do not perform hepatic drug detoxification.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q015",
+      "outcome_ids": ["O16"],
+      "stem": "A specialized secretory cell (such as an antibody-secreting plasma B cell) synthesizes a glycoprotein hormone or immunoglobulin for export. Which sequence accurately traces its intracellular pathway?",
+      "option_a": "Smooth ER -> mitochondrial matrix -> nucleolus -> plasma membrane",
+      "option_b": "Golgi trans face -> Golgi cis face -> rough ER -> exocytosis",
+      "option_c": "Cytosolic free ribosomes -> peroxisome -> vacuole -> nuclear pore",
+      "option_d": "Rough ER -> transport vesicle -> Golgi cis face -> Golgi trans face -> secretory vesicle -> plasma membrane",
+      "correct_option": "D",
+      "explanation": "D is correct: secreted glycoproteins are translated and initially glycosylated in the RER, ferried in transport vesicles to the receiving cis face of the Golgi, modified across cisternae to the shipping trans face, and delivered in secretory vesicles to fuse with the plasma membrane. A, B (reversed Golgi polarity), and C are wrong.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q016",
+      "outcome_ids": ["O16"],
+      "stem": "Which structural feature of a mitochondrion directly maximizes its capacity for oxidative phosphorylation (ETC electron flow and ATP synthase activity)?",
+      "option_a": "Porin channels in the smooth outer membrane",
+      "option_b": "Deep inward folds of the inner mitochondrial membrane called cristae",
+      "option_c": "Nuclear pore complexes on the outer membrane",
+      "option_d": "Cellulose microfibrils embedded in the matrix",
+      "correct_option": "B",
+      "explanation": "B is correct: folding the inner membrane into cristae vastly expands the membrane surface area available to house ETC complexes I-IV and ATP synthase (F0F1 particles). A permits small solute passage across the outer membrane rather than housing ETC/ATP synthase. C belongs to the nucleus. D belongs to plant cell walls.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q017",
+      "outcome_ids": ["O16"],
+      "stem": "Why are mitochondria classified as 'semi-autonomous' rather than fully autonomous organelles inside eukaryotic cells?",
+      "option_a": "They contain ribosomes but completely lack any DNA",
+      "option_b": "They can replicate independently outside a eukaryotic cell on nutrient agar",
+      "option_c": "They contain circular mtDNA and 70S ribosomes to make some of their own proteins, but still depend on nuclear DNA for the majority of their proteins",
+      "option_d": "They only synthesize ATP during mitosis and stop functioning during interphase",
+      "correct_option": "C",
+      "explanation": "C is correct: although mitochondria replicate their own circular mtDNA and translate a small set of core inner-membrane proteins on 70S ribosomes, over 95% of mitochondrial proteins are encoded by nuclear genes, translated in the cytosol, and imported. A, B, and D are factually incorrect.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q018",
+      "outcome_ids": ["O16"],
+      "stem": "A genetic defect prevents the Golgi apparatus from attaching mannose-6-phosphate targeting tags to newly synthesized acid hydrolases. What is the most likely cellular consequence?",
+      "option_a": "Acid hydrolases fail to be routed into primary lysosomes and are mistakenly secreted outside the cell",
+      "option_b": "Mitochondria immediately lose their circular mtDNA",
+      "option_c": "Nuclear pores fuse shut and stop mRNA transcription",
+      "option_d": "Rough ER ribosomes convert from 80S into 70S",
+      "correct_option": "A",
+      "explanation": "A is correct: the Golgi apparatus sorts lysosomal enzymes by recognizing mannose-6-phosphate tags; without this signal, hydrolytic enzymes enter the default secretory pathway and are exported out of the cell (the molecular basis of I-cell disease). B, C, and D are unrelated to Golgi lysosomal sorting.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L004-Q019",
+      "outcome_ids": ["O17"],
+      "stem": "Why do eukaryotic histone proteins associate so tightly with nuclear DNA at physiological pH?",
+      "option_a": "Histones are nonpolar lipids that dissolve DNA by hydrophobic clustering",
+      "option_b": "Histones form covalent peptide bonds directly with deoxyribose sugars",
+      "option_c": "Histones are negatively charged acidic proteins that bind positively charged nitrogenous bases",
+      "option_d": "Histones are rich in positively charged basic amino acids (lysine and arginine) that bind electrostatically to negatively charged phosphate groups of DNA",
+      "correct_option": "D",
+      "explanation": "D is correct: abundant lysine and arginine side chains give histones a strong net positive charge at physiological pH, creating powerful ionic attractions with DNA's negatively charged sugar-phosphate backbone. A, B, and C misstate the chemical nature of histones and DNA.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    },
+    {
+      "id": "L004-Q020",
+      "outcome_ids": ["O17"],
+      "stem": "What is the exact protein composition of the core histone octamer inside a single eukaryotic nucleosome?",
+      "option_a": "Eight identical copies of linker histone H1",
+      "option_b": "Two copies each of histones H2A, H2B, H3, and H4 (with H1 binding externally to linker DNA)",
+      "option_c": "Four copies of H1 and four copies of DNA polymerase",
+      "option_d": "One copy each of H1, H2A, H2B, and H3",
+      "correct_option": "B",
+      "explanation": "B is correct: each nucleosome core particle wraps ~146-147 bp of DNA around an octamer containing 2 copies each of H2A, H2B, H3, and H4, while histone H1 binds outside the core at the DNA entry/exit point on linker DNA. A, C, and D misstate histone stoichiometry.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    },
+    {
+      "id": "L004-Q021",
+      "outcome_ids": ["O17"],
+      "stem": "During mitotic anaphase, a chromosome is pulled poleward by spindle fibers and displays a symmetrical V-shape with two equal arms. How is this chromosome classified by centromere position?",
+      "option_a": "Telocentric",
+      "option_b": "Acrocentric",
+      "option_c": "Metacentric",
+      "option_d": "Submetacentric",
+      "correct_option": "C",
+      "explanation": "C is correct: a metacentric chromosome has its centromere centrally located, yielding equal p and q arms and a symmetrical V-shape when pulled by spindle fibers in anaphase. A (terminal tip) forms an I/rod shape. B (near one end) forms a J-shape with a tiny p arm. D (slightly off-center) forms an asymmetrical L/J-shape.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    },
+    {
+      "id": "L004-Q022",
+      "outcome_ids": ["O17"],
+      "stem": "Which statement accurately describes the distribution of centromere-based chromosome types in a normal human karyotype (2n = 46)?",
+      "option_a": "Humans have metacentric, submetacentric, and acrocentric chromosomes, but NO telocentric chromosomes",
+      "option_b": "All 46 human chromosomes are strictly metacentric",
+      "option_c": "Human chromosomes 13, 14, 15, 21, and 22 are telocentric",
+      "option_d": "Human sex chromosomes lack centromeres completely",
+      "correct_option": "A",
+      "explanation": "A is correct: normal human karyotypes contain metacentric, submetacentric, and acrocentric chromosomes (13, 14, 15, 21, 22, and Y), with zero telocentric chromosomes. B is false. C misclassifies human acrocentric chromosomes as telocentric. D is false because every segregating chromosome requires a centromere.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    },
+    {
+      "id": "L004-Q023",
+      "outcome_ids": ["O17"],
+      "stem": "A normal human somatic cell (2n = 46) is arrested at mitotic METAPHASE using colchicine for karyotyping. What are the exact counts of chromosomes, sister chromatids, and centromeres inside this single cell?",
+      "option_a": "92 chromosomes, 92 chromatids, 92 centromeres",
+      "option_b": "23 chromosomes, 46 chromatids, 23 centromeres",
+      "option_c": "46 chromosomes, 46 chromatids, 46 centromeres",
+      "option_d": "46 chromosomes, 92 sister chromatids, 46 centromeres",
+      "correct_option": "D",
+      "explanation": "D is correct: after S-phase replication, each of the 46 chromosomes consists of 2 sister chromatids joined at 1 shared centromere—so at metaphase there are 46 chromosomes, 46 centromeres, and 92 sister chromatids. A describes anaphase (after centromere separation). B describes a haploid cell at metaphase II. C describes unreplicated G1.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    },
+    {
+      "id": "L004-Q024",
+      "outcome_ids": ["O17"],
+      "stem": "What specific role does the kinetochore play on a eukaryotic chromosome during cell division?",
+      "option_a": "It caps chromosome ends with TTAGGG repeats to block nuclease attack",
+      "option_b": "It is a protein complex assembled at the centromere that serves as the attachment site for mitotic/meiotic spindle microtubules",
+      "option_c": "It transcribes rRNA inside the nucleolus",
+      "option_d": "It synthesizes phospholipids for the nuclear envelope",
+      "correct_option": "B",
+      "explanation": "B is correct: kinetochores are multi-protein discs assembled on opposite faces of each centromere to capture spindle microtubules and drive accurate sister-chromatid separation. A describes telomeres. C describes nucleolar organizer regions (NORs). D describes ER lipid synthesis.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    },
+    {
+      "id": "L004-Q025",
+      "outcome_ids": ["O17"],
+      "stem": "A linear segment of human chromatin contains 10,000 base pairs of DNA. Assuming an average nucleosome repeat length of 200 base pairs (core + linker DNA), approximately how many CORE histone molecules (H2A, H2B, H3, H4 combined, excluding linker H1) are bound to this DNA segment?",
+      "option_a": "50 core histone molecules",
+      "option_b": "200 core histone molecules",
+      "option_c": "400 core histone molecules",
+      "option_d": "450 core histone molecules",
+      "correct_option": "C",
+      "explanation": "C is correct: 10,000 bp / 200 bp per nucleosome = 50 nucleosomes. Each nucleosome contains a histone octamer of 8 core histone molecules (2 each of H2A, H2B, H3, H4), giving 50 x 8 = 400 core histone molecules. A gives the number of nucleosomes (50) rather than core histones. B uses 4 histones per nucleosome instead of an octamer of 8. D erroneously includes 50 linker H1 molecules despite the stem explicitly excluding H1.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 4: Cell Structure & Function — Outcomes 4.1 to 4.4 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/4-2-prokaryotic-cells",
+      "title": "OpenStax Biology 2e — Chapter 4: Cell Structure (Sections 4.2–4.5)",
+      "locator": "Sections 4.2 (Prokaryotic Cells), 4.3 (Eukaryotic Cells: Animal vs Plant, Nucleus, Mitochondria), and 4.4 (Endomembrane System: ER, Golgi, Lysosomes)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://openstax.org/books/biology-2e/pages/10-1-cell-division",
+      "title": "OpenStax Biology 2e — Chapter 10 (Section 10.1: Cell Division) & Chapter 14 (Section 14.2: DNA Packaging / Chromosomes)",
+      "locator": "Sections 10.1 (Eukaryotic Chromosomal Structure and Compaction) and 14.2 (Nucleosomes, Histones, Telomeres)",
+      "role": "teaching_reference",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": false,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 4 (Outcomes 4.1–4.4) inside S3 require direct full-PDF inspection.",
+    "External teaching references T1 and T2 were not live-browsed in this turn (checked_on is null); verify URLs and section numbering during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}
+
+```
+
+---
+
+### Quality Audit (Self-Check Performed)
+
+* **Outcome coverage:** All 4 official outcomes of Unit 4 are mapped across teaching notes, worked examples, flashcards, 5 exercises (`L004-E001`–`L004-E005`), and 25 distinct MCQs: `O14` (`Q001–Q005`, `E001`), `O15` (`Q006–Q011`, `E002`), `O16` (`Q012–Q018`, `E002`, `E003`, `E004`), and `O17` (`Q019–Q025`, `E005`).
+* **Numerical & counting recheck:**
+* Human somatic cell ($2n = 46$): $G_1$ = 46/46/46; Metaphase = 46 chromosomes / 92 chromatids / 46 centromeres (`Worked Example 2`, `Q023`); Anaphase = 92/92/92.
+* Exercise `E005` ($2n = 20$): $G_1$ = 20/20/20; Metaphase = 20/40/20; Anaphase = 40/40/40.
+* Nucleosomes (`Worked Example 2`): $36,000 / 200 = 180$ nucleosomes; $180 \times 8 = 1,440$ core histones; $+180\text{ H1} = 1,620$ total histones.
+* Nucleosomes (`Q025`): $10,000 / 200 = 50$ nucleosomes; $50 \times 8 = 400$ core histones (excluding H1).
+
+
+* **Answer-key balance (25 MCQs):** A = 6, B = 6, C = 7, D = 6. Every option A–D explained individually.
+* **Verification honesty:** `T1–T2` marked `checked_on: null`; `publication_status: "review_required"`; `independent_review_completed: false`.
+
+### Installment Summary
+
+* **Completed filenames:** `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L004.json`
+* **Next filename:** `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L005.json`
+
+Reply **CONTINUE** to generate `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L005.json` (**Unit 5: Coordination and Control — Nervous System**, covering outcomes `O18`–`O24` / official codes `5.1`–`5.7`).

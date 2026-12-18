@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Qualified calendar calculations",
+    "Corrected E004 fertilization/implantation timing",
+    "Corrected syphilis staging and herpes shedding",
+    "Distinguished epididymal maturation from capacitation",
+    "Scoped contraception question",
+    "Synchronized structured exercises and practice"
+  ],
+  "numerical_checks_passed": 7,
+  "remaining": [
+    "Exact official Unit 8 PDF locator not reverified; outcome identities checked against existing manifest.",
+    "WHO T2 and OpenStax ED4 opened; CDC/ASRM evidence obtained via search. Original T1/T3 not fully verified.",
+    "Qualified clinical/faculty review required for STI descriptions, HIV staging criteria, contraception and endocrine localization before publication.",
+    "Review remaining prostate secretion claims, gamete terminology, summary consistency, distractors and Roman Urdu."
+  ],
+  "live_database_changed": false
+}

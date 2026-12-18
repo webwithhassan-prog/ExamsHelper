@@ -1,0 +1,27 @@
+{
+  "status": "draft_received_not_published",
+  "counts": {
+    "mcqs": 26,
+    "exercises": 5,
+    "flashcards": 14
+  },
+  "mapping_errors": [],
+  "key_distribution": {
+    "A": 7,
+    "B": 6,
+    "C": 7,
+    "D": 6
+  },
+  "remaining_review": [
+    "Distinguish viral suppression (<200 copies/mL in CDC usage) from assay-dependent undetectability; current Section 4F conflates them.",
+    "Review CD4 percentage criterion against the actual CDC surveillance definition and distinguish surveillance staging from clinical diagnosis.",
+    "Review remaining universal virology claims, testing wording, and Roman Urdu; source opening does not certify entire lesson.",
+    "Mark detailed testing/therapy content as supplementary to the mapped PMDC outcomes."
+  ],
+  "sources": [
+    "https://www.cdc.gov/hiv/testing/index.html",
+    "https://www.cdc.gov/hiv/treatment/index.html",
+    "https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-arv/plasma-hiv-1-rna-cd4-monitoring"
+  ],
+  "next_lesson": "L002"
+}

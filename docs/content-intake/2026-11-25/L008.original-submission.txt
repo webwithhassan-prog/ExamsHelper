@@ -1,0 +1,567 @@
+`PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L008.json`
+
+```json
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L008",
+  "unit_number": 8,
+  "title": "Unit 8: Human Reproduction",
+  "outcome_ids": ["O32", "O33", "O34"],
+  "prerequisites": [
+    "Mitosis versus meiosis (haploid n = 23 vs. diploid 2n = 46 chromosome reduction and gamete formation).",
+    "Role of the hypothalamus and anterior/posterior pituitary gland in endocrine coordination (Unit 5).",
+    "Basic structural distinction between prokaryotic bacteria and acellular viruses (Units 1 and 4).",
+    "HIV retroviral structure, transmission routes, and CDC Stage 3 (AIDS) criteria (Unit 1)."
+  ],
+  "objectives": [
+    "Describe the anatomy and physiological roles of male and female human reproductive organs, accessory glands, spermatogenesis, oogenesis, and hypothalamic-pituitary-gonadal (HPG) hormonal regulation (O32).",
+    "Trace the synchronized ovarian and uterine phases of the human menstrual cycle, explain the estrogen negative-to-positive feedback switch triggering the LH surge, and distinguish non-conception corpus luteum degeneration from hCG-mediated rescue in early pregnancy (O33).",
+    "Identify major sexually transmitted diseases (gonorrhea, syphilis, genital herpes, chlamydia, and HIV/AIDS) by causative pathogen type, primary clinical manifestations, transmission/vertical risks, and biological distinction between bacterial and viral management (O34)."
+  ],
+  "notes_markdown": "# Unit 8: Human Reproduction\n\n## 1. Male Reproductive System & Hormonal Regulation (Outcome O32)\n\n### A. Primary Sex Organs (Testes) and Scrotal Thermoregulation\nThe paired **testes** develop inside the abdominal cavity during fetal life and descend into the external **scrotum** prior to birth. **Why the external scrotum is physiologically essential:** Normal human spermatogenesis requires a temperature approximately **$2\\text{–}3^\\circ\\text{C}$ below core body temperature** (around $34\\text{–}35^\\circ\\text{C}$). Cremaster and dartos muscles adjust scrotal distance from the body wall to maintain this thermal window; undescended testes (*cryptorchidism*) exposed to $37^\\circ\\text{C}$ core temperature impair sperm production.\n\nEach testis is divided into lobules housing tightly coiled **seminiferous tubules** (site of spermatogenesis) surrounded by interstitial tissue:\n- **Spermatogenic cells:** Germ-line cells progressing from diploid **spermatogonia ($2n$)** $\\to$ **primary spermatocytes ($2n$)** $\\xrightarrow{\\text{Meiosis I}}$ **secondary spermatocytes ($n$)** $\\xrightarrow{\\text{Meiosis II}}$ **spermatids ($n$)** $\\xrightarrow{\\text{Spermiogenesis}}$ **4 functional spermatozoa ($n$)** per primary spermatocyte.\n- **Sertoli (Sustentacular) cells:** Columnar support cells lining the seminiferous tubules. They nourish developing germ cells, form the **blood-testis barrier** (tight junctions shielding haploid sperm antigens from immune attack), secrete **androgen-binding protein (ABP)** to concentrate testosterone locally, and secrete the peptide hormone **inhibin**.\n- **Leydig (Interstitial) cells:** Located in the connective tissue *between* seminiferous tubules; synthesize and secrete the primary male steroid androgen **testosterone**.\n\n### B. Duct System & Accessory Sex Glands\n**Sperm transport route:** Seminiferous tubules $\\to$ rete testis $\\to$ efferent ductules $\\to$ **epididymis** $\\to$ **vas deferens (ductus deferens)** $\\to$ ejaculatory duct $\\to$ **urethra** (shared terminal passage for urine and semen, though never simultaneously).\n\n| Structure | Primary Physiological Function |\n|---|---|\n| **Epididymis** | Coiled duct (~6 m) on posterior testis; site of **sperm maturation** (acquiring forward motility and fertilizing capacity) and temporary storage |\n| **Vas deferens** | Thick muscular tube propelling sperm rapidly into the pelvic cavity during ejaculation via peristalsis |\n| **Seminal vesicles (paired)** | Contribute **~60–70%** of semen volume: **alkaline fluid** (neutralizes acidic vaginal tract), **fructose** (ATP fuel for sperm mitochondria in the midpiece), **prostaglandins** (stimulate female tract contractions), and clotting proteins |\n| **Prostate gland (single)** | Surrounds proximal urethra; contributes **~20–30%** of semen as a milky, **slightly acidic secretion ($\\text{pH} \\approx 6.5$)** containing **citric acid**, zinc, and proteolytic enzymes (such as **PSA**) that liquefy coagulated semen after ejaculation. *(Overall mixed semen remains alkaline at $\\text{pH } 7.2\\text{–}7.8$ due to abundant seminal vesicle buffers.)* |\n| **Bulbourethral (Cowper's) glands (paired)** | Secrete clear, **alkaline mucus** prior to ejaculation to neutralize residual acidic urine in the urethra and provide lubrication |\n\n### C. Male Hypothalamic-Pituitary-Gonadal (HPG) Axis\n1. The **hypothalamus** releases pulsatile **GnRH** (gonadotropin-releasing hormone) into the hypophyseal portal vessels.\n2. The **anterior pituitary** responds by secreting two glycoprotein gonadotropins:\n   - **LH (Luteinizing Hormone / ICSH):** Stimulates **Leydig cells** to produce **testosterone**, which drives spermatogenesis (with ABP), male secondary sexual characteristics (deep voice, facial/body hair, muscle/bone mass), and libido.\n   - **FSH (Follicle-Stimulating Hormone):** Acts on **Sertoli cells** to support spermatogenesis and stimulate **ABP** and **inhibin** secretion.\n3. **Dual Negative Feedback:** Rising **testosterone** inhibits both hypothalamic GnRH and anterior pituitary LH/FSH; rising **inhibin** selectively suppresses anterior pituitary **FSH** when sperm production is high, maintaining steady sperm output.\n\n---\n\n## 2. Female Reproductive System, Oogenesis, and Hormones (Outcome O32)\n\n### A. Anatomy of Female Reproductive Organs\n- **Ovaries (paired):** Primary female gonads producing oocytes and steroid hormones (**estrogen** and **progesterone**). Inside the ovarian cortex, oocytes develop within fluid-filled **ovarian follicles** (primordial $\\to$ primary $\\to$ secondary $\\to$ mature vesicular **Graafian follicle**).\n- **Fallopian Tubes (Oviducts / Uterine Tubes):** Funnel-shaped **infundibulum** edged with finger-like **fimbriae** sweeps the ovulated oocyte into the tube; ciliated epithelium and smooth-muscle peristalsis move it toward the uterus. The widened **ampulla** is the normal anatomical site of **fertilization**.\n- **Uterus:** Thick-walled, hollow muscular organ with three layers:\n  1. **Perimetrium:** Outer serous coat.\n  2. **Myometrium:** Thick smooth-muscle wall contracting powerfully during childbirth (under **oxytocin**).\n  3. **Endometrium:** Inner mucosal lining consisting of a permanent deep **stratum basalis** and a hormone-responsive superficial **stratum functionalis** (thickens each cycle for **implantation** and sheds during menstruation).\n- **Cervix & Vagina:** The **cervix** is the muscular lower neck of the uterus (secreting thin stretchy mucus near ovulation to assist sperm entry, and thick plugging mucus during the luteal phase/pregnancy); the **vagina** is a fibromuscular canal serving as birth canal, menstrual outflow tract, and copulatory organ (normally acidic, $\\text{pH } 3.8\\text{–}4.5$, protecting against many pathogens).\n\n### B. Oogenesis — Crucial Timing and Meiotic Arrests\nUnlike continuous post-pubertal spermatogenesis, human **oogenesis** is discontinuous and asymmetrical:\n1. **Before birth (fetal life):** Diploid oogonia divide by mitosis and enter Meiosis I, arresting at **Prophase I** as **primary oocytes ($2n$)** inside primordial follicles (no new oogonia are formed after birth).\n2. **Puberty to Menopause (each ovarian cycle):** FSH recruits a cohort of follicles; usually one dominant Graafian follicle matures. Just before ovulation (driven by the LH surge), the primary oocyte completes Meiosis I asymmetrically, producing one large **secondary oocyte ($n$)** (retaining almost all cytoplasm and nutrient yolk) and a tiny **first polar body**.\n3. **Ovulation:** The secondary oocyte immediately enters Meiosis II and arrests at **Metaphase II**. **Critical fact:** The cell released at ovulation is a **secondary oocyte arrested at Metaphase II**, *not* a fully mature ovum!\n4. **Fertilization:** Meiosis II finishes **ONLY if a sperm penetrates the secondary oocyte**, yielding the mature haploid ovum (forming a diploid **zygote** upon pronuclear fusion) plus a **second polar body**.\n\n| Feature | Spermatogenesis (Males) | Oogenesis (Females) |\n|---|---|---|\n| **Onset & Duration** | Starts at puberty; continuous throughout adult life | Begins before birth (Prophase I arrest); cyclic from menarche to menopause |\n| **Meiotic Arrests** | None (continuous progression) | Two arrests: **Prophase I** (until ovulation cycle) and **Metaphase II** (until fertilization) |\n| **Functional Gametes per Primary Gametocyte** | **4** small motile spermatozoa | **1** large nutrient-rich ovum (+ 2–3 non-functional polar bodies) |\n\n*(Additional female reproductive hormones: **Prolactin** from the anterior pituitary stimulates **milk synthesis** in mammary glands; **Oxytocin** from the posterior pituitary stimulates **uterine myometrial contractions** during labor via positive feedback and triggers **milk ejection / let-down** during nursing.)*\n\n---\n\n## 3. The Human Menstrual Cycle & Hormonal Regulation (Outcome O33)\n\nThe human menstrual cycle integrates two parallel, hormone-synchronized cycles—the **ovarian cycle** (follicle development, ovulation, corpus luteum) and the **uterine (endometrial) cycle** (shedding, rebuilding, secretory preparation). While **28 days** is the textbook reference length, normal healthy cycles span **21–35 days**. **Key timing law:** The post-ovulatory **luteal phase** is relatively constant at **$\\approx 14\\text{ days}$**, whereas the pre-ovulatory **follicular phase** varies with total cycle length:\n\n$$\\text{Estimated Ovulation Day} \\approx \\text{Total Cycle Length (days)} - 14\\text{ days}$$\n\n```mermaid\nflowchart TD\n  D1[Days 1-5: Menstrual Phase — Low Progesterone & Estrogen -> Stratum Functionalis Sheds; FSH rises] --> FP[Days 6-13: Follicular / Proliferative Phase — FSH grows follicle -> Rising Estrogen rebuilds Endometrium]\n  FP --> SW[Days 12-13: Sustained High Estrogen switches from Negative to POSITIVE Feedback on Hypothalamus/Pituitary]\n  SW --> OV[Day ~14: Sharp LH Surge + smaller FSH peak -> OVULATION of Metaphase-II Secondary Oocyte]\n  OV --> LP[Days 15-28: Luteal / Secretory Phase — Corpus Luteum secretes high PROGESTERONE + Estrogen -> Thick Vascular Secretory Endometrium + Negative Feedback blocking new ovulation]\n  LP --> NF[No Fertilization: Corpus Luteum -> Corpus Albicans -> Progesterone & Estrogen collapse -> Next Menstruation Day 1]\n  LP --> FT[Fertilization & Implantation: Embryonic Trophoblast secretes hCG -> Rescues Corpus Luteum -> Progesterone maintained until Placenta takes over]\n```\n\n### Phase-by-Phase Synchronization (Reference 28-Day Cycle)\n| Days (28-d ref) | Ovarian Phase | Uterine Phase | Dominant Hormone(s) | Key Physiological Events & Feedback |\n|---|---|---|---|---|\n| **Days 1–5** | Early Follicular | **Menstrual Phase** | Low estrogen & progesterone; rising **FSH** | Sharp withdrawal of progesterone/estrogen from prior cycle causes endometrial spiral-artery spasm, ischemia, and shedding of stratum functionalis (~35–80 mL blood/tissue). Release from negative feedback permits FSH to rise and recruit new follicles. |\n| **Days 6–13** | Late Follicular | **Proliferative Phase** | Rising **Estrogen** (from granulosa cells of dominant follicle) | Estrogen stimulates mitotic rebuilding of the endometrium, vascular regeneration, and thin fertile cervical mucus. Initially **low/moderate estrogen exerts negative feedback** on FSH/LH (preventing multiple follicles from maturing). |\n| **~Day 14** | **Ovulation** | Transition | **Sustained high Estrogen** $\\to$ sharp **LH Surge** (+ smaller FSH peak) | Once estrogen exceeds threshold continuously for ~24–48 h, feedback switches to **POSITIVE feedback** on GnRH/anterior pituitary. The resulting **LH surge** triggers completion of Meiosis I, follicular wall rupture, and release of the Metaphase-II secondary oocyte ~24–36 h after surge onset. |\n| **Days 15–28** | **Luteal Phase** | **Secretory Phase** | High **Progesterone** (+ moderate estrogen & inhibin A) from **Corpus Luteum** | LH converts ruptured follicle remnants into the yellow glandular **corpus luteum**. Progesterone transforms the endometrium into a thick, glycogen-rich, highly vascular secretory bed for implantation, thickens cervical mucus, and exerts strong **negative feedback** on GnRH/FSH/LH so no second ovulation occurs. |\n\n### Fate of the Corpus Luteum: No Conception vs. Conception\n- **Without fertilization:** Because LH stays low under luteal negative feedback, the corpus luteum has a built-in lifespan of ~10–14 days and degenerates into a white fibrous scar called the **corpus albicans**. Progesterone and estrogen plummet $\\to$ **menstruation begins (Day 1 of next cycle)**.\n- **With fertilization & implantation (~6–7 days post-ovulation):** The outer **trophoblast (chorion)** of the implanting blastocyst secretes **hCG (human chorionic gonadotropin)**—the hormone detected by pregnancy tests. Because hCG binds the exact same receptor as LH, it **rescues the corpus luteum**, maintaining high progesterone and estrogen throughout early pregnancy until the developing **placenta** takes over steroid hormone production (~weeks 8–12).\n\n---\n\n## 4. Common Sexually Transmitted Diseases (STDs / STIs) (Outcome O34)\n\nSexually transmitted infections are transmitted primarily through unprotected sexual contact (vaginal, anal, or oral), with several also carrying **vertical (mother-to-child)** risk during pregnancy, childbirth, or breastfeeding.\n\n*Clinical & Educational Scope Note:* The table below summarizes foundational microbiology and textbook manifestations for MDCAT biology preparation. It is **not** a clinical diagnostic or prescribing guide; diagnosis, testing, and antimicrobial or antiviral regimens require qualified medical evaluation.\n\n| Disease (STI) | Causative Agent & Pathogen Type | Principal Symptoms & Complications | Key Biological / Transmission Notes |\n|---|---|---|---|---|\n| **Gonorrhea** | ***Neisseria gonorrhoeae*** (Gram-negative diplococcus **bacterium**) | Painful burning urination (**dysuria**), purulent yellowish-green urethral or vaginal discharge, pelvic/testicular pain. Frequently **asymptomatic** (especially in females). Untreated infection can cause **pelvic inflammatory disease (PID)**, tubal scarring/infertility, and **neonatal conjunctivitis** (eye infection/blindness in newborns passing through an infected birth canal). | Bacterial STI; curable with appropriate physician-prescribed antibiotics, though global **antimicrobial resistance** is a growing clinical concern. |\n| **Syphilis** | ***Treponema pallidum*** (motile corkscrew-shaped **spirochete bacterium**) | Progresses through distinct clinical stages if untreated:<br>1. **Primary:** Single firm, round, **painless ulcer (chancre)** at inoculation site (heals spontaneously even though infection remains).<br>2. **Secondary:** Non-itchy skin rash (classically involving **palms and soles**), fever, sore throat, swollen lymph nodes, mucous patches.<br>3. **Latent:** Asymptomatic carrier phase (may last years).<br>4. **Tertiary:** Destructive soft lesions (**gummas**), **cardiovascular syphilis** (aortitis), and **neurosyphilis** (dementia, paralysis, blindness). | Bacterial STI; curable with physician-prescribed antibiotics (early stages prevent late organ damage). **Crosses the placenta** during pregnancy, causing severe **congenital syphilis** or stillbirth. |\n| **Genital Herpes** | **Herpes Simplex Virus Type 2 (HSV-2)** *(and increasingly **HSV-1**)* — enveloped **dsDNA virus** | Clusters of **painful fluid-filled vesicular blisters** on genital/perianal skin or mucosa that rupture into tender shallow ulcers, preceded by tingling/burning; first outbreak may include fever and swollen groin lymph nodes. | **Viral STI (incurable):** Antibiotics have **zero effect**. After primary infection, HSV establishes **lifelong latency in sacral sensory nerve ganglia**, causing periodic recurrences; antiviral therapy reduces outbreak severity and shedding but does not eliminate latent virus. Can transmit to newborns during active vaginal delivery. |\n| **Chlamydia** *(common bacterial STI)* | ***Chlamydia trachomatis*** (obligate intracellular **bacterium**) | Often **asymptomatic**; when symptomatic, causes dysuria, watery/mucopurulent discharge, and pelvic pain. Major untreated cause of **PID**, ectopic pregnancy, and tubal infertility; neonatal eye/lung infection during delivery. | Bacterial STI; curable with physician-prescribed antibiotics. Because it is frequently silent, untreated spread is common. |\n| **HIV / AIDS** *(detailed in Unit 1, L001)* | **Human Immunodeficiency Virus (HIV)** — enveloped **+ssRNA retrovirus** | Acute flu-like illness $\\to$ chronic clinical latency $\\to$ Stage 3 **AIDS** ($CD4^+$ T cells $<200\\text{ cells/mm}^3$ or $<14\\%$ OR AIDS-defining opportunistic illness). | **Viral STI (incurable; manageable with ART):** Transmitted via unprotected sex (when not virally suppressed), contaminated blood/needles, and vertical routes (pregnancy, birth, breastfeeding). |\n\n---\n\n## 5. Worked Examples\n\n### Worked Example 1: Estimating Ovulation Timing Across Varying Cycle Lengths\n**Problem:** Three healthy women have regular menstrual cycles of different lengths:\n- **Woman A:** 28-day cycle\n- **Woman B:** 33-day cycle\n- **Woman C:** 24-day cycle\n\nUsing the physiological principle that the luteal phase is relatively constant at **14 days**, estimate the day of ovulation, follicular phase duration, and secretory phase window for each woman. Then identify the specific hormonal event that occurred ~24–36 hours *before* ovulation in Woman B.\n\n**Step-by-Step Solution:**\n1. **Apply $\\text{Ovulation Day} \\approx \\text{Cycle Length} - 14$:**\n   - **Woman A (28 days):** Ovulation $\\approx 28 - 14 = \\mathbf{\\text{Day } 14}$. Follicular phase $\\approx 14\\text{ days}$ (Days 1–14); Luteal/secretory phase $\\approx 14\\text{ days}$ (Days 15–28).\n   - **Woman B (33 days):** Ovulation $\\approx 33 - 14 = \\mathbf{\\text{Day } 19}$. Follicular phase $\\approx 19\\text{ days}$ (Days 1–19); Luteal/secretory phase $\\approx 14\\text{ days}$ (Days 20–33).\n   - **Woman C (24 days):** Ovulation $\\approx 24 - 14 = \\mathbf{\\text{Day } 10}$. Follicular phase $\\approx 10\\text{ days}$ (Days 1–10); Luteal/secretory phase $\\approx 14\\text{ days}$ (Days 11–24).\n   - *Check:* Notice that in every case $\\text{Follicular} + \\text{Luteal} = \\text{Total Cycle}$ ($14+14=28$; $19+14=33$; $10+14=24$), and **ovulation is NOT fixed on Day 14** when cycle length differs from 28 days!\n2. **Hormonal trigger in Woman B (~Days 17–18):** Sustained high **estrogen** from her mature Graafian follicle switched from negative to **positive feedback** on the hypothalamus and anterior pituitary, triggering the sharp **LH surge** that caused follicular rupture on ~Day 19.\n\n### Worked Example 2: HPG Axis Endocrine Localization & Pathogen Differentiation\n**Problem:** Analyze two distinct biology laboratory profiles:\n- **Profile 1 (Male Endocrine Panel):** Blood tests show **very low testosterone** accompanied by **markedly elevated LH and FSH**.\n- **Profile 2 (STI Microbiology):** Patient X presents with a single **painless firm genital ulcer** that heals in 3 weeks, followed 2 months later by a non-itchy rash on the palms and soles. Patient Y presents with recurrent clusters of **painful genital blisters** that flare during stress.\n\nDetermine the defective organ in Profile 1 (testes vs. pituitary) and identify the pathogen type and antibiotic responsiveness for Patients X and Y.\n\n**Step-by-Step Solution:**\n1. **Profile 1 localization (Negative feedback logic):**\n   - If the **anterior pituitary** had failed (secondary hypogonadism), LH and FSH would be *low*, causing low testosterone.\n   - Here, LH and FSH are **markedly elevated**—meaning the hypothalamus and pituitary are working properly and shouting harder because they are **released from negative feedback** due to low testosterone.\n   - **Conclusion:** The primary defect lies in the **testes** (Leydig/Sertoli dysfunction = **primary hypogonadism**).\n2. **Profile 2 pathogen analysis:**\n   - **Patient X:** Painless primary **chancre** followed by palmar-plantar secondary rash is classic **syphilis**, caused by the spirochete **bacterium *Treponema pallidum*** $\\implies$ bacterial pathogen, curable with appropriate physician-prescribed antibiotics.\n   - **Patient Y:** Recurrent painful vesicular blisters are characteristic of **genital herpes**, caused by the enveloped dsDNA **virus HSV-2 (or HSV-1)** persisting latently in sacral sensory ganglia $\\implies$ viral pathogen, **unresponsive to antibiotics** (managed with antivirals, not cured).\n\n---\n\n## 6. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Ovulation releases a fully mature haploid ovum that has finished Meiosis II.\"\n   - **Why it is wrong:** Ovulation releases a **secondary oocyte arrested in Metaphase II**. Meiosis II is completed *only* if a sperm penetrates the secondary oocyte during fertilization.\n2. **Misconception:** \"Ovulation always occurs on Day 14 for every woman, regardless of cycle length.\"\n   - **Why it is wrong:** It is the **luteal phase** (~14 days) that stays relatively constant, not the follicular phase. In a regular 32-day cycle, ovulation occurs around **Day 18** ($32 - 14$), not Day 14.\n3. **Misconception:** \"Estrogen exerts only negative feedback throughout the entire menstrual cycle.\"\n   - **Why it is wrong:** While low-to-moderate estrogen exerts negative feedback, **sustained high estrogen** from the mature Graafian follicle switches to **positive feedback**, triggering the mid-cycle **LH surge** essential for ovulation.\n4. **Misconception:** \"Fertilization normally occurs inside the uterus, and the prostate gland secretes an alkaline fluid.\"\n   - **Why it is wrong:** Two classic textbook traps: (a) fertilization normally occurs in the **ampulla of the fallopian tube** (only *implantation* occurs in the uterus ~6–7 days later); (b) **prostatic secretion is slightly acidic ($\\text{pH } \\approx 6.5$)**, while overall semen is alkaline ($\\text{pH } 7.2\\text{–}7.8$) primarily because of alkaline **seminal vesicle** (and bulbourethral) secretions.\n5. **Misconception:** \"When the painless primary syphilis chancre heals on its own, the infection is cured.\"\n   - **Why it is wrong:** The chancre heals spontaneously within weeks while *Treponema pallidum* disseminates systemically through the bloodstream into secondary, latent, and potentially fatal tertiary stages unless treated.\n6. **Misconception:** \"Antibiotics can cure genital herpes (HSV-2) because it is an STI like gonorrhea and syphilis.\"\n   - **Why it is wrong:** Antibiotics target bacterial structures (like peptidoglycan walls or 70S ribosomes) and have **zero effect** on viruses such as HSV-2 or HIV.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before checking the worked solutions.\n\n1. **Exercise L008-E001 (Outcome O32):** (a) Explain why human testes must descend into the external scrotum for normal fertility. (b) Distinguish the exact target cells, pituitary stimulating hormones, and secretory products of **Sertoli cells** versus **Leydig cells**, and trace the negative-feedback loop keeping testosterone and sperm output stable.\n2. **Exercise L008-E002 (Outcome O32):** Compare human **spermatogenesis** and **oogenesis** across four criteria: (i) developmental timing of onset, (ii) meiotic arrest points, (iii) number of functional gametes produced from 50 primary gametocytes, and (iv) exact meiotic stage of the female gamete at ovulation versus after sperm entry.\n3. **Exercise L008-E003 (Outcome O33):** A woman has a regular **35-day menstrual cycle** with menstrual flow lasting Days 1–5. (a) Estimate her day of ovulation and the approximate day spans of her proliferative and secretory endometrial phases. (b) Explain the dual role of **estrogen** (early negative feedback vs. late positive feedback) and the role of **progesterone** from the corpus luteum in preventing a second ovulation during the luteal phase.\n4. **Exercise L008-E004 (Outcome O33):** Contrast the hormonal sequence between Day 24 and Day 30 of a cycle in two outcomes: (a) **no fertilization occurs**, versus (b) **fertilization and implantation occur** on Day 21. Name the exact embryonic hormone involved in Outcome (b) and explain how it prevents menstruation.\n5. **Exercise L008-E005 (Outcome O34):** Complete a biological comparison of **gonorrhea**, **syphilis**, and **genital herpes** by stating each disease's (i) exact causative organism and pathogen class (bacterium vs. virus), (ii) hallmark clinical feature(s), and (iii) why antibiotics are effective against two of them but completely ineffective against the third.\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L008-E001 (5 Marks)\n- **(a) Scrotal thermoregulation:** Viable human spermatogenesis requires a temperature **2–3 degrees C below core body temperature** (~34–35 degrees C); core abdominal heat (37 degrees C) impairs germ-cell development.\n- **(b) Leydig vs. Sertoli cells & feedback:**\n  - **Leydig (interstitial) cells** (between tubules): stimulated by **LH** $\\to$ secrete **testosterone**, which inhibits hypothalamic GnRH and pituitary LH/FSH via negative feedback.\n  - **Sertoli cells** (inside seminiferous tubules): stimulated by **FSH** $\\to$ nourish sperm, maintain the blood-testis barrier, secrete **ABP** and **inhibin**, which selectively suppresses anterior pituitary **FSH** via negative feedback.\n- **Rubric:** 1 mark for scrotal temperature requirement; 2 marks for Leydig/LH/testosterone + Sertoli/FSH/ABP/inhibin; 2 marks for dual negative feedback loops (testosterone on GnRH/LH and inhibin on FSH).\n\n### Solution L008-E002 (5 Marks)\n- **(i) Onset:** Spermatogenesis begins at **puberty** and continues into old age; oogenesis begins **before birth** (fetal life) and runs cyclically from menarche to menopause.\n- **(ii) Meiotic arrests:** Spermatogenesis has **no arrests**; oogenesis arrests twice—at **Prophase I** (until follicular maturation) and **Metaphase II** (until fertilization).\n- **(iii) Yield from 50 primary gametocytes:** 50 primary spermatocytes yield $50 \\times 4 = \\mathbf{200\\text{ spermatozoa}}$; 50 primary oocytes yield $50 \\times 1 = \\mathbf{50\\text{ fertilizable oocytes}}$ (plus polar bodies).\n- **(iv) Ovulation vs. fertilization stage:** Ovulation releases a **secondary oocyte arrested at Metaphase II**; sperm entry triggers completion of **Meiosis II** to form the mature ovum/zygote and second polar body.\n- **Rubric:** 1 mark for onset timing; 1 mark for both oogenesis arrest points vs. none in males; 1 mark for 200 sperm vs. 50 oocytes; 2 marks for Metaphase-II secondary oocyte at ovulation completing Meiosis II only upon fertilization.\n\n### Solution L008-E003 (5 Marks)\n- **(a) 35-day cycle timing:** Using constant ~14-day luteal phase: $\\text{Ovulation} \\approx 35 - 14 = \\mathbf{\\text{Day } 21}$. Proliferative phase $\\approx \\text{Days } 6\\text{–}21$; Secretory phase $\\approx \\text{Days } 22\\text{–}35$ (Days 21–35).\n- **(b) Estrogen switch & luteal progesterone:** Early low-to-moderate estrogen exerts **negative feedback** on FSH/LH to keep additional follicles from maturing; sustained high estrogen from the mature Graafian follicle switches to **positive feedback**, triggering the **LH surge** and ovulation. Post-ovulation, high **progesterone** (with estrogen/inhibin) from the corpus luteum exerts strong **negative feedback** on GnRH/FSH/LH, suppressing new follicular development and blocking a second ovulation.\n- **Rubric:** 2 marks for Day 21 ovulation and correct proliferative/secretory spans; 2 marks for explaining estrogen's negative-to-positive switch driving the LH surge; 1 mark for luteal progesterone negative feedback preventing a second ovulation.\n\n### Solution L008-E004 (4 Marks)\n- **(a) No fertilization:** Without luteotropic support, the corpus luteum degenerates into a **corpus albicans**; progesterone and estrogen fall sharply $\\to$ spiral-artery constriction and ischemia $\\to$ endometrial stratum functionalis sheds (**menstruation**).\n- **(b) Fertilization & implantation:** The implanting embryo's **trophoblast (chorion)** secretes **hCG (human chorionic gonadotropin)**, which mimics LH to **rescue the corpus luteum**. Continued high progesterone and estrogen keep the secretory endometrium intact and prevent menstruation until the **placenta** takes over hormone synthesis (~weeks 8–12).\n- **Rubric:** 2 marks for corpus albicans degeneration and hormone-withdrawal menstruation; 2 marks for embryonic hCG rescuing the corpus luteum to sustain progesterone until placental takeover.\n\n### Solution L008-E005 (5 Marks)\n- **Gonorrhea:** *Neisseria gonorrhoeae* (Gram-negative diplococcus **bacterium**); dysuria, purulent urethral/vaginal discharge (often asymptomatic in females), risk of PID/infertility and neonatal eye infection.\n- **Syphilis:** *Treponema pallidum* (spirochete **bacterium**); primary painless **chancre**, secondary palmar-plantar rash/fever, latent stage, tertiary gummas/neurosyphilis/cardiovascular disease; crosses placenta.\n- **Genital Herpes:** **HSV-2** (or HSV-1) (enveloped dsDNA **virus**); painful recurrent vesicular blisters/ulcers; lifelong latency in sacral sensory ganglia.\n- **Antibiotic basis:** Antibiotics target bacterial structures (such as peptidoglycan cell walls or 70S ribosomes), making them effective against bacterial gonorrhea and syphilis, whereas HSV is an acellular virus lacking bacterial targets (requiring antivirals to manage outbreaks, with no cure).\n- **Rubric:** 1 mark each for accurate pathogen + hallmark symptoms of gonorrhea, syphilis, and genital herpes (3 marks); 2 marks for mechanistic contrast explaining antibiotic action on bacteria vs. ineffectiveness against viral HSV.",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 8: Human Reproduction\n\n- **Male System (O32):**\n  - **Scrotum:** Keeps testes ~$2\\text{–}3^\\circ\\text{C}$ below $37^\\circ\\text{C}$ for spermatogenesis.\n  - **Seminiferous tubules:** Spermatogenesis (1 primary spermatocyte $\\to$ **4 sperm**); **Sertoli cells** (stimulated by **FSH** $\\to$ nourish sperm, blood-testis barrier, ABP, **inhibin**); **Leydig cells** (between tubules; stimulated by **LH** $\\to$ **testosterone**).\n  - **Ducts & Glands:** **Epididymis** (sperm maturation/motility + storage) $\\to$ vas deferens $\\to$ ejaculatory duct $\\to$ urethra. **Seminal vesicles** (~60–70%: **fructose**, alkaline buffers, prostaglandins); **Prostate** (~20–30%: milky **slightly acidic pH ~6.5** fluid with citric acid + PSA); **Bulbourethral (Cowper's)** (pre-ejaculatory alkaline mucus). Mixed semen $\\text{pH } 7.2\\text{–}7.8$.\n- **Female System & Oogenesis (O32):**\n  - **Fertilization site:** **Ampulla** of fallopian tube; **Implantation site:** Endometrium (stratum functionalis) of uterus.\n  - **Oogenesis:** Starts before birth (**Prophase I arrest**); 1 primary oocyte $\\to$ **1 functional ovum** (+ polar bodies). Ovulation releases a **secondary oocyte arrested at Metaphase II**; Meiosis II completes **ONLY upon fertilization**.\n  - **Lactation/Labor:** **Prolactin** (anterior pituitary) = milk production; **Oxytocin** (posterior pituitary) = uterine contractions (positive feedback) + milk ejection.\n- **Menstrual Cycle (O33):**\n  - **Timing law:** Luteal phase $\\approx 14\\text{ days}$ (constant) $\\implies \\text{Ovulation Day} \\approx \\text{Cycle Length} - 14$.\n  - **Menstrual (Days 1–5):** Low progesterone/estrogen $\\to$ shedding; FSH rises.\n  - **Follicular / Proliferative (Days 6–13):** Dominant follicle secretes **estrogen** $\\to$ rebuilds endometrium.\n  - **Ovulation (~Day 14):** **Sustained high estrogen** switches to **POSITIVE feedback** $\\to$ sharp **LH surge** $\\to$ oocyte release.\n  - **Luteal / Secretory (Days 15–28):** **Corpus luteum** secretes high **progesterone** (+ estrogen) $\\to$ thick vascular secretory endometrium + negative feedback preventing 2nd ovulation.\n  - **No conception:** Corpus luteum $\\to$ **corpus albicans** $\\to$ hormone drop $\\to$ menstruation. **Conception:** Embryonic **hCG** mimics LH $\\to$ rescues corpus luteum until **placenta** takes over (~weeks 8–12).\n- **Common STIs (O34):**\n  - **Gonorrhea:** *Neisseria gonorrhoeae* (bacterium) $\\to$ dysuria, purulent discharge, PID, neonatal conjunctivitis.\n  - **Syphilis:** *Treponema pallidum* (spirochete bacterium) $\\to$ primary **painless chancre**, secondary palm/sole rash, latent, tertiary gummas/neuro/cardiovascular syphilis; crosses placenta.\n  - **Genital Herpes:** **HSV-2** (or HSV-1, dsDNA virus) $\\to$ **painful** recurrent blisters; lifelong latency in sacral sensory ganglia (incurable; antibiotics ineffective).\n  - **Chlamydia:** *Chlamydia trachomatis* (intracellular bacterium) $\\to$ often silent; PID/infertility.\n  - **HIV / AIDS:** Enveloped +ssRNA retrovirus (see Unit 1).",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Male Hormones (FSH vs. LH) aur Prostate Fluid ka Ahem Farq:**\n- **LH** testes ke **Leydig cells** par kaam kar ke **testosterone** banwata hai; **FSH** seminiferous tubules ke **Sertoli cells** par kaam kar ke sperm ki parwarish aur **inhibin** control karta hai.\n- Yaad rakhein: overall **semen alkaline (pH 7.2–7.8)** hota hai taake vagina ki tezabiyat (acidity) ko neutralize kare, lekin yeh alkalinity mukhya tor par **seminal vesicles** (jo sperm ke liye **fructose** bhi deti hain) aur Cowper's glands se aati hai—**prostate gland** ka fluid khud halka sa **acidic (pH ~6.5)** hota hai.\n\n**2. Ovulation par Secondary Oocyte aur Menstrual Cycle ka Feedback Switch:**\n- Ovulation par jo cell nikalta hai woh mukammal ovum NAHI hota, balkay **Metaphase II mein ruka hua secondary oocyte** hota hai; us ki Meiosis II sirf tab mukammal hoti hai jab **sperm** us mein dakhil ho.\n- Menstrual cycle mein aam tor par estrogen **negative feedback** deta hai, lekin jab mature Graafian follicle bohat zyada estrogen lagataar banaye, toh woh **positive feedback** mein badal jata hai jis se achanak **LH surge** aata hai aur ovulation hoti hai. Agar cycle 28 din ke bajaye **32 din** ka ho, toh ovulation Day 14 par nahi balkay $32 - 14 = \\text{Day } 18$ ke qareeb hoti hai (kyunke luteal phase taqreeban 14 din par sabit rehta hai).\n- Agar hamal (pregnancy) thehar jaye, toh embryo ka **hCG hormone** corpus luteum ko marne se bachata hai taake progesterone bana rahe aur menstruation na ho.\n\n**3. STIs mein Bacterial vs. Viral Farq:**\n**Syphilis** (*Treponema pallidum* — dard ke baghair **painless chancre**), **Gonorrhea** (*Neisseria gonorrhoeae*), aur **Chlamydia** bacteria se hote hain is liye doctor ki tajweez karda antibiotics se theek ho sakte hain. **Genital Herpes (HSV-2)** (dardnak chhale/blisters) aur **HIV** viruses hain—in par antibiotics bilkul asar nahi karti.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Spermatogenesis / Oogenesis:** Nar (sperm) aur mada (egg/oocyte) gametes ban'ne ka amal\n- **Ovulation:** Ovary ke Graafian follicle se secondary oocyte ka kharij hona\n- **Corpus luteum:** Ovulation ke baad phate hue follicle se ban'ne wala zard ghudood jo progesterone banata hai\n- **Implantation:** Fertilized embryo (blastocyst) ka uterus ki andarooni deewar (endometrium) mein jam jana\n- **Chancre:** Syphilis ke pehle marhale mein ban'ne wala be-dard (painless) sakht zakhm",
+  "flashcards": [
+    {"q": "Why must human testes descend into the external scrotum before birth?", "a": "Viable spermatogenesis requires a temperature ~2-3 degrees C cooler than core body temperature (~34-35 degrees C vs. 37 degrees C)."},
+    {"q": "Contrast the pituitary stimulus, location, and hormone products of Leydig cells versus Sertoli cells in the testis.", "a": "Leydig cells (between seminiferous tubules) respond to LH by secreting testosterone; Sertoli cells (lining tubules) respond to FSH by nourishing germ cells, maintaining the blood-testis barrier, and secreting ABP and inhibin."},
+    {"q": "What is the specific functional role of the epididymis in the male duct system?", "a": "It stores spermatozoa temporarily and is the primary site where sperm undergo physiological maturation to gain forward motility and fertilizing capacity."},
+    {"q": "Compare the secretions of the seminal vesicles, prostate gland, and bulbourethral (Cowper's) glands.", "a": "Seminal vesicles (~60-70%): alkaline fluid, fructose (sperm ATP fuel), prostaglandins, clotting proteins. Prostate (~20-30%): slightly acidic (pH ~6.5) milky fluid with citric acid and PSA enzymes that liquefy semen. Bulbourethral: pre-ejaculatory alkaline lubricating mucus."},
+    {"q": "How does a blood profile of LOW testosterone paired with HIGH LH and FSH localize an endocrine defect?", "a": "It localizes the defect to the testes (primary testicular failure / primary hypogonadism): low testosterone removes negative feedback, causing the intact pituitary to secrete high LH and FSH."},
+    {"q": "At what exact meiotic stage is the human female gamete released during ovulation, and when does Meiosis II finish?", "a": "It is ovulated as a secondary oocyte arrested at Metaphase II; Meiosis II completes ONLY upon sperm penetration during fertilization."},
+    {"q": "Where in the female reproductive tract does fertilization normally occur, and where does implantation occur?", "a": "Fertilization normally occurs in the ampulla of the fallopian tube (oviduct); implantation occurs in the thickened endometrium (stratum functionalis) of the uterus ~6-7 days later."},
+    {"q": "How do you estimate the day of ovulation for a woman with a regular menstrual cycle length different from 28 days (e.g., 34 days)?", "a": "Because the post-ovulatory luteal phase is relatively constant at ~14 days, Ovulation Day ≈ Cycle Length - 14 (for a 34-day cycle, ~Day 20)."},
+    {"q": "What hormonal event switches estrogen from negative feedback to positive feedback, and what does this switch trigger?", "a": "Sustained high estrogen levels from the mature Graafian follicle (~24-48 hours) switch to positive feedback on the hypothalamus/anterior pituitary, triggering the sharp LH surge that induces ovulation."},
+    {"q": "What are the two main functions of progesterone secreted by the corpus luteum during the secretory/luteal phase?", "a": "1. Converts the proliferative endometrium into a thick, vascular, glycogen-rich secretory lining ready for implantation; 2. Exerts strong negative feedback on GnRH/FSH/LH to prevent a second ovulation in the same cycle."},
+    {"q": "What happens to the corpus luteum if fertilization does NOT occur versus if implantation DOES occur?", "a": "Without fertilization, it degenerates into a corpus albicans, causing progesterone/estrogen withdrawal and menstruation. With implantation, embryonic trophoblast hCG mimics LH to rescue the corpus luteum until the placenta takes over (~weeks 8-12)."},
+    {"q": "Contrast the roles of prolactin and oxytocin in female reproductive physiology.", "a": "Prolactin (anterior pituitary) stimulates milk production (synthesis) in mammary glands; oxytocin (posterior pituitary) drives uterine smooth-muscle contractions during labor (via positive feedback) and triggers milk ejection (let-down)."},
+    {"q": "Compare the causative pathogens and primary genital lesions of syphilis versus genital herpes.", "a": "Syphilis is caused by the spirochete bacterium Treponema pallidum and produces a single firm, PAINLESS chancre in primary stage (followed by palm/sole rash in secondary stage). Genital herpes is caused by dsDNA virus HSV-2 (or HSV-1) and produces recurrent clusters of PAINFUL fluid-filled blisters."},
+    {"q": "Name the causative bacterium of gonorrhea and two serious untreated complications (including neonatal risk).", "a": "Neisseria gonorrhoeae (Gram-negative diplococcus); untreated complications include pelvic inflammatory disease (PID)/infertility and neonatal conjunctivitis (eye infection during vaginal birth)."},
+    {"q": "Why can genital herpes recur repeatedly throughout life, and why do antibiotics fail to cure it?", "a": "HSV-2 establishes lifelong latency inside sacral sensory nerve ganglia and reactivates periodically; because HSV is an acellular virus (lacking bacterial cell walls or 70S ribosomes), antibiotics have zero effect."}
+  ],
+  "exercises": [
+    {
+      "id": "L008-E001",
+      "outcome_ids": ["O32"],
+      "prompt": "(a) Explain why human testes must descend into the external scrotum for normal fertility. (b) Distinguish the exact target cells, pituitary stimulating hormones, and secretory products of Sertoli cells versus Leydig cells, and trace the negative-feedback loop keeping testosterone and sperm output stable.",
+      "solution_markdown": "(a) Normal human spermatogenesis requires a temperature ~2-3 degrees C below core body temperature (~34-35 degrees C); exposure to 37 degrees C core abdominal temperature impairs viable sperm development. (b) Leydig (interstitial) cells sit between seminiferous tubules and are stimulated by LH to secrete testosterone, which negatively feeds back on hypothalamic GnRH and anterior pituitary LH/FSH. Sertoli cells line seminiferous tubules and are stimulated by FSH to nourish developing sperm, form the blood-testis barrier, and secrete ABP plus inhibin, which selectively inhibits anterior pituitary FSH.",
+      "rubric": [
+        {"criterion": "Explains lower scrotal temperature requirement (~2-3 degrees C below core) for spermatogenesis", "marks": 1},
+        {"criterion": "Correctly pairs Leydig cells with LH and testosterone, and Sertoli cells with FSH, ABP, and inhibin", "marks": 2},
+        {"criterion": "Accurately traces dual negative feedback (testosterone on GnRH/LH and inhibin on FSH)", "marks": 2}
+      ]
+    },
+    {
+      "id": "L008-E002",
+      "outcome_ids": ["O32"],
+      "prompt": "Compare human spermatogenesis and oogenesis across four criteria: (i) developmental timing of onset, (ii) meiotic arrest points, (iii) number of functional gametes produced from 50 primary gametocytes, and (iv) exact meiotic stage of the female gamete at ovulation versus after sperm entry.",
+      "solution_markdown": "(i) Spermatogenesis begins at puberty and continues throughout adulthood; oogenesis begins before birth (fetal life) and runs cyclically from menarche to menopause. (ii) Spermatogenesis has no meiotic arrests; oogenesis arrests at Prophase I (until cyclic maturation) and Metaphase II (until fertilization). (iii) 50 primary spermatocytes -> 50 x 4 = 200 spermatozoa; 50 primary oocytes -> 50 x 1 = 50 fertilizable oocytes (+ polar bodies). (iv) At ovulation, a secondary oocyte arrested at Metaphase II is released; sperm penetration triggers completion of Meiosis II to produce the mature ovum/zygote and second polar body.",
+      "rubric": [
+        {"criterion": "Contrasts timing of onset accurately (puberty vs. fetal life)", "marks": 1},
+        {"criterion": "Identifies Prophase I and Metaphase II arrests in oogenesis vs. none in spermatogenesis", "marks": 1},
+        {"criterion": "Computes 200 spermatozoa vs. 50 functional oocytes correctly", "marks": 1},
+        {"criterion": "Specifies Metaphase-II secondary oocyte at ovulation completing Meiosis II only upon fertilization", "marks": 2}
+      ]
+    },
+    {
+      "id": "L008-E003",
+      "outcome_ids": ["O33"],
+      "prompt": "A woman has a regular 35-day menstrual cycle with menstrual flow lasting Days 1-5. (a) Estimate her day of ovulation and the approximate day spans of her proliferative and secretory endometrial phases. (b) Explain the dual role of estrogen (early negative feedback vs. late positive feedback) and the role of progesterone from the corpus luteum in preventing a second ovulation during the luteal phase.",
+      "solution_markdown": "(a) Since the luteal phase stays relatively constant at ~14 days, Ovulation Day ≈ 35 - 14 = Day 21. Proliferative phase spans roughly Days 6-21; Secretory phase spans roughly Days 21/22-35. (b) Early low-to-moderate estrogen exerts negative feedback on FSH/LH to prevent extra follicles from maturing; sustained high estrogen from the mature Graafian follicle switches to positive feedback, triggering the LH surge and ovulation. Post-ovulation, high progesterone (with estrogen and inhibin) from the corpus luteum exerts strong negative feedback on GnRH/FSH/LH, suppressing new follicle maturation and blocking a second ovulation.",
+      "rubric": [
+        {"criterion": "Calculates ovulation near Day 21 (35 - 14) and assigns proliferative (Days 6-21) and secretory (Days 22-35) phases accurately", "marks": 2},
+        {"criterion": "Explains estrogen's switch from early negative feedback to sustained-high positive feedback causing the LH surge", "marks": 2},
+        {"criterion": "Explains luteal progesterone negative feedback preventing a second ovulation", "marks": 1}
+      ]
+    },
+    {
+      "id": "L008-E004",
+      "outcome_ids": ["O33"],
+      "prompt": "Contrast the hormonal sequence between Day 24 and Day 30 of a cycle in two outcomes: (a) no fertilization occurs, versus (b) fertilization and implantation occur on Day 21. Name the exact embryonic hormone involved in Outcome (b) and explain how it prevents menstruation.",
+      "solution_markdown": "(a) Without fertilization, low LH causes the corpus luteum to degenerate into a corpus albicans; progesterone and estrogen levels plummet, inducing spiral-artery constriction, ischemia, and shedding of the endometrial stratum functionalis (menstruation). (b) Upon implantation, the embryonic trophoblast (chorion) secretes human chorionic gonadotropin (hCG), which mimics LH to rescue the corpus luteum so it continues producing progesterone and estrogen—maintaining the secretory endometrium and preventing menstruation until the placenta takes over (~weeks 8-12).",
+      "rubric": [
+        {"criterion": "Traces non-conception pathway: corpus albicans -> drop in progesterone/estrogen -> menstruation", "marks": 2},
+        {"criterion": "Names hCG from embryonic trophoblast/chorion and explains LH-mimicking rescue of corpus luteum to sustain progesterone", "marks": 2}
+      ]
+    },
+    {
+      "id": "L008-E005",
+      "outcome_ids": ["O34"],
+      "prompt": "Complete a biological comparison of gonorrhea, syphilis, and genital herpes by stating each disease's (i) exact causative organism and pathogen class (bacterium vs. virus), (ii) hallmark clinical feature(s), and (iii) why antibiotics are effective against two of them but completely ineffective against the third.",
+      "solution_markdown": "Gonorrhea: Neisseria gonorrhoeae (Gram-negative diplococcus bacterium); dysuria, purulent urethral/vaginal discharge (often asymptomatic in women), risk of PID/infertility and neonatal eye infection. Syphilis: Treponema pallidum (spirochete bacterium); primary painless firm chancre, secondary non-itchy palm/sole rash and fever, latent stage, tertiary gummas/neurosyphilis/cardiovascular lesions; crosses placenta. Genital herpes: HSV-2 (or HSV-1) (enveloped dsDNA virus); painful recurrent vesicular blisters/ulcers with lifelong latency in sacral sensory ganglia. Antibiotics target bacterial cell walls (peptidoglycan) or 70S ribosomes and therefore cure bacterial gonorrhea and syphilis, whereas HSV is an acellular virus lacking those targets.",
+      "rubric": [
+        {"criterion": "Correctly identifies Neisseria gonorrhoeae (bacterium) and hallmark manifestations", "marks": 1},
+        {"criterion": "Correctly identifies Treponema pallidum (spirochete bacterium) and hallmark staged manifestations", "marks": 1},
+        {"criterion": "Correctly identifies HSV-2/HSV-1 (dsDNA virus) and painful recurrent vesicles/ganglion latency", "marks": 1},
+        {"criterion": "Explains mechanistically why antibiotics target bacterial gonorrhea/syphilis but fail against viral HSV", "marks": 2}
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L008-Q001",
+      "outcome_ids": ["O32"],
+      "stem": "Why does bilateral failure of the testes to descend from the abdominal cavity into the scrotum (cryptorchidism) impair male fertility if left uncorrected?",
+      "option_a": "Abdominal pressure blocks blood flow from reaching the prostate gland",
+      "option_b": "Leydig cells cannot receive pituitary LH inside the abdomen",
+      "option_c": "Viable spermatogenesis requires a scrotal temperature 2-3 degrees C below core abdominal temperature (37 degrees C)",
+      "option_d": "The seminal vesicles cannot synthesize fructose unless the testes are below the diaphragm",
+      "correct_option": "C",
+      "explanation": "C is correct: human spermatogenesis is temperature-sensitive and requires the cooler scrotal environment (~34-35 degrees C); core abdominal heat (37 degrees C) disrupts germ-cell maturation. A, B, and D do not explain temperature-dependent infertility in cryptorchidism (Leydig testosterone synthesis is far less heat-sensitive than spermatogenesis).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q002",
+      "outcome_ids": ["O32"],
+      "stem": "Which pairing accurately matches the two major somatic cell types of the human testis with their anterior pituitary stimulating hormone and primary secretory product?",
+      "option_a": "Leydig cells: stimulated by LH -> secrete testosterone; Sertoli cells: stimulated by FSH -> secrete androgen-binding protein (ABP) and inhibin",
+      "option_b": "Leydig cells: stimulated by FSH -> secrete inhibin; Sertoli cells: stimulated by LH -> secrete testosterone",
+      "option_c": "Leydig cells: stimulated by oxytocin -> secrete fructose; Sertoli cells: stimulated by prolactin -> secrete estrogen only",
+      "option_d": "Both Leydig and Sertoli cells are stimulated solely by progesterone from the adrenal gland",
+      "correct_option": "A",
+      "explanation": "A is correct: interstitial Leydig cells respond to LH (ICSH) by producing testosterone, while intratubular Sertoli cells respond to FSH by nourishing germ cells and secreting ABP and inhibin. B swaps the two cell types completely. C and D name incorrect pituitary/ovarian hormones.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q003",
+      "outcome_ids": ["O32"],
+      "stem": "In which coiled structure of the male reproductive tract do newly formed spermatozoa undergo physiological maturation to acquire forward motility and fertilizing capacity?",
+      "option_a": "Seminal vesicle",
+      "option_b": "Prostate gland",
+      "option_c": "Bulbourethral gland",
+      "option_d": "Epididymis",
+      "correct_option": "D",
+      "explanation": "D is correct: sperm leaving the seminiferous tubules are initially non-motile and mature functionally while passing through and being stored in the epididymis. A, B, and C are accessory glands that contribute seminal fluid components rather than housing sperm maturation.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q004",
+      "outcome_ids": ["O32"],
+      "stem": "Which statement accurately describes the contributions of the male accessory sex glands to human semen?",
+      "option_a": "The prostate gland produces 90% of semen volume and supplies all fructose for sperm motility",
+      "option_b": "Seminal vesicles contribute ~60-70% of semen (alkaline fluid, fructose, prostaglandins); the prostate contributes milky slightly acidic fluid (pH ~6.5) with citric acid and liquefying enzymes; bulbourethral glands secrete pre-ejaculatory alkaline mucus",
+      "option_c": "Bulbourethral glands produce spermatozoa while seminal vesicles neutralize testosterone",
+      "option_d": "Overall mixed semen is strongly acidic (pH 2.5) to match the stomach",
+      "correct_option": "B",
+      "explanation": "B is correct: seminal vesicles provide the largest volume (fructose fuel + alkaline buffers raising final mixed semen pH to 7.2-7.8), prostatic fluid is slightly acidic (pH ~6.5) with citric acid and PSA enzymes that liquefy semen, and bulbourethral (Cowper's) glands lubricate and neutralize residual acidic urine in the urethra. A misassigns volume and fructose to the prostate. C and D are biologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q005",
+      "outcome_ids": ["O32"],
+      "stem": "A male endocrine panel shows VERY LOW serum testosterone paired with MARKEDLY ELEVATED serum LH and FSH. Where is the primary physiological defect located?",
+      "option_a": "Anterior pituitary gland (failing to secrete gonadotropins)",
+      "option_b": "Testes (primary testicular failure, removing negative feedback on the intact hypothalamus and pituitary)",
+      "option_c": "Posterior pituitary gland (excess oxytocin secretion)",
+      "option_d": "Hypothalamus (complete absence of GnRH secretion)",
+      "correct_option": "B",
+      "explanation": "B is correct: because low testosterone removes negative feedback, an intact hypothalamus and anterior pituitary ramp up GnRH, LH, and FSH output in an attempt to stimulate failing testes (primary hypogonadism). A and D would produce LOW LH and FSH alongside low testosterone. C is unrelated.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q006",
+      "outcome_ids": ["O32"],
+      "stem": "Assuming complete meiotic progression without cell loss, 100 diploid primary spermatocytes and 100 diploid primary oocytes respectively produce how many functional haploid gametes (spermatozoa vs. fertilizable ova)?",
+      "option_a": "100 spermatozoa and 400 fertilizable ova",
+      "option_b": "200 spermatozoa and 200 fertilizable ova",
+      "option_c": "400 spermatozoa and 400 fertilizable ova",
+      "option_d": "400 spermatozoa and 100 fertilizable ova (with remaining meiotic nuclei discarded in polar bodies)",
+      "correct_option": "D",
+      "explanation": "D is correct: symmetric cytokinesis in spermatogenesis produces 4 functional sperm per primary spermatocyte (100 x 4 = 400), whereas asymmetric cytokinesis in oogenesis concentrates cytoplasm into 1 functional oocyte/ovum per primary oocyte (100 x 1 = 100) plus non-functional polar bodies. A, B, and C misapply meiotic stoichiometry.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q007",
+      "outcome_ids": ["O32"],
+      "stem": "Where in the female reproductive tract does fertilization normally take place, and at what exact meiotic stage is the female gamete when it leaves the ovary at ovulation?",
+      "option_a": "Ampulla of the fallopian tube (oviduct); secondary oocyte arrested at Metaphase II",
+      "option_b": "Endometrium of the uterus; primary oocyte arrested at Prophase I",
+      "option_c": "Cervical canal; fully mature ovum that already completed Meiosis II",
+      "option_d": "Vagina; diploid oogonium undergoing mitosis",
+      "correct_option": "A",
+      "explanation": "A is correct: fertilization normally takes place in the ampulla of the fallopian tube, and ovulation releases a haploid secondary oocyte arrested at Metaphase II (NOT a mature ovum). B confuses fertilization with implantation and uses the pre-ovulatory arrest stage. C and D misstate both location and meiotic stage.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q008",
+      "outcome_ids": ["O32"],
+      "stem": "What specific physiological event triggers a human secondary oocyte to exit Metaphase II arrest and complete Meiosis II?",
+      "option_a": "The mid-cycle LH surge inside the Graafian follicle",
+      "option_b": "Degeneration of the corpus luteum into the corpus albicans",
+      "option_c": "Penetration (fertilization) of the secondary oocyte by a spermatozoon",
+      "option_d": "Secretion of FSH during the menstrual phase",
+      "correct_option": "C",
+      "explanation": "C is correct: only sperm entry (fertilization) releases the secondary oocyte from Metaphase II arrest to complete Meiosis II, extrude the second polar body, and form the mature ovum/zygote; unfertilized secondary oocytes degenerate without ever finishing Meiosis II. A triggers completion of Meiosis I (not Meiosis II). B and D do not trigger Meiosis II.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q009",
+      "outcome_ids": ["O32"],
+      "stem": "Which pair accurately distinguishes the roles of prolactin and oxytocin in human female reproductive physiology?",
+      "option_a": "Prolactin (anterior pituitary) stimulates milk synthesis; oxytocin (posterior pituitary) drives uterine contractions during labor and milk ejection (let-down)",
+      "option_b": "Prolactin triggers ovulation; oxytocin causes endometrial shedding during menstruation",
+      "option_c": "Oxytocin (anterior pituitary) synthesizes breast milk; prolactin (posterior pituitary) contracts the myometrium",
+      "option_d": "Both prolactin and oxytocin are secreted exclusively by the corpus luteum",
+      "correct_option": "A",
+      "explanation": "A is correct: anterior pituitary prolactin stimulates lactogenesis (milk synthesis), whereas posterior pituitary oxytocin stimulates smooth-muscle contractions of the uterine myometrium (positive feedback during labor) and mammary myoepithelial cells (milk ejection). B, C, and D reverse or misassign gland origins and functions.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q010",
+      "outcome_ids": ["O33"],
+      "stem": "Which direct hormonal change triggers the onset of menstruation (Day 1 of the menstrual cycle) in a non-pregnant cycle?",
+      "option_a": "A sudden surge of luteinizing hormone (LH) from the anterior pituitary",
+      "option_b": "Peak secretion of progesterone by a newly formed corpus luteum",
+      "option_c": "Massive secretion of hCG by the uterine myometrium",
+      "option_d": "A sharp drop in progesterone and estrogen levels following degeneration of the corpus luteum into the corpus albicans",
+      "correct_option": "D",
+      "explanation": "D is correct: degeneration of the corpus luteum withdraws progesterone and estrogen support, causing spiral-artery spasm, tissue ischemia, and sloughing of the endometrial stratum functionalis. A triggers ovulation (~Day 14). B maintains the secretory endometrium. C prevents menstruation in pregnancy (and comes from embryonic trophoblast, not myometrium).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q011",
+      "outcome_ids": ["O33"],
+      "stem": "During the PROLIFERATIVE phase of the uterine cycle (approximately Days 6-13 of a 28-day cycle), which hormone is primarily responsible for rebuilding the thickness and blood vessels of the endometrial lining?",
+      "option_a": "Progesterone secreted by the corpus albicans",
+      "option_b": "Estrogen secreted by the growing ovarian follicle",
+      "option_c": "Oxytocin secreted by the posterior pituitary",
+      "option_d": "Human chorionic gonadotropin (hCG) secreted by the ovary",
+      "correct_option": "B",
+      "explanation": "B is correct: rising estrogen from granulosa cells of the developing follicle stimulates mitotic repair and thickening of the endometrium during the proliferative phase. A is wrong because corpus albicans is non-secretory and progesterone dominates the later secretory phase. C and D do not drive the proliferative phase.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q012",
+      "outcome_ids": ["O33"],
+      "stem": "What endocrine feedback switch immediately precedes and triggers the sharp mid-cycle LH surge that causes ovulation?",
+      "option_a": "High progesterone from the corpus luteum triggers positive feedback on FSH",
+      "option_b": "Complete disappearance of estrogen removes all inhibition on oxytocin",
+      "option_c": "Sustained high estrogen levels from the mature Graafian follicle switch from negative feedback to POSITIVE feedback on the hypothalamus and anterior pituitary",
+      "option_d": "Inhibin from the corpus albicans directly stimulates GnRH release",
+      "correct_option": "C",
+      "explanation": "C is correct: when estrogen from the dominant Graafian follicle stays elevated above threshold for ~24-48 hours, it switches to positive feedback on GnRH and LH secretion, generating the massive LH surge that ruptures the follicle. A is wrong because progesterone appears mainly after ovulation and exerts negative feedback. B and D are physiologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q013",
+      "outcome_ids": ["O33"],
+      "stem": "Which pituitary hormone surge directly induces rupture of the mature Graafian follicle (ovulation) and promotes transformation of the remaining follicular cells into the corpus luteum?",
+      "option_a": "Luteinizing hormone (LH)",
+      "option_b": "Prolactin",
+      "option_c": "Antidiuretic hormone (ADH)",
+      "option_d": "Thyroid-stimulating hormone (TSH)",
+      "correct_option": "A",
+      "explanation": "A is correct: the sharp mid-cycle LH surge triggers completion of Meiosis I, follicular rupture (ovulation), and luteinization of the remaining granulosa/theca cells into the progesterone-secreting corpus luteum. B, C, and D do not induce ovulation.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q014",
+      "outcome_ids": ["O33"],
+      "stem": "During the SECRETORY phase of the uterine cycle (Days 15-28 of a 28-day cycle), which hormone secreted in high quantities by the corpus luteum converts the endometrium into a thick, vascular, glycogen-rich bed ready for implantation?",
+      "option_a": "Follicle-stimulating hormone (FSH)",
+      "option_b": "Testosterone",
+      "option_c": "Progesterone",
+      "option_d": "Inhibin",
+      "correct_option": "C",
+      "explanation": "C is correct: progesterone from the corpus luteum stimulates endometrial gland coiling, glycogen secretion, and vascularization (secretory phase) while calming myometrial contractions to support implantation. A stimulates follicular recruitment. B is the male androgen. D selectively suppresses FSH.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q015",
+      "outcome_ids": ["O33"],
+      "stem": "Why does a healthy woman normally NOT ovulate a second time during the luteal phase (Days 15-28) of the same menstrual cycle?",
+      "option_a": "Because all remaining primordial follicles in both ovaries are permanently destroyed on Day 14",
+      "option_b": "Because high progesterone (along with estrogen and inhibin A) from the corpus luteum exerts strong negative feedback on GnRH, FSH, and LH, suppressing new follicle maturation and preventing another LH surge",
+      "option_c": "Because the fallopian tubes close permanently until menstruation begins",
+      "option_d": "Because the pituitary gland runs out of amino acids to make LH for two weeks",
+      "correct_option": "B",
+      "explanation": "B is correct: luteal progesterone (with estrogen and inhibin) strongly suppresses hypothalamic GnRH and anterior pituitary FSH/LH via negative feedback, preventing recruitment of another dominant follicle or a second LH surge. A, C, and D are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q016",
+      "outcome_ids": ["O33"],
+      "stem": "If fertilization and implantation occur, which hormone rescues the corpus luteum from degenerating so progesterone remains high and menstruation is prevented during early pregnancy?",
+      "option_a": "Prolactin from the maternal anterior pituitary",
+      "option_b": "Oxytocin from the maternal posterior pituitary",
+      "option_c": "FSH from the fetal hypothalamus",
+      "option_d": "Human chorionic gonadotropin (hCG) secreted by the implanting embryo's trophoblast (chorion), mimicking LH",
+      "correct_option": "D",
+      "explanation": "D is correct: embryonic trophoblast cells secrete hCG, which binds LH receptors on the corpus luteum to keep it alive and producing progesterone/estrogen until the placenta assumes steroid synthesis (~weeks 8-12). A, B, and C do not rescue the corpus luteum.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q017",
+      "outcome_ids": ["O33"],
+      "stem": "During a non-pregnant cycle, approximately 10-14 days after ovulation, the corpus luteum loses secretory function and transforms into a pale fibrous scar called the:",
+      "option_a": "Graafian follicle",
+      "option_b": "Stratum basalis",
+      "option_c": "Corpus albicans",
+      "option_d": "Trophoblast",
+      "correct_option": "C",
+      "explanation": "C is correct: without hCG rescue, the degenerating corpus luteum involutes into fibrous scar tissue called the corpus albicans. A is the mature pre-ovulatory follicle. B is the permanent basal layer of the endometrium. D is the outer layer of the implanting blastocyst.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q018",
+      "outcome_ids": ["O33"],
+      "stem": "A healthy woman has a consistent, regular menstrual cycle lasting 31 days. Because the luteal phase is relatively constant at ~14 days, around which day of her cycle does ovulation most likely occur?",
+      "option_a": "Day 14",
+      "option_b": "Day 17",
+      "option_c": "Day 21",
+      "option_d": "Day 28",
+      "correct_option": "B",
+      "explanation": "B is correct: estimated ovulation day ≈ Total Cycle Length - 14 = 31 - 14 = Day 17 (17-day follicular phase + 14-day luteal phase = 31 days). A wrongly assumes Day 14 regardless of cycle length. C corresponds to a 35-day cycle. D would leave only a 3-day luteal phase.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q019",
+      "outcome_ids": ["O33"],
+      "stem": "Conceptually, how does steady administration of synthetic progestin (with or without estrogen) prevent ovulation in combined hormonal physiology?",
+      "option_a": "By maintaining continuous negative feedback on the hypothalamus and anterior pituitary, suppressing FSH/LH and blocking the mid-cycle LH surge",
+      "option_b": "By inducing permanent positive feedback that causes continuous daily ovulation",
+      "option_c": "By digesting the fallopian tubes enzymatically",
+      "option_d": "By replacing maternal progesterone with bacterial peptidoglycan",
+      "correct_option": "A",
+      "explanation": "A is correct: steady progestin/estrogen mimics the luteal negative-feedback state, suppressing pulsatile GnRH, FSH, and especially the mid-cycle LH surge so ovulation does not occur. B, C, and D contradict reproductive endocrinology.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T1"]
+    },
+    {
+      "id": "L008-Q020",
+      "outcome_ids": ["O34"],
+      "stem": "Which sexually transmitted disease is caused by the corkscrew-shaped spirochete bacterium Treponema pallidum and classically begins with a single firm, PAINLESS genital ulcer (chancre)?",
+      "option_a": "Gonorrhea",
+      "option_b": "Genital herpes",
+      "option_c": "Chlamydia",
+      "option_d": "Syphilis",
+      "correct_option": "D",
+      "explanation": "D is correct: Treponema pallidum causes syphilis, whose primary stage is defined by a firm, painless chancre at the site of entry. A is caused by Neisseria gonorrhoeae (purulent discharge/dysuria, no chancre). B is caused by HSV-2 (painful vesicles). C is caused by Chlamydia trachomatis (no chancre).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    },
+    {
+      "id": "L008-Q021",
+      "outcome_ids": ["O34"],
+      "stem": "Which pathogen causes gonorrhea, and what serious complication can occur in a newborn passing through an untreated infected birth canal?",
+      "option_a": "Treponema pallidum; tertiary neurosyphilis within 2 hours of birth",
+      "option_b": "Neisseria gonorrhoeae (Gram-negative diplococcus); severe neonatal eye infection (ophthalmia neonatorum / neonatal conjunctivitis) risking blindness",
+      "option_c": "Herpes Simplex Virus Type 2; congenital malaria",
+      "option_d": "Human Immunodeficiency Virus; immediate painless chancre",
+      "correct_option": "B",
+      "explanation": "B is correct: Neisseria gonorrhoeae infects mucous membranes of the urogenital tract and can infect a newborn's eyes during vaginal delivery (neonatal conjunctivitis), in addition to causing PID and infertility in untreated adults. A, C, and D mismatch pathogens and clinical outcomes.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    },
+    {
+      "id": "L008-Q022",
+      "outcome_ids": ["O34"],
+      "stem": "A patient experiences recurring episodes of PAINFUL fluid-filled genital blisters that rupture into shallow tender ulcers every few months, especially during physical stress. Which pathogen and biological mechanism best explain these recurrences?",
+      "option_a": "Treponema pallidum forming bacterial endospores in skeletal muscle",
+      "option_b": "Neisseria gonorrhoeae integrating into red blood cell nuclei",
+      "option_c": "Herpes Simplex Virus (typically HSV-2, enveloped dsDNA virus) establishing lifelong latency inside sacral sensory nerve ganglia and periodically reactivating",
+      "option_d": "Chlamydia trachomatis multiplying inside liver hepatocytes",
+      "correct_option": "C",
+      "explanation": "C is correct: HSV-2 (and sometimes HSV-1) causes painful vesicular genital lesions and retreats along sensory axons into sacral dorsal root ganglia, where it remains latent for life and reactivates intermittently. A, B, and D name bacterial STIs that do not cause recurrent ganglionic vesicular outbreaks (and mature human RBCs lack nuclei).",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    },
+    {
+      "id": "L008-Q023",
+      "outcome_ids": ["O34"],
+      "stem": "Why is spontaneous healing of a primary syphilis chancre within 3-6 weeks dangerously misleading for an untreated individual?",
+      "option_a": "The spirochete Treponema pallidum remains alive and disseminates systemically, progressing to secondary syphilis (e.g., palm/sole rash, fever), latent infection, and potentially destructive tertiary cardiovascular or neurosyphilis",
+      "option_b": "Healing of the chancre means the immune system has permanently eradicated every bacterium and conferred lifelong immunity",
+      "option_c": "Healing converts Treponema pallidum into a harmless beneficial gut bacterium",
+      "option_d": "Healing immediately converts bacterial syphilis into viral AIDS",
+      "correct_option": "A",
+      "explanation": "A is correct: spontaneous resolution of the primary chancre does NOT signify cure; without appropriate antibiotic treatment, spirochetes spread hematogenously to cause secondary, latent, and potentially fatal tertiary organ damage (gummas, aortitis, neurosyphilis). B, C, and D are dangerously false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    },
+    {
+      "id": "L008-Q024",
+      "outcome_ids": ["O34"],
+      "stem": "Why can appropriately prescribed antibiotics cure gonorrhea, syphilis, and chlamydia, yet have ZERO curative effect against genital herpes (HSV-2) or HIV?",
+      "option_a": "Because HSV-2 and HIV are fungi protected by chitin cell walls",
+      "option_b": "Because antibiotics are destroyed immediately by human reproductive hormones",
+      "option_c": "Because genital herpes and HIV only infect red blood cells",
+      "option_d": "Because gonorrhea, syphilis, and chlamydia are caused by bacteria possessing antibiotic-susceptible cellular targets (cell wall synthesis or 70S ribosomes), whereas HSV-2 and HIV are acellular viruses lacking those targets",
+      "correct_option": "D",
+      "explanation": "D is correct: antibiotics selectively target bacterial cellular structures/enzymes (peptidoglycan synthesis, bacterial 70S ribosomes, bacterial folate pathways); acellular viruses like HSV-2 and HIV lack those structures and require virus-specific antivirals/ART instead. A, B, and C are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    },
+    {
+      "id": "L008-Q025",
+      "outcome_ids": ["O34"],
+      "stem": "Which obligate intracellular bacterium is one of the most prevalent STIs worldwide, frequently produces NO early symptoms, and can lead to pelvic inflammatory disease (PID), ectopic pregnancy, and tubal infertility if left untreated?",
+      "option_a": "Herpes Simplex Virus Type 2",
+      "option_b": "Plasmodium falciparum",
+      "option_c": "Chlamydia trachomatis",
+      "option_d": "Lactobacillus acidophilus",
+      "correct_option": "C",
+      "explanation": "C is correct: Chlamydia trachomatis is an obligate intracellular bacterium causing frequently silent genital infections that can ascend to scar fallopian tubes (PID, ectopic pregnancy, infertility). A is a virus. B is the malaria protozoan. D is normal protective vaginal flora.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    },
+    {
+      "id": "L008-Q026",
+      "outcome_ids": ["O34"],
+      "stem": "Which statement accurately compares the vertical (mother-to-child) transmission risks of major STIs?",
+      "option_a": "None of the major bacterial or viral STIs can affect a fetus or newborn",
+      "option_b": "Untreated Treponema pallidum can cross the placenta during pregnancy (congenital syphilis), Neisseria gonorrhoeae and active HSV can infect a newborn during vaginal delivery, and untreated HIV can transmit during pregnancy, childbirth, or breastfeeding",
+      "option_c": "Only viral STIs pose any risk to newborns; bacterial STIs cannot harm a fetus or infant",
+      "option_d": "Syphilis is transmitted to newborns solely through mosquito bites in the delivery room",
+      "correct_option": "B",
+      "explanation": "B is correct: prenatal screening is vital because multiple STIs carry serious vertical risks—transplacental congenital syphilis, intrapartum gonococcal eye infection or neonatal herpes, and transplacental/intrapartum/breastfeeding HIV transmission. A, C, and D are clinically and biologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": ["S3", "T2", "T3"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 8: Reproduction — Outcomes 8.1 to 8.3 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/27-1-anatomy-and-physiology-of-the-testicular-reproductive-system",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapter 27: The Reproductive System (Sections 27.1–27.2)",
+      "locator": "Sections 27.1 (Male Reproductive System, HPG Axis, Accessory Glands) and 27.2 (Female Reproductive System, Oogenesis, Menstrual Cycle)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/sexually-transmitted-infections-(stis)",
+      "title": "World Health Organization (WHO) — Sexually Transmitted Infections (STIs) Fact Sheet",
+      "locator": "Causative Pathogens, Symptoms, Complications, and Mother-to-Child Transmission sections",
+      "role": "clinical_guideline",
+      "checked_on": null
+    },
+    {
+      "id": "T3",
+      "url": "https://www.cdc.gov/sti/about/index.html",
+      "title": "Centers for Disease Control and Prevention (CDC) — Sexually Transmitted Infections (Gonorrhea, Syphilis, Genital Herpes, Chlamydia)",
+      "locator": "Disease-specific Fact Sheets (Syphilis Stages, Gonorrhea, Genital Herpes HSV-2, Chlamydia)",
+      "role": "clinical_guideline",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 8 (Outcomes 8.1–8.3) inside S3 require direct full-PDF inspection.",
+    "External teaching/clinical references T1, T2, and T3 were not live-browsed in this turn (checked_on is null); verify exact URLs and current WHO/CDC STI summaries during editorial review.",
+    "Clinical descriptions of STIs (gonorrhea, syphilis staging, genital herpes, chlamydia, and vertical transmission) require qualified medical/faculty review before publication.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}
+
+```
+
+---
+
+### Quality Audit (Self-Check Performed)
+
+* **Outcome coverage:** All 3 official outcomes of Unit 8 are covered across teaching notes, worked examples, flashcards, 5 exercises (`L008-E001`–`L008-E005`), and 26 distinct MCQs: `O32` (`Q001–Q009`, `E001`, `E002`), `O33` (`Q010–Q019`, `E003`, `E004`), and `O34` (`Q020–Q026`, `E005`).
+* **Biological & numerical precision recheck:**
+* Prostatic fluid accurately noted as slightly acidic ($\text{pH } \approx 6.5$) while mixed semen is alkaline ($\text{pH } 7.2\text{–}7.8$) via seminal vesicles/bulbourethral glands.
+* Ovulated gamete accurately identified as a **secondary oocyte arrested at Metaphase II**, completing Meiosis II only upon fertilization.
+* Cycle math verified: 28-day $\to$ Day 14; 33-day $\to$ Day 19; 24-day $\to$ Day 10 (`Worked Example 1`); 35-day $\to$ Day 21 (`L008-E003`); 31-day $\to$ Day 17 (`L008-Q018`).
+* Gametogenesis math verified: 50 primary gametocytes $\to$ 200 sperm vs. 50 ova (`L008-E002`); 100 primary gametocytes $\to$ 400 sperm vs. 100 ova (`L008-Q006`).
+
+
+* **Answer-key balance (26 MCQs):** A = 6, B = 7, C = 7, D = 6, non-periodic distribution. Every option A–D explained individually.
+* **Clinical & verification honesty:** `clinical_review_required: true`, `publication_status: "review_required"`, `independent_review_completed: false`, and `checked_on: null` for unbrowsed references `T1–T3`.
+
+### Installment Summary
+
+* **Completed filenames:** `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L008.json`
+* **Next filename:** `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L009.json`
+
+Reply **CONTINUE** to generate `PMDC_MDCAT_2026__LOCAL-MDCAT-BIO__L009.json` (**Unit 9: Support and Movement**, covering outcomes `O35`–`O41` / official codes `9.1`–`9.7`).

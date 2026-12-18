@@ -1,0 +1,254 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "0ca0a6707650d4022c44250f0c03a9ccdd8557d5936fdc0499849db36503a3de",
+  "item_count": 25,
+  "edited_items": 10,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000146",
+      "field": "foundation_to_review",
+      "before": "Laryngeal folds: superior vestibular (false) folds = protective, non-phonatory; inferior true vocal folds (vocal ligaments + vocalis muscle, stratified squamous epithelium) = vibrate across the rima glottidis for phonation.",
+      "after": "Vestibular folds lie above the true vocal folds and chiefly protect the airway. True folds normally generate voiced speech; vestibular folds can participate in some specialized or abnormal phonation."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000147",
+      "field": "option_explanations",
+      "before": [
+        "The thyrohyoid membrane lies superior—not inferior—to the thyroid cartilage, connecting it upward to the hyoid bone.",
+        "The vocal ligaments sit internally inside the laryngeal lumen spanning between the thyroid and arytenoid cartilages rather than forming an external midline indentation below the thyroid cartilage.",
+        "Tracheal annular ligaments link successive tracheal C-rings inferior to the cricoid cartilage and sit deeper behind the thyroid isthmus.",
+        "Directly inferior to the palpable thyroid cartilage and directly superior to the complete ring of the cricoid cartilage lies the superficial, relatively avascular median cricothyroid ligament, an essential anterior neck surface landmark."
+      ],
+      "after": [
+        "The thyrohyoid membrane lies superior—not inferior—to the thyroid cartilage, connecting it upward to the hyoid bone.",
+        "The vocal ligaments sit internally inside the laryngeal lumen spanning between the thyroid and arytenoid cartilages rather than forming an external midline indentation below the thyroid cartilage.",
+        "Tracheal annular ligaments link successive tracheal C-rings inferior to the cricoid cartilage and sit deeper behind the thyroid isthmus.",
+        "The median cricothyroid ligament lies between the thyroid and cricoid cartilages. This anatomical landmark does not establish an avascular or universally safe procedural entry point."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000149",
+      "field": "stem",
+      "before": "On the mediastinal surface of each lung, major airways, vessels, nerves, and lymphatics enter and exit through a wedge-shaped depression called the pulmonary hilum. In typical bilateral anatomy, which structure generally occupies the most anterior and inferior position at the hilum, and which major tubular structure lies most posteriorly?",
+      "after": "At a typical lung root, how do the pulmonary veins and main bronchus relate to the other major hilar structures?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000149",
+      "field": "options",
+      "before": [
+        "Main bronchus lies most anteriorly; pulmonary veins lie most posteriorly",
+        "Thoracic aorta lies most anteriorly; inferior vena cava lies most posteriorly",
+        "Pulmonary veins lie most anteriorly and inferiorly; the main bronchus lies most posteriorly (with the pulmonary artery between them)",
+        "Phrenic nerve lies most posteriorly inside the parenchyma; bronchial arteries replace the pulmonary veins anteriorly"
+      ],
+      "after": [
+        "Main bronchus lies most anteriorly; pulmonary veins lie most posteriorly",
+        "Thoracic aorta lies most anteriorly; inferior vena cava lies most posteriorly",
+        "The superior pulmonary vein is generally anterior, the inferior pulmonary vein is lowest, and bronchial structures are posterior; pulmonary artery relationships differ between sides",
+        "Phrenic nerve lies most posteriorly inside the parenchyma; bronchial arteries replace the pulmonary veins anteriorly"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000149",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the anterior-to-posterior hilum order: the rigid cartilaginous main bronchus lies posteriorly, while the thin-walled pulmonary veins lie anteriorly and inferiorly.",
+        "The thoracic aorta and inferior vena cava course through the mediastinum outside the lung parenchyma rather than forming the internal structures of the pulmonary hilum.",
+        "At both right and left pulmonary hila, the typical anterior-to-posterior sequence is pulmonary veins (anterior and inferior) → pulmonary artery (middle) → main bronchus (most posterior), accompanied by bronchial vessels, autonomic nerves, and hilar lymph nodes.",
+        "The phrenic nerve descends strictly anterior to the root of the lung (not posteriorly inside it), and bronchial arteries are tiny systemic vessels running along the posterior bronchial walls rather than replacing pulmonary veins."
+      ],
+      "after": [
+        "This reverses the anterior-to-posterior hilum order: the rigid cartilaginous main bronchus lies posteriorly, while the thin-walled pulmonary veins lie anteriorly and inferiorly.",
+        "The thoracic aorta and inferior vena cava course through the mediastinum outside the lung parenchyma rather than forming the internal structures of the pulmonary hilum.",
+        "Do not combine anterior and inferior into one position for every vein. The superior pulmonary vein is generally anterior and the inferior vein is lowest. The right pulmonary artery lies anterior to the bronchus, while the left pulmonary artery lies superior to it.",
+        "The phrenic nerve descends strictly anterior to the root of the lung (not posteriorly inside it), and bronchial arteries are tiny systemic vessels running along the posterior bronchial walls rather than replacing pulmonary veins."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000149",
+      "field": "foundation_to_review",
+      "before": "Pulmonary hilum (root of lung) typical anterior-to-posterior arrangement: Pulmonary Veins (anterior/inferior) → Pulmonary Artery → Main Bronchus (posterior), along with bronchial vessels, lymphatics, and nerves.",
+      "after": "Distinguish the anterior superior pulmonary vein from the low inferior pulmonary vein. Right pulmonary artery: anterior to bronchus; left pulmonary artery: superior to bronchus. Hilum and root are related but not identical terms."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000151",
+      "field": "stem",
+      "before": "Each intercostal space between adjacent ribs contains an intercostal vein, artery, and nerve traveling between the internal and innermost intercostal muscles. Where does this neurovascular bundle lie, and along which bony rib border is an anatomical corridor safest when avoiding these vessels and nerve?",
+      "after": "Where does the main intercostal neurovascular bundle lie, and what is its usual superior-to-inferior order?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000151",
+      "field": "options",
+      "before": [
+        "Lies in the costal groove along the inferior border of the upper rib (ordered Vein, Artery, Nerve from superior to inferior); the safest corridor hugs the superior border of the lower rib",
+        "Lies along the superior border of the lower rib (ordered Nerve, Artery, Vein from superior to inferior); the safest corridor hugs the inferior border of the upper rib",
+        "Runs strictly inside the bony marrow cavity of each rib; every part of the intercostal space is equally free of vessels and nerves",
+        "Courses directly on the external skin surface over the external intercostal muscle; the midline sternum is the only vascular area"
+      ],
+      "after": [
+        "In the costal groove along the inferior border of the rib above, between internal and innermost intercostal muscles; vein, artery, nerve",
+        "Lies along the superior border of the lower rib (ordered Nerve, Artery, Vein from superior to inferior); the safest corridor hugs the inferior border of the upper rib",
+        "Runs strictly inside the bony marrow cavity of each rib; every part of the intercostal space is equally free of vessels and nerves",
+        "Courses directly on the external skin surface over the external intercostal muscle; the midline sternum is the only vascular area"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000151",
+      "field": "option_explanations",
+      "before": [
+        "Tucked into the costal groove along the inferior margin of each upper rib—ordered superior to inferior as Vein, Artery, Nerve (VAN)—the main intercostal bundle is best avoided by keeping immediately superior to the upper border of the rib below.",
+        "This inverts both the costal-groove position and the superior-to-inferior VAN arrangement, placing the corridor directly into the main neurovascular bundle.",
+        "Intercostal vessels and nerves travel in the soft tissues of the costal groove inferior to the rib shaft rather than inside the bone marrow.",
+        "The intercostal neurovascular bundle sits deeply between the internal and innermost intercostal muscle layers rather than superficially on the skin."
+      ],
+      "after": [
+        "The main bundle follows the inferior rib margin in VAN order. Collateral branches and anatomical variation mean that the upper border of the next rib is not a guaranteed vessel-free corridor.",
+        "This inverts both the costal-groove position and the superior-to-inferior VAN arrangement, placing the corridor directly into the main neurovascular bundle.",
+        "Intercostal vessels and nerves travel in the soft tissues of the costal groove inferior to the rib shaft rather than inside the bone marrow.",
+        "The intercostal neurovascular bundle sits deeply between the internal and innermost intercostal muscle layers rather than superficially on the skin."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000151",
+      "field": "foundation_to_review",
+      "before": "Intercostal neurovascular bundle (superior to inferior = Vein, Artery, Nerve [VAN]) runs sheltered in the costal groove along the inferior border of the upper rib; avoid it by tracking just above the superior border of the lower rib.",
+      "after": "Main bundle: inferior rib groove, vein-artery-nerve from superior to inferior. This is anatomical identification, not a standalone instruction for thoracic puncture."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000152",
+      "field": "options",
+      "before": [
+        "Aortic hiatus at T8 (descending aorta); caval opening at T10 (inferior vena cava); esophageal hiatus at T12 (esophagus)",
+        "Esophageal hiatus at T8 (trachea); aortic hiatus at T10 (superior vena cava); caval opening at T12 (hepatic portal vein)",
+        "Caval opening at T12 (inferior vena cava); esophageal hiatus at T8 (esophagus); aortic hiatus at T10 (thoracic duct only)",
+        "Caval opening at T8 in the central tendon (inferior vena cava); esophageal hiatus at T10 in the muscular right crus (esophagus and vagus nerves); aortic hiatus at T12 posterior to the diaphragm (aorta, thoracic duct, and azygos vein)"
+      ],
+      "after": [
+        "Aortic hiatus at T8 (descending aorta); caval opening at T10 (inferior vena cava); esophageal hiatus at T12 (esophagus)",
+        "Esophageal hiatus at T8 (trachea); aortic hiatus at T10 (superior vena cava); caval opening at T12 (hepatic portal vein)",
+        "Caval opening at T12 (inferior vena cava); esophageal hiatus at T8 (esophagus); aortic hiatus at T10 (thoracic duct only)",
+        "Caval opening at about T8 (IVC, central tendon); esophageal hiatus at about T10 (esophagus and vagal trunks); aortic hiatus at about T12 (aorta and thoracic duct)"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000152",
+      "field": "option_explanations",
+      "before": [
+        "This scrambles all three vertebral levels (T8, T10, T12) relative to the inferior vena cava, esophagus, and descending aorta.",
+        "The trachea terminates above the diaphragm in the thorax (at the carina ~T4–T5), the superior vena cava enters the heart from above without crossing the diaphragm, and the hepatic portal vein stays within the abdomen.",
+        "The inferior vena cava crosses highest (T8) inside the fibrous central tendon so diaphragmatic contraction does not pinch venous return, while the aorta crosses lowest (T12) behind the diaphragm.",
+        "Moving superiorly to inferiorly across the sloping dome of the diaphragm: T8 = caval opening (IVC in the rigid central tendon), T10 = esophageal hiatus (esophagus + vagal trunks surrounded by muscular fibers of the right crus), and T12 = aortic hiatus (aorta, thoracic duct, and azygos vein passing posterior to the median arcuate ligament so diaphragmatic contraction does not compress aortic flow)."
+      ],
+      "after": [
+        "This scrambles all three vertebral levels (T8, T10, T12) relative to the inferior vena cava, esophagus, and descending aorta.",
+        "The trachea terminates above the diaphragm in the thorax (at the carina ~T4–T5), the superior vena cava enters the heart from above without crossing the diaphragm, and the hepatic portal vein stays within the abdomen.",
+        "The inferior vena cava crosses highest (T8) inside the fibrous central tendon so diaphragmatic contraction does not pinch venous return, while the aorta crosses lowest (T12) behind the diaphragm.",
+        "T8, T10 and T12 are conventional approximate levels for caval, esophageal and aortic passage respectively. The azygos vein may pass through the aortic hiatus or another route, so it should not be presented as invariant."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000152",
+      "field": "foundation_to_review",
+      "before": "Diaphragmatic openings from superior to inferior: T8 = Caval opening (IVC, central tendon); T10 = Esophageal hiatus (esophagus + vagus nerves, muscular right crus); T12 = Aortic hiatus (aorta + thoracic duct + azygos vein, posterior to diaphragm).",
+      "after": "Approximate diaphragm levels: caval T8, esophageal T10, aortic T12. Position and accessory transmitted structures vary."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000154",
+      "field": "option_explanations",
+      "before": [
+        "During fetal descent, the testis carries a pouch of peritoneum that forms the outer serous tunica vaginalis (parietal and visceral layers lubricated by a film of serous fluid); immediately deep to it, the tough fibrous tunica albuginea wraps the testis and extends internal septa creating 200 to 300 lobules housing the seminiferous tubules.",
+        "Skeletal muscle elevation of the testis is performed by the cremaster muscle in the spermatic cord, not by the tunica vaginalis.",
+        "This swaps the two coverings and confuses the tunica vaginalis with the seminiferous tubules.",
+        "Despite the Latin root 'vagina' meaning 'sheath,' both tunica vaginalis (serous sheath) and tunica albuginea (white fibrous coat) are classic anatomical coverings of the male testis."
+      ],
+      "after": [
+        "The tunica vaginalis is a serous covering derived from the processus vaginalis; it does not completely cover the posterior testicular attachment. The deeper tunica albuginea is a fibrous capsule with inward septa. Lobule counts vary.",
+        "Skeletal muscle elevation of the testis is performed by the cremaster muscle in the spermatic cord, not by the tunica vaginalis.",
+        "This swaps the two coverings and confuses the tunica vaginalis with the seminiferous tubules.",
+        "Despite the Latin root 'vagina' meaning 'sheath,' both tunica vaginalis (serous sheath) and tunica albuginea (white fibrous coat) are classic anatomical coverings of the male testis."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000162",
+      "field": "options",
+      "before": [
+        "Supported by fibrous suspensory (Cooper) ligaments attaching skin to deep pectoral fascia; 15 to 20 lobes drain via lactiferous ducts toward the nipple; roughly 75 percent of lymph drains laterally to axillary lymph nodes",
+        "Anchored directly into the costal cartilage by bone trabeculae; all alveoli empty into a single large posterior sinus; 100 percent of lymph drains directly into the inguinal lymph nodes",
+        "Located deep to the pectoralis major muscle against the parietal pleura; lacks adipose tissue completely; lymph drains solely into the spleen",
+        "Contains voluntary skeletal muscle fibers in each lobule that pump milk directly into the subclavian vein"
+      ],
+      "after": [
+        "Supported by fibrous suspensory ligaments; branching lactiferous ducts convey milk toward nipple openings; most lymph drains toward axillary nodes",
+        "Anchored directly into the costal cartilage by bone trabeculae; all alveoli empty into a single large posterior sinus; 100 percent of lymph drains directly into the inguinal lymph nodes",
+        "Located deep to the pectoralis major muscle against the parietal pleura; lacks adipose tissue completely; lymph drains solely into the spleen",
+        "Contains voluntary skeletal muscle fibers in each lobule that pump milk directly into the subclavian vein"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000162",
+      "field": "option_explanations",
+      "before": [
+        "Fibrous septa called suspensory (Cooper) ligaments span from the dermis through the breast parenchyma to the deep pectoral fascia, 15 to 20 glandular lobes converge via lactiferous ducts (each with an expanded lactiferous sinus) onto the nipple, and the majority (~75 percent, especially from lateral quadrants) of lymphatic drainage travels to the axillary lymph nodes (with medial regions draining partially to parasternal nodes).",
+        "The breast sits in superficial subcutaneous tissue without bony anchorage to ribs, drains via multiple lactiferous ducts opening on the nipple, and drains primarily to axillary (not lower-body inguinal) lymph nodes.",
+        "The mammary gland lies superficial—not deep—to the pectoralis major muscle, contains abundant adipose stroma, and drains via regional lymph nodes rather than into the spleen.",
+        "Milk ejection involves contractile myoepithelial cells responding to oxytocin (not voluntary skeletal muscle) and exits externally via lactiferous ducts rather than entering blood veins."
+      ],
+      "after": [
+        "Suspensory connective tissue supports the breast, and branching ducts carry milk toward the nipple. Duct number and pattern vary; fixed expanded lactiferous sinuses are not consistently supported by ultrasound anatomy. Axillary nodes receive most drainage, with additional routes including parasternal nodes.",
+        "The breast sits in superficial subcutaneous tissue without bony anchorage to ribs, drains via multiple lactiferous ducts opening on the nipple, and drains primarily to axillary (not lower-body inguinal) lymph nodes.",
+        "The mammary gland lies superficial—not deep—to the pectoralis major muscle, contains abundant adipose stroma, and drains via regional lymph nodes rather than into the spleen.",
+        "Milk ejection involves contractile myoepithelial cells responding to oxytocin (not voluntary skeletal muscle) and exits externally via lactiferous ducts rather than entering blood veins."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000162",
+      "field": "foundation_to_review",
+      "before": "Mammary gland: superficial to pectoralis major fascia, supported by suspensory (Cooper) ligaments, 15–20 lobes → lactiferous ducts/sinuses → nipple, ~75% lymphatic drainage to axillary lymph nodes.",
+      "after": "Breast anatomy: suspensory connective tissue, branching glandular ducts and regional lymphatic drainage. Avoid presenting fixed duct counts or sac-like lactiferous sinuses as universal findings."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000163",
+      "field": "option_explanations",
+      "before": [
+        "This completely swaps the tissue composition and hypothalamic connecting pathway of the anterior and posterior pituitary lobes.",
+        "Only the anterior lobe is epithelial (derived from embryonic oral roof ectoderm), whereas the posterior lobe is a downward neural extension of the diencephalon directly linked to the hypothalamus.",
+        "The posterior pituitary does NOT synthesize hormones locally; hypothalamic neurons in the supraoptic and paraventricular nuclei synthesize ADH and oxytocin and transport them down axons for storage and release in the posterior lobe.",
+        "The glandular adenohypophysis receives hypothalamic releasing and inhibiting hormones through two capillary beds linked by portal veins (the hypothalamo-hypophyseal portal system), whereas the neural neurohypophysis consists of unmyelinated axons and pituicytes descending through the infundibulum (hypothalamo-hypophyseal tract) from hypothalamic nuclei."
+      ],
+      "after": [
+        "This completely swaps the tissue composition and hypothalamic connecting pathway of the anterior and posterior pituitary lobes.",
+        "Only the anterior lobe is epithelial (derived from embryonic oral roof ectoderm), whereas the posterior lobe is a downward neural extension of the diencephalon directly linked to the hypothalamus.",
+        "The posterior pituitary does NOT synthesize hormones locally; hypothalamic neurons in the supraoptic and paraventricular nuclei synthesize ADH and oxytocin and transport them down axons for storage and release in the posterior lobe.",
+        "Portal vessels convey hypothalamic signals to the glandular anterior pituitary. Hypothalamic axons descend to the posterior pituitary, where terminals release ADH and oxytocin; resident pituicytes support them. Pituicytes do not descend from hypothalamic nuclei as axons do."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000165",
+      "field": "stem",
+      "before": "Unlike most endocrine glands that store hormones inside intracellular secretory granules, the thyroid gland stores hormone precursor extracellularly inside spherical microscopic chambers. Which histological description accurately identifies these chambers and the two thyroid endocrine cell types?",
+      "after": "Thyroid follicles contain extracellular colloid associated with thyroid-hormone storage. Which description correctly identifies the follicles and the two endocrine cell populations?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000170",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the intratubular versus extratubular compartments of Sertoli and Leydig cells, and Sertoli cells sit inside seminiferous tubules rather than in scrotal skin.",
+        "Both cell types belong to the testis parenchyma rather than the prostate gland.",
+        "Spermatogonia (germ cells)—not somatic Sertoli support cells—undergo meiosis to form spermatozoa, and fibroblasts produce the fibrous tunica albuginea.",
+        "Inside the seminiferous tubule epithelium, tall columnar sustentacular (Sertoli) cells nourish developing sperm and link via tight junctions to create the protective blood-testis barrier; outside the tubules in the adjacent interstitial spaces, clusters of endocrine interstitial (Leydig) cells synthesize and secrete testosterone into surrounding capillaries."
+      ],
+      "after": [
+        "This reverses the intratubular versus extratubular compartments of Sertoli and Leydig cells, and Sertoli cells sit inside seminiferous tubules rather than in scrotal skin.",
+        "Both cell types belong to the testis parenchyma rather than the prostate gland.",
+        "Spermatogonia divide mitotically and give rise to primary spermatocytes, which enter meiosis. Sertoli cells are somatic support cells, not sperm precursors; the tunica albuginea is connective tissue.",
+        "Inside the seminiferous tubule epithelium, tall columnar sustentacular (Sertoli) cells nourish developing sperm and link via tight junctions to create the protective blood-testis barrier; outside the tubules in the adjacent interstitial spaces, clusters of endocrine interstitial (Leydig) cells synthesize and secrete testosterone into surrounding capillaries."
+      ]
+    }
+  ],
+  "mapped_count": 6,
+  "combined_count": 170,
+  "combined_missing_mapping_count": 118,
+  "exact_existing_stem_duplicates": [],
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0
+}

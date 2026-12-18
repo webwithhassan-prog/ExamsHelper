@@ -1,0 +1,780 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L011",
+  "unit_number": 11,
+  "title": "Unit 11: Circulation",
+  "outcome_ids": [
+    "O49",
+    "O50",
+    "O51",
+    "O52"
+  ],
+  "prerequisites": [
+    "Structure and myogenic properties of cardiac muscle, including intercalated discs (desmosomes and gap junctions), and smooth muscle tone (Unit 9).",
+    "Autonomic cardiovascular regulation by the medulla oblongata (Unit 5).",
+    "Basic physical principles of diffusion, osmosis, hydrostatic pressure, and osmotic (oncotic) pressure across semipermeable membranes."
+  ],
+  "objectives": [
+    "Describe the protective layers, wall histology, four chambers, unidirectional valves, great vessels, coronary supply, and double-circulation routing of the human heart (O49).",
+    "Trace the intrinsic cardiac conduction system, synchronize the mechanical phases, valve events, heart sounds (S1/S2), and ECG deflections of a cardiac cycle, and calculate stroke volume, ejection fraction, and cardiac output (O50).",
+    "Compare arteries, arterioles, capillaries, venules, and veins by wall histology, lumen diameter, blood pressure, velocity, and physiological function, avoiding oxygenation misconceptions (O51).",
+    "Explain lymph formation via capillary Starling balance, trace asymmetric lymphatic drainage (right lymphatic duct vs. thoracic duct), and distinguish primary from secondary lymphatic organs (O52)."
+  ],
+  "notes_markdown": "# Unit 11: Circulation\n\n## 1. General Structure of the Human Heart (Outcome O49)\n\nThe human heart is a fist-sized, cone-shaped, four-chambered muscular pump positioned obliquely in the thoracic **mediastinum** (roughly two-thirds left of the midline), resting on the diaphragm. It operates as **two synchronized side-by-side pumps** driving **closed double circulation**—complete anatomical separation of oxygen-poor blood (right side) and oxygen-rich blood (left side) via the **interatrial** and **interventricular septa**.\n\n### A. Protective Sac & Three Heart Wall Layers\n- **Pericardium:** A double-walled fibroserous sac enclosing the heart. Its tough outer **fibrous pericardium** anchors the heart and prevents overfilling; its inner **serous pericardium** splits into a parietal layer and a visceral layer (**epicardium**) separated by a thin film of **pericardial fluid** that reduces friction during ~100,000 heartbeats per day.\n- **Three Wall Layers (outside $\\to$ inside):**\n  1. **Epicardium:** Outer serous layer containing subepicardial adipose tissue and coronary vessels.\n  2. **Myocardium:** Thick middle layer of branching, striated, myogenic **cardiac muscle** (connected by **intercalated discs** with desmosomes and gap junctions) that generates pumping force.\n  3. **Endocardium:** Smooth, glistening inner lining of simple squamous **endothelium** continuous with blood vessel linings and covering heart valves to prevent abnormal clotting.\n\n### B. Four Chambers, Wall Thickness Asymmetry, and Great Vessels\n- **Right Atrium (RA):** Receives deoxygenated systemic venous blood from three entrances: **superior vena cava** (upper body), **inferior vena cava** (lower body), and **coronary sinus** (heart muscle itself).\n- **Right Ventricle (RV):** Pumps deoxygenated blood into the **pulmonary trunk** (splitting into left and right **pulmonary arteries**) to the lungs (**pulmonary circuit** — short, low-resistance, systolic pressure $\\approx 25\\text{ mmHg}$).\n- **Left Atrium (LA):** Receives oxygenated blood returning from the lungs via **four pulmonary veins** (two left, two right).\n- **Left Ventricle (LV):** Pumps oxygenated blood into the **aorta** to the entire body (**systemic circuit** — long, high-resistance, systolic pressure $\\approx 120\\text{ mmHg}$).\n- **Why the LV wall is ~3 times thicker than the RV wall:** Both ventricles pump the **approximately equal average output over time** (~$70\\text{ mL/beat}$) in a healthy adult at steady state! The LV myocardium is ~3 times thicker ($10\\text{–}15\\text{ mm}$ vs. $3\\text{–}5\\text{ mm}$) solely because it must generate roughly **5–6 times higher systolic pressure** to overcome the much higher resistance of the entire systemic vascular tree.\n\n### C. Four Unidirectional Heart Valves\nHeart valves open and close **purely passively in response to pressure gradients** across them—never by active valve-leaflet muscles.\n\n| Valve Pair | Specific Valves & Locations | Structural Support | Prevents Backflow Into |\n|---|---|---|---|\n| **Atrioventricular (AV) Valves** | **Tricuspid valve** (3 cusps, right AV orifice); **Bicuspid / Mitral valve** (2 cusps, left AV orifice) | Fibrous cords (**chordae tendineae**) anchored to ventricular **papillary muscles** | **Atria** during ventricular systole *(papillary muscles tense chordae tendineae to stop cusps from everting/prolapsing upward)* |\n| **Semilunar (SL) Valves** | **Pulmonary semilunar valve** (RV $\\to$ pulmonary trunk); **Aortic semilunar valve** (LV $\\to$ aorta) | Three half-moon pocket-shaped cusps (**NO chordae tendineae or papillary muscles**) | **Ventricles** during ventricular diastole (blood trying to fall back fills the pockets and snaps them shut) |\n\n### D. Coronary Circulation (Supplying the Heart Muscle)\nAlthough blood constantly fills the heart chambers, the thick myocardium cannot obtain oxygen by diffusion from chamber blood. Right and left **coronary arteries** branch directly off the **base of the ascending aorta** (immediately above the aortic semilunar valve). *Physiological subtlety:* Left coronary blood flow occurs predominantly during **ventricular diastole**, when relaxed myocardium stops compressing intramuscular vessels and elastic aortic recoil pushes blood into the coronary ostia. Deoxygenated myocardial blood drains via cardiac veins into the **coronary sinus**, which empties directly into the **right atrium**.\n\n```mermaid\nflowchart LR\n  BODY[Systemic Tissues] --> VC[Venae Cavae & Coronary Sinus]\n  VC --> RA[Right Atrium]\n  RA -->|Tricuspid Valve| RV[Right Ventricle]\n  RV -->|Pulmonary SL Valve| PA[Pulmonary Arteries — Deoxygenated]\n  PA --> LUNG[Pulmonary Capillaries: Gas Exchange]\n  LUNG --> PV[4 Pulmonary Veins — Oxygenated]\n  PV --> LA[Left Atrium]\n  LA -->|Bicuspid / Mitral Valve| LV[Left Ventricle]\n  LV -->|Aortic SL Valve| AO[Aorta -> Systemic Arteries]\n  AO --> BODY\n```\n\n---\n\n## 2. The Cardiac Cycle, Conduction System, and Heartbeat (Outcome O50)\n\n### A. Intrinsic Electrical Conduction System (Myogenic Origin)\nThe human heart generates its own rhythmic impulses without needing external nerve commands (autonomic nerves only adjust rate and contractility: **sympathetic** speeds heart rate via norepinephrine; **parasympathetic vagus nerve** slows heart rate via acetylcholine).\n\n1. **Sinoatrial (SA) Node (Natural Pacemaker):** Specialized autorhythmic cells in the upper posterior **right atrial wall** near the superior vena cava opening. Normally has the fastest intrinsic pacemaker activity, setting **sinus rhythm**. Without autonomic modulation its rate is roughly 80-100/min; resting vagal activity commonly lowers it. Rates vary with age and physiology.\n2. **Atrial Spread & Atrioventricular (AV) Node:** Excitation sweeps rapidly across both atria via gap junctions and converges on the **AV node** in the lower interatrial septum. **Crucial ~0.1-second AV nodal delay:** Conduction slows deliberately here so the atria finish contracting and topping off the ventricles *before* ventricular systole begins.\n3. **AV Bundle (Bundle of His) & Bundle Branches:** The **only** normal electrical pathway crossing the fibrous cardiac skeleton from atria to ventricles; splits into right and left bundle branches running down the interventricular septum toward the **cardiac apex**.\n4. **Purkinje Fibers:** Large, fast-conducting subendocardial fibers spreading upward from the **apex** through both ventricular walls. *Why apex-to-base activation matters:* Contracting from the bottom (apex) upward squeezes blood efficiently up toward the superiorly located pulmonary and aortic semilunar valves—like squeezing toothpaste from the bottom of the tube.\n\n### B. Mechanical Phases of the Cardiac Cycle ($\\approx 0.8\\text{ s}$ at $75\\text{ beats/min}$)\nOne complete **cardiac cycle** encompasses all electrical and mechanical events from one heartbeat to the next (**systole** = contraction; **diastole** = relaxation):\n\n| Phase | Approximate Duration (at 75 bpm) | Chamber State | Valve Status & Heart Sound | Mechanical Blood Movement |\n|---|---|---|---|---|\n| **1. Atrial Systole** | $\\approx 0.1\\text{ s}$ | Atria contract; ventricles relaxed | AV valves **open**; SL valves **closed** | Delivers the final **~20–30%** of ventricular filling (\"atrial kick\"), raising ventricular volume to **End-Diastolic Volume (EDV $\\approx 120\\text{–}130\\text{ mL}$)** |\n| **2. Ventricular Systole** | $\\approx 0.3\\text{ s}$ | Ventricles contract; atria relax | Rising ventricular pressure slams **AV valves SHUT $\\implies$ First Heart Sound ($S_1$, \"lub\")**; brief *isovolumetric contraction*; when ventricular pressure exceeds arterial pressure ($>80\\text{ mmHg}$ aorta, $>8\\text{ mmHg}$ pulmonary), **SL valves OPEN** | **Ventricular ejection** pumps **Stroke Volume (SV $\\approx 70\\text{ mL}$)** into aorta and pulmonary trunk; residual blood remaining is **End-Systolic Volume (ESV $\\approx 50\\text{ mL}$)** |\n| **3. Joint (Complete) Cardiac Diastole** | $\\approx 0.4\\text{ s}$ | Both atria and ventricles relax | Falling ventricular pressure allows arterial back-pressure to snap **SL valves SHUT $\\implies$ Second Heart Sound ($S_2$, \"dub\")**; brief *isovolumetric relaxation*; once ventricular pressure drops below atrial pressure, **AV valves OPEN** | **~70–80%** of ventricular filling occurs **passively** as venous blood flows straight through open AV valves into relaxing ventricles |\n\n- **Heart Sounds ($S_1$ and $S_2$):** Associated with vibrations of blood and cardiac structures during valve closure—**NOT** by valve opening or cardiac muscle contraction. **$S_1$ (\"lub\")** is longer, lower-pitched (AV closure, start of ventricular systole); **$S_2$ (\"dub\")** is shorter, sharper (SL closure, start of ventricular diastole). **Heart murmurs** can arise from increased flow through normal structures (innocent murmurs) or from structural abnormalities, including stenosis or regurgitation; a murmur alone does not identify its cause.\n\n### C. Electrocardiogram (ECG / EKG) Correlation\nAn ECG records summed extracellular electrical currents (depolarization and repolarization)—**not** direct mechanical pumping—from the body surface:\n- **P wave:** **Atrial depolarization** (precedes atrial systole).\n- **QRS complex:** **Ventricular depolarization** (precedes ventricular systole; its large voltage masks **atrial repolarization**, which happens simultaneously).\n- **T wave:** **Ventricular repolarization** (precedes ventricular diastole).\n\n### D. Key Quantitative Equations of Cardiac Performance\n- **Cardiac Cycle Duration ($T$):** $T = \\frac{60\\text{ s/min}}{\\text{HR (beats/min)}}$\n- **Stroke Volume ($SV$):** Volume ejected per ventricle per beat: $$SV = EDV - ESV \\quad (\\text{units: mL/beat})$$\n- **Ejection Fraction ($EF$):** Percentage of EDV pumped out per beat (normal resting adult $\\approx 55\\text{–}70\\%$): $$EF = \\frac{SV}{EDV} \\times 100\\%$$\n- **Cardiac Output ($CO$):** Total volume pumped by *each* ventricle per minute: $$CO = HR \\times SV \\quad (\\text{units: mL/min or L/min})$$\n\n---\n\n## 3. Arteries, Veins, and Capillaries: Structure & Function (Outcome O51)\n\n### Fundamental Naming Rule (Avoid the Oxygenation Trap!)\nBlood vessels are defined strictly by **direction of flow relative to the heart**, *never* by oxygen content:\n- **Arteries** always carry blood **AWAY from the heart** (systemic arteries carry oxygenated blood, whereas **pulmonary arteries** and umbilical arteries carry **deoxygenated** blood).\n- **Veins** always carry blood **TOWARD the heart** (systemic veins carry deoxygenated blood, whereas **pulmonary veins** and the umbilical vein carry **oxygenated** blood).\n\n### Three-Layer Histology (Arteries & Veins) vs. Single-Layer Capillaries\nBoth arteries and veins have three concentric walls (**tunics**): outer fibrous **tunica externa (adventitia)**, middle smooth-muscle/elastic **tunica media**, and inner endothelial **tunica intima**. Capillaries discard the outer two tunics entirely to minimize diffusion distance.\n\n| Feature | Arteries (and Arterioles) | Capillaries | Veins (and Venules) |\n|---|---|---|---|\n| **Direction of Flow** | **Away from heart** | Connects arterioles to venules within tissues | **Toward heart** |\n| **Wall Thickness & Tunica Media** | **Thick, elastic, heavily muscular** tunica media to withstand high systolic pressure and recoil | **1 cell thick** (single layer of squamous **endothelium** + thin basement membrane; **no tunica media or externa**) | **Thin walls**, much thinner tunica media with less smooth muscle/elastic tissue |\n| **Lumen Diameter** | Relatively **narrow** (maintains high pressure) | Microscopic ($5\\text{–}10\\text{ }\\mu\\text{m}$; RBCs pass single-file) | Relatively **wide** (low resistance; **capacitance vessels** holding ~60–65% of total blood volume) |\n| **Internal Valves** | **Absent** *(only SL valves at heart exit)* | **Absent** | **Present** (semilunar endothelial fold valves, especially in lower limbs, preventing gravity-driven backflow) |\n| **Blood Pressure & Pulse** | **High & pulsatile** (e.g., systemic aorta $120/80\\text{ mmHg}$; pulse palpable) | **Low & non-pulsatile** (~$35\\text{ mmHg}$ arteriolar end $\\to ~15\\text{ mmHg}$ venular end) | **Very low & non-pulsatile** (drops to ~$0\\text{–}5\\text{ mmHg}$ at venae cavae) |\n| **Mean Blood Velocity** | **Fastest** in aorta (~$30\\text{–}40\\text{ cm/s}$) | **SLOWEST** (~$0.3\\text{–}0.5\\text{ mm/s}$) due to enormous **total cross-sectional area** | **Intermediate** (speeds up again as veins merge toward venae cavae) |\n| **Specialized Functional Roles** | **Elastic arteries** (aorta) recoil during diastole to maintain continuous flow; **arterioles** act as primary **resistance vessels** controlling BP and local organ perfusion via vasoconstriction/vasodilation | **Major site of exchange** of $\\text{O}_2$, $\\text{CO}_2$, glucose, amino acids, hormones, and metabolic wastes between blood and interstitial fluid | Low-pressure return to heart assisted by **skeletal muscle pump**, **respiratory pump**, and one-way valves |\n\n### Continuity Law: Why Blood Flows Slowest in Capillaries\nFor an incompressible fluid moving through a closed circuit at steady flow rate $Q = A \\cdot v$ (where $A$ = **total combined cross-sectional area** of all parallel vessels at that level and $v$ = mean flow velocity):\n$$A_1 v_1 = A_2 v_2$$\nAlthough a *single* capillary is tiny, billions of capillaries operate **in parallel**, making their **total combined cross-sectional area ~1,000 times larger than the aorta**. Therefore, blood slows ~1,000-fold inside capillary beds—giving red blood cells and plasma ample residence time for gas and nutrient diffusion.\n\n---\n\n## 4. The Lymphatic System: Lymph, Vessels, Nodes, and Organs (Outcome O52)\n\n### A. Lymph Formation and Capillary Exchange\nInterstitial fluid enters initial lymphatic vessels and becomes lymph; lymphatic return recovers filtered fluid and escaped proteins. The traditional 20 L/day filtration minus 17 L/day reabsorption equals 3 L/day lymph example is a simplified bookkeeping model, not a universal measured balance. In many continuous microvascular beds, steady-state filtration persists along the vessel and lymph provides the return route; reabsorption can be transient, and specialized tissues differ. Hydrostatic forces, barrier permeability and oncotic gradients across the endothelial surface layer matter.\n\n### B. Composition & Core Functions of the Lymphatic System\n- **Composition of lymph:** Clear watery fluid resembling interstitial fluid (lower protein than blood plasma; normally very few red blood cells; composition varies by tissue and condition; rich in **lymphocytes**). Specialized intestinal lymphatic capillaries called **lacteals** inside small-intestinal villi absorb dietary triglycerides packaged as **chylomicrons**, turning intestinal lymph milky white (**chyle**).\n- **Three Essential Functions:**\n  1. **Fluid & protein homeostasis:** Returns filtered interstitial fluid and leaked plasma proteins to the bloodstream—preventing tissue swelling (**lymphedema**).\n  2. **Dietary lipid absorption:** Transports long-chain fats and fat-soluble vitamins (A, D, E, K) via lacteals into venous circulation.\n  3. **Immune surveillance & defense:** Filters tissue fluid through lymph nodes and exposes pathogens/antigens to macrophages, dendritic cells, B cells, and T cells.\n\n### C. Lymphatic Vessels & Asymmetric Drainage Into Venous Blood\n- **Lymphatic capillaries:** **Blind-ended** microscopic tubes built of loosely overlapping endothelial cells that act as one-way **minivalves** (high interstitial fluid pressure pushes flaps open to admit fluid, proteins, and pathogens; internal pressure snaps flaps shut).\n- **Propulsion (NO central lymphatic heart):** Larger collecting lymphatic vessels have thin walls and numerous **one-way valves**; lymph moves slowly toward the chest powered by **skeletal muscle contraction**, **respiratory pressure changes (thoracic pump)**, arterial pulsations, and intrinsic smooth-muscle peristalsis.\n- **Asymmetric Drainage Ducts:**\n  1. **Right Lymphatic Duct:** Short duct draining **ONLY the right upper quadrant** (right side of head/neck, right upper limb, right half of thorax) into the junction of the **right subclavian and internal jugular veins**.\n  2. **Thoracic Duct (Left Lymphatic Duct):** Large main duct originating at an abdominal sac (**cisterna chyli**) and draining **~75% of the entire body** (both lower limbs, pelvis, abdomen/lacteals, left thorax, left arm, left head/neck) into the junction of the **left subclavian and internal jugular veins**.\n\n```mermaid\nflowchart LR\n  IF[Interstitial Fluid + Intestinal Lacteals] --> LC[Blind-Ended Lymphatic Capillaries -> Lymph]\n  LC --> LV[Valved Lymphatic Vessels]\n  LV --> LN[Lymph Nodes: Macrophages, B & T Cells Filter Lymph]\n  LN --> RLD[Right Lymphatic Duct: Right Upper Quadrant Only -> Right Subclavian Vein]\n  LN --> TD[Thoracic Duct via Cisterna Chyli: Rest of Body ~75% -> Left Subclavian Vein]\n```\n\n### D. Primary vs. Secondary Lymphatic Organs\n| Category | Organ | Primary Biological Functions |\n|---|---|---|\n| **Primary Lymphoid Organs** *(lymphocyte production & maturation)* | **Red Bone Marrow** | Site of **hematopoiesis** (all blood cells originate here) AND site where **B lymphocytes mature** into immunocompetent cells |\n| | **Thymus** *(bilobed gland behind sternum; large in children, involutes with age)* | Site where immature T-cell precursors from bone marrow **mature** and undergo self-tolerance selection into functional **T lymphocytes** |\n| **Secondary Lymphoid Organs** *(antigen encounter & immune activation)* | **Lymph Nodes** *(bean-shaped clusters in neck/cervical, armpit/axillary, groin/inguinal regions)* | **Filter LYMPH** (NOT blood); macrophages phagocytose debris/microbes while B and T cells mount adaptive responses (swollen tender nodes during infection reflect rapid lymphocyte proliferation) |\n| | **Spleen** *(largest lymphoid organ; upper left abdomen)* | **Filters BLOOD** (NOT lymph!): **red pulp** removes aged/damaged RBCs (\"graveyard of RBCs\") and stores platelets/blood; **white pulp** mounts immune responses against blood-borne pathogens |\n| | **MALT (Tonsils, Peyer's Patches, Appendix)** | Unencapsulated lymphoid nodules guarding mucosal entry points of the respiratory and digestive tracts |\n\n*(Pathophysiology example: Blockage of lymphatic vessels—such as by parasitic filarial worms *Wuchereria bancrofti* in lymphatic filariasis or after surgical lymph node removal—traps excess interstitial fluid in tissues, causing chronic **lymphedema**.)*\n\n---\n\n## 5. Worked Examples\n\n### Worked Example 1: Cardiac Cycle Timing, Stroke Volume, Ejection Fraction, and Cardiac Output\n**Problem:** A healthy adult has the following ventricular measurements at rest and during vigorous running:\n- **At Rest:** Heart rate $HR = 75\\text{ beats/min}$, End-Diastolic Volume $EDV = 120\\text{ mL}$, End-Systolic Volume $ESV = 50\\text{ mL}$.\n- **During Running:** $HR = 150\\text{ beats/min}$, $EDV = 140\\text{ mL}$, $ESV = 40\\text{ mL}$.\n\nCalculate (a) cardiac cycle duration ($T$), (b) stroke volume ($SV$), (c) ejection fraction ($EF$), and (d) cardiac output ($CO$, in L/min) for both states, and compute the fold increase in $CO$.\n\n**Step-by-Step Solution:**\n1. **At Rest:**\n   - Cycle duration: $T = \\frac{60\\text{ s/min}}{75\\text{ beats/min}} = \\mathbf{0.80\\text{ s/beat}}$.\n   - Stroke volume: $SV = EDV - ESV = 120 - 50 = \\mathbf{70\\text{ mL/beat}}$.\n   - Ejection fraction: $EF = \\frac{70}{120} \\times 100\\% = \\mathbf{58.3\\%}$ (normal resting range: 55–70%).\n   - Cardiac output: $CO = 75\\text{ beats/min} \\times 70\\text{ mL/beat} = 5,250\\text{ mL/min} = \\mathbf{5.25\\text{ L/min}}$.\n2. **During Running:**\n   - Cycle duration: $T = \\frac{60}{150} = \\mathbf{0.40\\text{ s/beat}}$ (diastole shortens proportionally more than systole during tachycardia).\n   - Stroke volume: $SV = 140 - 40 = \\mathbf{100\\text{ mL/beat}}$ (increased venous return raised EDV while sympathetic contractility lowered ESV).\n   - Ejection fraction: $EF = \\frac{100}{140} \\times 100\\% = \\mathbf{71.4\\%}$.\n   - Cardiac output: $CO = 150 \\times 100 = 15,000\\text{ mL/min} = \\mathbf{15.0\\text{ L/min}}$.\n3. **Fold Increase & Independent Verification:**\n   - Fold increase in $CO = \\frac{15.0}{5.25} = \\frac{20}{7} \\approx \\mathbf{2.86\\times}$.\n   - *Check via factors:* $HR$ doubled ($2\\times$) and $SV$ rose by $100/70 = 10/7\\times$; $2 \\times \\frac{10}{7} = \\frac{20}{7} \\approx 2.86\\times$. Exact!\n\n### Worked Example 2: Continuity Velocity in Capillaries & Asymmetric Lymphatic Drainage\n**Problem:** (a) Blood exits the human aorta (cross-sectional area $A_1 = 2.5\\text{ cm}^2$) at an average velocity of $v_1 = 36\\text{ cm/s}$. When blood spreads simultaneously across all parallel systemic capillary beds (combined cross-sectional area $A_2 = 2,500\\text{ cm}^2$), calculate the average blood velocity $v_2$ in capillaries (in cm/s and mm/s) and explain its physiological value.\n(b) A patient's **left ankle** develops swelling due to localized lymphatic drainage impairment. Through which major terminal lymphatic duct and subclavian vein does lymph from the left leg normally return to the bloodstream? What if the obstruction were in the **right hand** instead?\n\n**Step-by-Step Solution:**\n1. **Capillary velocity ($A_1 v_1 = A_2 v_2$):**\n   - Flow rate check: $Q = 2.5\\text{ cm}^2 \\times 36\\text{ cm/s} = 90\\text{ cm}^3/\\text{s} = 5.4\\text{ L/min}$ (physiologically spot-on for resting cardiac output!).\n   - Solve for $v_2$: $$v_2 = \\frac{A_1 v_1}{A_2} = \\frac{2.5 \\times 36}{2,500} = \\frac{90}{2,500} = \\mathbf{0.036\\text{ cm/s}} = \\mathbf{0.36\\text{ mm/s}}$$\n   - *Physiological value:* Because combined capillary area is $1,000\\times$ larger than the aorta, blood slows $1,000$-fold, maximizing time for diffusion of $\\text{O}_2$, $\\text{CO}_2$, nutrients, and wastes across single-cell capillary walls.\n2. **Asymmetric lymphatic drainage:**\n   - **Left ankle / left leg:** Drains upward via the cisterna chyli into the **thoracic duct**, emptying into the **left subclavian vein**.\n   - **Right hand / right arm (contrast case):** Lies in the right upper quadrant, so it drains via the **right lymphatic duct** into the **right subclavian vein**. *(Notice: BOTH legs—left AND right—drain via the thoracic duct!)*\n\n---\n\n## 6. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Arteries always carry oxygenated blood and veins always carry deoxygenated blood.\"\n   - **Why it is wrong:** Vessel names strictly denote **direction relative to the heart** (artery = away; vein = toward). **Pulmonary arteries** carry *deoxygenated* blood from RV to lungs, and **pulmonary veins** carry *oxygenated* blood from lungs to LA.\n2. **Misconception:** \"Because the left ventricle's wall is 3 times thicker than the right ventricle's wall, the left ventricle pumps 3 times more blood per beat.\"\n   - **Why it is wrong:** In a closed double circuit, both ventricles must pump the **approximately equal average output over time** (~$70\\text{ mL/beat}$) at steady state—otherwise blood would rapidly flood the lungs! The thicker LV wall generates **higher pressure** (~120 vs. ~25 mmHg), not larger volume.\n3. **Misconception:** \"Atrial systole pushes 100% of blood from the atria into the ventricles.\"\n   - **Why it is wrong:** Roughly **70–80%** of ventricular filling occurs **passively** during joint diastole before the atria even contract; atrial systole contributes only the final **20–30%** top-up.\n4. **Misconception:** \"Heart sounds 'lub' ($S_1$) and 'dub' ($S_2$) are caused by heart muscle contracting and valves opening.\"\n   - **Why it is wrong:** Normal heart sounds are caused by vibrations associated with **valve CLOSURE**: **$S_1$ (lub)** = AV valves closing; **$S_2$ (dub)** = semilunar valves closing.\n5. **Misconception:** \"Blood moves fastest through capillaries because each capillary is so narrow (like squeezing a garden hose nozzle).\"\n   - **Why it is wrong:** The garden-hose rule applies to a *single* tube, whereas capillaries branch into billions of **parallel** tubes whose **total cross-sectional area** is ~1,000× larger than the aorta—making blood move **slowest** in capillaries.\n6. **Misconception:** \"The spleen filters lymph, and the thoracic duct drains only the thorax.\"\n   - **Why it is wrong:** **Lymph nodes** filter lymph, whereas the **spleen filters BLOOD** (removing old RBCs and blood-borne antigens). The **thoracic duct** drains ~75% of the entire body (including both legs, the abdomen/lacteals, and the left upper body).\n\n### Precision notes\n- Left and right output balance approximately over time in the simplified closed-circuit model; individual beats may differ. Listed pressures, volumes and phase times are illustrative, not universal constants.\n- Capillaries are major exchange vessels, but postcapillary venules also participate in exchange. Venous pressure can show cardiac and respiratory pulsations; not all veins have valves.\n- Lymph drains at the jugular-subclavian venous angles in the usual anatomy, with individual duct variations. Not all thoracic-duct tributaries pass through the cisterna chyli.\n- Atria do not empty completely. Ventricular activation is a coordinated three-dimensional sequence; apex-to-base is a teaching simplification.\n",
+  "practice_markdown": "## Practice and Worked Solutions\n\nOriginal self-assessment rubrics, not official PMDC marking schemes.\n\n### L011-E001\n(a) Trace the exact sequential route of a single red blood cell starting in the inferior vena cava until it enters the ascending aorta, naming all four heart chambers, all four valves, and the pulmonary vessels in order. (b) Explain why the left ventricular myocardium is ~3 times thicker than the right ventricular myocardium even though both pump identical volumes per beat.\n\n**Solution:** (a) Inferior vena cava -> Right Atrium -> Tricuspid valve -> Right Ventricle -> Pulmonary semilunar valve -> Pulmonary trunk & pulmonary arteries -> Pulmonary capillaries (oxygenation) -> Pulmonary veins -> Left Atrium -> Bicuspid (mitral) valve -> Left Ventricle -> Aortic semilunar valve -> Ascending aorta. (b) Both ventricles eject equal stroke volume (~70 mL/beat), but the LV must generate ~5-6x higher systolic pressure (~120 vs ~25 mmHg) to overcome the high resistance of the long systemic circuit compared with the short, low-resistance pulmonary circuit.\n\n**Rubric:**\n- Traces complete, ordered path through all 4 chambers, all 4 valves, and pulmonary vessels (3 marks)\n- States equal stroke volume and explains thicker LV myocardium via higher systemic vascular resistance/pressure (2 marks)\n\n### L011-E002\nA well-trained endurance athlete has a resting heart rate of 50 beats/min, EDV = 150 mL, and ESV = 50 mL. (a) Calculate the athlete's cardiac cycle duration (T), stroke volume (SV), ejection fraction (EF), and resting cardiac output (CO in L/min). (b) Explain why the AV node must introduce a ~0.1 s conduction delay and why Purkinje fibers depolarize the ventricles from the apex upward.\n\n**Solution:** (a) T = 60 / 50 = 1.20 s/beat; SV = 150 - 50 = 100 mL/beat; EF = (100 / 150) x 100% = 66.7%; CO = 50 x 100 = 5,000 mL/min = 5.0 L/min. (b) The ~0.1 s AV nodal delay allows the atria to complete systole and finish filling the ventricles before ventricular contraction starts. Purkinje fibers excite the ventricles from the apex upward so blood is squeezed efficiently upward toward the superiorly positioned pulmonary and aortic semilunar valves.\n\n**Rubric:**\n- Computes exact T = 1.20 s, SV = 100 mL, EF = 66.7%, and CO = 5.0 L/min (1 mark each) (4 marks)\n- Explains AV nodal delay for completion of atrial contraction (1 marks)\n- Explains apex-to-base Purkinje depolarization for upward ejection toward SL valves (1 marks)\n\n### L011-E003\nMatch each of the following cardiac cycle events to its corresponding ECG wave (P, QRS, or T) or heart sound (S1 or S2): (i) atrial depolarization, (ii) sudden closure of tricuspid and mitral valves at onset of ventricular systole, (iii) ventricular depolarization (and explain why atrial repolarization is hidden here), (iv) sudden closure of pulmonary and aortic semilunar valves at onset of ventricular diastole, and (v) ventricular repolarization.\n\n**Solution:** (i) P wave; (ii) S1 ('lub'); (iii) QRS complex (large ventricular depolarization voltage obscures the much smaller simultaneous atrial repolarization signal); (iv) S2 ('dub'); (v) T wave.\n\n**Rubric:**\n- Correctly matches all five events to P, S1, QRS, S2, and T, including why QRS masks atrial repolarization (1 mark each) (5 marks)\n\n### L011-E004\nCompare arteries, capillaries, and veins across four structural/functional parameters (wall layers/thickness, valves, pressure/pulsatility, and blood velocity). Explain why blood flows slowest in capillaries despite each individual capillary having a diameter of only ~5-10 um, and explain two physiological mechanisms assisting venous return from the legs against gravity.\n\n**Solution:** Arteries: thick muscular/elastic tunica media, narrow lumen, no internal valves, high pulsatile pressure, fast velocity. Capillaries: 1-cell endothelium + basement membrane (no tunica media), no valves, low non-pulsatile pressure, slowest velocity. Veins: thin tunica media, wide lumen, one-way internal valves, very low non-pulsatile pressure, intermediate velocity. By Q = A x v, billions of parallel capillaries have ~1,000x larger total cross-sectional area than the aorta, slowing blood dramatically to maximize diffusion exchange. Venous return is assisted by (1) the skeletal muscle pump compressing limb veins past one-way valves and (2) the respiratory pump pulling blood into the thorax via negative inspiratory pressure.\n\n**Rubric:**\n- Accurately compares arteries, capillaries, and veins across all four structural/functional parameters (3 marks)\n- Explains slowest capillary velocity via total combined cross-sectional area (Q = A x v) (1 marks)\n- Explains skeletal muscle pump and respiratory pump assisting venous return (2 marks)\n\n### L011-E005\n(a) Explain how interstitial fluid becomes lymph. Calculate the residual return in a stipulated traditional model with 20 L/day filtration and 17 L/day reabsorption, and explain why those figures are not a universal capillary rule. (b) Compare right lymphatic and thoracic duct drainage. (c) Compare lymph nodes, spleen, bone marrow and thymus.\n\n**Solution:** (a) Interstitial fluid enters initial lymphatic vessels and becomes lymph; lymphatic return recovers filtered fluid and escaped proteins. The traditional 20 L/day filtration minus 17 L/day reabsorption equals 3 L/day lymph example is a simplified bookkeeping model, not a universal measured balance. In many continuous microvascular beds, steady-state filtration persists along the vessel and lymph provides the return route; reabsorption can be transient, and specialized tissues differ. Hydrostatic forces, barrier permeability and oncotic gradients across the endothelial surface layer matter. In the stipulated arithmetic, 20 - 17 = 3 L/day. Impaired lymph drainage can produce lymphedema. (b) Right lymphatic duct drains ONLY the right upper quadrant (right head/neck, right arm, right thorax) into the right subclavian vein; thoracic duct drains ~75% of the body (both legs, abdomen/lacteals, left upper body) into the left subclavian vein. (c) Lymph nodes filter lymph; the spleen filters blood (removing aged RBCs in red pulp and mounting immunity to blood-borne antigens in white pulp). Red bone marrow is the site of hematopoiesis and B-cell maturation; the thymus is the site of T-cell maturation.\n\n**Rubric:**\n- Explains interstitial-fluid entry into lymph, computes the stipulated 3 L/day difference, and identifies the model limitation (2 marks)\n- Accurately contrasts right lymphatic duct vs. thoracic duct drainage territories and subclavian entry (2 marks)\n- Distinguishes lymph nodes (lymph) vs. spleen (blood) and bone marrow (B cells) vs. thymus (T cells) (2 marks)",
+  "cheat_sheet_markdown": "## Revision: Circulation\n- RA -> tricuspid -> RV -> pulmonary valve -> lungs -> pulmonary veins -> LA -> mitral -> LV -> aortic valve -> body.\n- Ventricular outputs balance approximately over time; the LV works against higher systemic pressure.\n- Valves respond to pressure differences. Chordae and papillary muscles prevent AV prolapse.\n- SA node -> atrial activation -> AV delay -> His bundle -> bundle branches -> Purkinje network.\n- S1 accompanies AV closure; S2 semilunar closure. Murmurs may be innocent or pathological.\n- ECG: P atrial depolarization; QRS ventricular depolarization; T ventricular repolarization.\n- SV = EDV - ESV; EF = SV/EDV x 100%; CO = HR x SV; cycle time = 60/HR seconds when HR is in beats/min.\n- Arteries lead away from the heart, veins toward it. Capillaries are major, not exclusive, exchange vessels. Q = total area x mean velocity.\n- Interstitial fluid entering lymphatic vessels becomes lymph. The 20 - 17 = 3 L/day example is a stipulated traditional model, not a universal steady-state rule.\n- Typical right lymphatic drainage: right upper quadrant. Thoracic duct: remainder, including both legs; drainage reaches the venous angles, with anatomical variation.\n- Nodes filter lymph; spleen filters blood. Bone marrow supports blood-cell production and B-cell maturation; thymus supports T-cell maturation.\n",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Left Ventricle ki Deewar 3 Guna Moti kyun hai (Volume vs. Pressure):**\nAam ghalti yeh hai ke students samajhte hain left ventricle zyada khoon pump karta hai. Haqeeqat yeh hai ke dono ventricles waqt ke average par **taqreeban barabar khoon (SV $\\approx 70\\text{ mL}$)** pump karte hain! Left ventricle ki myocardium is liye ~3 guna moti hoti hai kyunke usay poore jism (high-resistance systemic circuit) mein ~120 mmHg pressure se khoon bhejna hota hai, jabke right ventricle ko sirf qareebi lungs mein ~25 mmHg par bhejna hota hai.\n\n**2. Heart Sounds (Lub-Dub) aur AV Node ka 0.1 Second Delay:**\n- Dil ki aawazein (**$S_1$ lub** aur **$S_2$ dub**) patthon ke sukadne se nahi balkay **valves ke achanak band hone** se aati hain: **$S_1$ = AV valves band**, **$S_2$ = Semilunar valves band**.\n- **AV node** impulse ko ~0.1 second is liye rokta hai taake atria apni contraction mukammal kar saken, aur phir **Purkinje fibers** ventricles ko **neeche (apex) se upar** sukarte hain taake khoon aasani se upar wale aorta aur pulmonary trunk mein jaye.\n\n**3. Arteries vs. Veins, Capillaries ki Speed, aur Lymphatic Drainage:**\n- **Artery = dil se bahar, Vein = dil ki taraf** (oxygen par naam nahi rakha jata—pulmonary artery mein deoxygenated aur pulmonary vein mein oxygenated khoon hota hai).\n- **Capillaries mein khoon sab se AAHISTA** chalta hai kyunke arabon capillaries ka **majmooi (total) cross-sectional area** aorta se ~1,000 guna bada hota hai—is se gas aur khurak ke tabadle ka waqt milta hai.\n- **Spleen khoon (blood) filter karta hai**, jabke **lymph nodes lymph filter karte hain**. **Thoracic duct** taqreeban 75% jism (dono taangein + pet + bayein hissa) ka lymph left subclavian vein mein daalta hai.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Systole / Diastole:** Dil ke khanon ka sukadna (contraction) / phailna ya aaram karna (relaxation)\n- **Pacemaker (SA node):** Dil ki dhadkan khud-ba-khud shuru karne wala qudrati markaz\n- **Stroke volume:** Har aik dhadkan mein aik ventricle se bahar nikalne wale khoon ki miqdar\n- **Lacteals:** Chhoti aant (small intestine) ke villi mein mojood lymphatic capillaries jo charbi (fats) jazb karti hain\n- **Lymphedema:** Lymphatic rasta band hone ki wajah se tissues mein paani/fluid jama ho kar soojan hona\n\n20 - 17 = 3 L/day aik simplified textbook hisaab hai, har tissue ka universal rule nahi. Lymph filtered fluid aur proteins ko khoon mein wapas lata hai. Har heart murmur valve disease ka saboot nahi.\n",
+  "flashcards": [
+    {
+      "q": "Why is the myocardium of the left ventricle roughly 3 times thicker than that of the right ventricle?",
+      "a": "Both ventricles pump approximately equal average output over time (~70 mL/beat), but the left ventricle must generate ~5-6 times higher systolic pressure (~120 vs ~25 mmHg) to overcome the high resistance of the systemic circulation."
+    },
+    {
+      "q": "Compare the anatomical location and mechanical support of AV valves versus semilunar valves.",
+      "a": "AV valves (right tricuspid, left bicuspid/mitral) sit between atria and ventricles and are tethered by chordae tendineae + papillary muscles to prevent eversion. Semilunar valves (pulmonary, aortic) guard ventricular exits using 3 pocket cusps with NO chordae tendineae."
+    },
+    {
+      "q": "When does most blood flow through the left coronary artery occur, and where does deoxygenated myocardial blood drain?",
+      "a": "Left coronary blood flow occurs predominantly during ventricular diastole (when relaxed myocardium does not compress vessels); cardiac veins drain via the coronary sinus directly into the right atrium."
+    },
+    {
+      "q": "Trace the exact order of the heart's intrinsic electrical conduction system and explain the purpose of the AV nodal delay.",
+      "a": "SA node -> atrial spread -> AV node (~0.1 s delay allowing completion of atrial contraction before ventricular contraction) -> Bundle of His -> right/left bundle branches -> Purkinje fibers (exciting ventricles from apex upward)."
+    },
+    {
+      "q": "How does rapid Purkinje conduction support ventricular ejection?",
+      "a": "It coordinates activation across ventricular myocardium. Apex-to-base describes part of a three-dimensional activation sequence, not a single wave moving only upward."
+    },
+    {
+      "q": "What exact mechanical events produce the first (S1 'lub') and second (S2 'dub') normal heart sounds?",
+      "a": "S1 ('lub') = sudden closure of AV valves (tricuspid and mitral) at the start of ventricular systole. S2 ('dub') = sudden closure of semilunar valves (pulmonary and aortic) at the start of ventricular diastole."
+    },
+    {
+      "q": "What percentage of ventricular filling occurs passively during diastole versus actively during atrial systole?",
+      "a": "Roughly 70-80% of ventricular filling occurs passively during diastole; atrial systole contributes only the final 20-30% ('atrial kick')."
+    },
+    {
+      "q": "What electrical event does each ECG deflection (P, QRS, T) represent, and why is atrial repolarization not seen separately?",
+      "a": "P wave = atrial depolarization; QRS complex = ventricular depolarization (its large voltage masks simultaneous atrial repolarization); T wave = ventricular repolarization."
+    },
+    {
+      "q": "State the equations for Stroke Volume (SV), Ejection Fraction (EF), Cardiac Output (CO), and cardiac cycle duration (T).",
+      "a": "SV = EDV - ESV; EF = (SV / EDV) x 100%; CO = HR x SV; T = 60 s / HR."
+    },
+    {
+      "q": "Why is defining arteries as 'oxygenated vessels' and veins as 'deoxygenated vessels' scientifically wrong?",
+      "a": "Vessels are named strictly by direction relative to the heart (artery = away, vein = toward): pulmonary arteries (and umbilical arteries) carry deoxygenated blood, while pulmonary veins (and the umbilical vein) carry oxygenated blood."
+    },
+    {
+      "q": "Why does blood travel SLOWEST inside systemic capillaries (~0.3-0.5 mm/s) even though each individual capillary is microscopic?",
+      "a": "By continuity (Q = A x v), billions of parallel capillaries have ~1,000 times greater combined cross-sectional area than the aorta, slowing blood dramatically to maximize diffusion exchange time."
+    },
+    {
+      "q": "What are the primary resistance vessels regulating blood pressure, versus the primary capacitance (blood-reservoir) vessels?",
+      "a": "Arterioles (muscular smooth-muscle tunica media) are the main resistance/BP regulators; veins (thin-walled, wide lumen holding ~60-65% of blood volume) are the main capacitance vessels."
+    },
+    {
+      "q": "How does lymph form, and what is the limitation of the traditional 20-minus-17 model?",
+      "a": "Interstitial fluid enters initial lymphatic vessels and becomes lymph; lymphatic return recovers filtered fluid and escaped proteins. The traditional 20 L/day filtration minus 17 L/day reabsorption equals 3 L/day lymph example is a simplified bookkeeping model, not a universal measured balance. In many continuous microvascular beds, steady-state filtration persists along the vessel and lymph provides the return route; reabsorption can be transient, and specialized tissues differ. Hydrostatic forces, barrier permeability and oncotic gradients across the endothelial surface layer matter. Intestinal lacteals transport chylomicrons."
+    },
+    {
+      "q": "Contrast the anatomical drainage areas of the right lymphatic duct versus the thoracic duct.",
+      "a": "The right lymphatic duct drains ONLY the right upper quadrant (right head/neck, right arm, right thorax) into the right subclavian vein. The thoracic duct drains the remaining ~75% of the body (both legs, abdomen/lacteals, left upper body) into the left subclavian vein."
+    },
+    {
+      "q": "Distinguish the roles of red bone marrow, thymus, lymph nodes, and the spleen in the lymphatic/immune system.",
+      "a": "Primary organs: red bone marrow (hematopoiesis + B-cell maturation) and thymus (T-cell maturation). Secondary organs: lymph nodes filter LYMPH; the spleen filters BLOOD (removing aged RBCs and mounting responses to blood-borne pathogens)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L011-E001",
+      "outcome_ids": [
+        "O49"
+      ],
+      "prompt": "(a) Trace the exact sequential route of a single red blood cell starting in the inferior vena cava until it enters the ascending aorta, naming all four heart chambers, all four valves, and the pulmonary vessels in order. (b) Explain why the left ventricular myocardium is ~3 times thicker than the right ventricular myocardium even though both pump identical volumes per beat.",
+      "solution_markdown": "(a) Inferior vena cava -> Right Atrium -> Tricuspid valve -> Right Ventricle -> Pulmonary semilunar valve -> Pulmonary trunk & pulmonary arteries -> Pulmonary capillaries (oxygenation) -> Pulmonary veins -> Left Atrium -> Bicuspid (mitral) valve -> Left Ventricle -> Aortic semilunar valve -> Ascending aorta. (b) Both ventricles eject equal stroke volume (~70 mL/beat), but the LV must generate ~5-6x higher systolic pressure (~120 vs ~25 mmHg) to overcome the high resistance of the long systemic circuit compared with the short, low-resistance pulmonary circuit.",
+      "rubric": [
+        {
+          "criterion": "Traces complete, ordered path through all 4 chambers, all 4 valves, and pulmonary vessels",
+          "marks": 3
+        },
+        {
+          "criterion": "States equal stroke volume and explains thicker LV myocardium via higher systemic vascular resistance/pressure",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L011-E002",
+      "outcome_ids": [
+        "O50"
+      ],
+      "prompt": "A well-trained endurance athlete has a resting heart rate of 50 beats/min, EDV = 150 mL, and ESV = 50 mL. (a) Calculate the athlete's cardiac cycle duration (T), stroke volume (SV), ejection fraction (EF), and resting cardiac output (CO in L/min). (b) Explain why the AV node must introduce a ~0.1 s conduction delay and why Purkinje fibers depolarize the ventricles from the apex upward.",
+      "solution_markdown": "(a) T = 60 / 50 = 1.20 s/beat; SV = 150 - 50 = 100 mL/beat; EF = (100 / 150) x 100% = 66.7%; CO = 50 x 100 = 5,000 mL/min = 5.0 L/min. (b) The ~0.1 s AV nodal delay allows the atria to complete systole and finish filling the ventricles before ventricular contraction starts. Purkinje fibers excite the ventricles from the apex upward so blood is squeezed efficiently upward toward the superiorly positioned pulmonary and aortic semilunar valves.",
+      "rubric": [
+        {
+          "criterion": "Computes exact T = 1.20 s, SV = 100 mL, EF = 66.7%, and CO = 5.0 L/min (1 mark each)",
+          "marks": 4
+        },
+        {
+          "criterion": "Explains AV nodal delay for completion of atrial contraction",
+          "marks": 1
+        },
+        {
+          "criterion": "Explains apex-to-base Purkinje depolarization for upward ejection toward SL valves",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L011-E003",
+      "outcome_ids": [
+        "O50"
+      ],
+      "prompt": "Match each of the following cardiac cycle events to its corresponding ECG wave (P, QRS, or T) or heart sound (S1 or S2): (i) atrial depolarization, (ii) sudden closure of tricuspid and mitral valves at onset of ventricular systole, (iii) ventricular depolarization (and explain why atrial repolarization is hidden here), (iv) sudden closure of pulmonary and aortic semilunar valves at onset of ventricular diastole, and (v) ventricular repolarization.",
+      "solution_markdown": "(i) P wave; (ii) S1 ('lub'); (iii) QRS complex (large ventricular depolarization voltage obscures the much smaller simultaneous atrial repolarization signal); (iv) S2 ('dub'); (v) T wave.",
+      "rubric": [
+        {
+          "criterion": "Correctly matches all five events to P, S1, QRS, S2, and T, including why QRS masks atrial repolarization (1 mark each)",
+          "marks": 5
+        }
+      ]
+    },
+    {
+      "id": "L011-E004",
+      "outcome_ids": [
+        "O51"
+      ],
+      "prompt": "Compare arteries, capillaries, and veins across four structural/functional parameters (wall layers/thickness, valves, pressure/pulsatility, and blood velocity). Explain why blood flows slowest in capillaries despite each individual capillary having a diameter of only ~5-10 um, and explain two physiological mechanisms assisting venous return from the legs against gravity.",
+      "solution_markdown": "Arteries: thick muscular/elastic tunica media, narrow lumen, no internal valves, high pulsatile pressure, fast velocity. Capillaries: 1-cell endothelium + basement membrane (no tunica media), no valves, low non-pulsatile pressure, slowest velocity. Veins: thin tunica media, wide lumen, one-way internal valves, very low non-pulsatile pressure, intermediate velocity. By Q = A x v, billions of parallel capillaries have ~1,000x larger total cross-sectional area than the aorta, slowing blood dramatically to maximize diffusion exchange. Venous return is assisted by (1) the skeletal muscle pump compressing limb veins past one-way valves and (2) the respiratory pump pulling blood into the thorax via negative inspiratory pressure.",
+      "rubric": [
+        {
+          "criterion": "Accurately compares arteries, capillaries, and veins across all four structural/functional parameters",
+          "marks": 3
+        },
+        {
+          "criterion": "Explains slowest capillary velocity via total combined cross-sectional area (Q = A x v)",
+          "marks": 1
+        },
+        {
+          "criterion": "Explains skeletal muscle pump and respiratory pump assisting venous return",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L011-E005",
+      "outcome_ids": [
+        "O52"
+      ],
+      "prompt": "(a) Explain how interstitial fluid becomes lymph. Calculate the residual return in a stipulated traditional model with 20 L/day filtration and 17 L/day reabsorption, and explain why those figures are not a universal capillary rule. (b) Compare right lymphatic and thoracic duct drainage. (c) Compare lymph nodes, spleen, bone marrow and thymus.",
+      "solution_markdown": "(a) Interstitial fluid enters initial lymphatic vessels and becomes lymph; lymphatic return recovers filtered fluid and escaped proteins. The traditional 20 L/day filtration minus 17 L/day reabsorption equals 3 L/day lymph example is a simplified bookkeeping model, not a universal measured balance. In many continuous microvascular beds, steady-state filtration persists along the vessel and lymph provides the return route; reabsorption can be transient, and specialized tissues differ. Hydrostatic forces, barrier permeability and oncotic gradients across the endothelial surface layer matter. In the stipulated arithmetic, 20 - 17 = 3 L/day. Impaired lymph drainage can produce lymphedema. (b) Right lymphatic duct drains ONLY the right upper quadrant (right head/neck, right arm, right thorax) into the right subclavian vein; thoracic duct drains ~75% of the body (both legs, abdomen/lacteals, left upper body) into the left subclavian vein. (c) Lymph nodes filter lymph; the spleen filters blood (removing aged RBCs in red pulp and mounting immunity to blood-borne antigens in white pulp). Red bone marrow is the site of hematopoiesis and B-cell maturation; the thymus is the site of T-cell maturation.",
+      "rubric": [
+        {
+          "criterion": "Explains interstitial-fluid entry into lymph, computes the stipulated 3 L/day difference, and identifies the model limitation",
+          "marks": 2
+        },
+        {
+          "criterion": "Accurately contrasts right lymphatic duct vs. thoracic duct drainage territories and subclavian entry",
+          "marks": 2
+        },
+        {
+          "criterion": "Distinguishes lymph nodes (lymph) vs. spleen (blood) and bone marrow (B cells) vs. thymus (T cells)",
+          "marks": 2
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L011-Q001",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "Why is the muscular wall (myocardium) of the human left ventricle approximately three times thicker than that of the right ventricle?",
+      "option_a": "The left ventricle pumps three times more blood volume per beat than the right ventricle",
+      "option_b": "The left ventricle lacks chordae tendineae and must hold its mitral valve shut directly",
+      "option_c": "Both ventricles pump the same stroke volume, but the left ventricle must generate ~5-6 times higher systolic pressure to overcome high systemic vascular resistance",
+      "option_d": "The right ventricle is composed of smooth muscle rather than cardiac muscle",
+      "correct_option": "C",
+      "explanation": "C is correct: in a closed double circulation, LV and RV eject equal stroke volumes (~70 mL/beat) at steady state, but the LV drives blood through the entire high-resistance systemic circuit (~120 mmHg) whereas the RV drives blood only through the short, low-resistance pulmonary circuit (~25 mmHg). A is a classic misconception. B and D are anatomically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q002",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "What is the exact mechanical function of the chordae tendineae and papillary muscles attached to the tricuspid and bicuspid (mitral) heart valves?",
+      "option_a": "They tense during ventricular systole to prevent the AV valve cusps from everting (prolapsing) backward into the atria under high ventricular pressure",
+      "option_b": "They actively pull the AV valves open during atrial diastole",
+      "option_c": "They anchor the pulmonary and aortic semilunar valves inside the aorta",
+      "option_d": "They generate the pacemaker action potential that replaces the SA node",
+      "correct_option": "A",
+      "explanation": "A is correct: papillary muscles contract alongside the ventricular walls to pull chordae tendineae taut, anchoring AV valve leaflets like parachute cords so blood pressure cannot blow them inside-out into the atria. B is wrong because heart valves open passively via pressure gradients. C is wrong because semilunar valves have NO chordae tendineae. D describes the SA node.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q003",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "A single red blood cell leaves the right ventricle of a healthy human heart. Which exact sequence of structures does it pass through next before entering the left ventricle?",
+      "option_a": "Tricuspid valve -> pulmonary veins -> lungs -> pulmonary arteries -> left atrium -> aortic valve",
+      "option_b": "Aortic semilunar valve -> aorta -> lungs -> venae cavae -> left atrium -> tricuspid valve",
+      "option_c": "Pulmonary semilunar valve -> pulmonary veins -> lungs -> pulmonary arteries -> left atrium -> mitral valve",
+      "option_d": "Pulmonary semilunar valve -> pulmonary trunk/arteries -> pulmonary capillaries -> pulmonary veins -> left atrium -> bicuspid (mitral) valve",
+      "correct_option": "D",
+      "explanation": "D is correct: blood exits the RV through the pulmonary semilunar valve into pulmonary arteries to the lungs, returns oxygenated via four pulmonary veins to the LA, and passes through the bicuspid (mitral) valve into the LV. A, B, and C scramble arteries/veins or right/left valves.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q004",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "Which heart valve separates the left atrium from the left ventricle, and how many cusps (leaflets) does it possess?",
+      "option_a": "Tricuspid valve; three cusps",
+      "option_b": "Bicuspid (mitral) valve; two cusps",
+      "option_c": "Aortic semilunar valve; three pocket cusps",
+      "option_d": "Pulmonary semilunar valve; two cusps",
+      "correct_option": "B",
+      "explanation": "B is correct: the left AV valve is the bicuspid (mitral) valve, composed of two cusps. A is the right AV valve (3 cusps). C guards the LV exit to the aorta. D guards the RV exit (and has 3 cusps, not 2).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q005",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "Where do the right and left coronary arteries originate, and into which heart chamber does the coronary sinus return deoxygenated myocardial venous blood?",
+      "option_a": "Originate from the pulmonary trunk; drain into the left atrium",
+      "option_b": "Originate from the inferior vena cava; drain into the left ventricle",
+      "option_c": "Originate from the base of the ascending aorta (just above the aortic semilunar valve); drain into the right atrium",
+      "option_d": "Originate from the thoracic duct; drain into the right ventricle",
+      "correct_option": "C",
+      "explanation": "C is correct: coronary arteries branch off the root of the ascending aorta to supply oxygenated blood to the myocardium (filling mainly in diastole), and cardiac veins merge into the coronary sinus emptying directly into the right atrium. A, B, and D misplace coronary origin or drainage.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q006",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "Which heart-wall layer includes the endothelial lining continuous with vascular endothelium?",
+      "option_a": "Endocardium",
+      "option_b": "Myocardium",
+      "option_c": "Fibrous pericardium",
+      "option_d": "Epicardium",
+      "correct_option": "A",
+      "explanation": "A is correct: the endocardium is the innermost endothelial lining of all four heart chambers and valves, continuous with vascular tunica intima. B is the middle cardiac muscle layer. C is the tough outer fibrous pericardial sac. D is the outer visceral serous layer. The endocardium includes connective tissue beneath its endothelium; it is not solely a single epithelial layer.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q007",
+      "outcome_ids": [
+        "O49"
+      ],
+      "stem": "In a closed double circulatory system like that of humans, what primary physiological advantage is achieved by complete anatomical separation of the right and left ventricles via the interventricular septum?",
+      "option_a": "It eliminates the need for capillaries in systemic tissues",
+      "option_b": "It prevents mixing of oxygenated and deoxygenated blood AND allows the systemic circuit to operate at high pressure while protecting delicate lung capillaries under low pulmonary pressure",
+      "option_c": "It allows blood to flow backward from the aorta into the right atrium during rest",
+      "option_d": "It allows red blood cells to skip the lungs entirely during exercise",
+      "correct_option": "B",
+      "explanation": "B is correct: complete four-chambered double circulation delivers maximally oxygenated blood at high systemic pressure to active tissues while keeping pulmonary capillary pressure low (~25 mmHg systolic) to prevent pulmonary edema. A, C, and D are physiologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L011-Q008",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "Which sequence accurately traces the propagation of an electrical impulse through the intrinsic conduction system of a normal human heart?",
+      "option_a": "AV node -> SA node -> Purkinje fibers -> Bundle of His -> bundle branches",
+      "option_b": "Purkinje fibers -> Bundle of His -> AV node -> SA node",
+      "option_c": "SA node -> Purkinje fibers -> AV node -> Bundle of His",
+      "option_d": "SA node -> atrial myocardium -> AV node -> AV bundle (Bundle of His) -> right and left bundle branches -> Purkinje fibers",
+      "correct_option": "D",
+      "explanation": "D is correct: excitation starts at the SA node pacemaker (RA), spreads across both atria to the AV node (~0.1 s delay), crosses the fibrous skeleton via the Bundle of His, descends right/left bundle branches to the apex, and sweeps upward through ventricular walls via Purkinje fibers. A, B, and C scramble the pathway.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q009",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "Why is the physiological ~0.1-second conduction delay at the atrioventricular (AV) node essential for efficient cardiac pumping?",
+      "option_a": "It ensures the atria complete contraction and top off ventricular filling BEFORE ventricular systole begins",
+      "option_b": "It allows both ventricles to contract simultaneously with the atria",
+      "option_c": "It blocks blood from entering the coronary arteries during diastole",
+      "option_d": "It slows heart rate permanently to 10 beats per minute",
+      "correct_option": "A",
+      "explanation": "A is correct: without the brief AV nodal delay, atria and ventricles would contract simultaneously, slamming AV valves shut before atrial systole could deliver its final 20-30% filling boost. B describes the exact problem the delay prevents. C and D are false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q010",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "What exact mechanical events generate the normal first (S1, 'lub') and second (S2, 'dub') heart sounds heard through a stethoscope?",
+      "option_a": "S1 = opening of AV valves; S2 = opening of semilunar valves",
+      "option_b": "S1 = contraction of atrial myocardium; S2 = relaxation of skeletal muscles",
+      "option_c": "S1 = sudden closure of AV valves (tricuspid & mitral) at the start of ventricular systole; S2 = sudden closure of semilunar valves (pulmonary & aortic) at the start of ventricular diastole",
+      "option_d": "S1 = closure of semilunar valves; S2 = closure of AV valves",
+      "correct_option": "C",
+      "explanation": "C is correct: heart sounds arise from abrupt valve closure and resulting blood turbulence—S1 ('lub') from AV valve closure as ventricular systole begins, and S2 ('dub') from semilunar valve closure as ventricular diastole begins. A wrongly blames silent valve opening. B wrongly blames muscle contraction. D reverses S1 and S2.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q011",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "During a normal resting human cardiac cycle, approximately what proportion of ventricular blood filling occurs PASSIVELY during diastole before atrial systole even begins?",
+      "option_a": "0% (atrial systole pumps 100% of ventricular blood)",
+      "option_b": "Approximately 70-80% (atrial systole supplies only the final 20-30% top-up)",
+      "option_c": "Approximately 10% (the remaining 90% is pumped by semilunar valve recoil)",
+      "option_d": "Exactly 50% passive and 50% pumped by the pulmonary arteries",
+      "correct_option": "B",
+      "explanation": "B is correct: once ventricular pressure drops below atrial pressure in diastole, AV valves open and ~70-80% of blood flows passively into the ventricles; atrial systole provides the final ~20-30% 'atrial kick'. A is a widespread misconception. C and D misstate cardiac cycle mechanics.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q012",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "On a standard electrocardiogram (ECG), what electrical events correspond to the P wave, QRS complex, and T wave respectively?",
+      "option_a": "P = ventricular depolarization; QRS = atrial depolarization; T = atrial contraction",
+      "option_b": "P = AV valve closure; QRS = semilunar valve closure; T = mitral valve opening",
+      "option_c": "P = atrial repolarization; QRS = ventricular repolarization; T = SA node firing",
+      "option_d": "P = atrial depolarization; QRS = ventricular depolarization (masking simultaneous atrial repolarization); T = ventricular repolarization",
+      "correct_option": "D",
+      "explanation": "D is correct: the ECG records electrical activity—P (atrial depolarization), QRS (ventricular depolarization, whose huge amplitude hides atrial repolarization), and T (ventricular repolarization). A and C scramble the deflections. B confuses electrical ECG waves with mechanical valve sounds.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q013",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "A resting individual has a heart rate of 80 beats/min, an end-diastolic volume (EDV) of 130 mL, and an end-systolic volume (ESV) of 55 mL. What are this person's stroke volume (SV), cardiac output (CO), and single cardiac cycle duration (T)?",
+      "option_a": "SV = 185 mL; CO = 14.8 L/min; T = 1.33 s",
+      "option_b": "SV = 55 mL; CO = 4.4 L/min; T = 0.80 s",
+      "option_c": "SV = 75 mL/beat; CO = 6.0 L/min; T = 0.75 s",
+      "option_d": "SV = 75 mL/beat; CO = 4.5 L/min; T = 1.25 s",
+      "correct_option": "C",
+      "explanation": "C is correct: SV = EDV - ESV = 130 - 55 = 75 mL/beat; CO = HR x SV = 80 x 75 = 6,000 mL/min = 6.0 L/min; T = 60 s / 80 beats = 0.75 s/beat. A adds EDV + ESV instead of subtracting. B uses ESV as SV. D miscalculates CO and T (using 80/60 instead of 60/80).",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q014",
+      "outcome_ids": [
+        "O50"
+      ],
+      "stem": "During the brief ISOVOLUMETRIC CONTRACTION sub-phase at the start of ventricular systole, what is the status of all four heart valves?",
+      "option_a": "All four valves (both AV and both semilunar valves) are momentarily CLOSED while ventricular pressure rises steeply at constant blood volume",
+      "option_b": "All four valves are wide open simultaneously",
+      "option_c": "AV valves are open while semilunar valves are open",
+      "option_d": "Semilunar valves are open while AV valves are closed",
+      "correct_option": "A",
+      "explanation": "A is correct: 'isovolumetric' means constant volume—rising ventricular pressure has just slammed the AV valves shut (S1), but pressure has not yet exceeded aortic/pulmonary arterial pressure to push the SL valves open, so all four valves are briefly closed. B and C would allow chaotic mixing. D describes the subsequent ejection phase.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q015",
+      "outcome_ids": [
+        "O51"
+      ],
+      "stem": "Which vessel pairing accurately refutes the common misconception that 'all arteries carry oxygenated blood and all veins carry deoxygenated blood'?",
+      "option_a": "Aorta (deoxygenated) and superior vena cava (oxygenated)",
+      "option_b": "Pulmonary arteries (carry deoxygenated blood AWAY from the RV to the lungs) and pulmonary veins (carry oxygenated blood TOWARD the LA from the lungs)",
+      "option_c": "Coronary arteries (deoxygenated) and renal veins (oxygenated)",
+      "option_d": "Carotid arteries (deoxygenated) and jugular veins (oxygenated)",
+      "correct_option": "B",
+      "explanation": "B is correct: blood vessels are defined strictly by direction relative to the heart, not oxygen content; pulmonary arteries carry deoxygenated blood away from the heart, while pulmonary veins carry oxygenated blood back to the heart. A, C, and D reverse actual systemic oxygenation states.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q016",
+      "outcome_ids": [
+        "O51"
+      ],
+      "stem": "Which structural combination distinguishes a typical systemic VEIN from a companion systemic ARTERY of comparable outer size?",
+      "option_a": "Thick muscular tunica media, narrow lumen, high pulsatile pressure, and absence of internal valves",
+      "option_b": "Wall composed solely of single-layer endothelium with zero smooth muscle or connective tissue",
+      "option_c": "Cartilaginous C-shaped rings preventing lumen collapse",
+      "option_d": "Thinner tunica media, wider lumen, low non-pulsatile pressure, and internal one-way valves (especially in limbs)",
+      "correct_option": "D",
+      "explanation": "D is correct: veins operate at low pressure, so they have thin walls (thin tunica media), wide lumens acting as blood reservoirs (~60-65% of blood volume), and internal endothelial pocket valves to prevent gravity-induced backflow. A describes an artery. B describes a capillary. C describes the trachea.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q017",
+      "outcome_ids": [
+        "O51"
+      ],
+      "stem": "Which class of blood vessels acts as the principal RESISTANCE vessels controlling systemic arterial blood pressure and redirecting blood flow to active organs via smooth-muscle vasoconstriction and vasodilation?",
+      "option_a": "Capillaries",
+      "option_b": "Venae cavae",
+      "option_c": "Arterioles",
+      "option_d": "Lymphatic capillaries",
+      "correct_option": "C",
+      "explanation": "C is correct: arterioles have relatively thick smooth-muscle rings in their tunica media and small radii; because resistance scales inversely with radius to the fourth power, minor arteriole constriction or dilation dramatically alters peripheral resistance, blood pressure, and local organ perfusion. A lack smooth muscle. B and D are low-pressure return vessels.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q018",
+      "outcome_ids": [
+        "O51"
+      ],
+      "stem": "Which features make capillaries major sites of exchange between blood and tissues?",
+      "option_a": "Capillary walls are only one endothelial cell thick (plus a thin basement membrane) and blood flows slowest through them, maximizing diffusion rate and exchange time",
+      "option_b": "Capillaries have the highest systolic blood pressure (180 mmHg) in the entire circulatory system",
+      "option_c": "Capillaries contain thick smooth-muscle walls that actively pump oxygen molecules across tissue spaces",
+      "option_d": "Capillaries carry blood faster than the aorta so oxygen reaches cells instantaneously",
+      "correct_option": "A",
+      "explanation": "The keyed answer identifies thin exchange walls and low average velocity across the large combined capillary area. Capillaries are not the exclusive exchange site; postcapillary venules also contribute.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q019",
+      "outcome_ids": [
+        "O51"
+      ],
+      "stem": "Blood flows through the human aorta (cross-sectional area = 2.5 cm^2) at an average velocity of 36 cm/s. When that exact same steady flow distributes across all parallel systemic capillaries combined (total cross-sectional area = 2,500 cm^2), what is the average blood velocity inside the capillaries?",
+      "option_a": "36,000 cm/s (faster because individual capillaries are narrow)",
+      "option_b": "0.036 cm/s (0.36 mm/s — 1,000 times slower because total combined cross-sectional area is 1,000 times larger)",
+      "option_c": "36 cm/s (unchanged throughout the entire closed loop)",
+      "option_d": "3.6 cm/s (10 times slower)",
+      "correct_option": "B",
+      "explanation": "B is correct: by fluid continuity (A1 v1 = A2 v2), v2 = (2.5 x 36) / 2,500 = 90 / 2,500 = 0.036 cm/s = 0.36 mm/s. A falls for the single-pipe garden-hose misconception (ignoring parallel branching). C ignores cross-sectional area changes. D miscalculates the factor of 1,000 as 10.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q020",
+      "outcome_ids": [
+        "O51"
+      ],
+      "stem": "How does the elastic recoil of large arteries such as the aorta (the Windkessel effect) help maintain continuous blood flow to systemic organs during ventricular diastole?",
+      "option_a": "Elastic recoil pulls blood backward through the aortic semilunar valve into the left ventricle",
+      "option_b": "Elastic fibers contract actively using ATP and troponin like skeletal muscle",
+      "option_c": "Elastic recoil shuts off all capillary beds completely during diastole",
+      "option_d": "Elastic walls stretch to store mechanical energy during ventricular systole and passively recoil during diastole (while the closed aortic SL valve prevents backflow), propelling blood forward continuously",
+      "correct_option": "D",
+      "explanation": "D is correct: stretching of elastic lamellae during systole buffers peak pressure, and passive elastic recoil during diastole (against the closed aortic SL valve) maintains diastolic pressure (~80 mmHg) and continuous forward perfusion. A is prevented by the aortic SL valve. B confuses passive elastin with active muscle. C is physiologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q021",
+      "outcome_ids": [
+        "O52"
+      ],
+      "stem": "In a traditional simplified fluid-balance exercise, filtration is stipulated as 20 L/day and reabsorption as 17 L/day. Which route returns the remaining 3 L/day to blood?",
+      "option_a": "It evaporates directly through skeletal muscle tendons",
+      "option_b": "It stays permanently trapped inside extracellular spaces until old age",
+      "option_c": "It enters blind-ended lymphatic capillaries as lymph, passes through lymph nodes, and returns to venous blood via the thoracic and right lymphatic ducts",
+      "option_d": "It is pumped directly backward into the left ventricle through coronary arteries",
+      "correct_option": "C",
+      "explanation": "The 3 L/day difference enters lymphatic vessels and returns to venous circulation. These stipulated values teach bookkeeping; they are not a universal modern account of steady-state capillary exchange.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "ED1"
+      ]
+    },
+    {
+      "id": "L011-Q022",
+      "outcome_ids": [
+        "O52"
+      ],
+      "stem": "Which statement accurately contrasts the anatomical drainage territories of the RIGHT LYMPHATIC DUCT and the THORACIC DUCT?",
+      "option_a": "The right lymphatic duct drains ONLY the right head/neck, right arm, and right thorax into the right subclavian vein, whereas the thoracic duct drains the remaining ~75% of the body (including BOTH legs, the abdomen, and left upper body) into the left subclavian vein",
+      "option_b": "The right lymphatic duct drains the entire right half of the body (including the right leg), while the thoracic duct drains the entire left half symmetrically",
+      "option_c": "The thoracic duct drains ONLY the chest wall and lungs, while the right lymphatic duct drains both legs and the intestines",
+      "option_d": "Both ducts empty directly into the left ventricle of the heart",
+      "correct_option": "A",
+      "explanation": "A is correct: lymphatic drainage is strongly asymmetric—the thoracic duct (starting at the cisterna chyli) drains ~75% of the body including BOTH lower limbs and all intestinal lacteals into the left subclavian/jugular venous junction, whereas the right lymphatic duct serves only the right upper quadrant. B wrongly assumes 50/50 symmetry. C misinterprets the word 'thoracic'. D is anatomically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q023",
+      "outcome_ids": [
+        "O52"
+      ],
+      "stem": "How does the primary filtering role of the SPLEEN differ from that of LYMPH NODES?",
+      "option_a": "Lymph nodes filter arterial blood and destroy aged red blood cells, whereas the spleen filters interstitial lymph",
+      "option_b": "Lymph nodes filter LYMPH (trapping tissue pathogens and activating lymphocytes), whereas the spleen filters BLOOD (removing aged RBCs in red pulp and mounting immunity to blood-borne antigens in white pulp)",
+      "option_c": "Neither the spleen nor lymph nodes contain macrophages or lymphocytes",
+      "option_d": "Both the spleen and lymph nodes are primary lymphoid organs where red blood cells are synthesized in adults",
+      "correct_option": "B",
+      "explanation": "B is correct: lymph nodes lie along lymphatic vessels to filter lymph; the spleen is inserted into the bloodstream (not lymphatic vessels) to filter blood—clearing senescent erythrocytes/platelets in red pulp and detecting blood-borne pathogens in white pulp. A swaps the two organs. C and D are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q024",
+      "outcome_ids": [
+        "O52"
+      ],
+      "stem": "Which specialized lymphatic structures located inside the villi of the small intestine absorb digested dietary triglycerides (packaged as chylomicrons) to form milky chyle?",
+      "option_a": "Pulmonary alveoli",
+      "option_b": "Haversian canals",
+      "option_c": "Papillary muscles",
+      "option_d": "Lacteals",
+      "correct_option": "D",
+      "explanation": "D is correct: lacteals are blind-ended lymphatic capillaries within intestinal villi whose wide overlapping endothelial flaps admit large lipid-rich chylomicrons that cannot easily cross blood capillary walls; chyle then ascends to the cisterna chyli and thoracic duct. A, B, and C belong to lungs, bone, and heart.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q025",
+      "outcome_ids": [
+        "O52"
+      ],
+      "stem": "Which pairing accurately classifies the two PRIMARY lymphoid organs of the human body along with their specific lymphocyte maturation roles?",
+      "option_a": "Spleen (B-cell maturation) and tonsils (T-cell maturation)",
+      "option_b": "Lymph nodes (B-cell maturation) and Peyer's patches (T-cell maturation)",
+      "option_c": "Red bone marrow (hematopoiesis + B-lymphocyte maturation) and thymus (T-lymphocyte maturation)",
+      "option_d": "Liver (T-cell maturation) and pancreas (B-cell maturation)",
+      "correct_option": "C",
+      "explanation": "C is correct: primary lymphoid organs are where lymphocytes originate and acquire immunocompetence—both B and T precursors arise in red bone marrow, B cells mature inside bone marrow, and T precursors migrate to mature in the thymus. A and B list secondary lymphoid organs (sites of antigen encounter). D names digestive/metabolic organs.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L011-Q026",
+      "outcome_ids": [
+        "O52"
+      ],
+      "stem": "Unlike blood circulation, the human lymphatic system has NO central muscular pumping heart. How is lymph propelled steadily from the lower limbs up to the subclavian veins, and what occurs if lymphatic vessels are obstructed (as in lymphatic filariasis)?",
+      "option_a": "Lymph is driven by aortic systolic pressure directly through open-ended capillaries; obstruction causes instant drying of tissues",
+      "option_b": "Lymph is propelled by skeletal muscle contractions, respiratory pressure changes, and intrinsic vessel smooth-muscle peristalsis guided by one-way valves; obstruction causes fluid buildup and tissue swelling (lymphedema)",
+      "option_c": "Lymph moves solely by gravity downward toward the feet; obstruction lowers interstitial fluid pressure to zero",
+      "option_d": "Lymph is pumped rhythmically by the spleen at 72 beats/min; obstruction converts lymph into red blood cells",
+      "correct_option": "B",
+      "explanation": "B is correct: low-pressure lymph flow relies on external skeletal muscle compression, thoracic respiratory pumping, and smooth-muscle peristalsis prevented from backflowing by numerous one-way valves; blocking these vessels traps excess interstitial fluid and protein in tissues, causing lymphedema. A, C, and D contradict lymphatic physiology.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 11: Circulation — Outcomes 11.1 to 11.4 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapters 19 (Heart), 20 (Blood Vessels), and 21 (Lymphatic System)",
+      "locator": "Sections 19.1–19.4 (Heart Anatomy, Conduction, Cardiac Cycle, Cardiac Output), 20.1–20.3 (Arteries, Capillaries, Veins, Starling Filtration), and 21.1 (Lymphatic Anatomy, Ducts, Primary/Secondary Organs)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://openstax.org/books/biology-2e/pages/40-3-mammalian-heart-and-blood-vessels",
+      "title": "OpenStax Biology 2e — Chapter 40: The Circulatory System (Sections 40.3–40.4)",
+      "locator": "Sections 40.3 (Mammalian Heart and Blood Vessels) and 40.4 (Blood Flow and Blood Pressure Regulation)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "ED1",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1192556/?page=5",
+      "title": "Michel and Phillips: Steady-state fluid filtration",
+      "locator": "Primary experiment: steady state versus transient exchange (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED2",
+      "url": "https://www.heart.org/en/health-topics/heart-murmurs",
+      "title": "American Heart Association: Heart murmurs",
+      "locator": "Innocent and abnormal murmurs (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED3",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-2-cardiac-muscle-and-electrical-activity?query=chest",
+      "title": "OpenStax: Cardiac electrical activity",
+      "locator": "Intrinsic SA activity (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Official final syllabus search supports lymphatic outcome 11.4; exact PDF page and remaining outcome text not reverified here. Mappings checked against reconciled manifest.",
+    "Supplementary primary exchange experiment, AHA and OpenStax evidence search indexed; submitted multi-chapter T1/T2 references not fully verified.",
+    "Academic/medical review pending for remaining flow-pressure values, ECG timing, lymph composition, anatomical variations and distractors.",
+    "Roman Urdu requires full language and consistency review."
+  ],
+  "publication_status": "review_required"
+}

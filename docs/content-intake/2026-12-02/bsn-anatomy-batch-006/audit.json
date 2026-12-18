@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "76f47830ca8f4d55cfe9916488d34b61040845dae08e14f1a148b3f9fbbe69e6",
+  "item_count": 25,
+  "edited_items": 9,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000127",
+      "field": "stem",
+      "before": "Circular folds, finger-like villi, and microscopic microvilli vastly expand the absorptive surface of the small intestine. Inside the lamina propria core of each intestinal villus, which vessel specifically absorbs large dietary lipid droplets (chylomicrons) rather than routing them directly into hepatic portal capillary blood?",
+      "after": "Circular folds, finger-like villi, and microscopic microvilli vastly expand the absorptive surface of the small intestine. Inside the lamina propria core of each intestinal villus, which vessel specifically absorbs chylomicrons assembled by intestinal epithelial cells from absorbed dietary lipids rather than routing them directly into hepatic portal capillary blood?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000128",
+      "field": "stem",
+      "before": "The terminal anal canal transitions from internal visceral mucosa to external somatic skin at the pectinate (dentate) line and is guarded by two concentric sphincters. Which anatomical statement accurately describes these sphincters and the pectinate line?",
+      "after": "The anal canal is guarded by internal and external sphincters. Which statement correctly contrasts their muscle types and the sensory territories above and below the pectinate line?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000128",
+      "field": "option_explanations",
+      "before": [
+        "Only the external anal sphincter is voluntary skeletal muscle (innervated by the somatic pudendal nerve); the internal anal sphincter is involuntary smooth muscle, and the vagus nerve does not supply the anal sphincters.",
+        "This swaps the muscle types and anatomical locations of the internal and external anal sphincters.",
+        "This inverts the mucosal and sensory transition across the pectinate line: simple columnar visceral mucosa lies superior to the line, while somatic stratified squamous epithelium lies inferior to it.",
+        "The thickened circular smooth muscle of the gut forms the involuntary internal anal sphincter while surrounding pelvic-floor skeletal muscle forms the voluntary external anal sphincter; at the pectinate line, upper visceral autonomic/portal-vein anatomy transitions to lower somatic-nerve (sharp-pain-sensitive)/systemic-vein anatomy."
+      ],
+      "after": [
+        "Only the external anal sphincter is voluntary skeletal muscle (innervated by the somatic pudendal nerve); the internal anal sphincter is involuntary smooth muscle, and the vagus nerve does not supply the anal sphincters.",
+        "This swaps the muscle types and anatomical locations of the internal and external anal sphincters.",
+        "The sensory territories are reversed. Below the pectinate line, somatic sensation includes sharp pain. The epithelial transition is more nuanced than columnar mucosa changing directly into external skin: nonkeratinized squamous lining occurs before the cutaneous margin.",
+        "The thickened circular smooth muscle of the gut forms the involuntary internal anal sphincter while surrounding pelvic-floor skeletal muscle forms the voluntary external anal sphincter; at the pectinate line, upper visceral autonomic/portal-vein anatomy transitions to lower somatic-nerve (sharp-pain-sensitive)/systemic-vein anatomy."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000128",
+      "field": "foundation_to_review",
+      "before": "Anal canal: internal sphincter = involuntary smooth muscle; external sphincter = voluntary skeletal muscle (pudendal nerve). Pectinate line divides upper visceral/columnar/portal territory from lower somatic/stratified squamous/systemic territory.",
+      "after": "Internal anal sphincter: smooth muscle. External anal sphincter: skeletal muscle. The pectinate line is an important sensory and developmental landmark; it is not identical to the transition to keratinized external skin. Venous drainage territories communicate."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000134",
+      "field": "stem",
+      "before": "Because the abdominal aorta sits slightly to the left of the vertebral midline and the inferior vena cava sits to the right, the right and left renal vessels are unequal in length. Which vessel comparison is anatomically accurate?",
+      "after": "In typical anatomy, the aorta lies slightly left of midline and the inferior vena cava lies to the right. Which comparison of renal vessel lengths and courses is most accurate?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000135",
+      "field": "objective",
+      "before": "Identify the three normal anatomical points of constriction along the course of each ureter.",
+      "after": "Order the ureteropelvic junction, iliac-vessel crossing and ureterovesical junction along the ureter."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000135",
+      "field": "stem",
+      "before": "Along its retroperitoneal descent from the kidney to the urinary bladder, each ureter displays three normal anatomical points of luminal narrowing where migrating kidney stones most frequently lodge. Which list names these three constrictions from superior to inferior?",
+      "after": "Which sequence orders three commonly taught anatomical landmarks along the ureter from the kidney toward the bladder?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000135",
+      "field": "option_explanations",
+      "before": [
+        "Calyces sit inside the kidney proximal to the ureter, and the external urethral meatus sits at the far distal end of the urethra rather than along the ureter.",
+        "Renal papillae lie inside the kidney medulla and the prostatic urethra lies inferior to the bladder, outside the ureter.",
+        "From superior to inferior, the three classic ureteral narrowings are (1) the ureteropelvic junction where the renal pelvis tapers into the ureter, (2) where the ureter bends over the pelvic brim across the iliac vessels, and (3) the narrow oblique intramural passage through the detrusor wall at the ureterovesical junction.",
+        "The celiac trunk and ileocecal junction are gastrointestinal landmarks unrelated to the retroperitoneal ureter, and the membranous urethra is distal to the bladder."
+      ],
+      "after": [
+        "Calyces sit inside the kidney proximal to the ureter, and the external urethral meatus sits at the far distal end of the urethra rather than along the ureter.",
+        "Renal papillae lie inside the kidney medulla and the prostatic urethra lies inferior to the bladder, outside the ureter.",
+        "The ureter begins at the renal pelvis, crosses the iliac vessels near the pelvic brim, and enters the bladder through an intramural segment. These landmarks are often taught as three narrowing sites, but imaging studies challenge the claim that all three are common stone-impaction peaks.",
+        "The celiac trunk and ileocecal junction are gastrointestinal landmarks unrelated to the retroperitoneal ureter, and the membranous urethra is distal to the bladder."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000135",
+      "field": "foundation_to_review",
+      "before": "Three physiological ureteral constrictions (superior to inferior): ureteropelvic junction (UPJ) → pelvic brim / iliac vessel crossing → ureterovesical junction (UVJ).",
+      "after": "Ureteral landmark sequence: ureteropelvic junction, iliac-vessel crossing near the pelvic brim, ureterovesical junction. Do not infer stone location from this mnemonic alone."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000136",
+      "field": "stem",
+      "before": "Urinary continence depends on two distinct muscular sphincters guarding the outflow tract of the bladder. Which statement accurately contrasts the internal urethral sphincter with the external urethral sphincter?",
+      "after": "In the conventional description of adult male urethral sphincter anatomy, which statement correctly contrasts the proximal smooth-muscle mechanism with the external striated sphincter?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000136",
+      "field": "options",
+      "before": [
+        "The internal urethral sphincter is voluntary skeletal muscle controlled consciously, whereas the external urethral sphincter is involuntary smooth muscle",
+        "Both sphincters are involuntary smooth muscle rings located inside the renal pelvis",
+        "The external urethral sphincter lies superior to the bladder dome, whereas the internal sphincter surrounds the distal urethral meatus",
+        "The internal urethral sphincter is involuntary smooth muscle at the bladder-urethra junction, whereas the external urethral sphincter is voluntary skeletal muscle located inferiorly within the pelvic floor (urogenital diaphragm)"
+      ],
+      "after": [
+        "The internal urethral sphincter is voluntary skeletal muscle controlled consciously, whereas the external urethral sphincter is involuntary smooth muscle",
+        "Both sphincters are involuntary smooth muscle rings located inside the renal pelvis",
+        "The external urethral sphincter lies superior to the bladder dome, whereas the internal sphincter surrounds the distal urethral meatus",
+        "The bladder-neck smooth-muscle mechanism is involuntary, whereas the external urethral sphincter is skeletal muscle surrounding the urethra more inferiorly"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000136",
+      "field": "option_explanations",
+      "before": [
+        "This swaps voluntary and involuntary control: the proximal internal sphincter is involuntary smooth muscle, while the distal external sphincter is voluntary skeletal muscle.",
+        "Both sphincters guard the urethra below the bladder (not the renal pelvis), and the external sphincter is skeletal rather than smooth muscle.",
+        "This reverses their superior-inferior anatomy: the internal sphincter sits superiorly at the bladder neck, while the external sphincter sits inferiorly within the deep perineal pouch.",
+        "At the bladder neck, involuntary smooth muscle continuous with the detrusor forms the internal urethral sphincter (autonomic control), while inferiorly within the pelvic floor/deep perineal pouch, voluntary skeletal muscle forms the external urethral sphincter (somatic pudendal nerve control)."
+      ],
+      "after": [
+        "This swaps voluntary and involuntary control: the proximal internal sphincter is involuntary smooth muscle, while the distal external sphincter is voluntary skeletal muscle.",
+        "Both sphincters guard the urethra below the bladder (not the renal pelvis), and the external sphincter is skeletal rather than smooth muscle.",
+        "This reverses their superior-inferior anatomy: the internal sphincter sits superiorly at the bladder neck, while the external sphincter sits inferiorly within the deep perineal pouch.",
+        "The male bladder-neck smooth-muscle mechanism is under autonomic control; the external striated sphincter has somatic control. This simplified male model should not be imposed on female sphincter anatomy, and continence depends on more than two isolated muscle rings."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000136",
+      "field": "foundation_to_review",
+      "before": "Urethral sphincters: internal = superior (bladder neck), involuntary smooth muscle (autonomic); external = inferior (pelvic floor/urogenital diaphragm), voluntary skeletal muscle (somatic pudendal nerve).",
+      "after": "Distinguish involuntary smooth muscle from the external striated urethral sphincter. Sphincter anatomy differs by sex; avoid treating the historical term urogenital diaphragm as a precise universal compartment."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000137",
+      "field": "stem",
+      "before": "Venous blood from the brain drains into wide dural venous sinuses rather than ordinary muscular veins inside the cranial vault. How are dural venous sinuses structurally formed, and which pathway drains blood from the superior sagittal sinus into the neck?",
+      "after": "The superior sagittal sinus is a valveless, endothelium-lined channel within cranial dura. Which option correctly describes its typical layer relationship and drainage route into the neck?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000137",
+      "field": "option_explanations",
+      "before": [
+        "Where the outer periosteal layer and inner meningeal layer of cranial dura mater separate, they form rigid, valveless, endothelium-lined venous channels without smooth muscle walls; blood flows posteriorly through the superior sagittal sinus to the confluence of sinuses, laterally via transverse sinuses, through S-shaped sigmoid sinuses, and exits the jugular foramen into the internal jugular veins.",
+        "Dural venous sinuses lack smooth muscle walls and valves, lie within dura mater (not pia mater), and drain via the jugular foramen into the internal jugular vein rather than through the carotid canal.",
+        "Air-filled skull cavities are paranasal sinuses (not dural venous sinuses), and cerebral venous blood does not drain into the subclavian artery.",
+        "Dural venous sinuses carry low-pressure venous blood inside dural folds rather than arterial blood in the subarachnoid space."
+      ],
+      "after": [
+        "The superior sagittal sinus lies at the attached superior margin of the falx, where dural layers separate. Its typical outflow passes toward the confluence, transverse and sigmoid sinuses, then the internal jugular vein. This description should not be generalized to the layer arrangement of every dural sinus.",
+        "Dural venous sinuses lack smooth muscle walls and valves, lie within dura mater (not pia mater), and drain via the jugular foramen into the internal jugular vein rather than through the carotid canal.",
+        "Air-filled skull cavities are paranasal sinuses (not dural venous sinuses), and cerebral venous blood does not drain into the subclavian artery.",
+        "Dural venous sinuses carry low-pressure venous blood inside dural folds rather than arterial blood in the subarachnoid space."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000137",
+      "field": "foundation_to_review",
+      "before": "Dural venous sinuses = valveless, smooth-muscle-free channels between periosteal and meningeal dura. Main outflow: superior sagittal sinus → confluence → transverse sinus → sigmoid sinus → jugular foramen → internal jugular vein.",
+      "after": "Dural venous sinuses are endothelial-lined channels within cranial dura. For the superior sagittal sinus, recall the typical route via the confluence, transverse and sigmoid sinuses to the internal jugular vein; drainage patterns vary."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000138",
+      "field": "stem",
+      "before": "At the base of the brain surrounding the optic chiasm and pituitary stalk, an anastomotic arterial ring—the cerebral arterial circle (circle of Willis)—equalizes blood pressure and provides collateral perfusion routes. Which two pairs of parent arteries ascend from the neck to supply this arterial ring?",
+      "after": "The cerebral arterial circle (circle of Willis) provides potential collateral routes at the brain base. Which two pairs of arteries supply its anterior and posterior circulations?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000138",
+      "field": "option_explanations",
+      "before": [
+        "External carotid arteries supply superficial face, scalp, and neck structures outside the cranium, and jugular veins carry venous blood away from the brain.",
+        "Four main arteries supply the brain and unite at the circle of Willis: the paired internal carotid arteries (entering via the carotid canals) supply the anterior/middle cerebral territories, while the paired vertebral arteries (ascending through cervical transverse foramina and entering the foramen magnum) fuse into the midline basilar artery to supply the posterior cerebral territory, linked by anterior and posterior communicating arteries.",
+        "Facial arteries are branches of the external carotid supplying the face, and internal thoracic arteries descend inside the anterior chest wall.",
+        "Subclavian arteries remain in the root of the neck and give off the vertebral arteries; subclavian arteries themselves never enter the foramen magnum."
+      ],
+      "after": [
+        "External carotid arteries supply superficial face, scalp, and neck structures outside the cranium, and jugular veins carry venous blood away from the brain.",
+        "The internal carotids supply the anterior circulation and the vertebral arteries unite as the basilar artery for posterior circulation. Communicating arteries connect these territories. Anatomical variation and vessel caliber affect collateral capacity, so the ring does not guarantee adequate perfusion after an obstruction.",
+        "Facial arteries are branches of the external carotid supplying the face, and internal thoracic arteries descend inside the anterior chest wall.",
+        "Subclavian arteries remain in the root of the neck and give off the vertebral arteries; subclavian arteries themselves never enter the foramen magnum."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000142",
+      "field": "stem",
+      "before": "In the lateral neck, a fibrous fascial column called the carotid sheath runs deep to the sternocleidomastoid muscle and houses major neurovascular structures. Which three primary structures are enclosed within the carotid sheath, and near which anterior laryngeal landmark does the common carotid artery bifurcate?",
+      "after": "In the lateral neck, a fibrous fascial column called the carotid sheath runs deep to the sternocleidomastoid muscle and houses major neurovascular structures. Which three primary structures are enclosed within the carotid sheath, and near which anterior laryngeal landmark does the common carotid artery typically bifurcate?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000145",
+      "field": "foundation_to_review",
+      "before": "Normal umbilical cord = 3 vessels (AVA): 2 umbilical arteries (deoxygenated blood, fetus → placenta; adult medial umbilical ligaments) + 1 umbilical vein (oxygenated blood, placenta → fetus; adult ligamentum teres hepatis).",
+      "after": "Typical cord: two umbilical arteries carry relatively deoxygenated blood toward the placenta; one umbilical vein returns relatively oxygen-rich blood. After birth, distal umbilical arterial portions form medial umbilical ligaments, while proximal portions remain patent as part of the superior vesical supply. The umbilical vein becomes ligamentum teres hepatis."
+    }
+  ],
+  "answer_distribution": {
+    "C": 7,
+    "A": 6,
+    "B": 6,
+    "D": 6
+  },
+  "mapped_count": 9,
+  "exact_existing_stem_duplicates": [],
+  "combined_count": 145,
+  "combined_missing_mapping_count": 99,
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0,
+  "answer_key_letters_changed": false
+}

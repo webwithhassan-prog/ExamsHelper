@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-27",
+  "repairs": [
+    "Dialysate composition and stone management",
+    "CKD definition and filtration-model limits",
+    "Glucose transport threshold versus splay",
+    "Heat transfer at 44 C and temperature thresholds",
+    "Secretion, ADH and diagnostic qualifications",
+    "Synchronized exercises and assessment mappings"
+  ],
+  "numerical_checks_passed": 13,
+  "remaining": [
+    "Official Unit 15 PDF retrieval timed out. O59-O66 checked against existing manifest; exact locators and current curriculum applicability not reverified.",
+    "Full T1/T3 chapters not verified. ED1/ED2/ED4 direct excerpts and ED3/ED5 search-indexed claims checked.",
+    "Qualified academic/clinical review remains required for renal anatomy, barrier charge selectivity, acid-base handling, stone proportions, transplantation and comparative nitrogen metabolism.",
+    "Review condensed tables, distractors and Roman Urdu for remaining simplifications. Eight mapped outcomes with this assessment count does not establish adequate practice depth."
+  ],
+  "live_database_changed": false
+}

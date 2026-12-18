@@ -1,0 +1,74 @@
+{
+  "outcomes_patch": [
+    {
+      "id": "O1",
+      "official_code": "1.1",
+      "description": "Classify viruses by structure, nucleic acid strand type/number, diseases caused, and host range.",
+      "source_id": "S3",
+      "locator": "Unit 1: Acellular Life (1.1)",
+      "lesson_ids": [
+        "L001"
+      ],
+      "assessment_ids": [
+        "L001-Q001",
+        "L001-Q002",
+        "L001-Q003",
+        "L001-Q004",
+        "L001-Q005",
+        "L001-Q006",
+        "L001-Q007",
+        "L001-Q008",
+        "L001-Q009",
+        "L001-Q010",
+        "L001-Q011",
+        "L001-Q012",
+        "L001-Q023",
+        "L001-E001",
+        "L001-E002"
+      ]
+    },
+    {
+      "id": "O2",
+      "official_code": "1.2",
+      "description": "Identify the causative agent (HIV), modes of transmission, and clinical symptoms of AIDS.",
+      "source_id": "S3",
+      "locator": "Unit 1: Acellular Life (1.2)",
+      "lesson_ids": [
+        "L001"
+      ],
+      "assessment_ids": [
+        "L001-Q013",
+        "L001-Q014",
+        "L001-Q015",
+        "L001-Q016",
+        "L001-Q017",
+        "L001-Q018",
+        "L001-Q019",
+        "L001-Q020",
+        "L001-Q021",
+        "L001-Q022",
+        "L001-Q024",
+        "L001-Q025",
+        "L001-Q026",
+        "L001-E003",
+        "L001-E004",
+        "L001-E005"
+      ]
+    }
+  ],
+  "coverage_audit_patch": {
+    "official_outcomes_identified": 69,
+    "outcomes_with_teaching_and_assessment": 2,
+    "missing_outcome_ids_removed": [
+      "O1",
+      "O2"
+    ]
+  },
+  "continuation_patch": {
+    "completed_lesson_ids": [
+      "L001"
+    ],
+    "next_lesson_id": "L002",
+    "course_finished": false
+  }
+}

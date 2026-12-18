@@ -1,0 +1,828 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L003",
+  "unit_number": 3,
+  "title": "Unit 3: Biological Molecules",
+  "outcome_ids": [
+    "O4",
+    "O5",
+    "O6",
+    "O7",
+    "O8",
+    "O9",
+    "O10",
+    "O11",
+    "O12",
+    "O13"
+  ],
+  "prerequisites": [
+    "Atomic structure, covalent bonding (polar vs. nonpolar), and electronegativity differences among C, H, O, N, P, and S.",
+    "Hydrogen bonding, ionic interactions, and basic pH / acid-base concepts.",
+    "Recognition of common organic functional groups: hydroxyl (-OH), carbonyl (aldehyde/ketone), carboxyl (-COOH), amino (-NH2), sulfhydryl (-SH), and phosphate (-PO4^2-).",
+    "Basic eukaryotic cell structure, including plasma membrane, nucleus, endoplasmic reticulum, Golgi apparatus, and ribosomes."
+  ],
+  "objectives": [
+    "Define biological molecules, distinguish organic macromolecules from inorganic cellular constituents, and explain condensation (dehydration synthesis) versus hydrolysis (O4, O5).",
+    "Connect the polarity and hydrogen-bonding network of water to its solvent power, reagent/hydrolysis role, high specific heat capacity, density anomaly at 4 degrees C, cohesion, and weak self-ionization (O6).",
+    "Differentiate monosaccharides (glucose), disaccharides (sucrose, lactose), and polysaccharides (starch, glycogen, cellulose) by glycosidic linkage, branching, reducing behavior, and biological role (O7).",
+    "Describe amino acid zwitterion structure, peptide-bond formation, and the four hierarchical levels of protein structure with stabilizing bonds and denaturation mechanics (O8).",
+    "Distinguish triglycerides (saturated vs. unsaturated acylglycerols) and amphipathic phospholipids by ester chemistry, physical properties, and cellular roles (O9).",
+    "Explain the chemical structure of RNA and compare the abundance, architecture, and functional roles of mRNA, tRNA, and rRNA (O10).",
+    "Describe the composition, synthesis, and biological roles of conjugated molecules, focusing on glycolipids and glycoproteins (O11).",
+    "Explain the Watson-Crick B-DNA double-helix model, apply Chargaff's base-pairing rules quantitatively, and define a gene as a DNA nucleotide sequence encoding a polypeptide (O12, O13)."
+  ],
+  "notes_markdown": "# Unit 3: Biological Molecules\n\n## 1. Definition, Classification, and Importance of Biological Molecules (Outcomes O4, O5)\n\n**Biological molecules (biomolecules)** are chemical compounds produced by or essential to living cells. Living protoplasm consists predominantly of **water (~70% by mass in typical mammalian cells)** alongside four major classes of carbon-based organic biomolecules and inorganic mineral ions.\n\n**Why carbon forms the backbone of biomolecules:** A carbon atom has 4 valence electrons and forms 4 stable covalent bonds—including $\\text{C–C}$ single, double, and triple bonds—allowing linear chains, branched trees, and ring skeletons that support vast structural diversity.\n\n### Major Classes of Organic Biomolecules\n| Class | Basic Subunits | Covalent Linkage | True Repeating Polymer? | Primary Biological Importance (O5) |\n|---|---|---|---|---|\n| **Carbohydrates** | Monosaccharides (e.g., glucose) | Glycosidic bond | Yes (polysaccharides) | Immediate energy source (glucose), short-term energy storage (starch, glycogen), structural support (cellulose, chitin) |\n| **Proteins** | Amino acids (20 standard) | Peptide bond | Yes (polypeptides) | Enzymatic catalysis, structural scaffolding (collagen, keratin), transport (hemoglobin), defense (antibodies), movement (actin/myosin), signaling |\n| **Lipids** | Fatty acids + alcohol (e.g., glycerol) or fused sterol rings | Ester bond (acylglycerols, phospholipids, waxes) | **No** (small non-repeating assemblies) | Long-term high-density energy reserve (triglycerides), membrane bilayers (phospholipids), thermal/electrical insulation, waterproofing, steroid hormones |\n| **Nucleic Acids** | Nucleotides (pentose + phosphate + base) | $3' \\to 5'$ phosphodiester bond | Yes (polynucleotides) | Genetic information storage (DNA), gene expression and protein synthesis (mRNA, tRNA, rRNA); ATP is a separate nucleotide used in energy transfer, not a nucleic-acid polymer |\n\n### Condensation (Dehydration Synthesis) vs. Hydrolysis\n- **Condensation:** Joins two subunits by removing an $-\\text{OH}$ from one molecule and an $-\\text{H}$ from the other, forming a covalent bond and releasing **$1\\text{ H}_2\\text{O}$**. Joining $n$ monomers into $k$ separate linear chains forms **$n - k$ covalent linkages** and releases **$n - k$ water molecules** (for a single unbranched chain where $k = 1$, linkages $= n - 1$).\n- **Hydrolysis:** Uses **$1\\text{ H}_2\\text{O}$** (catalyzed by hydrolase enzymes) to cleave a covalent bond back into its constituent subunits—essential in digestion and macromolecule turnover.\n\n---\n\n## 2. Biologically Important Properties of Water (Outcome O6)\n\nEvery unusual physical and chemical property of water stems from **molecular polarity** and **hydrogen bonding**. Oxygen is strongly electronegative compared with hydrogen, pulling shared electrons closer to itself. Because water has a bent geometry (bond angle $\\approx 104.5^\\circ$), the oxygen end carries a partial negative charge ($\\delta^-$) and each hydrogen carries a partial positive charge ($\\delta^+$). Electrostatic attraction between the $\\delta^+$ H of one water molecule and the $\\delta^-$ O of a neighbor creates a **hydrogen bond** (individually weak, ~20 kJ/mol, but collectively immense across trillions of molecules).\n\n1. **Universal Biological Solvent:** Polar water molecules surround charged ions (e.g., $\\text{Na}^+$, $\\text{Cl}^-$) and polar/hydrophilic molecules (glucose, amino acids) in **hydration shells**, keeping them dissolved so enzymes and substrates collide freely in cytoplasm and blood plasma. Nonpolar/hydrophobic molecules (e.g., fats) cannot form hydrogen bonds with water and are excluded into aggregates (the **hydrophobic effect**), which drives membrane bilayer formation and protein folding.\n2. **Reagent Role & Hydrolysis:** Water is not merely a passive medium; it participates directly as a chemical reactant in **hydrolysis** (digesting starch, proteins, triglycerides, and nucleic acids) and in **photosynthesis** (where splitting $\\text{H}_2\\text{O}$ supplies electrons and releases $\\text{O}_2$), and emerges as a product of condensation and aerobic respiration.\n3. **High Specific Heat Capacity ($4.184\\text{ J g}^{-1}\\text{ }^\\circ\\text{C}^{-1}$ or $1.00\\text{ cal g}^{-1}\\text{ }^\\circ\\text{C}^{-1}$):** Raising water's temperature requires absorbing large amounts of thermal energy to break hydrogen bonds before increasing average molecular kinetic energy. Consequently, cellular cytoplasm and oceans resist rapid temperature swings, protecting temperature-sensitive enzymes. Closely related is water's **high heat of vaporization** (~2260 J/g at $100^\\circ\\text{C}$), which allows small amounts of sweat or plant transpiration to remove large heat loads (evaporative cooling).\n4. **Density Anomaly (Maximum Density at $4^\\circ\\text{C}$):** Most liquids contract continuously as they cool and freeze. Liquid water, however, reaches maximum density at **$4^\\circ\\text{C}$** ($\\approx 1.00\\text{ g/cm}^3$). Below $4^\\circ\\text{C}$ and upon freezing at $0^\\circ\\text{C}$, each water molecule locks into **4 rigid hydrogen bonds** forming an open hexagonal/tetrahedral crystal lattice with empty space inside, expanding by ~9% (ice density $\\approx 0.917\\text{ g/cm}^3$). *Biological consequence:* Ice floats on top of lakes and ponds, creating an insulating blanket that keeps deeper water liquid around $4^\\circ\\text{C}$ so aquatic life survives winter.\n5. **Cohesion, Adhesion, and Surface Tension:** Water-to-water hydrogen bonding (**cohesion**) produces high surface tension (supporting small insects like water striders) and holds continuous columns of water under tension inside plant xylem vessels during transpiration. Attraction to polar vessel walls (**adhesion**) assists capillary action.\n6. **Weak Self-Ionization (Amphoteric Behavior):** Pure water dissociates slightly and reversibly:\n   $$2\\text{H}_2\\text{O} \\rightleftharpoons \\text{H}_3\\text{O}^+ + \\text{OH}^- \\quad (\\text{often written } \\text{H}_2\\text{O} \\rightleftharpoons \\text{H}^+ + \\text{OH}^-)$$\n   At $25^\\circ\\text{C}$, $[\\text{H}^+] = [\\text{OH}^-] = 1.0 \\times 10^{-7}\\text{ mol/L}$ ($\\text{pH} = 7.0$). Because water can both donate and accept protons, it is **amphoteric** and provides the aqueous framework for physiological acid-base buffering.\n\n---\n\n## 3. Carbohydrates (Outcome O7)\n\nCarbohydrates are polyhydroxy aldehydes or ketones (or substances yielding them on hydrolysis). Simple monosaccharides follow the empirical formula $(\\text{CH}_2\\text{O})_n$ (common exceptions include deoxyribose, $\\text{C}_5\\text{H}_{10}\\text{O}_4$).\n\n### A. Monosaccharides: Glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$)\n- Single sugar units; sweet, crystalline, water-soluble, cannot be hydrolyzed further.\n- **Glucose** is an **aldohexose** (6 carbons, aldehyde group at C1 in open-chain form). In aqueous solution, >99% cyclizes into a 6-membered **pyranose ring** between C1 and C5:\n  - **$\\alpha$-D-glucose:** $-\\text{OH}$ on anomeric carbon C1 points *down* (opposite the $\\text{CH}_2\\text{OH}$ at C6 in standard Haworth projection).\n  - **$\\beta$-D-glucose:** $-\\text{OH}$ on C1 points *up* (same side as $\\text{CH}_2\\text{OH}$ at C6).\n- **Why glucose is a reducing sugar:** Its free anomeric C1 hemiacetal can briefly open back to an aldehyde group capable of reducing $\\text{Cu}^{2+}$ to brick-red $\\text{Cu}_2\\text{O}$ in Benedict's test.\n\n### B. Oligosaccharides (2–10 Units): Sucrose and Lactose ($\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$)\nDisaccharides form by condensation between two monosaccharides via a **glycosidic bond** (releasing $1\\text{ H}_2\\text{O}$):\n\n| Disaccharide | Monomers | Glycosidic Bond | Reducing Sugar? | Key Biological Role & Reasoning |\n|---|---|---|---|---|\n| **Sucrose** | $\\alpha$-D-glucose + $\\beta$-D-fructose | $\\alpha(1 \\to 2)\\beta$ | **No (Non-reducing)** | Both anomeric carbons (C1 of glucose, C2 of fructose) are locked in the bond—no free hemiacetal can open. Ideal non-reactive transport sugar in plant phloem. |\n| **Lactose** | $\\beta$-D-galactose + D-glucose | $\\beta(1 \\to 4)$ | **Yes (Reducing)** | Glucose's anomeric C1 remains free to open. Primary milk sugar; digested by intestinal **lactase**. |\n| *Maltose (for contrast)* | $\\alpha$-D-glucose + $\\alpha$-D-glucose | $\\alpha(1 \\to 4)$ | **Yes (Reducing)** | Intermediate of starch digestion by amylase. |\n\n### C. Polysaccharides: Starch, Glycogen, and Cellulose\nPolysaccharides are polymers of monosaccharides; their solubility and hydration vary. Starch, glycogen and cellulose are glucose polymers. Storing glucose residues in glycogen greatly reduces the number of independently dissolved particles compared with storing the same residues as free glucose, limiting the osmotic burden. This does not mean glycogen has no hydration or osmotic effects.\n\n| Polysaccharide | Monomer | Glycosidic Bonds & Architecture | Iodine Test | Biological Role & Structure-Function Link |\n|---|---|---|---|---|\n| **Starch — Amylose** | $\\alpha$-D-glucose | Unbranched $\\alpha(1 \\to 4)$; coils into a tight helix | Deep blue-black | Plant energy storage; compact helical storage inside amyloplasts/chloroplasts. |\n| **Starch — Amylopectin** | $\\alpha$-D-glucose | Branched $\\alpha(1 \\to 4)$ with $\\alpha(1 \\to 6)$ branches (~every 24–30 units) | Red-violet | Plant energy storage; branches provide extra ends for enzymatic hydrolysis. |\n| **Glycogen** | $\\alpha$-D-glucose | Heavily branched $\\alpha(1 \\to 4)$ with $\\alpha(1 \\to 6)$ branches (~every 8–12 units) | Reddish-brown | Animal (liver, skeletal muscle) and fungal energy reserve. **Why more branched than starch:** Many non-reducing ends allow rapid simultaneous glucose release during active animal metabolism. |\n| **Cellulose** | $\\beta$-D-glucose | Unbranched $\\beta(1 \\to 4)$; alternate monomers flipped $180^\\circ$ | No color change (remains brown/yellow) | Plant cell wall structural fiber. Straight ribbons form extensive intermolecular H-bonds, bundling into high-tensile **microfibrils**. Humans lack **cellulase** (acts as dietary fiber). |\n\n---\n\n## 4. Proteins: Amino Acids and Levels of Organization (Outcome O8)\n\n### A. Amino Acid Structure & Peptide Bonds\nEach standard amino acid consists of a central **$\\alpha$-carbon** bonded to four groups: an amino group ($-\\text{NH}_2$), a carboxyl group ($-\\text{COOH}$), a hydrogen atom ($-\\text{H}$), and a variable **R-group (side chain)**. *(Note: In **glycine**, $R = -\\text{H}$, making it the only achiral standard amino acid.)* At physiological pH (~7.4), the carboxyl loses a proton ($-\\text{COO}^-$) and the amino gains a proton ($-\\text{NH}_3^+$), forming a dipolar ion called a **zwitterion**—which lets amino acids act as amphoteric buffers.\n\nCondensation between the $\\alpha$-carboxyl group of one amino acid and the $\\alpha$-amino group of the next creates a covalent **peptide bond** ($-\\text{CO–NH}-$) and releases $1\\text{ H}_2\\text{O}$. Polypeptides always run directionally from the **N-terminus** (free amino end) to the **C-terminus** (free carboxyl end).\n\n### B. Four Hierarchical Levels of Protein Structure\n| Level | Definition | Primary Stabilizing Bonds / Interactions | Representative Examples |\n|---|---|---|---|\n| **Primary ($1^\\circ$)** | Exact linear sequence of amino acids encoded by a gene | Covalent **peptide bonds** | Exact 146-aa sequence of human $\\beta$-globin; sickle-cell disease stems from a single substitution (polar glutamate $\\to$ nonpolar valine at position 6 of mature $\\beta$-globin) |\n| **Secondary ($2^\\circ$)** | Local regular coiling or folding of the **polypeptide backbone** (R-groups not directly responsible) | **Hydrogen bonds** between backbone $\\text{C=O}$ and $\\text{N–H}$ groups | **$\\alpha$-helix** (keratin in hair/nails); **$\\beta$-pleated sheet** (silk fibroin) |\n| **Tertiary ($3^\\circ$)** | Overall 3D folded shape of a **single polypeptide chain** | **R-group interactions:** hydrophobic clustering (major driving force in water), H-bonds, ionic salt bridges, van der Waals forces, and covalent **disulfide bridges ($-\\text{S–S}-$)** between two cysteine residues | **Myoglobin** (1 chain—reaches $3^\\circ$ only), lysozyme, monomeric enzymes |\n| **Quaternary ($4^\\circ$)** | Spatial assembly of **two or more separate polypeptide subunits** | Same non-covalent R-group interactions (and sometimes inter-chain disulfide bonds) | **Hemoglobin** ($2\\alpha + 2\\beta$ tetramer + 4 heme groups), **insulin** (A and B chains linked by disulfide bridges), **collagen** (triple helix) |\n\n- **Fibrous vs. Globular Proteins:** **Fibrous proteins** (collagen, keratin, fibrin) have elongated, repeating $2^\\circ$-dominated rods, are water-insoluble, and provide mechanical strength. **Globular proteins** (enzymes, hemoglobin, antibodies, insulin) fold into compact $3^\\circ/4^\\circ$ spheres with hydrophilic R-groups outside and hydrophobic R-groups buried inside, making them generally water-soluble and metabolically active.\n- **Denaturation:** Excess heat, extreme pH, heavy metals, or organic solvents disrupt weak $2^\\circ/3^\\circ/4^\\circ$ interactions (and sometimes disulfide bonds), unfolding the protein and abolishing its biological function **without hydrolyzing primary peptide bonds**.\n\n---\n\n## 5. Lipids: Alcohols, Esters (Acylglycerols), Triglycerides, and Phospholipids (Outcome O9)\n\nLipids are chemically diverse, predominantly hydrophobic molecules insoluble in water but soluble in nonpolar organic solvents (ether, chloroform, benzene). They are **not** repeating polymers of a single monomer.\n\n### A. Alcohols, Fatty Acids, and Ester Bond Formation\nA **fatty acid** consists of a long hydrocarbon chain terminating in a carboxylic acid group ($-\\text{COOH}$). When a carboxylic acid reacts with an **alcohol** ($-\\text{OH}$) by condensation, an **ester linkage ($-\\text{COO}-$)** forms and $1\\text{ H}_2\\text{O}$ is released. Lipids built by esterifying fatty acids to **glycerol** (a 3-carbon trihydric alcohol, $\\text{C}_3\\text{H}_8\\text{O}_3$) are called **acylglycerols**.\n\n### B. Triglycerides (Triacylglycerols / Neutral Fats)\n- Built from **1 glycerol + 3 fatty acids** joined by **3 ester bonds**, releasing **$3\\text{ H}_2\\text{O}$**.\n- Completely nonpolar (neutral) $\\implies$ stored anhydrously as lipid droplets in adipocytes and plant seeds.\n- **Saturated vs. Unsaturated Fatty Acids:**\n  - **Saturated fatty acids** (e.g., palmitic acid $\\text{C}_{16}$, stearic acid $\\text{C}_{18}$) contain only $\\text{C–C}$ single bonds. Their straight hydrocarbon chains pack closely together, maximizing van der Waals attractions $\\implies$ higher melting points, typically solid at room temperature (animal fats, butter).\n  - **Unsaturated fatty acids** (e.g., oleic acid, linoleic acid) contain one or more $\\text{C=C}$ double bonds. Natural biological double bonds are predominantly in the ***cis* configuration**, introducing a rigid kink that prevents tight packing $\\implies$ weaker van der Waals forces, lower melting points, typically liquid at room temperature (plant oils).\n\n### C. Phospholipids (Phosphoglycerides)\n- Built from **1 glycerol** esterified to **2 fatty acid tails** (nonpolar, hydrophobic) and **1 phosphate group** at C3, which is typically linked to a small polar alcohol head such as **choline** (forming **phosphatidylcholine / lecithin**).\n- Because phospholipids possess both a **hydrophilic (polar/charged) head** and **hydrophobic (nonpolar) tails**, they are **amphipathic**.\n- *Why phospholipids automatically form biological membranes:* In water, hydrophobic tails hide away from water while hydrophilic heads face aqueous compartments inside and outside the cell, spontaneously assembling into a **phospholipid bilayer**.\n\n*(Contrast: **Waxes** are esters of long-chain fatty acids with long-chain monohydric alcohols used for waterproofing plant cuticles and animal fur; **steroids** like cholesterol have four fused carbon rings and contain no fatty acids or ester bonds.)*\n\n---\n\n## 6. Nucleic Acids: RNA, DNA (Watson-Crick Model), and the Concept of a Gene (Outcomes O10, O12, O13)\n\nNucleic acids are polymers of **nucleotides**, each containing a **5-carbon pentose sugar**, a **phosphate group** (at C5'), and a **nitrogenous base** (at C1'). Adjacent nucleotides are linked covalently by **$3' \\to 5'$ phosphodiester bonds** (between the $3'\\text{-OH}$ of one sugar and the $5'$-phosphate of the next), creating a directional **$5' \\to 3'$ sugar-phosphate backbone**. *(Nucleoside = pentose + base only; Nucleotide = nucleoside + phosphate(s).)*\n\n### A. Ribonucleic Acid (RNA) Structure and Types (Outcome O10)\n- **Chemical structure:** Contains **ribose** (bearing an $-\\text{OH}$ at C2', which makes RNA less chemically stable than DNA), phosphate, purines (**Adenine A, Guanine G**), and pyrimidines (**Cytosine C, Uracil U**—no thymine). Usually **single-stranded**, though internal complementary base pairing ($\\text{A–U}$, $\\text{G–C}$) creates functional 3D folds (hairpins, loops).\n- **Three Principal Types of RNA:**\n  1. **Messenger RNA (mRNA):** Roughly **3–5%** of total cellular RNA. Linear single strand transcribed from a DNA template; carries genetic **codons** (triplets) from DNA to ribosomes to specify amino acid order during translation.\n  2. **Transfer RNA (tRNA):** Roughly **10–15%** of cellular RNA; small (~70–95 nucleotides). Folds via intramolecular H-bonds into a 2D **cloverleaf** (3D L-shape) featuring an **anticodon loop** (base-pairs with an mRNA codon) and a **$3'$ CCA acceptor stem** (binds its matching amino acid).\n  3. **Ribosomal RNA (rRNA):** Roughly **80%** of total cellular RNA (most abundant). Combines with ribosomal proteins to form ribosomes and acts as a **ribozyme** (catalytic RNA): the **peptidyl transferase** center that forms peptide bonds is catalyzed by rRNA, not protein.\n\n### B. Watson-Crick Double-Helical Structure of DNA (Outcome O12)\nBuilding on Rosalind Franklin's and Maurice Wilkins's X-ray diffraction data and Erwin Chargaff's base-ratio rules, James Watson and Francis Crick (1953) proposed the B-DNA double-helix model:\n\n1. **Deoxyribonucleotides:** Contain **2'-deoxyribose** (lacks oxygen at C2', conferring high chemical stability for long-term genetic storage), phosphate, purines (**A, G** — double-ring), and pyrimidines (**C, T** — single-ring).\n2. **Two Antiparallel Strands:** One strand runs $5' \\to 3'$ while its partner runs $3' \\to 5'$. Negatively charged hydrophilic sugar-phosphate backbones lie on the exterior; flat hydrophobic bases stack perpendicular to the helical axis in the interior.\n3. **Complementary Base Pairing & Uniform Diameter:** A double-ring **purine always pairs with a single-ring pyrimidine**, maintaining a constant helical diameter of **$2.0\\text{ nm}$ ($20\\text{ \\AA}$)**:\n   - **Adenine (A) pairs with Thymine (T)** via **2 hydrogen bonds**.\n   - **Guanine (G) pairs with Cytosine (C)** via **3 hydrogen bonds**.\n   - **Chargaff's Parity Rules (for dsDNA only):** $[\\text{A}] = [\\text{T}]$, $[\\text{G}] = [\\text{C}]$, and $[\\text{A}] + [\\text{G}] = [\\text{T}] + [\\text{C}]$ (purines = pyrimidines). Because G–C pairs have 3 H-bonds (and stronger base-stacking), DNA regions with higher G–C content require a higher temperature ($T_m$) to denature (melt).\n4. **Standard B-DNA Geometry:** Right-handed double helix; **$3.4\\text{ nm}$ ($34\\text{ \\AA}$)** per complete helical turn; **10 base pairs** per complete turn in classical Watson-Crick B-DNA (~10.5 bp in aqueous solution); **$0.34\\text{ nm}$ ($3.4\\text{ \\AA}$)** rise per base pair; alternating **major and minor grooves** where regulatory proteins recognize specific base sequences.\n\n```mermaid\nflowchart LR\n  S1[\"5' End: Sugar-Phosphate Backbone\"] --- B1[\"A = 2 H-bonds = T\"] --- B2[\"G = 3 H-bonds = C\"] --- B3[\"C = 3 H-bonds = G\"] --- S2[\"3' End\"]\n  S3[\"3' End: Antiparallel Backbone\"] --- B1\n  B3 --- S4[\"5' End\"]\n```\n\n### C. Definition of a Gene (Outcome O13)\nUnder the MDCAT syllabus definition, a **gene** is a specific linear **sequence of nucleotides within DNA** (occupying a defined chromosomal **locus**) that encodes a **polypeptide** (via transcription to mRNA and translation into an amino acid chain). *(Modern molecular biology extends this slightly: some genes encode functional non-coding RNAs such as tRNA or rRNA rather than polypeptides.)* Because the genetic code is read in non-overlapping triplets (**1 codon = 3 nucleotides = 1 amino acid**), an uninterrupted coding sequence of $m$ amino acids requires **$3m$ nucleotides** (or $3m + 3$ nucleotides when including the terminal stop codon) on one DNA strand.\n\n---\n\n## 7. Conjugated Molecules: Glycolipids and Glycoproteins (Outcome O11)\n\n**Conjugated molecules** are formed when two biomolecules of different chemical classes join covalently (e.g., carbohydrate + lipid = **glycolipid**; carbohydrate + protein = **glycoprotein**; lipid + protein = lipoprotein; nucleic acid + protein = nucleoprotein).\n\n| Feature | Glycolipids | Glycoproteins |\n|---|---|---|\n| **Chemical Composition** | Short carbohydrate (oligosaccharide) chain covalently bonded to a membrane **lipid** (often a sphingolipid or glycerolipid) | Short carbohydrate (oligosaccharide) chain covalently bonded to a **protein** (glycosylation in ER and Golgi apparatus) |\n| **Primary Cellular Location** | Exclusively on the **outer (extracellular) leaflet** of the plasma membrane (part of the **glycocalyx**); abundant in nerve myelin sheaths (cerebrosides, gangliosides) | Outer plasma membrane surface (receptors, identity markers), secreted fluids (mucus, plasma), and extracellular matrix |\n| **Key Biological Roles** | Cell-to-cell recognition and adhesion; ABO blood-group antigens on red blood cells; structural insulation/stability of brain white matter and myelin | Cell-surface identity markers (MHC, ABO blood-group antigens); hormone/signal receptors; **antibodies (immunoglobulins)**; glycoprotein hormones (**FSH, LH, TSH**); protective **mucins**; viral attachment spikes (e.g., HIV gp120) |\n\n---\n\n## 8. Worked Examples\n\n### Worked Example 1: Condensation Stoichiometry and Multi-Chain Protein Edge Case\n**Problem:** (a) Determine the exact molecular formula of a linear hexasaccharide built from 6 glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) monomers. (b) Mature human insulin consists of **51 amino acids** arranged in **two separate polypeptide chains** (Chain A = 21 amino acids; Chain B = 30 amino acids) linked by disulfide bridges. Calculate the total number of peptide bonds and water molecules released in forming insulin's polypeptide backbones.\n\n**Step-by-Step Solution:**\n1. **Hexasaccharide formula:**\n   - Uncondensed atom sum of 6 glucose molecules: $6 \\times (\\text{C}_6\\text{H}_{12}\\text{O}_6) = \\text{C}_{36}\\text{H}_{72}\\text{O}_{36}$.\n   - For 1 linear chain ($k = 1$) of $n = 6$ monomers: glycosidic bonds formed $= n - 1 = 6 - 1 = 5$, releasing **$5\\text{ H}_2\\text{O}$** ($10\\text{ H}$ and $5\\text{ O}$).\n   - Subtract $5\\text{ H}_2\\text{O}$: $\\text{C}_{36}\\text{H}_{72-10}\\text{O}_{36-5} = \\mathbf{\\text{C}_{36}\\text{H}_{62}\\text{O}_{31}}$.\n   - *Quick formula check with $n = 2$ (disaccharide):* $\\text{C}_{12}\\text{H}_{24-2}\\text{O}_{12-1} = \\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$ (matches sucrose/lactose). Correct!\n2. **Multi-chain protein edge case (Insulin):**\n   - *Common mistake:* Writing $51 - 1 = 50$ peptide bonds. That applies ONLY to a single continuous chain!\n   - Chain A (21 aa): $21 - 1 = 20$ peptide bonds.\n   - Chain B (30 aa): $30 - 1 = 29$ peptide bonds.\n   - General rule for $k$ separate chains: $\\text{Peptide bonds} = N - k = 51 - 2 = \\mathbf{49\\text{ peptide bonds}}$, releasing **$49\\text{ H}_2\\text{O}$**.\n   - *(Note: Inter-chain disulfide bridges are oxidative bonds between cysteine $-\\text{SH}$ groups, not peptide bonds.)*\n\n### Worked Example 2: Chargaff's Rules, Hydrogen Bonds, and B-DNA Geometry (With Single-Stranded Edge Case)\n**Problem:** (a) A linear double-stranded B-DNA molecule contains **2,000 base pairs**, and **22%** of all nitrogenous bases are guanine (G). Using classical Watson-Crick B-DNA spacing ($0.34\\text{ nm/bp}$, $10\\text{ bp/turn}$), find: (i) the percentage and exact count of A, T, G, and C; (ii) the total number of hydrogen bonds holding the two strands together; and (iii) the physical length (in nm) and number of complete helical turns. (b) Can you apply the same calculation to a single-stranded viral DNA molecule with 22% G?\n\n**Step-by-Step Solution:**\n1. **Base percentages & exact counts (total nucleotides $= 2 \\times 2000 = 4000$):**\n   - By Chargaff's rules in dsDNA: $G = C = 22\\% \\implies G + C = 44\\%$.\n   - Remaining $A + T = 100\\% - 44\\% = 56\\% \\implies A = T = 28\\%$. *(Check: $22+22+28+28 = 100\\%$.)*\n   - Counts: $G = C = 0.22 \\times 4000 = \\mathbf{880}$ each ($880\\text{ G–C base pairs}$); $A = T = 0.28 \\times 4000 = \\mathbf{1120}$ each ($1120\\text{ A–T base pairs}$).\n   - *Check:* $880 + 1120 = 2000\\text{ bp}$ ($4000$ total nucleotides). Exact!\n2. **Total hydrogen bonds:**\n   - Each G–C pair has 3 H-bonds; each A–T pair has 2 H-bonds.\n   - Total H-bonds $= (880 \\times 3) + (1120 \\times 2) = 2640 + 2240 = \\mathbf{4880\\text{ hydrogen bonds}}$.\n3. **Length and helical turns:**\n   - Physical length $= 2000\\text{ bp} \\times 0.34\\text{ nm/bp} = \\mathbf{680\\text{ nm}}$.\n   - Complete turns $= 2000\\text{ bp} / 10\\text{ bp per turn} = \\mathbf{200\\text{ turns}}$. *(Independent check: $200\\text{ turns} \\times 3.4\\text{ nm/turn} = 680\\text{ nm}$. Exact!)*\n4. **Edge case (Single-stranded DNA):** **No.** Chargaff's rules ($A = T$, $G = C$) arise strictly from complementary base pairing between two antiparallel strands in dsDNA. In single-stranded DNA (e.g., bacteriophage $\\Phi\\text{X174}$) or single-stranded RNA, base percentages are unconstrained ($G$ need not equal $C$).\n\n---\n\n## 9. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"All disaccharides are reducing sugars.\"\n   - **Correction:** **Sucrose** is a **non-reducing sugar** because its $\\alpha(1 \\to 2)\\beta$ linkage locks both anomeric carbons (C1 of glucose and C2 of fructose). Lactose and maltose retain a free anomeric carbon and are reducing sugars.\n2. **Misconception:** \"Lipids are polymers made of repeating fatty-acid monomers.\"\n   - **Correction:** Lipids are **not true polymers**. A triglyceride is a small discrete assembly of 1 glycerol + 3 fatty acids, and steroids have four fused rings with no fatty acids at all.\n3. **Misconception:** \"Secondary protein structure ($\\alpha$-helix and $\\beta$-sheet) is stabilized by R-group interactions.\"\n   - **Correction:** Secondary structure is stabilized exclusively by **hydrogen bonds between backbone $\\text{C=O}$ and $\\text{N–H}$ groups**; R-group interactions (hydrophobic clustering, ionic bonds, H-bonds, disulfide bridges) stabilize **tertiary ($3^\\circ$)** and **quaternary ($4^\\circ$)** structures.\n4. **Misconception:** \"Denaturation breaks peptide bonds and destroys a protein's primary structure.\"\n   - **Correction:** Standard denaturation (heat, pH shift) disrupts $2^\\circ/3^\\circ/4^\\circ$ folding without cleaving covalent $1^\\circ$ peptide bonds. Breaking peptide bonds requires **hydrolysis** (e.g., by proteases or strong boiling acid).\n5. **Misconception:** \"Water is densest as solid ice at $0^\\circ\\text{C}$.\"\n   - **Correction:** Water reaches maximum density as a liquid at **$4^\\circ\\text{C}$**; ice at $0^\\circ\\text{C}$ forms an open H-bonded crystal lattice and is ~9% less dense, which is why ice floats.\n6. **Misconception:** \"Myoglobin has quaternary structure just like hemoglobin.\"\n   - **Correction:** Myoglobin consists of a **single polypeptide chain** (+ 1 heme), so its highest structural level is **tertiary ($3^\\circ$)**. Only multi-subunit proteins (like hemoglobin's $2\\alpha + 2\\beta$ tetramer) possess quaternary ($4^\\circ$) structure.\n7. **Misconception:** \"Chargaff's rules ($A=T$, $G=C$) apply to every nucleic acid, including mRNA and ssDNA.\"\n   - **Correction:** Chargaff's parity rules apply strictly to **double-stranded DNA** (and perfectly base-paired dsRNA with $A=U$, $G=C$), not single-stranded nucleic acids.\n\n### Scope of synthesis calculations\nThe water-loss calculations here describe formal condensation from free monomers. They are not literal accounts of cellular biosynthesis. Nucleic-acid polymerases use activated nucleotide substrates and release pyrophosphate; ribosomal peptide synthesis uses aminoacyl-tRNA substrates. Mature insulin is made through precursor processing, so its 49 peptide bonds do not establish that its cellular production releases exactly 49 water molecules.\n",
+  "practice_markdown": "## L003-E001\nA shallow lake in northern Pakistan cools from 15 degrees C down to -5 degrees C air temperature in winter. Explain mechanistically, using hydrogen bonding and water's density anomaly at 4 degrees C, why the lake freezes from the surface downward rather than from the bottom upward, and identify one additional thermal property of water that stabilizes aquatic life.\n\n### Solution\nAs surface water cools to 4 degrees C, it reaches maximum density and sinks. Below 4 degrees C and upon freezing at 0 degrees C, water molecules lock into a rigid, open tetrahedral hydrogen-bonded lattice occupying ~9% more volume, making ice less dense (~0.917 g/cm^3) than 4 degrees C liquid water. Ice therefore forms and floats on top, insulating deeper ~4 degrees C liquid water so aquatic organisms survive. Additionally, water's high specific heat capacity (4.184 J/g/deg C) buffers lakes against rapid temperature drops.\n\n### Marking\n- Identifies maximum density of liquid water at 4 degrees C (1 marks)\n- Explains open tetrahedral H-bonded crystal lattice lowering ice density (1 marks)\n- Connects floating ice to thermal insulation of deeper liquid water (1 marks)\n- Identifies high specific heat capacity as stabilizing thermal buffer (1 marks)\n\n## L003-E002\n(a) How many ester bonds are formed and how many water molecules are released when 1 molecule of glycerol condenses with 3 molecules of stearic acid to form tristearin? (b) Adult human hemoglobin (HbA) consists of 4 polypeptide chains: two alpha-chains (141 amino acids each) and two beta-chains (146 amino acids each). Calculate the exact number of peptide bonds in one complete hemoglobin molecule.\n\n### Solution\n(a) Forming 1 triglyceride (tristearin) from 1 glycerol and 3 fatty acids creates 3 ester bonds and releases 3 H2O molecules. (b) Total amino acids = 2(141) + 2(146) = 574 distributed across 4 separate chains. Peptide bonds = N - k = 574 - 4 = 570 peptide bonds (check: 2 x 140 + 2 x 145 = 280 + 290 = 570).\n\n### Marking\n- States 3 ester bonds and 3 H2O molecules for triglyceride formation (1 marks)\n- Calculates total amino acids in HbA = 574 (1 marks)\n- Correctly applies N - k (574 - 4 = 570 peptide bonds) across 4 separate chains (2 marks)\n\n## L003-E003\nContrast starch (amylopectin), glycogen, and cellulose across monomer isomer (alpha vs. beta), glycosidic bond geometry, and biological function. Then explain how glycolipids and glycoproteins differ structurally from pure polysaccharides while contributing to the plasma membrane glycocalyx.\n\n### Solution\nAmylopectin: alpha-D-glucose with alpha(1->4) chains and alpha(1->6) branches (~every 24-30 units), plant energy storage. Glycogen: alpha-D-glucose with alpha(1->4) chains and denser alpha(1->6) branches (~every 8-12 units), rapid-mobilization animal/fungal energy reserve. Cellulose: beta-D-glucose in unbranched beta(1->4) chains (alternate monomers inverted 180 degrees) forming H-bonded structural microfibrils in plant cell walls. Glycolipids and glycoproteins are conjugated molecules consisting of short oligosaccharides covalently attached to membrane lipids or proteins on the outer plasma membrane leaflet (glycocalyx) for cell recognition, receptors, and blood-group identity.\n\n### Marking\n- Accurately characterizes amylopectin (alpha-Glc, branching, plant storage) (1 marks)\n- Accurately characterizes glycogen (alpha-Glc, denser branching, animal storage) (1 marks)\n- Accurately characterizes cellulose (beta-Glc, unbranched microfibrils, structural) (1 marks)\n- Distinguishes glycolipids/glycoproteins as conjugated lipid/protein hybrids with glycocalyx roles (2 marks)\n\n## L003-E004\nA segment of double-stranded Watson-Crick B-DNA measures 102 nm in length (assume 0.34 nm/bp and 10 bp/turn) and contains 180 cytosine (C) nucleotides. Calculate: (a) total base pairs and total nucleotides, (b) number of complete helical turns, (c) counts of G, A, and T nucleotides, and (d) total hydrogen bonds between the two strands.\n\n### Solution\n(a) Base pairs = 102 / 0.34 = 300 bp; total nucleotides = 600. (b) Complete turns = 300 / 10 = 30 turns (check: 30 x 3.4 nm = 102 nm). (c) G = C = 180 (180 G-C pairs); remaining pairs = 300 - 180 = 120 A-T pairs, so A = 120 and T = 120 (check: 180+180+120+120 = 600). (d) Hydrogen bonds = (180 x 3) + (120 x 2) = 540 + 240 = 780 hydrogen bonds.\n\n### Marking\n- Computes 300 base pairs and 600 total nucleotides (1 marks)\n- Computes 30 complete helical turns (1 marks)\n- Applies Chargaff's rules correctly: G=180, A=120, T=120 (1 marks)\n- Computes exact hydrogen bond count = 780 (2 marks)\n\n## L003-E005\n(a) Explain why RNA is chemically less stable than DNA and distinguish the roles of mRNA, tRNA, and rRNA in gene expression. (b) An uninterrupted prokaryotic gene (no introns) encodes a polypeptide of 120 amino acids. State the minimum number of nucleotides required on the DNA template strand to encode this polypeptide including one stop codon (excluding regulatory/untranslated regions).\n\n### Solution\n(a) RNA contains ribose with a reactive 2'-OH group (making it susceptible to hydrolysis) and is typically single-stranded, whereas DNA contains 2'-deoxyribose (lacking 2'-OH) and is stabilized in a double helix. mRNA delivers codons from DNA to ribosomes; tRNA carries specific amino acids and matches mRNA codons via its anticodon; rRNA forms the structural core of ribosomes and catalyzes peptide-bond formation (peptidyl transferase ribozyme). (b) 120 amino acids + 1 stop codon = 121 codons; 121 x 3 = 363 nucleotides on the DNA template strand.\n\n### Marking\n- Identifies reactive 2'-OH in ribose (vs 2'-deoxyribose in DNA) as key stability factor (1 marks)\n- Correctly distinguishes roles of mRNA, tRNA, and rRNA (including catalytic role) (2 marks)\n- Calculates 121 x 3 = 363 nucleotides (1 mark if 360 excluding the stated stop codon) (2 marks)\n\n## L003-E006\nA growing seedling needs energy, new cell membranes, enzymes and inherited instructions. For each need, name an appropriate class of biological molecule and explain its role. Explain why one class cannot replace every other class.\n\n### Solution\nCarbohydrates provide respiratory substrates and structural materials such as cellulose. Lipids provide membrane components and energy stores. Proteins include enzymes that catalyze metabolic reactions and structural proteins. Nucleic acids store and express hereditary information. Water provides a medium for reactions and participates in transport and hydrolysis. Their structures and chemical properties suit different functions, so supplying energy alone cannot replace membranes, catalysts or genetic information.\n\n### Marking\n- Links carbohydrates, lipids, proteins and nucleic acids to the four stated needs with correct reasoning (4 marks)\n- Explains functional specialization rather than treating all molecules as interchangeable fuels (2 marks)",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 3: Biological Molecules\n\n- **Condensation vs. Hydrolysis:** Joining $n$ monomers into $k$ separate linear chains forms **$n - k$ bonds** and releases **$n - k$ $\\text{H}_2\\text{O}$** (e.g., insulin: 51 aa in 2 chains = **49** peptide bonds). Lipids are **NOT** true polymers.\n- **Water:** Bent polar molecule ($104.5^\\circ$) forming up to 4 H-bonds. Universal polar solvent; hydrolysis/photosynthesis reagent; high specific heat ($4.184\\text{ J g}^{-1}\\text{ }^\\circ\\text{C}^{-1}$) & high heat of vaporization; **max density at $4^\\circ\\text{C}$** (ice floats); cohesion/adhesion; weak amphoteric ionization ($[\\text{H}^+]=[\\text{OH}^-]=10^{-7}\\text{ M}$ at $25^\\circ\\text{C}$).\n- **Carbohydrates:**\n  - **Glucose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$):** Aldohexose; $\\alpha$ vs $\\beta$ at C1; reducing sugar.\n  - **Sucrose** ($\\alpha$-Glc + $\\beta$-Fru, $\\alpha(1 \\to 2)\\beta$): **NON-reducing**. **Lactose** ($\\beta$-Gal + Glc, $\\beta(1 \\to 4)$): **reducing**.\n  - **Starch** ($\\alpha$-Glc: unbranched amylose [blue-black w/ iodine] + branched amylopectin); **Glycogen** ($\\alpha$-Glc: *more* $\\alpha(1 \\to 6)$ branches for fast mobilization, reddish-brown); **Cellulose** ($\\beta$-Glc, unbranched $\\beta(1 \\to 4)$, H-bonded microfibrils, undigested by humans).\n- **Proteins:** Amino acids = $\\alpha$-C + $-\\text{NH}_3^+$ + $-\\text{COO}^-$ + H + R (**glycine** is achiral; zwitterions). **$1^\\circ$:** sequence (peptide bonds); **$2^\\circ$:** $\\alpha$-helix / $\\beta$-sheet (**backbone H-bonds**); **$3^\\circ$:** 3D single chain (**R-group interactions** + disulfide bridges); **$4^\\circ$:** multiple subunits (hemoglobin, insulin, collagen; **myoglobin stops at $3^\\circ$**). Denaturation disrupts $2^\\circ/3^\\circ/4^\\circ$, NOT $1^\\circ$ peptide bonds.\n- **Lipids:** **Triglyceride** = 1 glycerol + 3 fatty acids (3 ester bonds, $3\\text{ H}_2\\text{O}$). Saturated = no $\\text{C=C}$, tight packing, solid; *cis*-unsaturated = kinks, loose packing, liquid oils. **Phospholipid** = glycerol + 2 fatty acids + phosphate/polar head (**amphipathic** $\\to$ bilayers).\n- **RNA:** Ribose ($2'\\text{-OH}$), A/G/C/**U**, single-stranded. **mRNA** (~3–5%, codons), **tRNA** (~10–15%, cloverleaf anticodon + amino acid carrier), **rRNA** (~80%, ribosome structure + catalytic **peptidyl transferase**).\n- **Conjugated:** **Glycolipids** (outer membrane glycocalyx, ABO antigens, myelin) & **Glycoproteins** (receptors, antibodies, FSH/LH/TSH, mucins, MHC).\n- **Watson-Crick B-DNA:** 2'-deoxyribose, A/G/C/**T**, antiparallel ($5' \\to 3'$ & $3' \\to 5'$). **A=T (2 H-bonds)**, **G$\\equiv$C (3 H-bonds)**; Chargaff's rules ($A=T$, $G=C$, purines = pyrimidines) apply to **dsDNA only**. Diameter **$2.0\\text{ nm}$**, **$3.4\\text{ nm}$/turn**, **$10\\text{ bp}$/turn**, **$0.34\\text{ nm}$/bp**.\n- **Gene:** Specific DNA nucleotide sequence encoding a polypeptide (3 nucleotides = 1 codon = 1 amino acid).\n- Gene scope: protein-coding genes specify polypeptides; other genes specify functional RNAs. Stop codons do not specify amino acids.\n- DNA geometry calculations use the stated classical 10 bp/turn convention; it is an approximation.\n- Water-loss counts refer to formal condensation models, not all cellular polymer synthesis mechanisms.\n",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Water ki Density Anomaly ($4^\\circ\\text{C}$) kyun khaas hai?**\nAam cheezein thandi ho kar sukarti (contract) hain aur jam kar bhaari ho jaati hain. Lekin pani **$4^\\circ\\text{C}$** par sab se zyada ghana (dense) hota hai. Jab temperature $4^\\circ\\text{C}$ se neeche ja kar $0^\\circ\\text{C}$ par baraf (ice) banta hai, toh hydrogen bonds aik khula hua crystal structure bana lete hain jis ki wajah se baraf phail kar halki ho jaati hai aur pani ke upar tairti hai. Is se sardi mein jheel ke neeche ka pani $4^\\circ\\text{C}$ par liquid rehta hai aur machliyan zinda rehti hain.\n\n**2. Sucrose Non-Reducing kyun hai aur Glycogen zyada Branched kyun hai?**\n- **Sucrose** mein glucose ka C1 aur fructose ka C2 (dono reactive anomeric carbons) glycosidic bond mein band ho jaate hain, is liye woh Benedict's test mein reducing sugar nahi rehta. **Lactose** mein glucose ka C1 azaad rehta hai, is liye woh reducing hai.\n- **Glycogen** mein amylopectin se zyada $\\alpha(1 \\to 6)$ branches hoti hain kyunke zyada branches = zyada aakhri sire (ends), jin se enzymes zaroorat ke waqt foran bohat saara glucose nikal sakte hain.\n\n**3. Protein Structure Levels mein aam ghalti:**\n- **Secondary ($2^\\circ$) structure** ($\\alpha$-helix, $\\beta$-sheet) R-groups ki wajah se nahi balkay **backbone ke $\\text{C=O}$ aur $\\text{N–H}$** ke hydrogen bonds se banta hai.\n- **Tertiary ($3^\\circ$)** aik akeli chain ka 3D fold hai (R-group interactions + disulfide bridges), aur **Quaternary ($4^\\circ$)** sirf tab hota hai jab **do ya zyada chains** milen (jaise hemoglobin mein 4 chains, jabke myoglobin sirf 1 chain par $3^\\circ$ tak rehta hai).\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Condensation / Dehydration synthesis:** Pani ka molecule nikal kar do chhote molecules ko jorna\n- **Hydrolysis:** Pani ke zariye bada molecule torna\n- **Amphipathic:** Aisa molecule jis ka aik hissa pani-dost (hydrophilic) aur doosra pani-mukhalif (hydrophobic) ho (jaise phospholipid)\n- **Denaturation:** Garmi ya pH ki wajah se protein ki 3D shakal ka kharab ho jana (peptide bonds toote baghair)\n- **Conjugated molecule:** Do mukhtalif qisam ke biomolecules ka milap (jaise glycoprotein ya glycolipid)",
+  "flashcards": [
+    {
+      "q": "Why are lipids NOT classified as true polymers, unlike polysaccharides, proteins, and nucleic acids?",
+      "a": "True polymers consist of many repeating monomer units linked in chains; lipids (such as triglycerides made of 1 glycerol + 3 fatty acids, or fused-ring steroids) are smaller discrete assemblies without repeating monomer chains."
+    },
+    {
+      "q": "How many peptide bonds exist in a multi-subunit protein containing N total amino acids distributed across k separate linear polypeptide chains?",
+      "a": "N - k peptide bonds (for example, mature insulin has 51 amino acids across 2 chains, so it has 51 - 2 = 49 peptide bonds)."
+    },
+    {
+      "q": "Why does solid ice float on liquid water, and at what temperature does pure liquid water reach maximum density?",
+      "a": "Liquid water is densest at 4 degrees C. Below 4 degrees C and upon freezing at 0 degrees C, water locks into an open tetrahedral hydrogen-bonded lattice with greater volume (~9% expansion), making ice less dense than liquid water."
+    },
+    {
+      "q": "How does water's high specific heat capacity protect living cells?",
+      "a": "Much absorbed heat goes into breaking hydrogen bonds before raising molecular kinetic energy, buffering cells and aquatic habitats against sudden temperature swings that would denature enzymes."
+    },
+    {
+      "q": "Why is sucrose a non-reducing sugar whereas lactose is a reducing sugar?",
+      "a": "Sucrose joins glucose C1 to fructose C2 in an alpha(1->2)beta bond, locking both anomeric carbons; lactose's beta(1->4) bond leaves glucose's anomeric C1 free to open into an aldehyde group."
+    },
+    {
+      "q": "Compare the monomer isomer, linkage, and function of glycogen versus cellulose.",
+      "a": "Glycogen is heavily branched alpha-D-glucose with alpha(1->4) and alpha(1->6) bonds for rapid animal energy storage; cellulose is unbranched beta-D-glucose with beta(1->4) bonds forming H-bonded structural microfibrils in plant cell walls."
+    },
+    {
+      "q": "Which standard amino acid is achiral, and what is a zwitterion?",
+      "a": "Glycine (R = -H) is achiral. A zwitterion is the dipolar ionic form of an amino acid at physiological pH carrying both a positively charged -NH3+ group and a negatively charged -COO- group."
+    },
+    {
+      "q": "Contrast the chemical bonds stabilizing secondary (2 degree) versus tertiary (3 degree) protein structure.",
+      "a": "Secondary structure (alpha-helix, beta-sheet) is stabilized by hydrogen bonds between backbone C=O and N-H groups; tertiary structure is stabilized by R-group interactions (hydrophobic clustering, H-bonds, ionic bonds, van der Waals forces, and covalent disulfide bridges between cysteines)."
+    },
+    {
+      "q": "Why does myoglobin NOT exhibit quaternary structure, whereas hemoglobin does?",
+      "a": "Myoglobin consists of only a single polypeptide chain (stopping at tertiary structure), whereas hemoglobin is a tetramer composed of four separate polypeptide subunits (2 alpha + 2 beta)."
+    },
+    {
+      "q": "Why are natural unsaturated plant oils typically liquid at room temperature while saturated animal fats are solid?",
+      "a": "Cis C=C double bonds introduce rigid kinks in unsaturated fatty acid chains, preventing tight packing and weakening van der Waals attractions, which lowers the melting point."
+    },
+    {
+      "q": "What makes a phospholipid amphipathic, and how does this drive membrane bilayer formation?",
+      "a": "It has a hydrophilic polar phosphate-alcohol head and two hydrophobic nonpolar fatty acid tails; in water, tails cluster inward away from water while heads face aqueous environments, forming a bilayer."
+    },
+    {
+      "q": "Compare the cellular abundance and primary role of mRNA, tRNA, and rRNA.",
+      "a": "mRNA (~3-5%) carries codons to ribosomes; tRNA (~10-15%) delivers matching amino acids via anticodon pairing; rRNA (~80%, most abundant) forms the ribosome core and catalyzes peptide-bond formation (peptidyl transferase ribozyme)."
+    },
+    {
+      "q": "Distinguish glycolipids from glycoproteins and give two biological roles of each.",
+      "a": "Glycolipids link oligosaccharides to membrane lipids (outer leaflet glycocalyx recognition, ABO blood-group antigens, myelin stability); glycoproteins link oligosaccharides to proteins (receptors, MHC markers, antibodies, FSH/LH/TSH hormones, mucins)."
+    },
+    {
+      "q": "State the four key geometric parameters of the classical Watson-Crick B-DNA double helix and Chargaff's rules.",
+      "a": "Antiparallel strands, diameter 2.0 nm, 3.4 nm per helical turn, 10 bp per turn (0.34 nm per bp). In dsDNA: A=T (2 H-bonds), G=C (3 H-bonds), and purines (A+G) = pyrimidines (T+C)."
+    },
+    {
+      "q": "How is a gene defined in the MDCAT syllabus, and how many template nucleotides encode a 100-amino-acid polypeptide (excluding introns and UTRs, including 1 stop codon)?",
+      "a": "A specific DNA nucleotide sequence encoding a polypeptide. Including 1 stop codon (101 codons x 3 nucleotides/codon), it requires 303 nucleotides (300 coding nucleotides for the 100 amino acids alone)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L003-E001",
+      "outcome_ids": [
+        "O6"
+      ],
+      "prompt": "A shallow lake in northern Pakistan cools from 15 degrees C down to -5 degrees C air temperature in winter. Explain mechanistically, using hydrogen bonding and water's density anomaly at 4 degrees C, why the lake freezes from the surface downward rather than from the bottom upward, and identify one additional thermal property of water that stabilizes aquatic life.",
+      "solution_markdown": "As surface water cools to 4 degrees C, it reaches maximum density and sinks. Below 4 degrees C and upon freezing at 0 degrees C, water molecules lock into a rigid, open tetrahedral hydrogen-bonded lattice occupying ~9% more volume, making ice less dense (~0.917 g/cm^3) than 4 degrees C liquid water. Ice therefore forms and floats on top, insulating deeper ~4 degrees C liquid water so aquatic organisms survive. Additionally, water's high specific heat capacity (4.184 J/g/deg C) buffers lakes against rapid temperature drops.",
+      "rubric": [
+        {
+          "criterion": "Identifies maximum density of liquid water at 4 degrees C",
+          "marks": 1
+        },
+        {
+          "criterion": "Explains open tetrahedral H-bonded crystal lattice lowering ice density",
+          "marks": 1
+        },
+        {
+          "criterion": "Connects floating ice to thermal insulation of deeper liquid water",
+          "marks": 1
+        },
+        {
+          "criterion": "Identifies high specific heat capacity as stabilizing thermal buffer",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L003-E002",
+      "outcome_ids": [
+        "O4",
+        "O8",
+        "O9"
+      ],
+      "prompt": "(a) How many ester bonds are formed and how many water molecules are released when 1 molecule of glycerol condenses with 3 molecules of stearic acid to form tristearin? (b) Adult human hemoglobin (HbA) consists of 4 polypeptide chains: two alpha-chains (141 amino acids each) and two beta-chains (146 amino acids each). Calculate the exact number of peptide bonds in one complete hemoglobin molecule.",
+      "solution_markdown": "(a) Forming 1 triglyceride (tristearin) from 1 glycerol and 3 fatty acids creates 3 ester bonds and releases 3 H2O molecules. (b) Total amino acids = 2(141) + 2(146) = 574 distributed across 4 separate chains. Peptide bonds = N - k = 574 - 4 = 570 peptide bonds (check: 2 x 140 + 2 x 145 = 280 + 290 = 570).",
+      "rubric": [
+        {
+          "criterion": "States 3 ester bonds and 3 H2O molecules for triglyceride formation",
+          "marks": 1
+        },
+        {
+          "criterion": "Calculates total amino acids in HbA = 574",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly applies N - k (574 - 4 = 570 peptide bonds) across 4 separate chains",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L003-E003",
+      "outcome_ids": [
+        "O7",
+        "O11"
+      ],
+      "prompt": "Contrast starch (amylopectin), glycogen, and cellulose across monomer isomer (alpha vs. beta), glycosidic bond geometry, and biological function. Then explain how glycolipids and glycoproteins differ structurally from pure polysaccharides while contributing to the plasma membrane glycocalyx.",
+      "solution_markdown": "Amylopectin: alpha-D-glucose with alpha(1->4) chains and alpha(1->6) branches (~every 24-30 units), plant energy storage. Glycogen: alpha-D-glucose with alpha(1->4) chains and denser alpha(1->6) branches (~every 8-12 units), rapid-mobilization animal/fungal energy reserve. Cellulose: beta-D-glucose in unbranched beta(1->4) chains (alternate monomers inverted 180 degrees) forming H-bonded structural microfibrils in plant cell walls. Glycolipids and glycoproteins are conjugated molecules consisting of short oligosaccharides covalently attached to membrane lipids or proteins on the outer plasma membrane leaflet (glycocalyx) for cell recognition, receptors, and blood-group identity.",
+      "rubric": [
+        {
+          "criterion": "Accurately characterizes amylopectin (alpha-Glc, branching, plant storage)",
+          "marks": 1
+        },
+        {
+          "criterion": "Accurately characterizes glycogen (alpha-Glc, denser branching, animal storage)",
+          "marks": 1
+        },
+        {
+          "criterion": "Accurately characterizes cellulose (beta-Glc, unbranched microfibrils, structural)",
+          "marks": 1
+        },
+        {
+          "criterion": "Distinguishes glycolipids/glycoproteins as conjugated lipid/protein hybrids with glycocalyx roles",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L003-E004",
+      "outcome_ids": [
+        "O12"
+      ],
+      "prompt": "A segment of double-stranded Watson-Crick B-DNA measures 102 nm in length (assume 0.34 nm/bp and 10 bp/turn) and contains 180 cytosine (C) nucleotides. Calculate: (a) total base pairs and total nucleotides, (b) number of complete helical turns, (c) counts of G, A, and T nucleotides, and (d) total hydrogen bonds between the two strands.",
+      "solution_markdown": "(a) Base pairs = 102 / 0.34 = 300 bp; total nucleotides = 600. (b) Complete turns = 300 / 10 = 30 turns (check: 30 x 3.4 nm = 102 nm). (c) G = C = 180 (180 G-C pairs); remaining pairs = 300 - 180 = 120 A-T pairs, so A = 120 and T = 120 (check: 180+180+120+120 = 600). (d) Hydrogen bonds = (180 x 3) + (120 x 2) = 540 + 240 = 780 hydrogen bonds.",
+      "rubric": [
+        {
+          "criterion": "Computes 300 base pairs and 600 total nucleotides",
+          "marks": 1
+        },
+        {
+          "criterion": "Computes 30 complete helical turns",
+          "marks": 1
+        },
+        {
+          "criterion": "Applies Chargaff's rules correctly: G=180, A=120, T=120",
+          "marks": 1
+        },
+        {
+          "criterion": "Computes exact hydrogen bond count = 780",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L003-E005",
+      "outcome_ids": [
+        "O8",
+        "O10",
+        "O13"
+      ],
+      "prompt": "(a) Explain why RNA is chemically less stable than DNA and distinguish the roles of mRNA, tRNA, and rRNA in gene expression. (b) An uninterrupted prokaryotic gene (no introns) encodes a polypeptide of 120 amino acids. State the minimum number of nucleotides required on the DNA template strand to encode this polypeptide including one stop codon (excluding regulatory/untranslated regions).",
+      "solution_markdown": "(a) RNA contains ribose with a reactive 2'-OH group (making it susceptible to hydrolysis) and is typically single-stranded, whereas DNA contains 2'-deoxyribose (lacking 2'-OH) and is stabilized in a double helix. mRNA delivers codons from DNA to ribosomes; tRNA carries specific amino acids and matches mRNA codons via its anticodon; rRNA forms the structural core of ribosomes and catalyzes peptide-bond formation (peptidyl transferase ribozyme). (b) 120 amino acids + 1 stop codon = 121 codons; 121 x 3 = 363 nucleotides on the DNA template strand.",
+      "rubric": [
+        {
+          "criterion": "Identifies reactive 2'-OH in ribose (vs 2'-deoxyribose in DNA) as key stability factor",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly distinguishes roles of mRNA, tRNA, and rRNA (including catalytic role)",
+          "marks": 2
+        },
+        {
+          "criterion": "Calculates 121 x 3 = 363 nucleotides (1 mark if 360 excluding the stated stop codon)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L003-E006",
+      "outcome_ids": [
+        "O5"
+      ],
+      "prompt": "A growing seedling needs energy, new cell membranes, enzymes and inherited instructions. For each need, name an appropriate class of biological molecule and explain its role. Explain why one class cannot replace every other class.",
+      "solution_markdown": "Carbohydrates provide respiratory substrates and structural materials such as cellulose. Lipids provide membrane components and energy stores. Proteins include enzymes that catalyze metabolic reactions and structural proteins. Nucleic acids store and express hereditary information. Water provides a medium for reactions and participates in transport and hydrolysis. Their structures and chemical properties suit different functions, so supplying energy alone cannot replace membranes, catalysts or genetic information.",
+      "rubric": [
+        {
+          "criterion": "Links carbohydrates, lipids, proteins and nucleic acids to the four stated needs with correct reasoning",
+          "marks": 4
+        },
+        {
+          "criterion": "Explains functional specialization rather than treating all molecules as interchangeable fuels",
+          "marks": 2
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L003-Q001",
+      "outcome_ids": [
+        "O4"
+      ],
+      "stem": "Which of the four major classes of organic biological molecules is NOT composed of true repeating monomer polymers?",
+      "option_a": "Polysaccharides",
+      "option_b": "Lipids",
+      "option_c": "Proteins",
+      "option_d": "Nucleic acids",
+      "correct_option": "B",
+      "explanation": "B is correct because lipids (e.g., triglycerides built from 1 glycerol + 3 fatty acids, phospholipids, and fused-ring steroids) are relatively small, chemically diverse assemblies rather than long chains of repeating identical/similar monomers. A (monosaccharide polymers), C (amino acid polymers), and D (nucleotide polymers) are all true biological polymers.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q002",
+      "outcome_ids": [
+        "O4"
+      ],
+      "stem": "When 6 molecules of glucose (C6H12O6) are joined by condensation into a single unbranched linear hexasaccharide, how many water molecules are released and what is the resulting molecular formula?",
+      "option_a": "6 water molecules; C36H60O30",
+      "option_b": "5 water molecules; C36H72O36",
+      "option_c": "6 water molecules; C36H62O31",
+      "option_d": "5 water molecules; C36H62O31",
+      "correct_option": "D",
+      "explanation": "D is correct: linking n = 6 monomers into 1 linear chain forms n - 1 = 5 glycosidic bonds and releases 5 H2O (10 H and 5 O). Subtracting H10O5 from 6 x C6H12O6 (C36H72O36) gives C36H62O31. A and C mistakenly use 6 water molecules (as if forming a closed ring of 6 bonds). B fails to subtract the 5 released water molecules from the formula.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q003",
+      "outcome_ids": [
+        "O5"
+      ],
+      "stem": "Why does storing glucose residues in glycogen reduce the osmotic burden compared with storing the same number of residues as free glucose?",
+      "option_a": "Many glucose residues are combined into far fewer polymer particles, reducing their contribution to osmotic pressure",
+      "option_b": "Free glucose cannot enter glycolysis without first being converted into cellulose",
+      "option_c": "Glycogen contains nitrogen atoms that buffer cytosolic pH directly",
+      "option_d": "Free glucose is completely insoluble in aqueous cytoplasm",
+      "correct_option": "A",
+      "explanation": "A is correct: polymer storage reduces the number of independently dissolved particles compared with free glucose. This does not require glycogen to be completely insoluble or osmotically inactive. B is wrong because animals do not convert glucose to cellulose before glycolysis. C is wrong because glycogen contains no nitrogen. D is wrong because glucose dissolves in water.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q004",
+      "outcome_ids": [
+        "O6"
+      ],
+      "stem": "At what temperature does pure liquid water reach its maximum density, and why does solid ice float on liquid water?",
+      "option_a": "0 degrees C; ice floats because covalent O-H bonds lengthen by 50% upon freezing",
+      "option_b": "100 degrees C; ice floats because water loses all hydrogen bonds when it freezes",
+      "option_c": "4 degrees C; upon freezing at 0 degrees C, water locks into an open tetrahedral hydrogen-bonded crystal lattice that occupies greater volume and has lower density",
+      "option_d": "-4 degrees C; ice floats because trapped oxygen gas bubbles form inside every ice crystal",
+      "correct_option": "C",
+      "explanation": "C is correct: liquid water peaks in density at 4 degrees C (~1.00 g/cm^3); below 4 degrees C and upon freezing at 0 degrees C, each water molecule forms 4 rigid hydrogen bonds in an open hexagonal/tetrahedral lattice that expands by ~9% (~0.917 g/cm^3), allowing ice to float. A, B, and D give incorrect temperatures and false physical mechanisms.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L003-Q005",
+      "outcome_ids": [
+        "O6"
+      ],
+      "stem": "Water's unusually high specific heat capacity (4.184 J/g/deg C) is biologically vital for homeostatic temperature regulation primarily because:",
+      "option_a": "Water conducts heat faster than solid copper, immediately equalizing internal and air temperatures",
+      "option_b": "A large proportion of absorbed thermal energy breaks hydrogen bonds between water molecules before increasing their average kinetic energy (temperature)",
+      "option_c": "Water molecules are completely nonpolar and repel infrared radiation",
+      "option_d": "Water never changes state from liquid to vapor below 200 degrees C",
+      "correct_option": "B",
+      "explanation": "B is correct: breaking extensive hydrogen-bond networks absorbs substantial heat with minimal temperature rise (and forming H-bonds releases heat slowly on cooling), buffering living cells and oceans against temperature fluctuations. A, C, and D are physically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L003-Q006",
+      "outcome_ids": [
+        "O6"
+      ],
+      "stem": "Which biological process directly illustrates water acting as a chemical REAGENT rather than merely an inert physical solvent?",
+      "option_a": "Dissolving Na+ and Cl- ions in blood plasma via hydration shells",
+      "option_b": "Floating ice insulating a winter pond",
+      "option_c": "Supporting a water strider on a pond surface via surface tension",
+      "option_d": "Enzymatic hydrolysis of a peptide bond in the small intestine and photolysis of water during photosynthesis",
+      "correct_option": "D",
+      "explanation": "D is correct because in hydrolysis (splitting peptide, glycosidic, or ester bonds) and photosynthetic photolysis, water molecules are chemically cleaved and consumed as reactants. A (solvent), B (density anomaly), and C (cohesion/surface tension) illustrate physical properties without chemical consumption of H2O.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L003-Q007",
+      "outcome_ids": [
+        "O6"
+      ],
+      "stem": "Pure water at 25 degrees C undergoes weak reversible self-ionization (2 H2O <-> H3O+ + OH-) with [H+] = [OH-] = 1.0 x 10^-7 M. Which property of water does this reaction demonstrate?",
+      "option_a": "Amphoteric behavior—the ability to act as both a proton donor (acid) and a proton acceptor (base)",
+      "option_b": "Complete insolubility of ionic salts in pure water",
+      "option_c": "Hydrophobic exclusion of polar solutes",
+      "option_d": "Irreversible conversion of water into hydrogen peroxide",
+      "correct_option": "A",
+      "explanation": "A is correct: during autoionization, one water molecule donates a proton (acting as a Bronsted-Lowry acid to form OH-) while another accepts a proton (acting as a base to form H3O+), demonstrating amphoteric behavior. B, C, and D are chemically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L003-Q008",
+      "outcome_ids": [
+        "O7"
+      ],
+      "stem": "Why does sucrose give a negative result in Benedict's test for reducing sugars, whereas lactose gives a positive brick-red precipitate?",
+      "option_a": "Sucrose is a polysaccharide with over 1,000 glucose units, whereas lactose is a monosaccharide",
+      "option_b": "Sucrose contains only fatty acids, whereas lactose contains galactose",
+      "option_c": "Sucrose's alpha(1->2)beta glycosidic bond locks both anomeric carbons (C1 of glucose and C2 of fructose), whereas lactose's beta(1->4) bond leaves glucose's anomeric C1 free",
+      "option_d": "Lactose is completely insoluble in water and precipitates spontaneously on heating",
+      "correct_option": "C",
+      "explanation": "C is correct: Benedict's reagent reduces Cu2+ only when a free hemiacetal/hemiketal anomeric carbon can open into an aldehyde/ketone; both anomeric carbons are tied up in sucrose's alpha(1->2)beta linkage, making sucrose non-reducing, whereas lactose retains a free anomeric C1 on its glucose unit. A, B, and D are chemically incorrect.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q009",
+      "outcome_ids": [
+        "O7"
+      ],
+      "stem": "How does the structural architecture of glycogen differ from that of starch (amylopectin), and what is the physiological advantage of this difference in animals?",
+      "option_a": "Glycogen is built from beta-D-glucose instead of alpha-D-glucose, preventing enzymatic breakdown",
+      "option_b": "Glycogen has far more frequent alpha(1->6) branch points (every ~8-12 residues vs. ~24-30 in amylopectin), creating many terminal ends for rapid simultaneous glucose mobilization",
+      "option_c": "Glycogen is completely unbranched and forms rigid extracellular cell walls",
+      "option_d": "Glycogen is linked exclusively by peptide bonds rather than glycosidic bonds",
+      "correct_option": "B",
+      "explanation": "B is correct: glycogen and amylopectin are both branched polymers of alpha-D-glucose, but glycogen's much denser alpha(1->6) branching yields many non-reducing ends so glycogen phosphorylase can rapidly release glucose during high animal energy demand. A and C confuse glycogen with cellulose. D confuses carbohydrates with proteins.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q010",
+      "outcome_ids": [
+        "O7"
+      ],
+      "stem": "Why can human digestive enzymes readily hydrolyze dietary starch (amylose) into glucose, yet cannot digest cellulose even though both are pure polymers of D-glucose?",
+      "option_a": "Human amylases specifically recognize alpha(1->4) glycosidic linkages in starch and lack cellulase needed to cleave the beta(1->4) linkages of cellulose",
+      "option_b": "Cellulose is built from D-fructose and D-galactose rather than D-glucose",
+      "option_c": "Starch contains ester bonds whereas cellulose contains phosphodiester bonds",
+      "option_d": "Cellulose dissolves too quickly in saliva to reach the small intestine",
+      "correct_option": "A",
+      "explanation": "A is correct: enzyme active sites are stereospecific; human alpha-amylase hydrolyzes alpha(1->4) bonds in starch, whereas cellulose's beta(1->4) bonds invert alternate glucose units 180 degrees and require cellulase (absent in humans). B, C, and D are factually false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q011",
+      "outcome_ids": [
+        "O7"
+      ],
+      "stem": "A student adds iodine solution (I2/KI) to three unlabeled polysaccharide suspensions: Tube 1 turns deep blue-black, Tube 2 turns reddish-brown, and Tube 3 shows no color change. Which identification is most consistent with these results?",
+      "option_a": "Tube 1 = Cellulose, Tube 2 = Starch (amylose), Tube 3 = Glycogen",
+      "option_b": "Tube 1 = Glycogen, Tube 2 = Cellulose, Tube 3 = Starch (amylose)",
+      "option_c": "Tube 1 = Sucrose, Tube 2 = Lactose, Tube 3 = Glucose",
+      "option_d": "Tube 1 = Starch (amylose), Tube 2 = Glycogen, Tube 3 = Cellulose",
+      "correct_option": "D",
+      "explanation": "D is correct: helical amylose traps polyiodide chains to produce an intense blue-black complex; highly branched glycogen forms shorter helices giving a reddish-brown color; linear beta(1->4) cellulose lacks helical cavities and gives no color change. A and B misassign the colors. C lists mono- and disaccharides rather than polysaccharides.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q012",
+      "outcome_ids": [
+        "O8"
+      ],
+      "stem": "Which level of protein organization is stabilized specifically by hydrogen bonds formed between the carbonyl oxygen (C=O) and amide hydrogen (N-H) of the polypeptide BACKBONE, independent of R-group identity?",
+      "option_a": "Primary structure",
+      "option_b": "Quaternary structure",
+      "option_c": "Secondary structure (alpha-helix and beta-pleated sheet)",
+      "option_d": "Tertiary disulfide bridging",
+      "correct_option": "C",
+      "explanation": "C is correct: regular secondary motifs (alpha-helices and beta-pleated sheets) arise from repeating hydrogen bonds between backbone C=O and N-H groups. A is held by covalent peptide bonds. B and D depend on R-group interactions (with disulfide bridges specifically linking cysteine side chains).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q013",
+      "outcome_ids": [
+        "O8"
+      ],
+      "stem": "Mature human insulin contains 51 amino acids organized into two separate polypeptide chains (A-chain = 21 amino acids; B-chain = 30 amino acids) held together by disulfide bridges. How many covalent peptide bonds are present in one molecule of mature insulin?",
+      "option_a": "49",
+      "option_b": "50",
+      "option_c": "51",
+      "option_d": "52",
+      "correct_option": "A",
+      "explanation": "A is correct: for k separate linear chains totaling N amino acids, peptide bonds = N - k. Chain A has 21 - 1 = 20 peptide bonds and Chain B has 30 - 1 = 29 peptide bonds, giving 20 + 29 = 49 peptide bonds. B commits the classic single-chain error (51 - 1 = 50). C and D overcount peptide bonds.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q014",
+      "outcome_ids": [
+        "O8"
+      ],
+      "stem": "Why does hemoglobin exhibit quaternary structure whereas its closely related oxygen-binding protein myoglobin stops at tertiary structure?",
+      "option_a": "Hemoglobin contains peptide bonds whereas myoglobin contains only glycosidic bonds",
+      "option_b": "Myoglobin lacks alpha-helices entirely",
+      "option_c": "Hemoglobin is a fibrous structural protein while myoglobin is a nucleic acid",
+      "option_d": "Hemoglobin is assembled from four separate polypeptide subunits (2 alpha + 2 beta), whereas myoglobin consists of only a single polypeptide chain",
+      "correct_option": "D",
+      "explanation": "D is correct: quaternary structure is defined by the spatial association of two or more separate polypeptide chains; myoglobin is a monomer (single chain + 1 heme), so its highest level is tertiary structure, whereas hemoglobin is a tetramer. A, B, and C are factually false (both are alpha-helical globular proteins).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q015",
+      "outcome_ids": [
+        "O8"
+      ],
+      "stem": "When an egg white (rich in globular albumin) is heated to 80 degrees C, it turns opaque and solidifies (denaturation). Which statement accurately describes the molecular change during thermal denaturation?",
+      "option_a": "All covalent peptide bonds are hydrolyzed into free amino acids",
+      "option_b": "Weak non-covalent interactions stabilizing secondary, tertiary, and quaternary structures are disrupted while primary peptide bonds remain intact",
+      "option_c": "Amino acids are converted into fatty acids and glycerol",
+      "option_d": "Covalent phosphodiester bonds form between adjacent albumin chains",
+      "correct_option": "B",
+      "explanation": "B is correct: heat increases kinetic energy enough to disrupt hydrogen bonds, hydrophobic interactions, and ionic bridges that maintain 2 degree/3 degree/4 degree folding, causing unfolding and aggregation while leaving the covalent 1 degree peptide backbone intact. A describes enzymatic or strong-acid hydrolysis, not simple heat denaturation. C and D are chemically impossible.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q016",
+      "outcome_ids": [
+        "O9"
+      ],
+      "stem": "How does a phospholipid (phosphoglyceride) differ chemically from a triglyceride (triacylglycerol), and what functional consequence results from this difference?",
+      "option_a": "A phospholipid contains four fatty acids and no glycerol, making it completely solid at body temperature",
+      "option_b": "A phospholipid contains peptide bonds instead of ester bonds, allowing it to act as an enzyme",
+      "option_c": "A phospholipid replaces one of the three fatty acids on glycerol with a polar phosphate-containing head group, making it amphipathic so it spontaneously forms membrane bilayers in water",
+      "option_d": "A phospholipid is a linear polymer of 100 glycerol units soluble only in chloroform",
+      "correct_option": "C",
+      "explanation": "C is correct: substituting one fatty acid of a triglyceride with a hydrophilic phosphate + polar alcohol head (e.g., choline) creates an amphipathic molecule with a polar head and two nonpolar tails that self-assembles into lipid bilayers. A, B, and D misstate phospholipid structure.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q017",
+      "outcome_ids": [
+        "O9"
+      ],
+      "stem": "Why are olive oil and sunflower oil (rich in cis-unsaturated fatty acids) liquid at 25 degrees C, whereas butter fat (rich in saturated fatty acids) is solid?",
+      "option_a": "Cis C=C double bonds introduce rigid kinks in unsaturated hydrocarbon chains, preventing close packing and weakening intermolecular van der Waals forces",
+      "option_b": "Unsaturated fatty acids contain covalent disulfide bridges that lower their melting point",
+      "option_c": "Saturated fatty acids have no ester bonds and therefore crystallize as free sugars",
+      "option_d": "Unsaturated oils contain 90% dissolved water inside their ester linkages",
+      "correct_option": "A",
+      "explanation": "A is correct: cis double bonds bend the hydrocarbon tail (~30-degree kink), spacing chains apart and lowering van der Waals attractions so less thermal energy is needed to melt them. B, C, and D are chemically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q018",
+      "outcome_ids": [
+        "O9"
+      ],
+      "stem": "Which chemical bond links each fatty acid to the hydroxyl (-OH) groups of glycerol during triglyceride synthesis, and how many water molecules are produced per triglyceride formed?",
+      "option_a": "Glycosidic bond; 1 water molecule",
+      "option_b": "Ester bond; 3 water molecules",
+      "option_c": "Peptide bond; 3 water molecules",
+      "option_d": "Phosphodiester bond; 2 water molecules",
+      "correct_option": "B",
+      "explanation": "B is correct: condensation between a fatty acid carboxyl group (-COOH) and a glycerol hydroxyl group (-OH) forms an ester linkage (-COO-) and releases 1 H2O; esterifying all 3 -OH groups of glycerol yields 3 ester bonds and 3 H2O. A, C, and D name linkages of carbohydrates, proteins, and nucleic acids respectively.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q019",
+      "outcome_ids": [
+        "O10"
+      ],
+      "stem": "Which type of RNA constitutes roughly 80% of total cellular RNA and directly catalyzes peptide-bond formation inside the ribosome?",
+      "option_a": "Messenger RNA (mRNA)",
+      "option_b": "Transfer RNA (tRNA)",
+      "option_c": "Small nuclear RNA (snRNA)",
+      "option_d": "Ribosomal RNA (rRNA)",
+      "correct_option": "D",
+      "explanation": "D is correct: rRNA accounts for ~80% of cellular RNA, forms the structural core of ribosomal subunits, and functions as the peptidyl transferase ribozyme catalyzing peptide-bond formation. A (~3-5%) carries coding sequences. B (~10-15%) delivers amino acids via anticodons. C participates in eukaryotic intron splicing, not ribosomal peptidyl transfer.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L003-Q020",
+      "outcome_ids": [
+        "O10"
+      ],
+      "stem": "Which combination of structural features distinguishes a ribonucleotide in RNA from a deoxyribonucleotide in DNA?",
+      "option_a": "RNA uses 2'-deoxyribose and thymine; DNA uses ribose and uracil",
+      "option_b": "RNA lacks phosphate groups; DNA contains two phosphate groups per backbone link",
+      "option_c": "RNA contains ribose (with a reactive 2'-OH group) and uracil instead of thymine",
+      "option_d": "RNA contains amino acids linked by ester bonds; DNA contains purines only",
+      "correct_option": "C",
+      "explanation": "C is correct: RNA nucleotides contain the pentose ribose (bearing -OH at C2', which increases susceptibility to hydrolysis) and the pyrimidine uracil (U) in place of thymine (T). A reverses DNA and RNA. B and D are biochemically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q021",
+      "outcome_ids": [
+        "O11"
+      ],
+      "stem": "Where are plasma-membrane glycolipids located, and what is one of their principal biological functions?",
+      "option_a": "Inside the mitochondrial matrix, where they synthesize ATP directly",
+      "option_b": "On the outer (extracellular) leaflet of the plasma membrane, where their carbohydrate chains contribute to the glycocalyx, cell-to-cell recognition, and ABO blood-group determinants",
+      "option_c": "Inside the nucleus, where they replace histones on DNA",
+      "option_d": "Exclusively on the cytosolic face of the membrane, where they hydrolyze glucose",
+      "correct_option": "B",
+      "explanation": "B is correct: glycolipids (along with glycoproteins) project their short oligosaccharide chains outward into the extracellular glycocalyx, mediating cell recognition and forming ABO blood-group antigens (and stabilizing neural myelin). A, C, and D misplace their cellular localization and function.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q022",
+      "outcome_ids": [
+        "O11"
+      ],
+      "stem": "Antibodies (immunoglobulins), pituitary gonadotropins (FSH and LH), mucins in respiratory mucus, and cell-surface MHC identity markers all belong to which class of conjugated biomolecules?",
+      "option_a": "Glycoproteins",
+      "option_b": "Triglycerides",
+      "option_c": "Polysaccharides",
+      "option_d": "Nucleoproteins",
+      "correct_option": "A",
+      "explanation": "A is correct: all four examples consist of proteins covalently modified with oligosaccharide chains (glycosylated in the ER/Golgi), defining them as glycoproteins. B and C are non-conjugated lipids and carbohydrates. D refers to nucleic acid-protein complexes such as chromatin or ribosomes.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L003-Q023",
+      "outcome_ids": [
+        "O12"
+      ],
+      "stem": "In the Watson-Crick B-DNA double helix, why does the helix maintain a uniform diameter of approximately 2.0 nm along its entire length?",
+      "option_a": "Every base pair consists of two double-ring purines stacked parallel to the backbone",
+      "option_b": "Every base pair consists of two single-ring pyrimidines linked by covalent peptide bonds",
+      "option_c": "Sugar-phosphate backbones occupy the interior core while bases point outward into water",
+      "option_d": "Each base pair always combines one double-ring purine (A or G) with one single-ring pyrimidine (T or C) across the antiparallel strands",
+      "correct_option": "D",
+      "explanation": "D is correct: pairing a double-ring purine with a single-ring pyrimidine (A-T or G-C) gives every rung an identical 3-ring width (~2.0 nm); purine-purine pairing would bulge the helix and pyrimidine-pyrimidine pairing would pinch it. A, B, and C contradict the Watson-Crick model.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T3"
+      ]
+    },
+    {
+      "id": "L003-Q024",
+      "outcome_ids": [
+        "O12"
+      ],
+      "stem": "Biochemical analysis of a double-stranded DNA sample from a bacterial genome shows that 18% of its nitrogenous bases are adenine (A). According to Chargaff's rules, what percentage of the bases must be cytosine (C)?",
+      "option_a": "18%",
+      "option_b": "36%",
+      "option_c": "32%",
+      "option_d": "64%",
+      "correct_option": "C",
+      "explanation": "C is correct: in dsDNA, A = T = 18%, so A + T = 36%. The remaining G + C = 100% - 36% = 64%. Because G = C, C = 64% / 2 = 32% (check: 18 + 18 + 32 + 32 = 100%). A confuses C with A/T. B gives A + T. D gives G + C combined instead of C alone.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T3"
+      ]
+    },
+    {
+      "id": "L003-Q025",
+      "outcome_ids": [
+        "O12"
+      ],
+      "stem": "Two double-stranded B-DNA fragments of identical length (500 base pairs each) are heated in identical buffer solutions. Fragment X has 65% G-C base pairs, whereas Fragment Y has 35% G-C base pairs. Which prediction is correct?",
+      "option_a": "Fragment Y has a higher melting temperature (Tm) because A-T pairs have 3 hydrogen bonds",
+      "option_b": "Fragment X has a higher melting temperature (Tm) because G-C pairs are joined by 3 hydrogen bonds (plus stronger base stacking) compared with 2 hydrogen bonds in A-T pairs",
+      "option_c": "Both fragments melt at the exact same temperature because length alone determines Tm",
+      "option_d": "Fragment X cannot denature upon heating because G-C pairs are joined by covalent phosphodiester bonds",
+      "correct_option": "B",
+      "explanation": "B is correct: each G-C base pair forms 3 hydrogen bonds (and exhibits stronger pi-stacking stability) versus 2 hydrogen bonds for A-T, so higher G-C content increases thermal stability and melting temperature (Tm). A reverses H-bond counts. C ignores base composition. D wrongly calls inter-strand base pairing covalent phosphodiester bonds (phosphodiester bonds run along each single strand's backbone).",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T3"
+      ]
+    },
+    {
+      "id": "L003-Q026",
+      "outcome_ids": [
+        "O13"
+      ],
+      "stem": "An uninterrupted prokaryotic gene (containing no introns) encodes a polypeptide of 150 amino acids. Excluding untranslated flanking regions (UTRs) but including one terminal stop codon, how many nucleotides long is the coding region on the DNA template strand?",
+      "option_a": "150 nucleotides",
+      "option_b": "450 nucleotides",
+      "option_c": "453 nucleotides",
+      "option_d": "906 nucleotides",
+      "correct_option": "C",
+      "explanation": "C is correct: each amino acid is specified by a 3-nucleotide codon (150 x 3 = 450 nucleotides), plus 1 terminal stop codon (3 nucleotides) required to terminate translation, totaling 151 x 3 = 453 nucleotides on the DNA template strand. A assumes a 1:1 nucleotide-to-amino-acid ratio. B omits the stated stop codon. D counts nucleotides on both strands of the double helix rather than the single template strand.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.1; PDF page 5 (printed page 3), Biology outcome 3.2; PDF page 5 (printed page 3), Biology outcome 3.3; PDF page 5 (printed page 3), Biology outcome 3.4; PDF page 5 (printed page 3), Biology outcome 3.5; PDF page 5 (printed page 3), Biology outcome 3.6; PDF page 5 (printed page 3), Biology outcome 3.7; PDF page 5 (printed page 3), Biology outcome 3.8; PDF page 5 (printed page 3), Biology outcome 3.9; PDF page 5 (printed page 3), Biology outcome 3.10",
+      "role": "syllabus",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/2-2-water",
+      "title": "OpenStax Biology 2e — Chapter 2, Section 2.2: Water",
+      "locator": "Section 2.2 (Polarity, Hydrogen Bonding, Specific Heat, Density Anomaly, Solvent, Cohesion, pH/Ionization)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://openstax.org/books/biology-2e/pages/3-1-synthesis-of-biological-macromolecules",
+      "title": "OpenStax Biology 2e — Chapter 3: Biological Macromolecules (Sections 3.1–3.5)",
+      "locator": "Sections 3.1 (Synthesis/Hydrolysis), 3.2 (Carbohydrates), 3.3 (Lipids), 3.4 (Proteins), 3.5 (Nucleic Acids)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T3",
+      "url": "https://openstax.org/books/biology-2e/pages/14-2-dna-structure-and-sequencing",
+      "title": "OpenStax Biology 2e — Chapter 14 (Section 14.2: DNA Structure) & Chapter 15 (Section 15.1: The Genetic Code)",
+      "locator": "Sections 14.2 (Watson-Crick Model, Chargaff's Rules) and 15.1 (Genes and Triplet Codons)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "ED1",
+      "url": "https://openstax.org/books/biology-2e/pages/3-5-nucleic-acids",
+      "title": "OpenStax Biology 2e: Nucleic Acids",
+      "locator": "DNA and RNA; phosphodiester bond formation",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-25"
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": false,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 3 (Outcomes 3.1–3.10) inside S3 require direct full-PDF inspection.",
+    "External teaching references T1, T2, and T3 were not live-browsed in this turn (checked_on is null); verify URLs and section numbering during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}

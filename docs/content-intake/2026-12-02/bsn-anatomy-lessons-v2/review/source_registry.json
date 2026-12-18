@@ -1,0 +1,468 @@
+{
+  "format": "prepvault-bsn-source-registry-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "course_code": "LOCAL-UHS-006",
+  "note": "Master source registry resolving all source_ids referenced in Batches 10-11 (Q000221-Q000270) as well as prior visible Batches 1-7 and 9 (S1-S27). Official UHS/PNMC full PDFs remain unverified because direct PDF access was unavailable. Batch 8 source IDs (if any exist externally) were not visible in conversation history.",
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S4",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 1.6 Anatomical Terminology",
+      "locator": "Section 1.6 Anatomical Terminology",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S5",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-1-types-of-tissues",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.1 Types of Tissues",
+      "locator": "Section 4.1 Types of Tissues",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S6",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.2 Epithelial Tissue",
+      "locator": "Section 4.2 Epithelial Tissue",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S7",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.3 Connective Tissue Supports and Protects",
+      "locator": "Section 4.3 Connective Tissue Supports and Protects",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S8",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/19-1-heart-anatomy",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 19.1 Heart Anatomy",
+      "locator": "Section 19.1 Heart Anatomy",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S9",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 22.1 Organs and Structures of the Respiratory System",
+      "locator": "Section 22.1 Organs and Structures of the Respiratory System",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S10",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-2-the-lungs",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 22.2 The Lungs",
+      "locator": "Section 22.2 The Lungs",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S11",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Skeletal, Articulations, Muscular, Digestive, and Urinary Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S12",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Blood Vessels, Lymphatic System, Respiratory System, and Reproductive System Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S13",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Endocrine, Nervous System, Special Senses, Cellular, Tissues, Bone, Vessels, and Lymphoid Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S14",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Axial Skeleton, Appendicular Skeleton, and Muscular System Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S15",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Digestive, Urinary, and Cardiovascular Blood Vessels Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S16",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Respiratory, Reproductive, Lymphatic, and Endocrine Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Thorax, Mediastinum",
+      "locator": "Mediastinum Subdivisions and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S18",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519576/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Thorax, Mediastinum Superior and Great Vessels",
+      "locator": "Superior Mediastinum Nerves and Great Vessels",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Abdominal Wall",
+      "locator": "Abdominal Wall Layers and Anterolateral Muscles",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis, Rectus Sheath",
+      "locator": "Rectus Sheath Above and Below the Arcuate Line",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470204/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Inguinal Region (Inguinal Canal)",
+      "locator": "Inguinal Canal Walls, Rings, and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S22",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459309/",
+      "title": "StatPearls (NCBI Bookshelf) - Open Inguinal Hernia Repair",
+      "locator": "Anatomy and Physiology - Direct vs Indirect Inguinal Hernias",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Skin, Dermatomes",
+      "locator": "Dermatome Map and Landmarks",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S24",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 7.2 The Skull",
+      "locator": "Section 7.2 The Skull - Cranial Base Foramina",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Head and Neck, Skull",
+      "locator": "Cranial Base Foramina",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553217/",
+      "title": "StatPearls (NCBI Bookshelf) - Histology, Blood Vascular System",
+      "locator": "Vessel Wall Structure and Arterioles",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S27",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review",
+      "title": "OpenStax Anatomy and Physiology 2e - Chapter 4 Tissues",
+      "locator": "Sections 4.1 to 4.2 Epithelial and Tissue Histology",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554398/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Head and Neck, Neck Triangle",
+      "locator": "Structure and Function - Anterior and Posterior Triangles",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S29",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545296/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Head and Neck, Submental Triangle",
+      "locator": "Introduction - Submental Triangle Boundaries and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547723/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Axilla",
+      "locator": "Walls of the Axilla and Brachial Plexus",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557873/",
+      "title": "StatPearls (NCBI Bookshelf) - Axillary Lymphadenectomy",
+      "locator": "Five Groups of Axillary Lymph Nodes",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S32",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537324/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Arm Quadrangular Space",
+      "locator": "Structure and Function - Quadrangular Space Borders and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S33",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551674/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Cubital Fossa",
+      "locator": "Structure and Function - Borders, Floor, Roof, and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S34",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541140/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Femoral Triangle",
+      "locator": "Structure and Function - Femoral Triangle Borders and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S35",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556046/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Adductor Canal",
+      "locator": "Structure and Function - Adductor Canal Borders and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S36",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532891/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Bony Pelvis and Lower Limb: Popliteal Region",
+      "locator": "Structure, Muscles, Vessels, and Nerves",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S37",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Nerves",
+      "locator": "Brachial Plexus Sections, Cords, Collateral and Terminal Branches",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S38",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482225/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Bony Pelvis and Lower Limb: Thigh Nerves",
+      "locator": "Femoral, Obturator, and Sciatic Nerve Compartments",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S39",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539725/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Bony Pelvis and Lower Limb: Leg Anterior Compartment",
+      "locator": "Introduction - Anterior Compartment Muscles and Deep Fibular Nerve",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S40",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 23.4 The Stomach",
+      "locator": "Section 23.4 Gastric Gland Cell Types",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S41",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis, Small Intestine",
+      "locator": "Structure and Function - Small Intestinal Epithelial Cells and Peyer Patches",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S42",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/",
+      "title": "StatPearls (NCBI Bookshelf) - Physiology, Small Bowel",
+      "locator": "Four Layers, Brunner Glands, and Myenteric Plexus",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S43",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 23.5 The Small and Large Intestines",
+      "locator": "Section 23.5 Histology of Small and Large Intestines",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S44",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Skin (Integument), Epidermis",
+      "locator": "Structure and Function - Layers and Cells of the Epidermis",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S45",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535346/",
+      "title": "StatPearls (NCBI Bookshelf) - Histology, Dermis",
+      "locator": "Papillary vs Reticular Dermis and Dermal Papillae",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S46",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Nervous System, Autonomic Nervous System, Muscle Tissue, Bone Tissue, Joints, Respiratory, Digestive/Liver/Pancreas, Urinary, and Lymphatic Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Package-local reference. Generator access claims do not establish independent verification or valid mappings to earlier source registries.",
+      "submitted_verification_status": "unverified"
+    }
+  ]
+}

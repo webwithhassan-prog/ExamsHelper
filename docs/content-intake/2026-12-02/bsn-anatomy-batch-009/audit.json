@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "a1bd17baed806a49acfc8fc28afae3f10cfee06bc05377757077c7a653797022",
+  "item_count": 25,
+  "edited_items": 14,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000196",
+      "field": "foundation_to_review",
+      "before": "Transverse thoracic plane = sternal angle anteriorly to T4–T5 disc posteriorly (also level of tracheal carina and beginning/end of aortic arch), dividing the mediastinum into superior and inferior (anterior, middle, posterior) compartments.",
+      "after": "The conventional transverse thoracic plane joins the sternal angle and T4-T5 disc. Tracheal bifurcation and aortic-arch relationships are approximate and can vary with respiration and position."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000196",
+      "field": "option_explanations",
+      "before": [
+        "The jugular notch to T1 marks the superior thoracic aperture (thoracic inlet) at the top of the superior mediastinum, not the plane separating superior from inferior mediastinum, and the mediastinum is not divided into right/central/left compartments.",
+        "The transverse thoracic plane extends horizontally from the sternal angle anteriorly to the intervertebral disc between T4 and T5 posteriorly, dividing the mediastinum into the superior mediastinum above and the anterior, middle, and posterior mediastina below.",
+        "The xiphisternal joint lies near T9 at the inferior thoracic floor rather than dividing superior from inferior mediastinum.",
+        "The clavicles sit at the thoracic inlet, and the pleural cavities lie lateral to—not inside—the mediastinum."
+      ],
+      "after": [
+        "The jugular notch to T1 marks the superior thoracic aperture (thoracic inlet) at the top of the superior mediastinum, not the plane separating superior from inferior mediastinum, and the mediastinum is not divided into right/central/left compartments.",
+        "The transverse thoracic plane extends horizontally from the sternal angle anteriorly to the intervertebral disc between T4 and T5 posteriorly, dividing the mediastinum into the superior mediastinum above and the anterior, middle, and posterior mediastina below.",
+        "The xiphisternal joint is conventionally near T9; it does not define the superior/inferior mediastinal boundary or the entire thoracic floor.",
+        "The clavicles sit at the thoracic inlet, and the pleural cavities lie lateral to—not inside—the mediastinum."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000197",
+      "field": "stem",
+      "before": "A thoracic anatomy cross-section taken at the level of the T3 vertebral body (above the transverse thoracic plane) slices through the superior mediastinum. Which set of structures is normally present within the superior mediastinum?",
+      "after": "Which set of structures belongs to the superior mediastinum as a region, rather than necessarily appearing together in a single transverse slice?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000202",
+      "field": "options",
+      "before": [
+        "External oblique (horizontal), internal oblique (inferomedial), transversus abdominis (vertical); midline ligamentum teres",
+        "Internal oblique (inferomedial), external oblique (superomedial), transversus abdominis (diagonal); midline falciform ligament",
+        "External oblique (inferomedial, like hands in pockets), internal oblique (superomedial, perpendicular to external oblique), transversus abdominis (horizontal); midline linea alba",
+        "Transversus abdominis (superficial vertical), external oblique (middle horizontal), internal oblique (deep inferomedial); midline linea aspera"
+      ],
+      "after": [
+        "External oblique (horizontal), internal oblique (inferomedial), transversus abdominis (vertical); midline ligamentum teres",
+        "Internal oblique (inferomedial), external oblique (superomedial), transversus abdominis (diagonal); midline falciform ligament",
+        "External oblique (predominantly inferomedial), internal oblique (predominantly superomedial), transversus abdominis (predominantly transverse); midline linea alba",
+        "Transversus abdominis (superficial vertical), external oblique (middle horizontal), internal oblique (deep inferomedial); midline linea aspera"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000202",
+      "field": "option_explanations",
+      "before": [
+        "This scrambles all three fiber orientations, and the ligamentum teres is the obliterated umbilical vein at the free margin of the falciform ligament rather than the anterior midline raphe.",
+        "This swaps external and internal oblique layering and directions, and the falciform ligament attaches the liver internally rather than uniting the abdominal aponeuroses at the midline.",
+        "Layered superficial to deep, the external oblique fibers slant inferomedially ('hands in pockets'), the internal oblique fibers run perpendicular in a superomedial slant, and the deepest transversus abdominis fibers wrap horizontally to compress viscera; anteriorly, all aponeuroses interlace at the midline avascular linea alba running from xiphoid process to pubic symphysis.",
+        "Transversus abdominis is the deepest (not superficial) layer, and the linea aspera is a posterior bony ridge on the shaft of the femur."
+      ],
+      "after": [
+        "This scrambles all three fiber orientations, and the ligamentum teres is the obliterated umbilical vein at the free margin of the falciform ligament rather than the anterior midline raphe.",
+        "This swaps external and internal oblique layering and directions, and the falciform ligament attaches the liver internally rather than uniting the abdominal aponeuroses at the midline.",
+        "These are the predominant fiber directions; regional fibers, especially inferior internal oblique fibers, differ. Their aponeuroses contribute to the linea alba, a relatively poorly vascularized midline raphe, not a guaranteed avascular structure.",
+        "Transversus abdominis is the deepest (not superficial) layer, and the linea aspera is a posterior bony ridge on the shaft of the femur."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000202",
+      "field": "foundation_to_review",
+      "before": "Anterolateral flat abdominal muscles (superficial to deep): external oblique (inferomedial) → internal oblique (superomedial, orthogonal) → transversus abdominis (horizontal), fusing medially at the linea alba.",
+      "after": "Superficial to deep: external oblique, internal oblique, transversus abdominis. Fiber directions vary regionally; aponeuroses interlace at the linea alba."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000203",
+      "field": "stem",
+      "before": "Roughly one-third of the distance from the umbilicus to the pubic crest, the posterior wall of the rectus sheath ends abruptly at a curved landmark called the arcuate line. How does the aponeurotic wrapping of the rectus abdominis muscle change inferior to the arcuate line?",
+      "after": "The arcuate line marks the lower limit of the posterior aponeurotic rectus sheath, at a variable level below the umbilicus. How does the usual sheath arrangement change below it?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000203",
+      "field": "option_explanations",
+      "before": [
+        "This is completely inverted: inferior to the arcuate line, the aponeuroses reinforce the ANTERIOR wall rather than shifting behind the rectus abdominis.",
+        "The external oblique aponeurosis continues all the way down to the pubic bone and inguinal ligament as part of the anterior rectus sheath.",
+        "The paired vertical rectus abdominis muscles continue undivided down to the pubic crest and symphysis inside the anterior sheath.",
+        "Above the arcuate line, the internal oblique aponeurosis splits to enclose rectus abdominis anteriorly and posteriorly (with external oblique anterior and transversus abdominis posterior); below the arcuate line, all three aponeuroses pass solely anterior to rectus abdominis, leaving only transversalis fascia separating the posterior muscle surface from extraperitoneal fat and peritoneum."
+      ],
+      "after": [
+        "This is completely inverted: inferior to the arcuate line, the aponeuroses reinforce the ANTERIOR wall rather than shifting behind the rectus abdominis.",
+        "The external oblique aponeurosis continues all the way down to the pubic bone and inguinal ligament as part of the anterior rectus sheath.",
+        "The paired vertical rectus abdominis muscles continue undivided down to the pubic crest and symphysis inside the anterior sheath.",
+        "Between the costal margin and arcuate line, internal oblique splits around rectus, with external oblique anterior and transversus posterior. Below the arcuate line all three aponeuroses pass anteriorly; transversalis fascia and deeper extraperitoneal tissues remain posterior. The arrangement above the costal margin differs."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000203",
+      "field": "foundation_to_review",
+      "before": "Rectus sheath transition at arcuate line: above = strong anterior and posterior aponeurotic walls; below = all three aponeuroses move anterior to rectus abdominis, leaving only transversalis fascia posteriorly (where inferior epigastric vessels enter the sheath).",
+      "after": "Distinguish three regions: above the costal margin, between costal margin and arcuate line, and below arcuate line. The last lacks a posterior aponeurotic sheath; its level is variable."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000205",
+      "field": "option_explanations",
+      "before": [
+        "The deep inguinal ring is a lateral opening in the transversalis fascia just lateral to the inferior epigastric vessels, while the superficial ring is a medial triangular slit in the external oblique aponeurosis just above the pubic tubercle; the canal transmits the spermatic cord (males) or round ligament of the uterus (females) accompanied by the ilioinguinal nerve, and the inferior epigastric vessels divide lateral indirect hernias (entering the deep ring) from medial direct hernias (bulging directly through weakened transversalis fascia).",
+        "This swaps the fascial layers of the deep and superficial rings, reverses lateral/medial hernia anatomy, and wrongly places the pelvic ovary inside the inguinal canal.",
+        "The two rings are intentionally offset obliquely so intra-abdominal pressure compresses the canal walls closed, and the femoral vessels pass inferior (deep) to the inguinal ligament in the femoral triangle rather than inside the inguinal canal.",
+        "Hernias emerging inferior to the inguinal ligament through the femoral ring are femoral hernias, not indirect inguinal hernias, and the superficial ring sits medially above the pubic tubercle."
+      ],
+      "after": [
+        "The deep inguinal ring is a lateral opening in the transversalis fascia just lateral to the inferior epigastric vessels, while the superficial ring is a medial triangular slit in the external oblique aponeurosis just above the pubic tubercle; the canal transmits the spermatic cord (males) or round ligament of the uterus (females) accompanied by the ilioinguinal nerve, and the inferior epigastric vessels divide lateral indirect hernias (entering the deep ring) from medial direct hernias (bulging directly through weakened transversalis fascia). The ilioinguinal nerve joins the canal through its wall, not through the deep ring; it is not a constituent of the spermatic cord.",
+        "This swaps the fascial layers of the deep and superficial rings, reverses lateral/medial hernia anatomy, and wrongly places the pelvic ovary inside the inguinal canal.",
+        "The two rings are intentionally offset obliquely so intra-abdominal pressure compresses the canal walls closed, and the femoral vessels pass inferior (deep) to the inguinal ligament in the femoral triangle rather than inside the inguinal canal.",
+        "Hernias emerging inferior to the inguinal ligament through the femoral ring are femoral hernias, not indirect inguinal hernias, and the superficial ring sits medially above the pubic tubercle."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000205",
+      "field": "foundation_to_review",
+      "before": "Inguinal rings & hernias: Deep ring (transversalis fascia, lateral to inferior epigastric vessels) → oblique canal (spermatic cord or round ligament + ilioinguinal nerve) → Superficial ring (external oblique aponeurosis, above pubic tubercle). Indirect = lateral to inferior epigastric vessels; Direct = medial.",
+      "after": "Deep ring: transversalis fascia, lateral to inferior epigastric vessels. Superficial ring: external oblique aponeurosis. Ilioinguinal nerve enters through the canal wall. Indirect hernia is lateral to the vessels; direct is medial."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000207",
+      "field": "stem",
+      "before": "Nursing students memorize anchor dermatomes along the anterior trunk to localize spinal sensory levels quickly during neurological screening. Which pairing accurately matches the standard anterior trunk surface landmarks to their corresponding spinal nerve levels?",
+      "after": "Which set gives commonly taught approximate anterior trunk dermatome landmarks? These landmarks vary between maps and individuals and do not replace a standardized neurological examination."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000208",
+      "field": "stem",
+      "before": "In standard anatomical position with palms facing anteriorly, upper-limb dermatomes wrap sequentially from the lateral (preaxial) border around the hand to the medial (postaxial) border. Which triad accurately matches the three hand/digit anchor dermatomes?",
+      "after": "Which triad gives the commonly taught approximate digit landmarks for C6, C7 and C8 dermatomes?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000208",
+      "field": "option_explanations",
+      "before": [
+        "C5 supplies the lateral upper arm (over the deltoid/regimental badge region) rather than the thumb, and T1 supplies the medial forearm rather than the middle finger.",
+        "Tracing the upper limb clockwise in anatomical position: C5 covers the lateral upper arm, C6 covers the lateral forearm and thumb, C7 covers the central palm and middle finger, C8 covers the medial hand and little finger, and T1 covers the medial forearm.",
+        "C4 sits over the shoulder/clavicle rather than the hand, and T2 supplies the axilla and upper medial arm rather than the lateral forearm.",
+        "This completely reverses the lateral-to-medial progression of C6, C7, and C8 across the digits."
+      ],
+      "after": [
+        "C5 supplies the lateral upper arm (over the deltoid/regimental badge region) rather than the thumb, and T1 supplies the medial forearm rather than the middle finger.",
+        "Typical teaching landmarks are C6 at the thumb, C7 at the middle finger and C8 at the little finger. Dermatome territories overlap and vary; a clockwise sequence is viewpoint-dependent and should not be used as an anatomical rule.",
+        "C4 sits over the shoulder/clavicle rather than the hand, and T2 supplies the axilla and upper medial arm rather than the lateral forearm.",
+        "This completely reverses the lateral-to-medial progression of C6, C7, and C8 across the digits."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000209",
+      "field": "options",
+      "before": [
+        "L4: medial lower leg and medial malleolus; L5: lateral lower leg and dorsum of the foot; S1: lateral foot and sole/heel; S2–S4: perineal (saddle) region",
+        "L1: lateral foot and little toe; L4: posterior perineum; S1: anterior inguinal crease",
+        "L5: anterior thigh and inguinal ligament; S1: medial knee; S4: dorsum of the great toe",
+        "T12: sole of the heel; L4: lateral fifth toe; S1: umbilicus"
+      ],
+      "after": [
+        "L4: medial lower leg/medial malleolus; L5: dorsum of foot; S1: lateral foot; lower sacral dermatomes: perineal region, with S4-S5 at the perianal sensory test point",
+        "L1: lateral foot and little toe; L4: posterior perineum; S1: anterior inguinal crease",
+        "L5: anterior thigh and inguinal ligament; S1: medial knee; S4: dorsum of the great toe",
+        "T12: sole of the heel; L4: lateral fifth toe; S1: umbilicus"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000209",
+      "field": "option_explanations",
+      "before": [
+        "Because the lower limb rotates medially during embryonic development, lumbar dermatomes spiral down the anterior/medial limb to the foot (L4 over the medial shin/medial malleolus, L5 over the lateral leg and dorsum of foot), while sacral dermatomes occupy the lateral/plantar foot (S1) and ascend posteriorly to the perineal/perianal saddle area (S2–S4).",
+        "L1 sits superiorly at the inguinal band rather than the foot, and S1 sits distally at the lateral foot rather than the groin.",
+        "The anterior thigh is served mainly by L2–L3 (not L5), the medial knee by L3 (not S1), and S4 serves the perianal skin rather than the toe.",
+        "T12 sits at the lower anterior abdominal wall and S1 serves the foot—not the umbilicus (T10)."
+      ],
+      "after": [
+        "These are approximate teaching landmarks. Distinguish the broader saddle region from the standardized S4-S5 perianal sensory point; S2-S4 pudendal nerve roots are not a complete skin-dermatome map.",
+        "L1 sits superiorly at the inguinal band rather than the foot, and S1 sits distally at the lateral foot rather than the groin.",
+        "The anterior thigh is served mainly by L2–L3 (not L5), the medial knee by L3 (not S1), and S4 serves the perianal skin rather than the toe.",
+        "T12 sits at the lower anterior abdominal wall and S1 serves the foot—not the umbilicus (T10)."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000209",
+      "field": "foundation_to_review",
+      "before": "Lower-limb & perineal dermatomes: L1 (inguinal) → L2–L3 (anterior thigh/medial knee) → L4 (medial leg/medial malleolus) → L5 (lateral leg/dorsum of foot) → S1 (lateral foot/sole/heel) → S2–S4 (perineum/saddle area).",
+      "after": "Use approximate limb landmarks alongside a named dermatome map. For standardized sacral sensory assessment, distinguish the S4-S5 perianal point from the broader perineal region."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000210",
+      "field": "option_explanations",
+      "before": [
+        "Major limb peripheral nerves (median, ulnar, radial) are mixed nerves carrying both sensory and motor fibers, and spinal nerve roots divide into dorsal sensory and ventral motor roots.",
+        "Upper-limb peripheral nerves arise from the anterior rami of C5–T1 via the brachial plexus (not directly from thoracic cord segments without anterior rami).",
+        "Because anterior rami interweave inside the brachial and lumbosacral plexuses, each named peripheral nerve combines sensory fibers from multiple spinal levels (for instance, median nerve carries C6–C8, ulnar carries C8–T1), and each spinal root contributes to multiple peripheral nerves; consequently, peripheral nerve cutaneous maps differ sharply from dermatomal maps (whereas un-plexed thoracic intercostal nerves T2–T12 match dermatomes closely).",
+        "Multi-segment fiber mixing inside limb plexuses is precisely why peripheral nerve territories and single-root dermatomes do not coincide."
+      ],
+      "after": [
+        "Major limb peripheral nerves (median, ulnar, radial) are mixed nerves carrying both sensory and motor fibers, and spinal nerve roots divide into dorsal sensory and ventral motor roots.",
+        "Upper-limb peripheral nerves arise from the anterior rami of C5–T1 via the brachial plexus (not directly from thoracic cord segments without anterior rami).",
+        "Plexuses redistribute fibers from spinal segments into named peripheral nerves. Therefore a root territory differs from a peripheral nerve territory. Root contributions vary; the median nerve commonly includes C5-T1 contributions, while the ulnar nerve chiefly includes C8-T1. Most thoracic anterior rami retain a more segmental arrangement; T12 is subcostal, not intercostal.",
+        "Multi-segment fiber mixing inside limb plexuses is precisely why peripheral nerve territories and single-root dermatomes do not coincide."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000210",
+      "field": "foundation_to_review",
+      "before": "Plexus sorting rule: in the thorax (T2–T12, no plexus), one intercostal nerve closely matches one dermatome; in the limbs (brachial/lumbosacral plexuses), each peripheral nerve mixes fibers from multiple spinal roots, separating peripheral nerve maps from dermatomal maps.",
+      "after": "Limb plexuses mix segmental fibers. Root and peripheral nerve maps differ and overlap; most thoracic rami have a more segmental distribution, with transition-level exceptions."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000212",
+      "field": "option_explanations",
+      "before": [
+        "All three cranial nerves controlling extraocular eye muscles—CN III, CN IV, and CN VI—along with sensory CN V1 (and the superior ophthalmic vein) enter the orbit through the superior orbital fissure, whereas CN II (optic nerve) and the ophthalmic artery pass separately through the optic canal.",
+        "CN II travels through the optic canal (not the superior orbital fissure), and CN I traverses the ethmoid cribriform plate into the nasal cavity rather than entering the orbit.",
+        "CN VII and VIII enter the internal acoustic meatus of the temporal bone, and CN IX exits through the jugular foramen.",
+        "CN II uses the separate optic canal, and CN V3 exits inferiorly through the foramen ovale to the jaw without entering the orbit."
+      ],
+      "after": [
+        "All three cranial nerves controlling extraocular eye muscles—CN III, CN IV, and CN VI—along with sensory CN V1 (and the superior ophthalmic vein) enter the orbit through the superior orbital fissure, whereas CN II (optic nerve) and the ophthalmic artery pass separately through the optic canal.",
+        "CN II uses the optic canal. Olfactory nerve fibers pass from nasal olfactory mucosa through the cribriform plate to the olfactory bulb, not from the brain into the nasal cavity.",
+        "CN VII and VIII enter the internal acoustic meatus of the temporal bone, and CN IX exits through the jugular foramen.",
+        "CN II uses the separate optic canal, and CN V3 exits inferiorly through the foramen ovale to the jaw without entering the orbit."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000213",
+      "field": "options",
+      "before": [
+        "Only CN VIII enters the internal acoustic meatus; both CN VII and CN VIII exit the stylomastoid foramen to reach the ear pinna",
+        "Both CN VII (facial) and CN VIII (vestibulocochlear) enter the internal acoustic meatus; CN VIII terminates inside the inner ear while CN VII courses through the facial canal and exits the skull via the stylomastoid foramen",
+        "CN IX and CN X enter the internal acoustic meatus; CN XII exits the stylomastoid foramen to supply the tongue",
+        "CN V enters the internal acoustic meatus; CN VII exits directly through the external acoustic meatus alongside the eardrum"
+      ],
+      "after": [
+        "Only CN VIII enters the internal acoustic meatus; both CN VII and CN VIII exit the stylomastoid foramen to reach the ear pinna",
+        "CN VII and CN VIII traverse the internal acoustic meatus; CN VIII connects the inner ear with the brainstem, while the main facial motor trunk continues through the facial canal and exits at the stylomastoid foramen",
+        "CN IX and CN X enter the internal acoustic meatus; CN XII exits the stylomastoid foramen to supply the tongue",
+        "CN V enters the internal acoustic meatus; CN VII exits directly through the external acoustic meatus alongside the eardrum"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000213",
+      "field": "option_explanations",
+      "before": [
+        "Both CN VII and CN VIII enter the internal acoustic meatus together, and CN VIII remains strictly inside the petrous temporal bone serving the cochlea and vestibular apparatus without ever exiting the stylomastoid foramen.",
+        "Inside the posterior cranial fossa, CN VII (facial) and CN VIII (vestibulocochlear) enter the petrous temporal bone together via the internal acoustic meatus; CN VIII stays within the inner ear, whereas the main motor trunk of CN VII travels through the temporal facial canal and exits onto the lateral face via the stylomastoid foramen (between the styloid and mastoid processes).",
+        "CN IX and X exit via the jugular foramen, and CN XII exits via the hypoglossal canal in the occipital bone.",
+        "CN V does not enter the internal acoustic meatus, and the external acoustic meatus is the ear canal conducting sound waves to the tympanic membrane rather than the skull exit of CN VII."
+      ],
+      "after": [
+        "Both nerves traverse the internal acoustic meatus. CN VIII connects cochlear and vestibular structures to the brainstem and does not exit the stylomastoid foramen; it is not confined entirely to the temporal bone.",
+        "Inside the posterior cranial fossa, CN VII (facial) and CN VIII (vestibulocochlear) enter the petrous temporal bone together via the internal acoustic meatus; CN VIII stays within the inner ear, whereas the main motor trunk of CN VII travels through the temporal facial canal and exits onto the lateral face via the stylomastoid foramen (between the styloid and mastoid processes).",
+        "CN IX and X exit via the jugular foramen, and CN XII exits via the hypoglossal canal in the occipital bone.",
+        "CN V does not enter the internal acoustic meatus, and the external acoustic meatus is the ear canal conducting sound waves to the tympanic membrane rather than the skull exit of CN VII."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000213",
+      "field": "option_explanations",
+      "before": [
+        "Both nerves traverse the internal acoustic meatus. CN VIII connects cochlear and vestibular structures to the brainstem and does not exit the stylomastoid foramen; it is not confined entirely to the temporal bone.",
+        "Inside the posterior cranial fossa, CN VII (facial) and CN VIII (vestibulocochlear) enter the petrous temporal bone together via the internal acoustic meatus; CN VIII stays within the inner ear, whereas the main motor trunk of CN VII travels through the temporal facial canal and exits onto the lateral face via the stylomastoid foramen (between the styloid and mastoid processes).",
+        "CN IX and X exit via the jugular foramen, and CN XII exits via the hypoglossal canal in the occipital bone.",
+        "CN V does not enter the internal acoustic meatus, and the external acoustic meatus is the ear canal conducting sound waves to the tympanic membrane rather than the skull exit of CN VII."
+      ],
+      "after": [
+        "Both nerves traverse the internal acoustic meatus. CN VIII connects cochlear and vestibular structures to the brainstem and does not exit the stylomastoid foramen; it is not confined entirely to the temporal bone.",
+        "The internal acoustic meatus carries CN VII and CN VIII. CN VIII conveys inner-ear sensory information toward the brainstem. The main facial motor trunk follows the facial canal to the stylomastoid foramen; other facial branches leave by other routes.",
+        "CN IX and X exit via the jugular foramen, and CN XII exits via the hypoglossal canal in the occipital bone.",
+        "CN V does not enter the internal acoustic meatus, and the external acoustic meatus is the ear canal conducting sound waves to the tympanic membrane rather than the skull exit of CN VII."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000213",
+      "field": "foundation_to_review",
+      "before": "Temporal bone cranial nerve passages: Internal acoustic meatus = CN VII + CN VIII (CN VIII ends in inner ear); Stylomastoid foramen = CN VII motor exit between styloid and mastoid processes.",
+      "after": "Internal acoustic meatus: CN VII and VIII. Stylomastoid foramen: main facial motor trunk. CN VIII links the inner ear and brainstem rather than remaining wholly inside the ear."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000216",
+      "field": "option_explanations",
+      "before": [
+        "Both tissues are stratified squamous epithelia (named for their flattened apical layer, even though basal stem cells are cuboidal/columnar); keratinized epidermis (dry skin) accumulates a thick acellular-looking top layer of dead, nucleus-free keratin flakes resisting water loss and friction, whereas moist nonkeratinized stratified squamous epithelium (esophagus, oral cavity, vagina) retains visible flattened nuclei inside living cells right up to the luminal edge.",
+        "Goblet cells and cilia characterize pseudostratified respiratory epithelium rather than palmar skin, and the esophagus is multi-layered (stratified) rather than single-layered.",
+        "Neither epithelium contains bony lamellae, and every epithelial sheet rests upon a basement membrane.",
+        "This reverses surface cell shapes and keratinization: dry skin—not the moist human esophagus—is covered by dead keratin flakes."
+      ],
+      "after": [
+        "Both tissues are stratified squamous epithelia (named for their flattened apical layer, even though basal stem cells are cuboidal/columnar); keratinized epidermis (dry skin) accumulates a thick acellular-looking top layer of dead, nucleus-free keratin flakes resisting water loss and friction, whereas moist nonkeratinized stratified squamous epithelium (esophagus, lining oral mucosa, vagina) retains visible flattened nuclei inside living cells right up to the luminal edge.",
+        "Goblet cells and cilia characterize pseudostratified respiratory epithelium rather than palmar skin, and the esophagus is multi-layered (stratified) rather than single-layered.",
+        "Neither epithelium contains bony lamellae, and every epithelial sheet rests upon a basement membrane.",
+        "This reverses surface cell shapes and keratinization: dry skin—not the moist human esophagus—is covered by dead keratin flakes."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000216",
+      "field": "foundation_to_review",
+      "before": "Stratified squamous microscopy differential: keratinized (skin epidermis) = dead anucleate keratin squames on top; nonkeratinized (esophagus, oral cavity, vagina) = living nucleated flattened cells right to the free surface.",
+      "after": "Stratified squamous microscopy differential: keratinized (skin epidermis) = dead anucleate keratin squames on top; nonkeratinized (esophagus, lining oral mucosa, vagina) = living nucleated flattened cells right to the free surface."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000219",
+      "field": "stem",
+      "before": "Under light microscopy, all three cartilage subtypes show chondrocytes housed in lacunae, yet their surrounding extracellular matrices stain very differently. Which triad accurately differentiates hyaline cartilage, elastic cartilage, and fibrocartilage on histology slides?",
+      "after": "Using appropriately stained cartilage sections, which comparison distinguishes hyaline, elastic and fibrocartilage? Elastic fibers are best highlighted with an elastic-tissue stain."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000219",
+      "field": "option_explanations",
+      "before": [
+        "This rotates all three matrix descriptions across the wrong cartilage subtypes.",
+        "Haversian canals characterize compact bone, multinucleated striations characterize skeletal muscle, and liquid plasma characterizes blood.",
+        "Branching elastic webs identify elastic cartilage (not hyaline), canaliculi identify bone, and adipocytes identify adipose tissue.",
+        "Microscopy differentiates cartilage via matrix texture and covering: hyaline cartilage (trachea, articular surfaces) has a smooth, glassy, basophilic matrix whose fine type II collagen fibrils are invisible on routine H&E; elastic cartilage (auricle, epiglottis) displays dense dark branching elastin fibers around lacunae; fibrocartilage (intervertebral discs, pubic symphysis) displays unmistakable thick pink collagen bundles separating rows of chondrocytes and lacks a perichondrium."
+      ],
+      "after": [
+        "This rotates all three matrix descriptions across the wrong cartilage subtypes.",
+        "Haversian canals characterize compact bone, multinucleated striations characterize skeletal muscle, and liquid plasma characterizes blood.",
+        "Branching elastic webs identify elastic cartilage (not hyaline), canaliculi identify bone, and adipocytes identify adipose tissue.",
+        "Hyaline cartilage has a relatively glassy matrix; elastic cartilage contains an elastic-fiber network best demonstrated by a suitable stain. Fibrocartilage has prominent collagen bundles with chondrocytes in lacunae and generally lacks perichondrium. Staining and section quality affect visibility."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000219",
+      "field": "foundation_to_review",
+      "before": "Cartilage slide cues: Hyaline = smooth glassy homogeneous matrix; Elastic = dark branching elastic fiber meshwork; Fibrocartilage = thick visible collagen bundles + rows of chondrocytes + no perichondrium.",
+      "after": "Compare matrix and cells, accounting for stain: hyaline glassy matrix; elastic cartilage elastic-fiber network; fibrocartilage prominent collagen bundles and lacunar chondrocytes. Do not expect dark elastic fibers on every routine H&E slide."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000220",
+      "field": "stem",
+      "before": "Beginner histology students frequently confuse routine H&E slides of peripheral nerve, dense regular tendon, and smooth muscle because all three show elongated wavy pink fibers in longitudinal view. Which microscopic comparison reliably distinguishes a peripheral nerve cross-section from tendon and smooth muscle?",
+      "after": "Comparing a transverse peripheral nerve section with longitudinal sections of tendon and smooth muscle, which set of microscopic features supports identification?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000220",
+      "field": "option_explanations",
+      "before": [
+        "Dead keratin layers belong to skin epidermis, intercalated discs belong to cardiac muscle, and trabeculae belong to spongy bone.",
+        "This swaps myelinated axons onto tendon (which has none), misattributes skeletal muscle traits to smooth muscle, and wrongly describes peripheral nerves as purely acellular collagen.",
+        "In transverse H&E sections, a peripheral nerve is readily identified by nested connective tissue sheaths (epineurium, perineurium, endoneurium) enclosing circular myelinated nerve fibers whose lipid-rich myelin dissolves during routine processing to leave pale halos around central axons; by contrast, dense regular tendon displays thick eosinophilic collagen bundles with sparse flattened fibroblast nuclei, and smooth muscle displays densely cellular eosinophilic sheets with blunt central cigar-shaped nuclei.",
+        "Routine H&E cross-sectional architecture cleanly distinguishes peripheral nerve fascicles (axons + myelin rings + perineurium) from tendon collagen and cellular smooth muscle."
+      ],
+      "after": [
+        "Dead keratin layers belong to skin epidermis, intercalated discs belong to cardiac muscle, and trabeculae belong to spongy bone.",
+        "This swaps myelinated axons onto tendon (which has none), misattributes skeletal muscle traits to smooth muscle, and wrongly describes peripheral nerves as purely acellular collagen.",
+        "Transverse nerve sections show perineurial fascicles and nerve-fiber profiles; routine processing may leave pale myelin spaces. Longitudinal tendon shows collagen bundles and sparse flattened nuclei, whereas longitudinal smooth muscle shows cellular bundles with elongated central nuclei. In transverse smooth muscle, profiles and nuclei are rounder and not every cell profile contains a nucleus.",
+        "Routine H&E cross-sectional architecture cleanly distinguishes peripheral nerve fascicles (axons + myelin rings + perineurium) from tendon collagen and cellular smooth muscle."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000220",
+      "field": "option_explanations",
+      "before": [
+        "Dead keratin layers belong to skin epidermis, intercalated discs belong to cardiac muscle, and trabeculae belong to spongy bone.",
+        "This swaps myelinated axons onto tendon (which has none), misattributes skeletal muscle traits to smooth muscle, and wrongly describes peripheral nerves as purely acellular collagen.",
+        "Transverse nerve sections show perineurial fascicles and nerve-fiber profiles; routine processing may leave pale myelin spaces. Longitudinal tendon shows collagen bundles and sparse flattened nuclei, whereas longitudinal smooth muscle shows cellular bundles with elongated central nuclei. In transverse smooth muscle, profiles and nuclei are rounder and not every cell profile contains a nucleus.",
+        "Routine H&E cross-sectional architecture cleanly distinguishes peripheral nerve fascicles (axons + myelin rings + perineurium) from tendon collagen and cellular smooth muscle."
+      ],
+      "after": [
+        "Dead keratin layers belong to skin epidermis, intercalated discs belong to cardiac muscle, and trabeculae belong to spongy bone.",
+        "This swaps myelinated axons onto tendon (which has none), misattributes skeletal muscle traits to smooth muscle, and wrongly describes peripheral nerves as purely acellular collagen.",
+        "Transverse nerve sections show perineurial fascicles and nerve-fiber profiles; routine processing may leave pale myelin spaces. Longitudinal tendon shows collagen bundles and sparse flattened nuclei, whereas longitudinal smooth muscle shows cellular bundles with elongated central nuclei. In transverse smooth muscle, profiles and nuclei are rounder and not every cell profile contains a nucleus.",
+        "Architecture, cell density, section direction and stain together aid identification; no single appearance guarantees identification in every preparation."
+      ]
+    }
+  ],
+  "metadata_changes": [
+    {
+      "field": "previous_last_id",
+      "before": "LOCAL-UHS-006__Q000170",
+      "after": "LOCAL-UHS-006__Q000195"
+    },
+    {
+      "field": "subject_authored_drafts_total",
+      "before": 195,
+      "after": 220
+    },
+    {
+      "field": "remaining_outcomes",
+      "before": [
+        "Reconcile missing Batch 8 (LOCAL-UHS-006__Q000171 through LOCAL-UHS-006__Q000195) or regenerate if not saved externally",
+        "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+        "Regional neurovascular depth pass: brachial plexus cords/terminal branches, lumbosacral plexus (femoral/obturator/sciatic), and autonomic sympathetic vs parasympathetic gross ganglia",
+        "Regional topographical anatomy depth pass: triangles of the neck, axilla boundaries and contents, cubital fossa, femoral triangle, and popliteal fossa",
+        "Histology depth pass: GI tract regional microscopy (esophagus vs stomach vs duodenum/Brunner glands vs ileum/Peyer patches vs colon), respiratory wall histology progression, and skin/epidermal layers"
+      ],
+      "after": [
+        "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+        "Regional neurovascular depth pass: brachial plexus cords/terminal branches, lumbosacral plexus (femoral/obturator/sciatic), and autonomic sympathetic vs parasympathetic gross ganglia",
+        "Regional topographical anatomy depth pass: triangles of the neck, axilla boundaries and contents, cubital fossa, femoral triangle, and popliteal fossa",
+        "Histology depth pass: GI tract regional microscopy (esophagus vs stomach vs duodenum/Brunner glands vs ileum/Peyer patches vs colon), respiratory wall histology progression, and skin/epidermal layers"
+      ]
+    }
+  ],
+  "mapped_count": 9,
+  "combined_count": 220,
+  "combined_missing_mapping_count": 153,
+  "exact_existing_stem_duplicates": [],
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0
+}

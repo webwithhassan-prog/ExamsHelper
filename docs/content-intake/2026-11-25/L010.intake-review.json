@@ -1,0 +1,21 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "syntax_escapes_repaired": 3,
+  "repairs": [
+    "Recombination ceiling and map-distance distinction",
+    "Explicit short-interval and pedigree assumptions",
+    "Female hemophilia expression qualifications",
+    "Drosophila testcross parent specified female",
+    "Updated gene definition and historical attribution",
+    "Rebuilt exercises and revision sheet"
+  ],
+  "numerical_checks_passed": 7,
+  "remaining": [
+    "Exact official Unit 10 page locator not reverified; mapping checked against existing manifest.",
+    "CDC and OpenStax supplementary evidence search indexed; full submitted T1/T2 references remain unverified.",
+    "Academic/medical review needed for all remaining X-linked tables, hemophilia C wording, linkage-group conventions and chromosome/sex-development exceptions.",
+    "Roman Urdu original text and summaries require full consistency and language review; appended corrections do not constitute approval."
+  ],
+  "live_database_changed": false
+}

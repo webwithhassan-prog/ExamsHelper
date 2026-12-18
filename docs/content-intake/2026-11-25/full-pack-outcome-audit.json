@@ -1,0 +1,425 @@
+{
+  "reviewed_on": "2026-11-27",
+  "mapping_only": true,
+  "academic_sufficiency_verified": false,
+  "outcomes_missing_mcqs": [],
+  "outcomes_missing_exercises": [
+    "O5"
+  ],
+  "outcomes": [
+    {
+      "outcome_id": "O1",
+      "lesson_id": "L001",
+      "mcqs": 13,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O2",
+      "lesson_id": "L001",
+      "mcqs": 13,
+      "exercises": 3
+    },
+    {
+      "outcome_id": "O3",
+      "lesson_id": "L002",
+      "mcqs": 25,
+      "exercises": 5
+    },
+    {
+      "outcome_id": "O4",
+      "lesson_id": "L003",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O5",
+      "lesson_id": "L003",
+      "mcqs": 1,
+      "exercises": 0
+    },
+    {
+      "outcome_id": "O6",
+      "lesson_id": "L003",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O7",
+      "lesson_id": "L003",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O8",
+      "lesson_id": "L003",
+      "mcqs": 4,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O9",
+      "lesson_id": "L003",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O10",
+      "lesson_id": "L003",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O11",
+      "lesson_id": "L003",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O12",
+      "lesson_id": "L003",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O13",
+      "lesson_id": "L003",
+      "mcqs": 1,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O14",
+      "lesson_id": "L004",
+      "mcqs": 5,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O15",
+      "lesson_id": "L004",
+      "mcqs": 6,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O16",
+      "lesson_id": "L004",
+      "mcqs": 7,
+      "exercises": 3
+    },
+    {
+      "outcome_id": "O17",
+      "lesson_id": "L004",
+      "mcqs": 7,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O18",
+      "lesson_id": "L005",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O19",
+      "lesson_id": "L005",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O20",
+      "lesson_id": "L005",
+      "mcqs": 7,
+      "exercises": 3
+    },
+    {
+      "outcome_id": "O21",
+      "lesson_id": "L005",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O22",
+      "lesson_id": "L005",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O23",
+      "lesson_id": "L005",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O24",
+      "lesson_id": "L005",
+      "mcqs": 5,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O25",
+      "lesson_id": "L006",
+      "mcqs": 6,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O26",
+      "lesson_id": "L006",
+      "mcqs": 5,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O27",
+      "lesson_id": "L006",
+      "mcqs": 8,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O28",
+      "lesson_id": "L006",
+      "mcqs": 7,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O29",
+      "lesson_id": "L007",
+      "mcqs": 9,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O30",
+      "lesson_id": "L007",
+      "mcqs": 7,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O31",
+      "lesson_id": "L007",
+      "mcqs": 9,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O32",
+      "lesson_id": "L008",
+      "mcqs": 9,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O33",
+      "lesson_id": "L008",
+      "mcqs": 10,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O34",
+      "lesson_id": "L008",
+      "mcqs": 7,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O35",
+      "lesson_id": "L009",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O36",
+      "lesson_id": "L009",
+      "mcqs": 7,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O37",
+      "lesson_id": "L009",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O38",
+      "lesson_id": "L009",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O39",
+      "lesson_id": "L009",
+      "mcqs": 6,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O40",
+      "lesson_id": "L009",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O41",
+      "lesson_id": "L009",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O42",
+      "lesson_id": "L010",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O43",
+      "lesson_id": "L010",
+      "mcqs": 5,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O44",
+      "lesson_id": "L010",
+      "mcqs": 3,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O45",
+      "lesson_id": "L010",
+      "mcqs": 5,
+      "exercises": 3
+    },
+    {
+      "outcome_id": "O46",
+      "lesson_id": "L010",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O47",
+      "lesson_id": "L010",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O48",
+      "lesson_id": "L010",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O49",
+      "lesson_id": "L011",
+      "mcqs": 7,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O50",
+      "lesson_id": "L011",
+      "mcqs": 7,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O51",
+      "lesson_id": "L011",
+      "mcqs": 6,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O52",
+      "lesson_id": "L011",
+      "mcqs": 6,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O53",
+      "lesson_id": "L012",
+      "mcqs": 26,
+      "exercises": 5
+    },
+    {
+      "outcome_id": "O54",
+      "lesson_id": "L013",
+      "mcqs": 9,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O55",
+      "lesson_id": "L013",
+      "mcqs": 10,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O56",
+      "lesson_id": "L013",
+      "mcqs": 8,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O57",
+      "lesson_id": "L014",
+      "mcqs": 10,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O58",
+      "lesson_id": "L014",
+      "mcqs": 16,
+      "exercises": 4
+    },
+    {
+      "outcome_id": "O59",
+      "lesson_id": "L015",
+      "mcqs": 4,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O60",
+      "lesson_id": "L015",
+      "mcqs": 5,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O61",
+      "lesson_id": "L015",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O62",
+      "lesson_id": "L015",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O63",
+      "lesson_id": "L015",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O64",
+      "lesson_id": "L015",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O65",
+      "lesson_id": "L015",
+      "mcqs": 3,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O66",
+      "lesson_id": "L015",
+      "mcqs": 2,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O67",
+      "lesson_id": "L016",
+      "mcqs": 8,
+      "exercises": 1
+    },
+    {
+      "outcome_id": "O68",
+      "lesson_id": "L016",
+      "mcqs": 9,
+      "exercises": 2
+    },
+    {
+      "outcome_id": "O69",
+      "lesson_id": "L016",
+      "mcqs": 9,
+      "exercises": 2
+    }
+  ]
+}

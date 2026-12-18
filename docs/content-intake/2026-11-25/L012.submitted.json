@@ -1,0 +1,746 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L012",
+  "unit_number": 12,
+  "title": "Unit 12: Immunity",
+  "outcome_ids": [
+    "O53"
+  ],
+  "prerequisites": [
+    "Structure of glycoproteins and disulfide-bonded quaternary proteins (Unit 3).",
+    "Primary lymphoid organs (red bone marrow for B-cell maturation; thymus for T-cell maturation) and secondary lymphoid organs (lymph nodes, spleen, MALT) from Unit 11.",
+    "HIV tropism for CD4+ helper T lymphocytes and immunological collapse in AIDS (Unit 1)."
+  ],
+  "objectives": [
+    "Define specific defense mechanisms (adaptive immunity) and contrast their four hallmarks—antigen specificity, diversity, immunological memory, and self-tolerance—with non-specific innate defenses (O53).",
+    "Explain antigen recognition, MHC Class I versus MHC Class II presentation, clonal selection, and the division of labor between humoral (B-cell/antibody) and cell-mediated (T-cell) immunity (O53).",
+    "Describe the quaternary structure, five major classes (IgG, IgM, IgA, IgE, IgD), and four effector mechanisms of antibodies, explaining why antibodies tag or neutralize pathogens rather than directly phagocytosing them (O53).",
+    "Compare primary versus secondary immune responses, classify the four modes of acquired immunity (natural/artificial x active/passive), and explain the biological importance and major failure modes of specific defense (O53)."
+  ],
+  "notes_markdown": "# Unit 12: Immunity — Specific Defense Mechanisms (Adaptive Immunity)\n\n## 1. Defining Specific Defense Mechanisms (Outcome O53)\n\nHuman host defense operates across three layered lines of protection:\n- **First Line (Non-Specific Surface Barriers — Innate):** Intact skin, mucous membranes, stomach HCl, lysozyme in tears/saliva, and commensal flora block entry indiscriminately.\n- **Second Line (Non-Specific Internal Defenses — Innate):** Phagocytes (neutrophils, macrophages), natural killer (NK) cells, inflammation, fever, interferons, and complement respond within minutes to hours using conserved pathogen patterns—with **no immunological memory**.\n- **Third Line (Specific Defense Mechanisms / Adaptive Immunity):** A targeted, inducible defense executed by **B lymphocytes** and **T lymphocytes** that recognizes unique molecular shapes on specific pathogens or toxins and builds **long-term immunological memory**.\n\n### Four Defining Hallmarks of Adaptive (Specific) Immunity\n1. **Antigen Specificity:** Each lymphocyte clone carries surface receptors recognizing one exact molecular shape (**epitope / antigenic determinant**) on a foreign molecule (**antigen**), distinguishing even closely related viral strains.\n2. **Enormous Diversity:** Through random somatic gene rearrangement during maturation in bone marrow and thymus, the human body generates millions of distinct B- and T-cell clones capable of recognizing virtually any foreign molecular structure—even synthetic molecules never previously encountered in nature.\n3. **Immunological Memory:** After clearing a first exposure, long-lived **memory B and T cells** persist for years or decades, enabling a much faster, stronger, higher-affinity response upon re-exposure.\n4. **Self / Non-Self Tolerance:** Developing lymphocytes that react strongly against the body's own molecules are deleted or inactivated (**negative selection**) in primary lymphoid organs, while peripheral **regulatory T cells ($T_{\\text{reg}}$)** suppress residual self-reactivity.\n\n### Antigens, Epitopes, and MHC Presentation\n- **Antigen:** Any substance (typically foreign proteins, large polysaccharides, or glycoproteins) capable of triggering a specific immune response. A single large antigen carries multiple distinct binding patches called **epitopes**.\n- **Major Histocompatibility Complex (MHC / Human Leukocyte Antigen [HLA] in humans):** Cell-surface glycoproteins that display peptide fragments for T-cell inspection:\n  - **MHC Class I:** Expressed on **virtually all nucleated human cells** *(absent on mature anucleate RBCs)*. Displays **endogenous (intracellular)** peptides (e.g., viral proteins made inside an infected cell, or abnormal cancer proteins) to **$CD8^+$ cytotoxic T cells**.\n  - **MHC Class II:** Expressed primarily on **professional Antigen-Presenting Cells (APCs)**—**dendritic cells, macrophages, and B lymphocytes**. Displays **exogenous (extracellular)** peptides engulfed by phagocytosis/endocytosis to **$CD4^+$ helper T cells**.\n\n---\n\n## 2. The Two Complementary Arms of Specific Defense (Outcome O53)\n\nWhy does the body need *two* separate adaptive arms? Because pathogens hide in two different compartments: **extracellular fluids** (blood plasma, lymph, interstitial fluid, mucosal surfaces) and **inside host cells** (viruses, intracellular bacteria, and malignant cells).\n\n```mermaid\nflowchart TD\n  AG[Foreign Antigen Enters Body] --> APC[APC e.g. Dendritic Cell engulfs & displays peptide on MHC Class II]\n  APC --> TH[CD4+ Helper T Cell Activated -> Secretes Cytokines e.g. IL-2]\n  AG --> BC[Naive B Cell binds free intact antigen via BCR & presents on MHC II]\n  TH -->|Co-stimulation| BC\n  BC --> BEX[Clonal Expansion of B Cells]\n  BEX --> PL[Plasma Cells -> Secrete Specific Antibodies -> Humoral Immunity against EXTRACELLULAR pathogens/toxins]\n  BEX --> MB[Memory B Cells -> Rapid Secondary Response]\n  INF[Virus-Infected or Tumor Host Cell displays intracellular peptide on MHC Class I] --> TC[CD8+ Cytotoxic T Cell Activated]\n  TH -->|Co-stimulation| TC\n  TC --> TEX[Clonal Expansion of Cytotoxic T Cells]\n  TEX --> KILL[Effector Cytotoxic T Cells release Perforin & Granzymes -> Apoptosis of Infected Host Cells]\n  TEX --> MT[Memory T Cells -> Rapid Recall]\n```\n\n### A. Humoral (Antibody-Mediated) Immunity — B Lymphocytes\n*Primary target:* **Extracellular** bacteria, free viruses prior to cell entry, soluble bacterial toxins, and venoms.\n1. **Origin & Maturation:** B cells originate and mature in **red bone marrow**, migrating to secondary lymphoid organs (lymph nodes, spleen, MALT) displaying membrane-bound antibody **B-cell receptors (BCRs)**.\n2. **Clonal Selection & Activation:** A B cell binds its matching intact antigen directly via its BCR, internalizes it, and presents peptide fragments on **MHC Class II** to an activated **$CD4^+$ helper T cell**. Helper T-cell cytokines drive rapid mitotic division (**clonal expansion**).\n3. **Differentiation:**\n   - **Plasma Cells:** Short-lived effector factories packed with **rough endoplasmic reticulum** (Unit 4), secreting thousands of identical soluble **antibody (immunoglobulin)** molecules per second.\n   - **Memory B Cells:** Long-lived quiescent clones bearing high-affinity receptors that rapidly differentiate into plasma cells upon subsequent exposure.\n\n#### Antibody (Immunoglobulin, Ig) Structure & Classes\nA basic antibody monomer is a **Y-shaped glycoprotein** built from **four polypeptide chains**: **two identical heavy (H) chains** and **two identical light (L) chains** linked covalently by **disulfide bonds ($-\\text{S–S}-$)**.\n- **Variable (V) Regions ($V_H + V_L$):** Located at the tips of the two arms (**Fab** fragments); unique amino acid sequences fold into **two identical antigen-binding sites (paratopes)** matching a specific epitope.\n- **Constant (C) Region (Fc stem):** Forms the base of the Y; identical within a given antibody class, determining distribution (e.g., placental crossing, mucosal secretion) and binding to phagocyte Fc receptors or complement proteins.\n\n| Ig Class | Structure | Key Functional Characteristics |\n|---|---|---|\n| **IgG** *(~75–80% of serum Ig)* | Monomer | Most abundant blood/interstitial antibody; **dominates the secondary immune response**; **ONLY class that crosses the human placenta** (natural passive fetal immunity); strong opsonin and neutralizer. |\n| **IgM** *(~5–10%)* | Pentamer (serum) / Monomer (BCR) | **First antibody class secreted** during a primary immune response; 10 binding sites make it exceptionally potent at **agglutination** and **classical complement activation**. |\n| **IgA** *(~10–15%)* | Secretory dimer (mucosal) / Monomer (serum) | Guards **mucosal surfaces** (respiratory, GI, urogenital tracts); abundant in **tears, saliva, mucus, and colostrum / breast milk** (natural passive infant mucosal defense). |\n| **IgE** *(<0.01%)* | Monomer | Binds tightly to **mast cells and basophils**; cross-linking triggers **histamine** release mediating **allergic (Type I) hypersensitivity** and defense against multicellular **parasitic helminths**. |\n| **IgD** *(<1%)* | Monomer | Found primarily on naive B-cell surfaces alongside IgM, functioning as an antigen receptor during B-cell activation. |\n\n#### Four Effector Mechanisms of Antibodies\n**Crucial conceptual rule:** Antibodies do **NOT** directly engulf (phagocytose) or mechanically chew up pathogens! Instead, they disable or tag targets for clearance by innate effectors:\n1. **Neutralization:** Coat viral attachment spikes (blocking host-cell entry) or bacterial exotoxins (blocking receptor binding).\n2. **Opsonization:** Coat microbial surfaces so macrophages and neutrophils grip the exposed **Fc stems** via Fc receptors, accelerating phagocytosis dramatically.\n3. **Agglutination & Precipitation:** Because each IgG has 2 binding sites (and IgM has 10), antibodies cross-link bacteria/cells into large clumps (**agglutination**) or soluble antigens into insoluble lattices (**precipitation**), immobilizing them for phagocytes.\n4. **Complement Activation (Classical Pathway):** Bound IgM or clustered IgG triggers the plasma complement cascade, punching osmotic lysis holes via the **Membrane Attack Complex (MAC)** and recruiting phagocytes.\n\n### B. Cell-Mediated Immunity — T Lymphocytes\n*Primary target:* **Intracellular pathogens** (virus-infected host cells, intracellular bacteria like *Mycobacterium tuberculosis*), **cancer cells**, and **transplanted foreign tissue grafts**.\n1. **Origin & Maturation:** T-cell precursors arise in red bone marrow and migrate to the **thymus** to mature into immunocompetent, self-tolerant T cells expressing **T-cell receptors (TCRs)**.\n2. **MHC Restriction:** Unlike B cells, T cells **cannot bind free intact antigens** floating in blood—they recognize processed peptide fragments **ONLY** when displayed on host MHC molecules.\n3. **Three Principal T-Cell Subsets:**\n   - **Helper T Cells ($CD4^+$, $T_H$):** Bind peptide–**MHC Class II** on APCs. Act as the **central orchestrators** of adaptive immunity by secreting **cytokines** (e.g., IL-2) required to activate **B cells** (humoral arm), **$CD8^+$ cytotoxic T cells** (cell-mediated arm), and macrophages. *(As seen in Unit 1, HIV's destruction of $CD4^+$ T cells cripples BOTH humoral and cell-mediated immunity.)*\n   - **Cytotoxic T Cells ($CD8^+$, $T_C$):** Bind viral or tumor peptides on **MHC Class I** of infected/abnormal cells. Kill target cells cleanly via **apoptosis** (programmed cell death) by releasing **perforin** (forms transmembrane pores) and **granzymes** (proteases entering through pores to activate apoptotic caspases)—halting viral replication before mature virions assemble.\n   - **Regulatory T Cells ($T_{\\text{reg}}$) & Memory T Cells:** $T_{\\text{reg}}$ cells dampen immune activation once infection clears and prevent autoimmune attack on self-tissues; memory T cells persist for rapid future recall.\n\n| Feature | Humoral Immunity (B Cells) | Cell-Mediated Immunity (T Cells) |\n|---|---|---|\n| **Maturation Site** | Red bone marrow | Thymus |\n| **Antigen Recognition** | Free intact antigens via membrane BCR | Processed peptides on **MHC** via TCR (**MHC-restricted**) |\n| **Primary Target Compartment** | **Extracellular** microbes, free virions, soluble toxins | **Intracellular** viruses/bacteria, tumor cells, foreign tissue grafts |\n| **Main Effector Mechanism** | Plasma cells secreting soluble **antibodies** (neutralization, opsonization, agglutination, complement) | $CD8^+$ **$T_C$ cells** inducing target **apoptosis** (perforin + granzymes); $CD4^+$ **$T_H$ cells** secreting activating cytokines |\n\n---\n\n## 3. Primary vs. Secondary Immune Response & Immunological Memory (Outcome O53)\n\n| Feature | Primary Immune Response (1st Exposure) | Secondary Immune Response (Re-Exposure) |\n|---|---|---|\n| **Responding Cells** | Rare naive B and T cells | Abundant pre-expanded **memory B and T cells** |\n| **Lag Phase (Delay to Detectable Ab)** | **Slow (~5–10 days)** while clonal selection/expansion occurs | **Rapid (~1–3 days)** |\n| **Peak Antibody Concentration (Titer)** | Moderate | **10 to 1,000 times higher** |\n| **Predominant Antibody Class** | **IgM rises first**, followed later by smaller IgG | **IgG rises massively and immediately** (small IgM) |\n| **Antibody Affinity & Duration** | Lower initial affinity; declines relatively quickly | **Higher affinity** (affinity maturation); remains elevated for months to years |\n| **Clinical Consequence** | Pathogen often multiplies enough to cause overt disease symptoms | Pathogen is usually eliminated **before symptoms even develop** |\n\n---\n\n## 4. Four Modes of Acquired Immunity & Importance of Specific Defense (Outcome O53)\n\n| Mode | How Acquired | Own Immune System Makes Ab & Memory? | Onset & Duration | Representative Examples |\n|---|---|---|---|---|\n| **Natural Active** | Exposure to live pathogen during natural infection | **Yes** (memory cells formed) | Slow onset (days); **long-lasting / lifelong** | Recovering from chickenpox, measles, or mumps |\n| **Artificial Active** | **Vaccination** (attenuated, inactivated, subunit, toxoid, or mRNA/vector antigen) | **Yes** (memory cells formed safely without full disease) | Slow onset (days–weeks); **long-lasting** (boosters sustain titer) | Polio, measles (MMR), Hepatitis B, tetanus toxoid, COVID-19 vaccines |\n| **Natural Passive** | Natural transfer of preformed maternal antibodies | **No** (no infant memory cells formed) | **Immediate**; **temporary** (weeks to months as maternal Ig degrades) | Maternal **IgG crossing placenta**; maternal **secretory IgA in colostrum/breast milk** |\n| **Artificial Passive** | Injection of preformed antibodies (antiserum / hyperimmune globulin) | **No** (no recipient memory cells formed) | **Immediate**; **temporary** (weeks; IgG $t_{1/2} \\approx 21\\text{ days}$) | **Rabies immunoglobulin (RIG)**, **tetanus antitoxin/TIG**, **snake antivenom** |\n\n### Biological & Public Health Importance (and Clinical Failure Modes)\n- **Why specific defense is indispensable:** Innate defenses alone cannot clear rapidly mutating intracellular viruses or prevent repeat epidemics. Specific immunity eliminates both extracellular and intracellular threats, performs **tumor immunosurveillance**, and provides the biological foundation for **vaccination** (which eradicated smallpox globally and dramatically cut polio, measles, and tetanus mortality) and **herd immunity** (when a sufficient fraction of a population is immune, transmission chains break, indirectly protecting unvaccinated infants and immunocompromised patients).\n- **When specific defense malfunctions (brief conceptual overview):**\n  1. **Immunodeficiency:** Missing or destroyed adaptive components (e.g., **AIDS** from HIV depletion of $CD4^+$ T cells, or genetic **SCID** lacking both B and T cells) leaves patients vulnerable to fatal opportunistic infections.\n  2. **Autoimmunity:** Breakdown of self-tolerance causes antibodies or autoreactive T cells to attack self-tissues (e.g., **rheumatoid arthritis**, Type 1 diabetes mellitus, myasthenia gravis).\n  3. **Allergy / Hypersensitivity:** Exaggerated adaptive response to harmless environmental antigens (**allergens** like pollen or peanuts), classically mediated by **IgE-coated mast cells** releasing histamine.\n  4. **Transplant (Graft) Rejection:** Recipient $CD8^+$ cytotoxic T cells recognize mismatched donor **MHC (HLA)** molecules as foreign and destroy the transplanted organ unless MHC matching and medical immunosuppression are used.\n\n*(Clinical note: Vaccine schedules, post-exposure immunoglobulin administration, allergy treatments, and transplant immunosuppression protocols require qualified medical supervision.)*\n\n---\n\n## 5. Worked Examples\n\n### Worked Example 1: Quantitative Clonal Expansion & Passive Antibody Decay\n**Problem:**\n(a) During a **primary response**, a single naive antigen-specific B cell ($N_0 = 1$) encounters a pathogen and undergoes **10 consecutive mitotic divisions** over 5 days (1 division every 12 hours, assuming negligible cell death). During a **secondary response** to the same pathogen years later, **50 pre-existing memory B cells** ($N_0 = 50$) initiate division faster and complete **8 divisions** within 4 days. Calculate the resulting B-cell clone size in both responses and find the exact fold advantage of the secondary clone.\n(b) A traveler bitten by a venomous snake receives intravenous **artificial passive antivenom** (preformed IgG antibodies) achieving an initial serum concentration of **$160\\text{ }\\mu\\text{g/mL}$**. Assuming a standard biological half-life ($t_{1/2}$) of **21 days** and zero endogenous antibody synthesis, calculate the remaining antivenom concentration after **63 days**, and explain why the traveler is **not** protected if bitten again 1 year later.\n\n**Step-by-Step Solution:**\n1. **Clonal expansion ($N = N_0 \\times 2^k$):**\n   - Primary clone ($k = 10$ divisions): $N_{\\text{primary}} = 1 \\times 2^{10} = \\mathbf{1,024\\text{ cells}}$.\n   - Secondary clone ($k = 8$ divisions): $N_{\\text{secondary}} = 50 \\times 2^8 = 50 \\times 256 = \\mathbf{12,800\\text{ cells}}$.\n   - Fold advantage: $\\frac{12,800}{1,024} = \\frac{50 \\times 256}{4 \\times 256} = \\frac{50}{4} = \\mathbf{12.5\\times\\text{ larger clone}}$—achieved in *less* time, and secreting high-affinity IgG immediately!\n2. **Passive antibody exponential decay ($C(t) = C_0 \\cdot (1/2)^{t / t_{1/2}}$):**\n   - Number of half-lives in 63 days $= \\frac{63\\text{ days}}{21\\text{ days}} = 3\\text{ half-lives}$.\n   - Remaining concentration $= 160 \\times \\left(\\frac{1}{2}\\right)^3 = \\frac{160}{8} = \\mathbf{20\\text{ }\\mu\\text{g/mL}}$.\n   - *Stepwise check:* Day 0 = $160$ $\\to$ Day 21 = $80$ $\\to$ Day 42 = $40$ $\\to$ Day 63 = $20\\text{ }\\mu\\text{g/mL}$. Exact!\n   - **Why no 1-year protection:** Preformed foreign/donor antibodies are gradually catabolized by the body without stimulating the traveler's own B or T cells to generate **memory cells**.\n\n### Worked Example 2: Diagnostic Immunology Scenarios (Combined Passive+Active Strategy & Arm Selection)\n**Problem:** Analyze three biological scenarios:\n1. **Scenario 1 (Rabies Post-Exposure Prophylaxis Concept):** After a suspected rabid dog bite in an unvaccinated person, clinicians typically administer **BOTH** rabies immunoglobulin (RIG) **AND** a series of rabies vaccine doses at separate anatomical sites. Explain why *both* are biologically necessary.\n2. **Scenario 2 (Isolated Humoral vs. Helper-T Deficiency):** Patient X has a genetic defect eliminating **B cells only** (T cells intact). Patient Y has severe **$CD4^+$ helper T-cell depletion** (as in untreated AIDS). Contrast which adaptive arms fail in Patient X versus Patient Y.\n3. **Scenario 3 (Viral MHC-I Downregulation):** Certain herpesviruses encode proteins that trap **MHC Class I** molecules inside the host ER so MHC Class I disappears from the cell surface. Which specific adaptive lymphocyte is evaded, and which innate lymphocyte serves as a backup to detect and kill cells missing MHC Class I?\n\n**Step-by-Step Solution:**\n1. **Scenario 1 (Passive + Active synergy):** Rabies vaccine (**artificial active immunity**) takes ~1–2 weeks to induce protective host antibodies and memory cells—too slow if fast-traveling rabies virus reaches nerves early. **RIG (artificial passive immunity)** supplies **immediate** preformed neutralizing antibodies to bridge that dangerous 1–2 week window until the vaccine's active response takes over.\n2. **Scenario 2 (B-cell vs. $CD4^+$ T-cell loss):** Patient X loses **humoral (antibody) immunity** (becoming highly susceptible to extracellular pyogenic bacteria) while retaining functional **cell-mediated ($CD8^+$ T-cell) immunity**. Patient Y loses **$CD4^+$ helper T-cell cytokines**, collapsing **BOTH** T-dependent humoral antibody production *and* $CD8^+$ cytotoxic T-cell activation.\n3. **Scenario 3 (MHC-I evasion):** Removing surface **MHC Class I** hides viral peptides from **$CD8^+$ cytotoxic T cells** (which strictly require MHC Class I). However, innate **Natural Killer (NK) cells** specifically patrol for \"missing-self\" cells lacking normal surface MHC Class I and trigger their apoptosis!\n\n---\n\n## 6. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Antibodies directly swallow (phagocytose) and digest bacteria on their own.\"\n   - **Why it is wrong:** Antibodies are non-cellular Y-shaped glycoprotein molecules; they **neutralize, opsonize, agglutinate, or activate complement** so *cellular* effectors (macrophages, neutrophils) or the complement MAC destroy the pathogen.\n2. **Misconception:** \"Cytotoxic T cells ($CD8^+$) kill free-floating viruses and bacteria in blood plasma.\"\n   - **Why it is wrong:** $CD8^+$ cytotoxic T cells are **MHC Class I-restricted**—they recognize and induce apoptosis exclusively in **infected or abnormal host cells** displaying endogenous peptides on MHC Class I. Free extracellular viruses are neutralized by **antibodies**.\n3. **Misconception:** \"Vaccination is artificial passive immunity because the vaccine is injected with a syringe.\"\n   - **Why it is wrong:** Active vs. passive depends on **whose immune system makes the antibodies and memory cells**, NOT whether a needle is used! A vaccine injects *antigen* so the recipient's *own* immune system makes antibodies and memory cells (**artificial active immunity**). Injecting *preformed antibodies* (antivenom/antitoxin) is **artificial passive immunity**.\n4. **Misconception:** \"IgM crosses the placenta to protect the fetus, and IgG is the first antibody made in a primary response.\"\n   - **Why it is wrong:** Reversed! **IgG** is the **only** class crossing the human placenta and dominates the *secondary* response; **IgM** (a giant pentamer too large to cross the placenta) is the **first** antibody class secreted during a *primary* response.\n5. **Misconception:** \"Passive immunity gives lifelong protection because antibodies are delivered immediately.\"\n   - **Why it is wrong:** Passive immunity is always **temporary** (weeks to months) because transferred antibodies degrade naturally and **no host memory B or T cells are produced**.\n6. **Misconception:** \"MHC Class II is present on every nucleated cell in the body.\"\n   - **Why it is wrong:** **MHC Class I** sits on virtually all nucleated cells; **MHC Class II** is restricted primarily to professional **Antigen-Presenting Cells (APCs)**—dendritic cells, macrophages, and B cells.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before checking the worked solutions.\n\n1. **Exercise L012-E001 (Outcome O53):** Compare **innate (non-specific) immunity** and **adaptive (specific) immunity** across four core traits (response speed, antigen specificity, immunological memory, and major cellular players), and clearly explain the structural/functional difference between **MHC Class I** and **MHC Class II** presentation.\n2. **Exercise L012-E002 (Outcome O53):** Describe the quaternary polypeptide architecture of an IgG antibody molecule (chains, bonds, Fab variable vs. Fc constant regions) and explain the **four distinct effector mechanisms** by which antibodies eliminate extracellular pathogens without directly performing phagocytosis themselves.\n3. **Exercise L012-E003 (Outcome O53):** Contrast **humoral immunity (B cells)** and **cell-mediated immunity (T cells)** across maturation organ, antigen recognition mode, primary pathogen compartment targeted, and effector mechanism. Then explain why loss of **$CD4^+$ helper T cells** impairs *both* arms simultaneously.\n4. **Exercise L012-E004 (Outcome O53):** (a) Draw/describe the four key kinetic differences between a **primary** and a **secondary** antibody response (lag time, peak titer, IgM vs. IgG predominance, and affinity). (b) A patient receives an emergency injection of preformed anti-tetanus IgG achieving $80\\text{ }\\mu\\text{g/mL}$ in serum. Assuming an IgG half-life of **21 days** and zero endogenous production, calculate the concentration remaining after **42 days**, classify this mode of immunity, and explain why a tetanus toxoid booster vaccine is still required for long-term protection.\n5. **Exercise L012-E005 (Outcome O53):** Classify each of the following four scenarios into the exact mode of acquired immunity (*natural active*, *artificial active*, *natural passive*, or *artificial passive*), naming the dominant immunoglobulin class where relevant: (i) a newborn receiving maternal antibodies across the placenta; (ii) a child receiving the oral/inactivated polio vaccine; (iii) a hiker injected with snake antivenom serum; (iv) a breastfed infant receiving mucosal antibodies in colostrum; (v) an adult recovering naturally from measles.\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L012-E001 (6 Marks)\n- **Innate vs. Adaptive:** Innate = rapid (minutes–hours), non-specific pattern recognition, **no memory**, uses skin/mucosa, neutrophils, macrophages, NK cells. Adaptive = slower initial onset (days), highly **antigen/epitope-specific**, strong **immunological memory**, uses **B and T lymphocytes**.\n- **MHC I vs. MHC II:** **MHC Class I** sits on virtually all nucleated cells and presents **endogenous** (viral/tumor) peptides to **$CD8^+$ cytotoxic T cells**. **MHC Class II** sits on professional APCs (dendritic cells, macrophages, B cells) and presents **exogenous** (engulfed) peptides to **$CD4^+$ helper T cells**.\n- **Rubric:** 4 marks (1 each for speed, specificity, memory, cellular players); 2 marks (1 each for MHC I and MHC II cell distribution, antigen source, and target T-cell subset).\n\n### Solution L012-E002 (6 Marks)\n- **IgG Structure:** Y-shaped glycoprotein with **2 identical heavy (H) chains** and **2 identical light (L) chains** held by **disulfide bonds**. Tips of the two arms contain **Variable (V) regions (Fab)** forming **2 identical antigen-binding sites**; the stem is the **Constant (C) region (Fc)** binding phagocyte receptors and complement.\n- **Four Effector Mechanisms:** (1) **Neutralization** (blocking viral attachment proteins or toxins); (2) **Opsonization** (tagging microbes via Fc stems to accelerate macrophage/neutrophil phagocytosis); (3) **Agglutination / Precipitation** (clumping microbes/soluble antigens for clearance); (4) **Complement activation** (triggering MAC lysis and opsonization).\n- **Rubric:** 2 marks for accurate 4-chain disulfide-linked Fab/Fc structure; 4 marks (1 each) for all four effector mechanisms explained clearly.\n\n### Solution L012-E003 (5 Marks)\n- **Humoral (B cells):** Mature in **red bone marrow**; recognize free intact antigens via BCR; target **extracellular** pathogens/toxins; plasma cells secrete **antibodies**.\n- **Cell-mediated (T cells):** Mature in **thymus**; recognize processed peptides on **MHC** via TCR; target **intracellular** virus-infected cells, tumor cells, and foreign grafts; $CD8^+$ $T_C$ cells release **perforin & granzymes** to induce **apoptosis**.\n- **Why $CD4^+$ loss cripples both arms:** Activated $CD4^+$ helper T cells secrete essential co-stimulatory **cytokines (e.g., IL-2)** needed both for B-cell clonal expansion/antibody class-switching AND for full activation/proliferation of $CD8^+$ cytotoxic T cells.\n- **Rubric:** 3 marks for contrasting humoral vs. cell-mediated across all four criteria; 2 marks for explaining $CD4^+$ helper T-cell cytokine co-stimulation of both B and $CD8^+$ T cells.\n\n### Solution L012-E004 (6 Marks)\n- **(a) Primary vs. Secondary response:** Secondary has a **shorter lag phase** (1–3 days vs. 5–10 days), **10–1,000× higher peak antibody titer**, immediate massive **IgG predominance** (vs. IgM rising first in primary), and **higher antibody affinity / longer persistence** due to memory B cells.\n- **(b) Quantitative decay & classification:** Number of half-lives in 42 days $= 42 / 21 = 2$. Remaining IgG $= 80 \\times (1/2)^2 = 80 / 4 = \\mathbf{20\\text{ }\\mu\\text{g/mL}}$. This is **artificial passive immunity** (immediate but temporary because injected antibodies decay without generating host memory cells). A **tetanus toxoid vaccine (artificial active immunity)** is needed to stimulate the patient's own B and T cells to build long-term immunological memory.\n- **Rubric:** 2 marks for all four primary vs. secondary differences; 2 marks for exact calculation ($20\\text{ }\\mu\\text{g/mL}$ after 2 half-lives); 2 marks for classifying artificial passive immunity and explaining why active toxoid vaccination is required for memory.\n\n### Solution L012-E005 (5 Marks)\n- (i) **Natural passive immunity** (maternal **IgG** crossing placenta).\n- (ii) **Artificial active immunity** (vaccine stimulates host memory B/T cells).\n- (iii) **Artificial passive immunity** (preformed antivenom **IgG**).\n- (iv) **Natural passive immunity** (maternal **secretory IgA** in colostrum/breast milk).\n- (v) **Natural active immunity** (natural infection generates host antibodies + long-term memory).\n- **Rubric:** 1 mark per accurately classified scenario (including IgG for placenta and secretory IgA for breast milk).",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 12: Immunity (Specific Defense)\n\n- **Adaptive (3rd-line) Hallmarks:** **Antigen/epitope specificity**, **diversity**, **immunological memory**, **self/non-self tolerance**.\n- **MHC Presentation:**\n  - **MHC Class I:** All nucleated cells $\\to$ **endogenous** (viral/tumor) peptides $\\to$ **$CD8^+$ cytotoxic T cells**.\n  - **MHC Class II:** Professional **APCs** (dendritic cells, macrophages, B cells) $\\to$ **exogenous** peptides $\\to$ **$CD4^+$ helper T cells**.\n- **Humoral Immunity (B Cells — Bone Marrow):** Targets **extracellular** microbes/toxins. Clonal selection + $T_H$ cytokines $\\to$ **plasma cells** (antibody factories, rich in RER) + **memory B cells**.\n- **Antibody (Ig) Structure:** Y-shaped glycoprotein = **2 Heavy + 2 Light chains** linked by **disulfide bonds**. Tips = **Variable (V / Fab)** antigen-binding sites; Stem = **Constant (C / Fc)** effector region.\n- **5 Ig Classes:**\n  - **IgG:** Most abundant (~75–80%), **ONLY class crossing placenta**, dominates **secondary response**.\n  - **IgM:** Pentamer, **FIRST antibody in primary response**, potent complement activator & agglutinator.\n  - **IgA:** Secretory dimer in **mucosal secretions, tears, saliva, colostrum/breast milk**.\n  - **IgE:** Mast cells/basophils $\\to$ **histamine**, **allergies**, parasitic helminths.\n  - **IgD:** Naive B-cell surface receptor.\n- **4 Antibody Mechanisms (NO direct phagocytosis!):** **Neutralization**, **Opsonization**, **Agglutination/Precipitation**, **Complement activation (MAC)**.\n- **Cell-Mediated Immunity (T Cells — Thymus):** Targets **intracellular** viruses/bacteria, cancer cells, foreign grafts.\n  - **$CD4^+$ Helper T ($T_H$):** MHC-II; secretes cytokines activating **both** B cells & $CD8^+$ T cells.\n  - **$CD8^+$ Cytotoxic T ($T_C$):** MHC-I; kills infected host cells via **perforin + granzymes $\\to$ apoptosis**.\n  - **$T_{\\text{reg}}$:** Maintains self-tolerance.\n- **Primary vs. Secondary Response:** Secondary = shorter lag (1–3 d vs 5–10 d), 10–1,000× higher titer, immediate **IgG** surge, higher affinity.\n- **4 Acquired Modes:** **Natural active** (infection, memory), **Artificial active** (vaccine, memory), **Natural passive** (placental IgG / milk IgA, temporary, NO memory), **Artificial passive** (antivenom/RIG/TIG, temporary, NO memory).",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Humoral (B Cells) vs. Cell-Mediated (T Cells) ka Asal Farq:**\n- **Humoral immunity (B cells):** Khoon aur tissue fluids mein azaad ghoomne wale (**extracellular**) bacteria, free viruses, aur toxins ke khilaf **antibodies** banati hai. Yaad rakhein: antibodies khud bacteria ko khati (phagocytose) NAHI hain—woh unhein **neutralize**, **opsonize** (macrophages ke liye tag), **agglutinate** (ikatha), ya **complement** se todti hain.\n- **Cell-mediated immunity (T cells):** Jo viruses ya cancer **insani cells ke ANDAR** chhup jaate hain, wahan antibodies nahi pohanch saktin. Is liye **$CD8^+$ cytotoxic T cells** un mutasira host cells ko **MHC Class I** par pehchan kar **perforin aur granzymes** se **apoptosis** (controlled cell death) ke zariye khatam karti hain.\n- **$CD4^+$ Helper T cells** dono arms ki commander hain—yehi wajah hai ke HIV mein $CD4^+$ cells kam hone par humoral aur cell-mediated dono systems baith jaate hain.\n\n**2. Active vs. Passive Immunity (Vaccine ka Sab se Aam Exam Trap):**\n- **Active immunity** mein aap ka *apna* immune system antibodies aur **memory cells** banata hai (chahe qudrati infection se ho ya **vaccine** se—is liye **vaccine = Artificial ACTIVE immunity** hai!).\n- **Passive immunity** mein bani-banai (preformed) antibodies bahar se milti hain (maa se placenta ke zariye **IgG** aur doodh mein **IgA**, ya saanp ke kaatne par **antivenom** injection). Is ka faida fori (immediate) hota hai, magar **memory cells nahi bante**, is liye yeh **aarzi (temporary)** hoti hai.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Antigen / Epitope:** Baironi madda jo immune response jagaye / us par woh khaas hissa jahan antibody jurti hai\n- **Opsonization:** Antibodies ke zariye germs par nishan lagana taake macrophages unhein foran nigal sakein\n- **Apoptosis:** Mutasira ya kharab cell ki munazzam khud-kushi (programmed cell death)\n- **Immunological memory:** Pehle hamle ke baad memory cells ka ban'na jo dobara hamle par fori aur tez difaa karein\n- **Autoimmunity:** Self-tolerance tootne ki wajah se immune system ka apne hi jism ke tissues par hamla karna",
+  "flashcards": [
+    {
+      "q": "What are the four defining hallmarks that distinguish adaptive (specific) immunity from innate (non-specific) immunity?",
+      "a": "1. Antigen/epitope specificity; 2. Immense receptor diversity; 3. Long-term immunological memory; 4. Self/non-self tolerance."
+    },
+    {
+      "q": "Compare the cellular distribution, antigen source, and target T-cell subset for MHC Class I versus MHC Class II.",
+      "a": "MHC Class I is on virtually all nucleated cells, displays endogenous (viral/tumor) peptides, and activates CD8+ cytotoxic T cells. MHC Class II is on professional APCs (dendritic cells, macrophages, B cells), displays exogenous (engulfed) peptides, and activates CD4+ helper T cells."
+    },
+    {
+      "q": "Describe the polypeptide structure of a monomeric IgG antibody and the distinct roles of its Fab and Fc regions.",
+      "a": "Y-shaped glycoprotein made of 2 identical heavy (H) chains + 2 identical light (L) chains linked by disulfide bonds. Variable Fab tips form 2 identical antigen-binding sites; the constant Fc stem binds phagocyte Fc receptors and complement."
+    },
+    {
+      "q": "Why is it incorrect to say 'antibodies phagocytose bacteria', and what are the four actual effector mechanisms of antibodies?",
+      "a": "Antibodies are non-cellular proteins, not phagocytes. They act via: (1) Neutralization, (2) Opsonization (tagging for macrophages/neutrophils), (3) Agglutination/precipitation, and (4) Complement activation (MAC lysis)."
+    },
+    {
+      "q": "Match the five immunoglobulin classes (IgG, IgM, IgA, IgE, IgD) to their signature biological roles.",
+      "a": "IgG: most abundant in serum, ONLY class crossing placenta, dominates secondary response. IgM: pentamer, FIRST secreted in primary response, strong complement activator. IgA: secretory dimer in mucus, tears, saliva, breast milk. IgE: mast cells/histamine, allergies, helminths. IgD: naive B-cell surface receptor."
+    },
+    {
+      "q": "Why must the body maintain BOTH humoral (B-cell) and cell-mediated (T-cell) arms of adaptive immunity?",
+      "a": "Humoral antibodies clear extracellular bacteria, free virions, and soluble toxins in fluids, whereas cell-mediated CD8+ T cells eliminate intracellular pathogens hiding inside host cells, tumor cells, and foreign grafts where antibodies cannot enter."
+    },
+    {
+      "q": "Explain the exact mechanism by which a CD8+ cytotoxic T cell destroys a virus-infected host cell.",
+      "a": "After recognizing a viral peptide on MHC Class I, the CD8+ T cell releases perforin (forming pores in the target membrane) and granzymes (entering through pores to trigger caspase-mediated apoptosis)."
+    },
+    {
+      "q": "Why does depletion of CD4+ helper T cells (as in untreated HIV/AIDS) simultaneously cripple both humoral and cell-mediated immunity?",
+      "a": "Activated CD4+ helper T cells secrete essential cytokines (such as IL-2) needed to co-stimulate BOTH B-cell clonal expansion/antibody production AND CD8+ cytotoxic T-cell activation."
+    },
+    {
+      "q": "Why are antibody-secreting plasma cells packed with unusually abundant rough endoplasmic reticulum (RER) and Golgi apparatus?",
+      "a": "Plasma cells synthesize, fold, glycosylate, and export thousands of glycoprotein antibody molecules per second via the RER -> Golgi -> exocytosis secretory pathway."
+    },
+    {
+      "q": "Contrast primary and secondary immune responses across lag time, peak titer, dominant Ig class, and affinity.",
+      "a": "Primary: slow lag (5-10 days), moderate peak, IgM rises first then smaller IgG, lower initial affinity. Secondary: rapid lag (1-3 days), 10-1,000x higher peak, massive immediate IgG surge, higher affinity (memory B cells)."
+    },
+    {
+      "q": "Explain why vaccination is classified as ARTIFICIAL ACTIVE immunity rather than artificial passive immunity.",
+      "a": "A vaccine introduces safe antigen (not preformed antibodies), activating the recipient's OWN B and T cells to manufacture antibodies and long-lived memory cells."
+    },
+    {
+      "q": "Give the two biological routes of NATURAL PASSIVE immunity in human infants and name the exact antibody class transferred in each.",
+      "a": "1. Maternal IgG crossing the placenta before birth; 2. Maternal secretory IgA transferred in colostrum and breast milk after birth. Both are immediate but temporary (no infant memory cells formed)."
+    },
+    {
+      "q": "Why do clinicians give BOTH rabies immunoglobulin (RIG) and rabies vaccine after a high-risk rabid animal bite in an unvaccinated person?",
+      "a": "RIG (artificial passive) provides immediate neutralizing antibodies to block viral spread during the dangerous 1-2 week lag phase while the rabies vaccine (artificial active) stimulates endogenous antibodies and durable memory."
+    },
+    {
+      "q": "How do Natural Killer (NK) cells serve as an innate backup when a virus evades CD8+ cytotoxic T cells by suppressing host MHC Class I?",
+      "a": "While hiding MHC Class I blinds CD8+ T cells, NK cells specifically recognize and induce apoptosis in 'missing-self' host cells that lack normal surface MHC Class I molecules."
+    },
+    {
+      "q": "Distinguish immunodeficiency, autoimmunity, allergy (hypersensitivity), and graft rejection as adaptive immune failure/response modes.",
+      "a": "Immunodeficiency = missing/destroyed adaptive cells (AIDS, SCID); Autoimmunity = broken self-tolerance attacking self-tissues (RA, Type 1 diabetes); Allergy = exaggerated IgE/mast-cell response to harmless allergens; Graft rejection = recipient T-cell attack on mismatched donor MHC."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L012-E001",
+      "outcome_ids": [
+        "O53"
+      ],
+      "prompt": "Compare innate (non-specific) immunity and adaptive (specific) immunity across four core traits (response speed, antigen specificity, immunological memory, and major cellular players), and clearly explain the structural/functional difference between MHC Class I and MHC Class II presentation.",
+      "solution_markdown": "Innate immunity: rapid (minutes-hours), non-specific pattern recognition, no memory, mediated by skin/mucosa, neutrophils, macrophages, NK cells. Adaptive immunity: slower initial onset (days), strict epitope specificity, robust immunological memory, mediated by B and T lymphocytes. MHC Class I is present on virtually all nucleated cells and presents endogenous (viral/tumor) peptides to CD8+ cytotoxic T cells. MHC Class II is restricted mainly to professional APCs (dendritic cells, macrophages, B cells) and presents exogenous (engulfed) peptides to CD4+ helper T cells.",
+      "rubric": [
+        {
+          "criterion": "Accurately compares innate vs. adaptive immunity across speed, specificity, memory, and cells",
+          "marks": 4
+        },
+        {
+          "criterion": "Correctly distinguishes MHC Class I (all nucleated cells, endogenous -> CD8+) from MHC Class II (APCs, exogenous -> CD4+)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L012-E002",
+      "outcome_ids": [
+        "O53"
+      ],
+      "prompt": "Describe the quaternary polypeptide architecture of an IgG antibody molecule (chains, bonds, Fab variable vs. Fc constant regions) and explain the four distinct effector mechanisms by which antibodies eliminate extracellular pathogens without directly performing phagocytosis themselves.",
+      "solution_markdown": "IgG is a Y-shaped glycoprotein consisting of 2 identical heavy (H) chains and 2 identical light (L) chains joined by covalent disulfide bonds (-S-S-). The tips of the two arms contain Variable (V) regions (Fab) forming 2 identical antigen-binding sites; the stem is the Constant (C) region (Fc) mediating effector binding. Four mechanisms: (1) Neutralization (blocking viral attachment or toxin active sites); (2) Opsonization (coating microbes so phagocyte Fc receptors accelerate engulfment); (3) Agglutination/precipitation (cross-linking microbes/antigens into clumps); (4) Complement activation (classical cascade forming MAC lysis pores).",
+      "rubric": [
+        {
+          "criterion": "Describes 2 heavy + 2 light chains, disulfide bonds, variable Fab binding tips, and constant Fc stem",
+          "marks": 2
+        },
+        {
+          "criterion": "Explains all four effector mechanisms accurately (neutralization, opsonization, agglutination/precipitation, complement activation)",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "L012-E003",
+      "outcome_ids": [
+        "O53"
+      ],
+      "prompt": "Contrast humoral immunity (B cells) and cell-mediated immunity (T cells) across maturation organ, antigen recognition mode, primary pathogen compartment targeted, and effector mechanism. Then explain why loss of CD4+ helper T cells impairs both arms simultaneously.",
+      "solution_markdown": "Humoral (B cells): mature in red bone marrow; recognize free intact antigens via BCR; defend against extracellular pathogens and toxins; plasma cells secrete soluble antibodies. Cell-mediated (T cells): mature in thymus; recognize processed peptides bound to MHC via TCR (MHC-restricted); defend against intracellular viruses/bacteria, cancer cells, and foreign grafts; CD8+ cytotoxic T cells release perforin and granzymes to induce target apoptosis. Loss of CD4+ helper T cells removes essential co-stimulatory cytokines (such as IL-2) needed to activate both B cells and CD8+ cytotoxic T cells, crippling both adaptive arms simultaneously.",
+      "rubric": [
+        {
+          "criterion": "Accurately contrasts humoral vs. cell-mediated across maturation, recognition, target compartment, and effectors",
+          "marks": 3
+        },
+        {
+          "criterion": "Explains central orchestrator role of CD4+ helper T-cell cytokines for both B and CD8+ T cells",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L012-E004",
+      "outcome_ids": [
+        "O53"
+      ],
+      "prompt": "(a) Describe the four key kinetic differences between a primary and a secondary antibody response (lag time, peak titer, IgM vs. IgG predominance, and affinity). (b) A patient receives an emergency injection of preformed anti-tetanus IgG achieving 80 ug/mL in serum. Assuming an IgG half-life of 21 days and zero endogenous production, calculate the concentration remaining after 42 days, classify this mode of immunity, and explain why a tetanus toxoid booster vaccine is still required for long-term protection.",
+      "solution_markdown": "(a) Compared with the primary response (lag 5-10 days, moderate peak, IgM first then smaller IgG, lower affinity), the secondary response has a much shorter lag (1-3 days), 10-1,000x higher peak titer, immediate massive IgG predominance, and higher affinity/duration driven by memory B cells. (b) Number of half-lives = 42 / 21 = 2. Remaining IgG = 80 x (1/2)^2 = 80 / 4 = 20 ug/mL. Mode = artificial passive immunity (immediate but temporary, generating no recipient memory cells). A tetanus toxoid vaccine (artificial active immunity) is required so the patient's own immune system produces long-lived memory B and T cells.",
+      "rubric": [
+        {
+          "criterion": "States all four primary vs. secondary kinetic differences accurately",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes exact remaining concentration = 20 ug/mL after 2 half-lives",
+          "marks": 2
+        },
+        {
+          "criterion": "Classifies artificial passive immunity and explains why active toxoid vaccination is required for memory",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L012-E005",
+      "outcome_ids": [
+        "O53"
+      ],
+      "prompt": "Classify each of the following five scenarios into the exact mode of acquired immunity (natural active, artificial active, natural passive, or artificial passive), naming the dominant immunoglobulin class where relevant: (i) a newborn receiving maternal antibodies across the placenta; (ii) a child receiving the polio vaccine; (iii) a hiker injected with snake antivenom serum; (iv) a breastfed infant receiving mucosal antibodies in colostrum; (v) an adult recovering naturally from measles.",
+      "solution_markdown": "(i) Natural passive immunity (maternal IgG crossing placenta); (ii) Artificial active immunity (vaccine induces host memory); (iii) Artificial passive immunity (preformed antivenom IgG); (iv) Natural passive immunity (maternal secretory IgA in colostrum/breast milk); (v) Natural active immunity (natural infection produces host antibodies and durable memory).",
+      "rubric": [
+        {
+          "criterion": "Correctly classifies all five scenarios (1 mark each), including placental IgG and colostral IgA",
+          "marks": 5
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L012-Q001",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which combination of features uniquely distinguishes adaptive (specific, third-line) immunity from innate (non-specific, first- and second-line) defenses?",
+      "option_a": "Immediate activation within seconds using intact skin and stomach acid",
+      "option_b": "Identical response speed and magnitude on every repeated encounter with no memory",
+      "option_c": "Strict epitope specificity, vast receptor diversity, long-term immunological memory, and self/non-self tolerance mediated by B and T lymphocytes",
+      "option_d": "Exclusive reliance on neutrophils and non-specific fever without lymphocyte involvement",
+      "correct_option": "C",
+      "explanation": "C is correct: adaptive immunity is defined by epitope-specific B and T lymphocytes generating clonal diversity, self-tolerance, and long-term immunological memory. A, B, and D describe innate physical barriers or non-specific second-line defenses.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q002",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "On a large foreign viral glycoprotein, what is the specific name of the localized 3D molecular patch that binds directly to an antibody's antigen-binding site?",
+      "option_a": "Epitope (antigenic determinant)",
+      "option_b": "Perforin",
+      "option_c": "Complement membrane attack complex",
+      "option_d": "Histamine",
+      "correct_option": "A",
+      "explanation": "A is correct: an epitope (antigenic determinant) is the exact small region on an antigen recognized by an antibody paratope or lymphocyte receptor. B is a pore-forming cytotoxic T-cell protein. C is a complement lysis complex. D is a mast-cell inflammatory mediator.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q003",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which pairing accurately contrasts the distribution and T-cell partners of MHC Class I and MHC Class II molecules in humans?",
+      "option_a": "MHC Class I is restricted to B cells and activates CD4+ helper T cells; MHC Class II sits on all nucleated cells and activates CD8+ cytotoxic T cells",
+      "option_b": "Both MHC Class I and MHC Class II are found exclusively on mature red blood cells",
+      "option_c": "MHC Class I presents extracellular digested bacteria to antibodies; MHC Class II presents viral RNA directly to platelets",
+      "option_d": "MHC Class I is on virtually all nucleated cells (presenting endogenous peptides to CD8+ cytotoxic T cells), whereas MHC Class II is on professional APCs (presenting exogenous peptides to CD4+ helper T cells)",
+      "correct_option": "D",
+      "explanation": "D is correct: MHC Class I displays intracellular (endogenous) viral or tumor peptides on nucleated cells for CD8+ T-cell inspection, whereas MHC Class II on dendritic cells, macrophages, and B cells displays engulfed exogenous peptides to CD4+ helper T cells. A reverses MHC I and II. B is false (mature human RBCs lack nuclei and MHC). C is biologically inaccurate.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q004",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "In the quaternary structure of a monomeric IgG antibody molecule, what polypeptide chains and covalent bonds maintain its Y-shaped architecture?",
+      "option_a": "Four identical heavy chains linked solely by glycosidic bonds",
+      "option_b": "Two identical heavy (H) chains and two identical light (L) chains linked by covalent disulfide bonds (-S-S-)",
+      "option_c": "One heavy chain and three light chains linked by phosphodiester bonds",
+      "option_d": "Two actin chains and two myosin chains linked by ionic salt bridges",
+      "correct_option": "B",
+      "explanation": "B is correct: every monomeric immunoglobulin consists of 2 identical H chains and 2 identical L chains joined by inter-chain disulfide bridges, with variable (V) Fab tips binding antigen and a constant (C) Fc stem mediating effector functions. A, C, and D misstate antibody protein chemistry.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q005",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which region of an antibody molecule determines its EXACT antigen-binding specificity, and which region determines its immunoglobulin class (e.g., IgG vs. IgA) and ability to bind macrophage Fc receptors?",
+      "option_a": "Constant (Fc) stem determines antigen specificity; Variable (Fab) tips determine antibody class",
+      "option_b": "Disulfide hinge bonds alone bind antigens; carbohydrate chains alone bind complement",
+      "option_c": "Variable (V) regions at the Fab tips determine antigen specificity; Constant (C) regions of the heavy chains (Fc stem) determine class and effector binding",
+      "option_d": "Light chains never participate in antigen binding; only the Fc stem binds epitopes",
+      "correct_option": "C",
+      "explanation": "C is correct: pairing of variable heavy (VH) and variable light (VL) domains at the Fab tips creates unique antigen-binding pockets, while the constant heavy-chain Fc region defines Ig class and effector receptor docking. A reverses Fab and Fc. B and D are structurally false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q006",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which immunoglobulin class is the ONLY human antibody capable of crossing the placenta from mother to fetus to provide natural passive immunity during late pregnancy and early infancy?",
+      "option_a": "IgG",
+      "option_b": "IgM",
+      "option_c": "IgE",
+      "option_d": "IgD",
+      "correct_option": "A",
+      "explanation": "A is correct: monomeric IgG is actively transported across the placenta via neonatal Fc receptors, giving newborns ~3-6 months of maternal passive immunity. B (pentameric IgM) is far too large to cross the placenta. C mediates allergy/helminth defense. D acts as a naive B-cell surface receptor.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q007",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which immunoglobulin class is secreted as a pentamer (10 antigen-binding sites), appears FIRST during a primary immune response, and is exceptionally potent at agglutination and classical complement activation?",
+      "option_a": "IgA",
+      "option_b": "IgM",
+      "option_c": "IgE",
+      "option_d": "IgG",
+      "correct_option": "B",
+      "explanation": "B is correct: pentameric IgM is the first secreted antibody class in a primary response; its 10 Fab sites give high avidity for clumping pathogens and initiating complement. A is a secretory mucosal dimer. C binds mast cells in allergies. D dominates the secondary response.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q008",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which immunoglobulin class is abundant as a secretory dimer in breast milk (colostrum), tears, saliva, and intestinal mucus to prevent pathogens from adhering to mucosal epithelia?",
+      "option_a": "IgD",
+      "option_b": "IgE",
+      "option_c": "IgM",
+      "option_d": "IgA",
+      "correct_option": "D",
+      "explanation": "D is correct: secretory IgA (dimer protected by a secretory component) coats mucosal surfaces and transfers mucosal passive immunity to breastfed infants via colostrum and breast milk. A, B, and C do not serve as the primary secretory mucosal antibody.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q009",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "A patient with severe seasonal pollen allergy experiences rapid nasal swelling and sneezing minutes after pollen inhalation because cross-linked antibodies on mast cells trigger massive histamine release. Which antibody class mediates this reaction?",
+      "option_a": "IgG",
+      "option_b": "IgM",
+      "option_c": "IgE",
+      "option_d": "IgD",
+      "correct_option": "C",
+      "explanation": "C is correct: IgE anchors by its Fc region onto mast cells and basophils; allergen cross-linking triggers degranulation and histamine release (Type I immediate hypersensitivity), and IgE also assists defense against parasitic helminths. A, B, and D do not mediate immediate mast-cell allergic degranulation.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q010",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Why is the statement 'antibodies destroy bacteria by directly phagocytosing them' biologically inaccurate?",
+      "option_a": "Antibodies are non-cellular glycoprotein molecules that cannot engulf cells; instead they neutralize, opsonize (tag for phagocytes), agglutinate, or activate complement to eliminate pathogens",
+      "option_b": "Antibodies can only attack viruses and never bind bacterial surface antigens",
+      "option_c": "Antibodies remain permanently trapped inside the nucleus of red bone marrow stem cells",
+      "option_d": "Antibodies destroy pathogens exclusively by releasing perforin and granzymes",
+      "correct_option": "A",
+      "explanation": "A is correct: phagocytosis is a cellular process performed by macrophages and neutrophils; soluble antibodies accelerate clearance by coating bacteria (opsonization), blocking adhesion/toxins (neutralization), clumping microbes (agglutination), and triggering complement lysis. B and C are false. D describes CD8+ cytotoxic T cells and NK cells.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q011",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Electron microscopy of an activated effector plasma B cell reveals an extraordinarily expanded network of rough endoplasmic reticulum (RER) and Golgi apparatus filling its cytoplasm. What functional specialization explains this ultrastructure?",
+      "option_a": "Active phagocytosis of whole red blood cells inside lysosomes",
+      "option_b": "Continuous high-rate synthesis, folding, glycosylation, and exocytic secretion of thousands of glycoprotein antibody molecules per second",
+      "option_c": "Rapid synthesis of steroid hormones and detoxification of alcohol",
+      "option_d": "Direct synthesis of perforin pores to lyse neighboring B cells",
+      "correct_option": "B",
+      "explanation": "B is correct: antibodies are secreted glycoproteins synthesized on RER ribosomes, modified in the Golgi, and exported via secretory vesicles (connecting Unit 4 endomembrane biology with Unit 12 humoral immunity). A describes macrophages. C describes SER. D describes cytotoxic T cells.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q012",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "How does a CD8+ cytotoxic T cell directly eliminate a human host cell that is actively replicating an intracellular virus?",
+      "option_a": "By secreting pentameric IgM into the bloodstream to engulf the host cell",
+      "option_b": "By converting the infected host cell into a memory B cell",
+      "option_c": "By binding free viral particles floating in plasma without contacting the host cell",
+      "option_d": "By recognizing viral peptides on the infected cell's MHC Class I and releasing perforin and granzymes to induce programmed cell death (apoptosis)",
+      "correct_option": "D",
+      "explanation": "D is correct: CD8+ T cells inspect MHC Class I on host cells; upon binding a foreign viral peptide, they secrete perforin (membrane pores) and granzymes (proteases triggering apoptotic caspases), destroying the viral factory cleanly. A confuses T cells with B cells. B is impossible. C violates MHC restriction.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q013",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "A patient with a rare congenital immunodeficiency lacks functional B lymphocytes completely (agammaglobulinemia) but possesses normal CD4+ and CD8+ T lymphocytes. Compared with an untreated AIDS patient who has lost CD4+ helper T cells, which adaptive defense remains largely intact in the B-cell-deficient patient?",
+      "option_a": "High-titer IgG and IgM antibody secretion against extracellular toxins",
+      "option_b": "Cell-mediated immunity (CD8+ cytotoxic T-cell killing of virus-infected cells)",
+      "option_c": "Placental transfer of endogenous IgG antibodies",
+      "option_d": "Both humoral and cell-mediated immunity are equally absent in both patients",
+      "correct_option": "B",
+      "explanation": "B is correct: because T-cell development in the thymus is unaffected, CD8+ cytotoxic T cells (supported by intact CD4+ helper T cells) still execute cell-mediated defense against intracellular viruses, whereas CD4+ depletion in AIDS collapses both humoral and cell-mediated arms. A and C require B cells/plasma cells. D ignores the intact T-cell compartment.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q014",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Certain herpesviruses evade adaptive immunity by trapping host MHC Class I molecules inside the endoplasmic reticulum so infected cells display virtually no surface MHC Class I. Which adaptive lymphocyte is blinded by this tactic, and which innate lymphocyte serves as a backup to kill 'missing-self' cells?",
+      "option_a": "Blinds B cells; neutrophils serve as the missing-self backup",
+      "option_b": "Blinds CD4+ helper T cells; red blood cells serve as the backup",
+      "option_c": "Blinds CD8+ cytotoxic T cells (which require MHC Class I); Natural Killer (NK) cells detect missing MHC Class I and trigger apoptosis",
+      "option_d": "Blinds plasma cells; regulatory T cells immediately lyse the virus directly",
+      "correct_option": "C",
+      "explanation": "C is correct: CD8+ cytotoxic T cells cannot recognize viral peptides if MHC Class I is absent from the host surface, but innate NK cells carry inhibitory receptors that bind normal MHC Class I—when MHC Class I is missing, inhibition lifts and NK cells induce apoptosis. A, B, and D mismatch lymphocytes and mechanisms.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q015",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Why is the SECONDARY immune response to a previously encountered pathogen dramatically faster and stronger than the PRIMARY immune response?",
+      "option_a": "Long-lived memory B and T cells generated during the primary exposure are already pre-selected and abundant, shortening the lag phase to 1-3 days and triggering a massive, high-affinity IgG surge",
+      "option_b": "The skin becomes ten times thicker after the first infection",
+      "option_c": "The second response uses only non-specific neutrophils without involving B or T cells",
+      "option_d": "The pathogen loses all of its surface epitopes upon second entry into the body",
+      "correct_option": "A",
+      "explanation": "A is correct: immunological memory relies on persistent pools of pre-expanded, affinity-matured memory B and T cells that differentiate rapidly into effectors on re-exposure, producing 10-1,000x higher IgG titers before symptoms emerge. B, C, and D are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q016",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "An adult immunized against Hepatitis B in childhood is re-exposed to Hepatitis B surface antigen 12 years later. Which antibody profile is expected in blood serum within the first 3-5 days?",
+      "option_a": "Zero antibodies for 14 days, followed solely by a tiny IgE spike",
+      "option_b": "A slow primary-style rise dominated exclusively by IgM with no IgG",
+      "option_c": "Complete disappearance of all serum immunoglobulins due to tolerance",
+      "option_d": "A rapid, steep surge of high-affinity anti-HBs IgG antibodies driven by memory B cells",
+      "correct_option": "D",
+      "explanation": "D is correct: vaccination established memory B cells (artificial active immunity); re-exposure triggers a classic secondary response featuring a short lag (1-3 days) and massive high-affinity IgG production. A, B, and C contradict secondary response kinetics.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L012-Q017",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "How is routine childhood measles (MMR) vaccination accurately classified among the four modes of acquired immunity?",
+      "option_a": "Natural active immunity",
+      "option_b": "Artificial passive immunity",
+      "option_c": "Artificial active immunity",
+      "option_d": "Natural passive immunity",
+      "correct_option": "C",
+      "explanation": "C is correct: a vaccine is medically administered (artificial) and introduces modified antigen that stimulates the child's own immune system to manufacture antibodies and durable memory cells (active). A comes from natural infection. B injects preformed antibodies (antivenom/antitoxin). D comes from mother via placenta/milk.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L012-Q018",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "An unvaccinated farmer steps on a rusty nail contaminated with Clostridium tetani spores and receives an immediate injection of preformed human Tetanus Immunoglobulin (TIG) along with a tetanus toxoid vaccine at a separate site. What mode of immunity does EACH injection provide, and why are both given?",
+      "option_a": "Both injections provide artificial passive immunity lasting for life",
+      "option_b": "TIG provides immediate but temporary artificial PASSIVE immunity to neutralize circulating toxin right away, while the toxoid vaccine induces slower, long-lasting artificial ACTIVE immunity with memory cells",
+      "option_c": "TIG provides artificial active immunity, while the toxoid vaccine provides natural passive immunity",
+      "option_d": "Neither injection involves antibodies or lymphocytes",
+      "correct_option": "B",
+      "explanation": "B is correct: preformed TIG immediately neutralizes dangerous tetanospasmin toxin during the 1-2 week window while the toxoid vaccine actively stimulates host B and T cells to build endogenous antibodies and lasting memory. A, C, and D confuse active and passive mechanisms.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L012-Q019",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Why does natural passive immunity acquired by a newborn via maternal placental IgG and breast-milk IgA wane after several months?",
+      "option_a": "Maternal antibodies are gradually catabolized in the infant's body and do NOT stimulate the infant's own B and T cells to produce memory cells",
+      "option_b": "Maternal antibodies permanently destroy the infant's red bone marrow",
+      "option_c": "Infants lose their thymus gland immediately at birth",
+      "option_d": "Placental IgG converts into histamine after 4 weeks",
+      "correct_option": "A",
+      "explanation": "A is correct: passive transfer supplies ready-made proteins (IgG half-life ~21 days) without exposing the infant's lymphocytes to antigen-driven clonal selection, so protection fades as maternal Ig degrades—which is why routine infant immunization schedules begin in early infancy. B, C, and D are physiologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q020",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which statement accurately describes the principle of clonal selection during an adaptive immune response?",
+      "option_a": "An invading pathogen physically molds a single blank lymphocyte into whatever receptor shape is needed after entry",
+      "option_b": "Every single B cell in the body divides indiscriminately whenever any minor infection occurs",
+      "option_c": "Antibodies rewrite the germline DNA of sperm and eggs so offspring are born immune",
+      "option_d": "Millions of distinct lymphocyte clones with unique receptors already exist BEFORE antigen exposure; an entering antigen selectively binds and stimulates expansion ONLY of the matching clone(s)",
+      "correct_option": "D",
+      "explanation": "D is correct: just like Darwinian selection, clonal selection (Burnet) acts on pre-existing receptor diversity generated randomly during lymphocyte maturation—binding of the matching epitope selects that specific clone to proliferate into effectors and memory cells. A is an outdated instructive fallacy. B would waste enormous energy and risk autoimmunity. C is Lamarckian.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q021",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Why do organ transplant recipients require careful donor-recipient tissue matching (HLA/MHC typing) and medical immunosuppression to prevent graft rejection?",
+      "option_a": "Because donor organs contain no blood vessels or capillaries",
+      "option_b": "Because recipient T lymphocytes (especially CD8+ cytotoxic T cells) recognize mismatched donor MHC (HLA) glycoproteins as foreign antigens and mount a cell-mediated attack destroying the graft",
+      "option_c": "Because transplanted kidneys immediately produce snake antivenom against the recipient",
+      "option_d": "Because antibodies dissolve donor bone hydroxyapatite within minutes",
+      "correct_option": "B",
+      "explanation": "B is correct: polymorphic MHC/HLA surface molecules act as each person's immunological self-ID; mismatched donor MHC triggers potent cell-mediated (and antibody-mediated) rejection unless matched and controlled under medical immunosuppression. A, C, and D are biologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q022",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "During clonal expansion, a single antigen-selected naive B lymphocyte undergoes 8 consecutive mitotic divisions without cell loss. How many genetically identical daughter cells with the exact same antigen specificity are present in the expanded clone?",
+      "option_a": "16 cells",
+      "option_b": "64 cells",
+      "option_c": "256 cells",
+      "option_d": "512 cells",
+      "correct_option": "C",
+      "explanation": "C is correct: exponential mitotic doubling gives N = N0 x 2^k = 1 x 2^8 = 256 identical clonal cells (check: 2, 4, 8, 16, 32, 64, 128, 256). A multiplies 2 x 8 = 16 linearly. B equals 2^6. D equals 2^9.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q023",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "What happens biologically when central negative selection in primary lymphoid organs and peripheral regulatory T-cell (Treg) suppression fail to maintain self-tolerance?",
+      "option_a": "Autoimmune disease develops, in which autoreactive antibodies or T lymphocytes attack the body's own healthy cells and tissues (e.g., rheumatoid arthritis or Type 1 diabetes)",
+      "option_b": "The person instantly develops permanent immunity against all future viral mutations",
+      "option_c": "B cells convert into red blood cells to boost oxygen transport",
+      "option_d": "All MHC Class I molecules transform into cellulose fibers",
+      "correct_option": "A",
+      "explanation": "A is correct: failure of self-tolerance permits self-reactive B or T clones to survive and attack normal host tissues, driving autoimmune diseases such as rheumatoid arthritis (synovium) or Type 1 diabetes (pancreatic beta cells). B, C, and D are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q024",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "How does achieving high population-level vaccination coverage (herd immunity) protect vulnerable individuals who cannot themselves be vaccinated (such as young infants or severely immunocompromised patients)?",
+      "option_a": "Vaccinated people transfer live IgG antibodies through exhaled air to unvaccinated neighbors",
+      "option_b": "Vaccines genetically alter mosquito populations so pathogens cannot survive outside humans",
+      "option_c": "Vaccination makes unvaccinated people produce memory B cells without ever encountering antigen",
+      "option_d": "When a high enough proportion of people are immune, transmission chains break down so the pathogen rarely encounters or reaches susceptible unvaccinated individuals",
+      "correct_option": "D",
+      "explanation": "D is correct: herd immunity works epidemiologically by interrupting person-to-person transmission—most contacts of an infected person are already immune, causing outbreaks to die out before reaching vulnerable individuals. A, B, and C are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L012-Q025",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "Which immunological process specifically describes antibody molecules coating the surface of encapsulated bacteria so that macrophages and neutrophils grip the exposed Fc regions and engulf the bacteria much more efficiently?",
+      "option_a": "Apoptosis",
+      "option_b": "Opsonization",
+      "option_c": "Clonal deletion",
+      "option_d": "Autoimmunity",
+      "correct_option": "B",
+      "explanation": "B is correct: opsonization ('making tasty' for phagocytes) occurs when IgG antibodies (and complement C3b) coat slippery bacterial capsules, providing Fc handles for phagocyte Fc receptors. A is programmed cell death. C removes self-reactive lymphocytes. D is attack on self-tissues.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L012-Q026",
+      "outcome_ids": [
+        "O53"
+      ],
+      "stem": "A traveler receives intravenous passive IgG antivenom yielding a serum concentration of 200 ug/mL. Assuming an IgG biological half-life of 21 days and no endogenous antibody synthesis, what serum concentration remains after 63 days?",
+      "option_a": "100 ug/mL",
+      "option_b": "50 ug/mL",
+      "option_c": "25 ug/mL",
+      "option_d": "200 ug/mL (stays permanently constant)",
+      "correct_option": "C",
+      "explanation": "C is correct: 63 days / 21 days = 3 half-lives. Concentration remaining = 200 x (1/2)^3 = 200 / 8 = 25 ug/mL (stepwise: Day 0 = 200 -> Day 21 = 100 -> Day 42 = 50 -> Day 63 = 25 ug/mL). A corresponds to 1 half-life (21 d). B corresponds to 2 half-lives (42 d). D wrongly assumes passive antibodies never decay.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 12: Immunity — Outcome 12.1 (exact PDF page number pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/42-2-adaptive-immune-response",
+      "title": "OpenStax Biology 2e — Chapter 42: The Immune System (Sections 42.2–42.4)",
+      "locator": "Sections 42.2 (Adaptive Immune Response, MHC I/II, T & B Cells), 42.3 (Antibody Structure, Classes & Effector Mechanisms), and 42.4 (Disruptions: Immunodeficiency, Allergy, Autoimmunity)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.who.int/news-room/questions-and-answers/item/vaccines-and-immunization-what-is-vaccination",
+      "title": "World Health Organization (WHO) — Vaccines, Immunization, and Herd Immunity Overview",
+      "locator": "How Vaccines Work, Active vs. Passive Immunization, and Herd Immunity sections",
+      "role": "clinical_guideline",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locator for Unit 12 (Outcome 12.1) inside S3 requires direct full-PDF inspection.",
+    "External teaching/clinical references T1 and T2 were not live-browsed in this turn (checked_on is null); verify URLs and latest WHO vaccination overview wording during editorial review.",
+    "Clinical immunology references (rabies/tetanus passive+active prophylaxis concept, allergy, autoimmunity, immunodeficiency, and transplant rejection) require qualified medical/faculty review before publication.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}

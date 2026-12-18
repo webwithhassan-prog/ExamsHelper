@@ -1,0 +1,798 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L010",
+  "unit_number": 10,
+  "title": "Unit 10: Inheritance",
+  "outcome_ids": [
+    "O42",
+    "O43",
+    "O44",
+    "O45",
+    "O46",
+    "O47",
+    "O48"
+  ],
+  "prerequisites": [
+    "Structure of eukaryotic chromosomes, sister chromatids, homologous chromosome pairs, and human karyotype (2n = 46: 22 pairs of autosomes + XX/XY sex chromosomes) from Unit 4.",
+    "A gene occupies a locus and can encode a functional RNA or a polypeptide.",
+    "Stages of meiosis, especially homologous chromosome pairing (synapsis) in Prophase I, independent alignment at Metaphase I, and separation of homologs at Anaphase I.",
+    "Basic probability arithmetic (fractions, percentages, product rule for independent events, and sum rule for mutually exclusive events)."
+  ],
+  "objectives": [
+    "Associate classical inheritance ratios with Mendel's Law of Segregation and test-cross analysis, map Mendelian laws directly to meiotic chromosome behavior, and distinguish Mendelian dominance from incomplete dominance and codominance (O42).",
+    "Explain and apply Mendel's Law of Independent Assortment using a dihybrid cross, fork-line/probability rules, and explicit validity conditions (O43).",
+    "Define gene linkage, linkage groups, and meiotic crossing over (Prophase I non-sister chromatid exchange at chiasmata) (O44).",
+    "Explain how complete and incomplete gene linkage counter independent assortment, compute recombination frequencies and map distances (centimorgans), distinguish cis vs. trans arrangements, and explain the 50% recombination ceiling (O45).",
+    "Define sex determination (XX/XY), hemizygosity, and sex-linked inheritance (X-linked recessive, X-linked dominant, and Y-linked/holandric traits) (O46, O47).",
+    "Analyze X-linked recessive inheritance of human hemophilia (Factors VIII and IX) across all parental mating combinations and multi-generational pedigrees, distinguishing conditional sex-specific probabilities from unconditional offspring probabilities (O48)."
+  ],
+  "notes_markdown": "> Classroom model: crosses assume ordinary XX/XY transmission, equal sex probabilities, specified genotypes, no new variants or mosaicism, and the stated penetrance/viability assumptions. Tables predict genotypes; a heterozygous female is not guaranteed to be symptom-free.\n\n# Unit 10: Inheritance\n\n## 1. Associating Inheritance Patterns with Mendel's Laws (Outcome O42)\n\nGregor Mendel (1866) established particulate inheritance by hybridizing pure-breeding garden peas (*Pisum sativum*). Unlike the older \"blending\" idea, Mendel inferred discrete hereditary factors; later genetics connected genes and alleles to loci on chromosomes.\n\n### Core Genetic Terminology\n- **Genotype vs. Phenotype:** Genotype is the genetic constitution of an organism (e.g., $TT$, $Tt$, $tt$); phenotype is the observable physical, biochemical, or physiological expression (e.g., tall vs. dwarf).\n- **Homozygous vs. Heterozygous:** Identical alleles at a locus ($TT$ or $tt$) = homozygous; two different alleles ($Tt$) = heterozygous.\n- **Dominant vs. Recessive:** Under complete dominance, one dominant allele ($T$) masks the phenotypic expression of the recessive allele ($t$) in a heterozygote ($Tt$).\n\n### Mendel's First Law: Law of Segregation\n**Statement:** The two alleles of a gene pair separate (segregate) cleanly during gamete formation so that each gamete receives only **one allele** from each pair, with equal probability ($50\\%\\ T$, $50\\%\\ t$ in a $Tt$ heterozygote).\n\n- **Meiotic mechanism (WHY it works):** Alleles of a single gene sit at corresponding loci on **homologous chromosomes**. During **Anaphase I of meiosis**, homologous chromosomes are pulled to opposite poles, separating the two alleles into distinct gametes.\n- **Monohybrid Cross ($TT \\times tt \\to F_1: 100\\%\\ Tt \\to F_2$):**\n  - **$F_2$ Phenotypic ratio:** **$3:1$** ($3/4$ dominant : $1/4$ recessive).\n  - **$F_2$ Genotypic ratio:** **$1:2:1$** ($1/4\\ TT : 2/4\\ Tt : 1/4\\ tt$).\n- **Test Cross (Diagnosing an Unknown Dominant Phenotype):** To determine whether a tall plant is $TT$ or $Tt$, cross it with a **homozygous recessive tester ($tt$)**.\n  - If $TT \\times tt \\implies 100\\%$ tall ($Tt$).\n  - If $Tt \\times tt \\implies$ **$1:1$** ratio ($50\\%$ tall $Tt$ : $50\\%$ dwarf $tt$).\n\n### Recognizing Non-Mendelian Dominance Patterns (Brief Contrast)\nNot every single-gene trait yields a $3:1$ $F_2$ phenotypic ratio, even though Mendel's segregation of alleles still operates cleanly:\n- **Incomplete Dominance:** Heterozygote shows an *intermediate* phenotype (e.g., red $RR \\times$ white $rr$ snapdragons or *Mirabilis jalapa* $\\to$ pink $Rr$; $F_2$ phenotypic AND genotypic ratio both become **$1:2:1$**).\n- **Codominance & Multiple Alleles:** Both alleles express fully and simultaneously in the heterozygote (e.g., human **ABO blood group**, controlled by 3 alleles $I^A, I^B, i$ at one locus: $I^A$ and $I^B$ are codominant, producing Type AB blood with both A and B surface carbohydrate antigens, while both are completely dominant over $i$).\n\n---\n\n## 2. Law of Independent Assortment (Outcome O43)\n\n**Statement:** When two or more pairs of contrasting traits are studied together in a cross, the alleles of one gene segregate **independently** of the alleles of another gene during gamete formation—so every possible combination of alleles appears in gametes with equal frequency.\n\n- **Meiotic mechanism (WHY it works):** Non-homologous chromosome pairs align **randomly and independently** at the equatorial plate during **Metaphase I of meiosis**. Whether the maternal copy of Chromosome 1 goes to the left or right pole has zero influence on which pole receives the maternal copy of Chromosome 2.\n- **Model conditions:** Unlinked loci assort independently under ordinary Mendelian assumptions. Distant loci on one chromosome can show approximately 50% recombination and appear unlinked in a two-point cross; 50 cM is not a sharp cutoff.\n\n### Classic Example: Pea Seed Shape and Seed Color\n- **Traits:** Round ($R$) dominant over wrinkled ($r$); Yellow ($Y$) dominant over green ($y$).\n- **Parental ($P_1$):** Pure-breeding round yellow ($RRYY$) $\\times$ pure-breeding wrinkled green ($rryy$).\n- **$F_1$ Generation:** $100\\%$ dihybrid round yellow ($RrYy$).\n- **$F_1$ Gametes (equal $1/4$ probability each):** $RY$, $Ry$, $rY$, $ry$.\n- **$F_2$ Generation ($RrYy \\times RrYy$) — Probability Method (Faster than a 16-box grid!):**\n  Because the two loci assort independently, apply the **product rule** ($P(A \\text{ and } B) = P(A) \\times P(B)$) to two separate monohybrid crosses ($Rr \\times Rr$ and $Yy \\times Yy$):\n  - **Round, Yellow ($R\\_Y\\_$):** $\\frac{3}{4} \\times \\frac{3}{4} = \\mathbf{\\frac{9}{16}}$\n  - **Round, Green ($R\\_yy$):** $\\frac{3}{4} \\times \\frac{1}{4} = \\mathbf{\\frac{3}{16}}$\n  - **Wrinkled, Yellow ($rrY\\_$):** $\\frac{1}{4} \\times \\frac{3}{4} = \\mathbf{\\frac{3}{16}}$\n  - **Wrinkled, Green ($rryy$):** $\\frac{1}{4} \\times \\frac{1}{4} = \\mathbf{\\frac{1}{16}}$\n  - **Classic Dihybrid $F_2$ Phenotypic Ratio:** **$9:3:3:1$** (with 9 distinct genotypes).\n- **Dihybrid Test Cross ($RrYy \\times rryy$):** Because the $rryy$ tester supplies only $ry$ gametes, offspring phenotypes directly mirror the $F_1$ gamete ratio: **$1:1:1:1$** ($25\\%$ $RrYy$ : $25\\%$ $Rryy$ : $25\\%$ $rrYy$ : $25\\%$ $rryy$).\n\n---\n\n## 3. Gene Linkage and Crossing Over (Outcomes O44, O45)\n\n### A. Definitions (Outcome O44)\n- **Gene Linkage:** The physical tendency of two or more genes located **close together on the same chromosome** to be inherited together as a unit during meiosis rather than assorting independently.\n- **Linkage Group:** All genes residing on a single chromosome. Because homologous chromosomes carry the same loci, the number of linkage groups in an organism equals its **haploid chromosome number ($n$)** (in humans, **23 linkage groups** in females [22 autosomal pairs + X]; males carry 24 distinct chromosome types [22 autosomal pairs + X + Y]).\n- **Crossing Over (Meiotic Recombination):** The physical, reciprocal exchange of corresponding chromosomal segments between **non-sister chromatids of homologous chromosomes** during **Prophase I (specifically pachytene)** of meiosis at X-shaped crossover points called **chiasmata**.\n  - *Critical precision point:* Exchange between *sister* chromatids of the same replicated chromosome swaps identical DNA sequences and produces **no new genetic combinations**; only **non-sister chromatid** exchange creates recombinant gametes.\n\n### B. How Gene Linkage Counters Independent Assortment & How Crossing Over Modifies Ratios (Outcome O45)\nConsider a dihybrid test cross ($AaBb \\times aabb$) where alleles $A$ and $B$ sit on one homolog and $a$ and $b$ sit on the other (**coupling / *cis* arrangement**, written $AB/ab$):\n\n| Scenario | Gametes Produced by $AB/ab$ | Test-Cross Offspring Ratio ($AB/ab \\times ab/ab$) | Recombinant Frequency (RF) |\n|---|---|---|---|\n| **Independent Assortment** *(different chromosomes)* | Equal: $25\\%\\ AB, 25\\%\\ ab, 25\\%\\ Ab, 25\\%\\ aB$ | **$1:1:1:1$** ($50\\%$ parental, $50\\%$ recombinant) | $50\\%$ |\n| **Complete Linkage** *(same chromosome, zero crossing over)* | **Parental ONLY:** $50\\%\\ AB, 50\\%\\ ab$ | **$1:1$** ($100\\%$ parental, $0\\%$ recombinant; $F_2$ self-cross gives **$3:1$** instead of $9:3:3:1$) | $0\\%$ |\n| **Incomplete Linkage** *(same chromosome + crossing over)* | Excess parentals ($>25\\%$ each $AB, ab$) + fewer recombinants ($<25\\%$ each $Ab, aB$) | **Deviates sharply from $1:1:1:1$:** large majority parental ($>50\\%$), minority recombinant ($<50\\%$) | $0\\% < \\text{RF} < 50\\%$ |\n\n*(Note on phase: In the **repulsion / trans arrangement** [$Ab/aB$], the abundant parental offspring are $Ab$ and $aB$, while the rarer recombinant offspring are $AB$ and $ab$.)*\n\n```mermaid\nflowchart TD\n  P[Dihybrid Cis Heterozygote AB / ab enters Meiosis] --> NC[No Crossover between A and B loci -> 4 Parental Gametes: AB, AB, ab, ab]\n  P --> CO[Single Crossover between Non-Sister Chromatids in Prophase I -> 2 Parental AB, ab + 2 Recombinant Ab, aB]\n  NC --> R[Test Cross x ab/ab: Parental phenotypes > 50%; Recombinant phenotypes < 50%]\n  CO --> R\n```\n\n### C. Recombination Frequency, Genetic Mapping, and the 50% Ceiling\nAlfred Sturtevant (working in T. H. Morgan's lab) realized that the farther apart two linked genes lie on a chromosome, the higher the probability that a random crossover will occur between them:\n\n$$\\text{Recombination Frequency (RF)} = \\frac{\\text{Number of recombinant offspring}}{\\text{Total number of offspring}} \\times 100\\%$$\n\n- **Map Unit:** **$1\\%$ recombination frequency $= 1\\text{ map unit (m.u.)} = 1\\text{ centimorgan (cM)}$** (valid for short genetic intervals where double crossovers are negligible).\n- **Recombination frequency versus map distance:** Under the standard model with random chromatid participation and no segregation or viability bias, expected two-point recombination frequency approaches a maximum of 50%. Multiple crossovers can restore parental combinations, hiding exchanges; map distance can exceed 50 cM even though expected RF cannot. A finite observed sample may exceed 50% by chance. One single crossover involves two of four chromatids, but that fact alone is not a proof for every multiple-crossover configuration.\n\n---\n\n## 4. Sex-Linkage and Inheritance of Sex-Linked Traits (Outcomes O46, O47)\n\n### A. Human Sex Determination & Hemizygosity (Outcome O46)\nHumans (and *Drosophila*) use the **XX–XY chromosomal sex-determination system**:\n- **Females ($44 + XX$):** Homogametic (every egg carries one **X** chromosome).\n- **Males ($44 + XY$):** Heterogametic (50% of sperm carry **X**, 50% carry **Y** $\\implies$ the **sperm determines the biological sex** of the zygote).\n- **Sex-Linked Genes:** Genes located on the sex chromosomes (X or Y). The human X chromosome is large (~800–900 protein-coding genes, mostly unrelated to sex anatomy), whereas the Y chromosome is tiny (~50–70 genes, notably ***SRY*** triggering testis development).\n- **Hemizygosity (Key Reason Males Are Disproportionately Affected):** Most X-linked loci have **no corresponding allele on the Y chromosome**. Consequently, males carry only **one copy** of every X-linked gene (**hemizygous**). A single recessive allele ($X^a Y$) is immediately expressed phenotypically in males, whereas the simple fully recessive classroom model assigns the affected female genotype $X^a X^a$; actual expression can occur in heterozygous females.\n\n### B. Patterns of Sex-Linked Inheritance (Outcome O47)\nThomas Hunt Morgan (1910) demonstrated X-linkage using **white-eyed *Drosophila***: crossing a red-eyed female with a white-eyed male gave different $F_1/F_2$ sex-specific results than the **reciprocal cross** (white-eyed female $\\times$ red-eyed male)—unlike autosomal genes, where reciprocal crosses give identical offspring ratios.\n\n| Sex-Linked Mode | Hallmarks & Transmission Rules | Representative Examples |\n|---|---|---|\n| **X-Linked Recessive** | 1. Much more common in **males** than females.<br>2. **NO father-to-son transmission** (fathers pass Y to sons, X to daughters).<br>3. **Crisscross inheritance:** Affected father ($X^a Y$) passes $X^a$ to **100% of his daughters** (obligate carriers), who pass it to **50% of their sons**.<br>4. Affected female ($X^a X^a$) MUST have an affected father and at least a carrier mother, and passes the trait to **100% of her sons**. | **Hemophilia A & B**, **Red-green color blindness**, Duchenne muscular dystrophy, white eyes in *Drosophila* |\n| **X-Linked Dominant** | 1. **NO father-to-son transmission**.<br>2. Affected father ($X^A Y$) transmits the trait to **100% of his daughters** and **0% of his sons**.<br>3. Affected heterozygous mother ($X^A X^a$) transmits it to **50% of sons and 50% of daughters**. | Hypophosphatemic (vitamin D-resistant) rickets |\n| **Y-Linked (Holandric)** | 1. Exclusively in **males**.<br>2. Affected father transmits the trait to **100% of his sons** and **0% of his daughters**. | *SRY* (testis-determining factor), Y-linked male fertility loci |\n\n---\n\n## 5. X-Linked Recessive Inheritance of Hemophilia (Outcome O48)\n\n### A. Biological Basis of Hemophilia\n**Hemophilia** is a hereditary blood-clotting disorder in which blood fails to form stable fibrin clots normally, leading to prolonged bleeding after minor injuries, easy bruising, and spontaneous internal joint/muscle bleeds (*hemarthroses*). *(Educational scope note: Diagnosis and clotting-factor replacement protocols require specialized hematology supervision.)*\n- **Hemophilia A (~80–85% of cases):** Deficiency of **Clotting Factor VIII** (*F8* gene on X chromosome) — **X-linked recessive**.\n- **Hemophilia B (~15–20% of cases):** Deficiency of **Clotting Factor IX** (*F9* gene on X chromosome) — **X-linked recessive**.\n- *(Precision distinction: **Hemophilia C** is Factor XI deficiency and is **autosomal recessive**, NOT X-linked!)*\n\n### B. Genotypes & Complete Mating Analysis\nLet $X^H =$ normal clotting factor allele (dominant) and $X^h =$ defective hemophilia allele (recessive).\n- **Females:** $X^H X^H$ (normal non-carrier), $X^H X^h$ (**heterozygous carrier**; factor levels and bleeding vary, and some heterozygous females have hemophilia), $X^h X^h$ (**affected hemophilic female** — viable, though rare).\n- **Males:** $X^H Y$ (normal male), $X^h Y$ (**affected hemophilic male** — males can NEVER be unaffected carriers of an X-linked recessive allele!).\n\n| Parental Cross | Daughters' Genotypes & Phenotypes | Sons' Genotypes & Phenotypes | Key Diagnostic Takeaway |\n|---|---|---|---|\n| **1. Normal Female ($X^H X^H$) $\\times$ Hemophilic Male ($X^h Y$)** | **100% $X^H X^h$** (all **obligate carriers**) | **100% $X^H Y$** (all normal; **0% affected**) | Proves **no father-to-son transmission**; sets up crisscross skipping of a generation |\n| **2. Carrier Female ($X^H X^h$) $\\times$ Normal Male ($X^H Y$)** *(Most common clinical scenario)* | $50\\%\\ X^H X^H$ (normal)<br>$50\\%\\ X^H X^h$ (carrier)<br>**0% affected** | $50\\%\\ X^H Y$ (normal)<br>**$50\\%\\ X^h Y$ (affected)** | **50% of sons** are affected; **25% of ALL children** are hemophilic sons |\n| **3. Carrier Female ($X^H X^h$) $\\times$ Hemophilic Male ($X^h Y$)** | $50\\%\\ X^H X^h$ (carrier)<br>**$50\\%\\ X^h X^h$ (affected female!)** | $50\\%\\ X^H Y$ (normal)<br>**$50\\%\\ X^h Y$ (affected male)** | Demonstrates how a **hemophilic female** arises (affected father + carrier mother) |\n| **4. Hemophilic Female ($X^h X^h$) $\\times$ Normal Male ($X^H Y$)** | **100% $X^H X^h$** (all obligate carriers) | **100% $X^h Y$** (**100% of sons affected**) | Every son inherits his sole X chromosome from his mother |\n\n---\n\n## 6. Worked Examples\n\n### Worked Example 1: Recombination Frequency, Gene Phase, and Mapping in *Drosophila*\n**Problem:** In *Drosophila melanogaster*, grey body ($B$) is dominant over black body ($b$), and normal wings ($V$) are dominant over vestigial wings ($v$). A dihybrid female fly ($BbVv$) is test-crossed with a homozygous recessive black, vestigial fly ($bbvv$), yielding **1,000 offspring**:\n- Grey body, normal wings: **415**\n- Black body, vestigial wings: **405**\n- Grey body, vestigial wings: **92**\n- Black body, normal wings: **88**\n\n(a) Determine whether these genes assort independently or are linked. (b) Identify the parental vs. recombinant classes and the allele arrangement (*cis* vs. *trans*) in the dihybrid parent. (c) Calculate the recombination frequency and map distance in centimorgans (cM).\n\n**Step-by-Step Solution:**\n1. **Test for independent assortment:** Under independent assortment ($1:1:1:1$), 1,000 test-cross offspring would split into ~**250 : 250 : 250 : 250**. The observed ratio ($415:405:92:88$) deviates massively from $1:1:1:1$, supporting **linkage under the assumed equal viability and Mendelian segregation model** (with incomplete linkage due to crossing over).\n2. **Identify parental vs. recombinant classes and phase:**\n   - The two abundant classes (**415 grey-normal** + **405 black-vestigial** $= \\mathbf{820\\text{ parental}}$) represent original non-crossover gametes ($BV$ and $bv$). Therefore, the dihybrid parent is in the **coupling (*cis*) arrangement ($BV/bv$)**.\n   - The two rare classes (**92 grey-vestigial** + **88 black-normal** $= \\mathbf{180\\text{ recombinant}}$) represent crossover gametes ($Bv$ and $bV$).\n   - *Total check:* $820 + 180 = 1,000$. Exact!\n3. **Calculate RF and map distance:**\n   $$\\text{RF} = \\frac{92 + 88}{1000} \\times 100\\% = \\frac{180}{1000} \\times 100\\% = \\mathbf{18.0\\%}$$\n   - Assuming undetected multiple crossovers are negligible, approximate map distance between the loci $\\approx$ \\mathbf{18.0\\text{ cM (map units)}}$.\n\n### Worked Example 2: Multi-Generation Hemophilia Pedigree & Conditional vs. Unconditional Probability\n**Problem:** A phenotypically normal woman whose **father had hemophilia A** (and whose mother is stipulated to have genotype $X^H X^H$; absence of family history alone does not establish this) marries a **normal man ($X^H Y$)**.\n(a) Determine the woman's exact genotype with justification.\n(b) Calculate: (i) the probability that their **first child** (sex unknown) will be a **hemophilic boy**; (ii) the probability that if their first child is a **boy**, he will have hemophilia; (iii) the probability that their **first daughter** will be a carrier.\n(c) Now consider an edge case: what if this same woman instead married a **hemophilic man ($X^h Y$)**? What percentage of their **daughters** would be expected to have hemophilia?\n\n**Step-by-Step Solution:**\n1. **Woman's genotype:** Her father was $X^h Y$ and necessarily gave her his sole X chromosome ($X^h$); her normal homozygous mother ($X^H X^H$) gave her $X^H$. Thus, she is an **obligate carrier ($X^H X^h$)** with $100\\%$ certainty.\n2. **Cross ($X^H X^h \\times X^H Y$):** Four equally likely offspring outcomes ($1/4$ each): $X^H X^H$ (normal girl), $X^H X^h$ (carrier girl), $X^H Y$ (normal boy), $X^h Y$ (hemophilic boy).\n   - **(i) First child (sex unknown) is a hemophilic boy:** $P(\\text{boy and } X^h) = \\frac{1}{2} \\times \\frac{1}{2} = \\mathbf{\\frac{1}{4} = 25\\%}$.\n   - **(ii) Conditional probability — GIVEN the child is a boy:** Restrict the sample space to sons only ($X^H Y$ vs. $X^h Y$): $P(\\text{hemophilia} \\mid \\text{boy}) = \\mathbf{\\frac{1}{2} = 50\\%}$. *(Common exam trap: never confuse \"25% of all children\" with \"50% of sons\"!)*\n   - **(iii) Given the child is a daughter, carrier probability:** Restrict sample space to daughters ($X^H X^H$ vs. $X^H X^h$): $P(\\text{carrier} \\mid \\text{daughter}) = \\mathbf{\\frac{1}{2} = 50\\%}$ (and $0\\%$ affected daughters).\n3. **Edge case ($X^H X^h \\times X^h Y$):** Daughters inherit $X^h$ from their father ($100\\%$) and either $X^H$ ($50\\%$) or $X^h$ ($50\\%$) from their carrier mother $\\implies 50\\%\\ X^H X^h$ (carrier) and **$50\\%\\ X^h X^h$ (hemophilic daughters)**.\n\n---\n\n## 7. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Mendel's Law of Independent Assortment applies to every pair of genes in the genome.\"\n   - **Why it is wrong:** It applies **to unlinked loci under the stated model; distant loci on one chromosome may appear unlinked without a sharp 50 cM cutoff. Closely **linked genes** on the same chromosome travel together and violate the $9:3:3:1$ and $1:1:1:1$ ratios.\n2. **Misconception:** \"Crossing over occurs between *sister* chromatids during Metaphase I.\"\n   - **Why it is wrong:** Crossing over occurs during **Prophase I (pachytene)** between **non-sister chromatids** of paired homologous chromosomes. Sister chromatids are identical copies; swapping segments between them creates zero genetic recombination.\n3. **Misconception:** \"If two linked genes are very far apart, their recombination frequency can reach 80% or 100%.\"\n   - **Correction:** Expected two-point RF approaches 50% under standard assumptions, whereas map distance can exceed 50 cM and finite-sample RF can exceed 50% by chance.\n4. **Misconception:** \"Females can never have hemophilia (or $X^h X^h$ is always embryonic lethal).\"\n   - **Why it is wrong:** Hemophilic females ($X^h X^h$) are rare—because they require an affected father ($X^h Y$) AND a carrier/affected mother—but they **are viable** and biologically possible.\n5. **Misconception:** \"An affected father with hemophilia passes the condition to 50% of his sons.\"\n   - **Why it is wrong:** A father passes his **Y chromosome** to all of his sons and his **$X^h$ chromosome** to all of his daughters. Therefore, **father-to-son transmission of an X-linked trait is 0%**.\n6. **Misconception:** \"In a cross between a carrier mother ($X^H X^h$) and a normal father ($X^H Y$), the chance of a son having hemophilia is 25%.\"\n   - **Why it is wrong:** Always read the denominator! **25%** is the probability that an unborn child (of unknown sex) is a hemophilic son ($1/2 \\text{ male} \\times 1/2\\ X^h$), whereas **50%** is the probability that a **son** has hemophilia.\n\n### Precision notes\n- Chiasmata become visibly apparent after the recombination exchanges of prophase I. Sister chromatids are assumed identical in the elementary comparison; this is not an absolute statement about every chromatid after mutation or recombination.\n- Human and Drosophila XX/XY chromosome patterns do not imply identical mechanisms of sex determination. X/Y pseudoautosomal loci are exceptions to simple X-only inheritance rules.\n- All-tall offspring in a small test cross do not prove homozygosity: a heterozygote can produce that sample by chance.\n- The 9:3:3:1 phenotype ratio additionally assumes complete dominance at both loci, no epistasis and equal viability.\n- Female hemophilia is not limited to the two-variant genotype; the simple pedigree model must not be used to infer individual clinical status.\n",
+  "practice_markdown": "## Practice and Worked Solutions\n\nOriginal self-assessment rubrics, not official PMDC marking schemes.\n\n### L010-E001\nIn garden peas, round seeds (R) are dominant to wrinkled (r), and yellow cotyledons (Y) are dominant to green (y); the two loci lie on different chromosomes. Using independent probability multiplication (without drawing a full 16-box grid), determine the expected phenotypic ratio and the exact probability of genotype Rryy from the cross RrYy x Rryy.\n\n**Solution:** Split into independent loci: Rr x Rr -> 3/4 round (1/4 RR, 1/2 Rr), 1/4 wrinkled (rr); Yy x yy -> 1/2 yellow (Yy), 1/2 green (yy). Using the product rule: Round-yellow = 3/4 x 1/2 = 3/8; Round-green = 3/4 x 1/2 = 3/8; Wrinkled-yellow = 1/4 x 1/2 = 1/8; Wrinkled-green = 1/4 x 1/2 = 1/8 -> phenotypic ratio 3 : 3 : 1 : 1 (sum = 8/8 = 1). Exact genotype Rryy = P(Rr) x P(yy) = 1/2 x 1/2 = 1/4 (25%).\n\n**Rubric:**\n- Correctly separates monohybrid probabilities for Rr x Rr and Yy x yy (1 marks)\n- Applies product rule to obtain exact 3:3:1:1 phenotypic ratio (3/8, 3/8, 1/8, 1/8) (2 marks)\n- Computes exact probability of genotype Rryy = 1/4 (25%) (2 marks)\n\n### L010-E002\nContrast the expected offspring phenotypic ratios of a dihybrid test cross (AaBb x aabb, assuming cis AB/ab) under three conditions: (a) genes A and B on different chromosomes, (b) complete linkage on the same chromosome, and (c) incomplete linkage with crossing over. Specify the exact meiotic stage and chromatid pair involved in crossing over.\n\n**Solution:** (a) Different chromosomes (independent assortment): 1:1:1:1 (25% each of AaBb, Aabb, aaBb, aabb). (b) Complete linkage (no crossing over): 1:1 (50% AaBb : 50% aabb, 0% recombinants). (c) Incomplete linkage (with crossing over): excess parental phenotypes (>50% combined AaBb + aabb) and smaller equal proportions of recombinants (<50% combined Aabb + aaBb). Crossing over occurs during Prophase I (pachytene) of meiosis strictly between non-sister chromatids of paired homologous chromosomes at chiasmata.\n\n**Rubric:**\n- Correctly gives 1:1:1:1 for independent assortment (1 marks)\n- Correctly gives 1:1 parental-only for complete linkage (1 marks)\n- Correctly describes >50% parental and <50% recombinant split for incomplete linkage (1 marks)\n- Specifies Prophase I (pachytene) and non-sister chromatids of homologous chromosomes (2 marks)\n\n### L010-E003\nA test cross of a purple-flowered, long-pollen heterozygous sweet pea (PpLl x ppll) yields 800 progeny: 344 purple-long, 336 red-round, 62 purple-round, and 58 red-long. (a) Identify the parental and recombinant classes and determine whether the PpLl parent was in cis (coupling) or trans (repulsion) phase. (b) Calculate the recombination frequency and map distance in centimorgans (cM). Estimate map distance assuming undetected multiple crossovers are negligible.\n\n**Solution:** (a) Parental classes (abundant): 344 purple-long + 336 red-round = 680. Recombinant classes (rare): 62 purple-round + 58 red-long = 120 (total check: 680 + 120 = 800). Because both dominant alleles (P and L) travel together in the parental gametes, the heterozygote is in cis (coupling) phase (PL/pl). (b) RF = (120 / 800) x 100% = 15.0% -> approximate map distance = 15.0 cM under the stated assumption.\n\n**Rubric:**\n- Identifies parentals (680) and recombinants (120) correctly (1 marks)\n- Deduces cis (coupling) arrangement PL/pl correctly (1 marks)\n- Computes RF = 15.0% and approximate distance 15.0 cM under the stated assumption (2 marks)\n\n### L010-E004\nThree linked loci have additive genetic map distances A-B = 12 cM, B-C = 5 cM and A-C = 17 cM. Determine their order and distinguish the standard expected two-point RF ceiling from genetic map distance and finite-sample observations.\n\n**Solution:** B lies between A and C: A-B-C or C-B-A, since 12 + 5 = 17. Under the standard model with random chromatid participation and no segregation or viability bias, expected two-point recombination frequency approaches a maximum of 50%. Multiple crossovers can restore parental combinations, hiding exchanges; map distance can exceed 50 cM even though expected RF cannot. A finite observed sample may exceed 50% by chance. One single crossover involves two of four chromatids, but that fact alone is not a proof for every multiple-crossover configuration.\n\n**Rubric:**\n- Determines exact linear order A-B-C (or C-B-A) with additive justification (12 + 5 = 17) (2 marks)\n- Distinguishes expected RF approaching 50%, hidden multiple exchanges, map distance and sampling variation (2 marks)\n\n### L010-E005\nA phenotypically normal couple has a baby boy diagnosed with Hemophilia A (Factor VIII deficiency). Neither parent has hemophilia. (a) Deduce the exact genotypes of both parents and explain why males are far more frequently affected than females. (b) Calculate the probability that their next child (sex unknown) will be an affected boy, AND the probability that if their next child is a girl, she will be a carrier. (c) Why can the boy's father NOT have been the source of his son's X^h allele? For this classroom calculation, assume no de novo variants or mosaicism, an asymptomatic heterozygous mother, ordinary XX/XY transmission and equal sex probabilities. Clinical carrier status requires testing.\n\n**Solution:** (a) Father is normal -> X^H Y. The affected son (X^h Y) inherited Y from his father and X^h from his phenotypically normal mother -> mother is a carrier (X^H X^h). Males are affected much more often because they are hemizygous (one X chromosome), so one X^h allele causes disease, while female clinical expression varies; heterozygous females may also have bleeding symptoms. (b) From X^H X^h x X^H Y: probability that the next child (sex unknown) is an affected boy = 1/4 (25%); conditional probability that a daughter is a carrier (X^H X^h out of X^H X^H and X^H X^h) = 1/2 (50%). (c) A father always transmits his Y chromosome to his sons and his X chromosome solely to his daughters, so father-to-son X-linked transmission is impossible.\n\n**Rubric:**\n- Deduces parental genotypes (X^H X^h mother, X^H Y father) and explains male hemizygosity (2 marks)\n- Computes 25% (next child is affected boy) and 50% (if girl, she is a carrier) cleanly (2 marks)\n- Explains zero father-to-son transmission via Y-chromosome inheritance (1 marks)",
+  "cheat_sheet_markdown": "## Revision: Inheritance\n- Segregation: alleles separate through meiosis. Complete-dominance monohybrid model gives 3:1 phenotype and 1:2:1 genotype ratios.\n- Independent assortment: unlinked loci; 9:3:3:1 additionally assumes no epistasis and equal viability.\n- Linked test cross: identify parental phase, then RF = recombinants / total. Short-interval map distance is approximately RF percent in cM; multiple crossovers cause underestimation.\n- Expected RF approaches 50% under the standard model; map distance can exceed 50 cM. Observed samples can fluctuate above 50%. There is no sharp 50 cM independence threshold.\n- Cis AB/ab; trans Ab/aB. Non-sister homologous chromatids exchange during prophase I.\n- Ordinary non-pseudoautosomal X inheritance has no direct paternal X-to-son transmission. Genotype predictions do not guarantee female symptom status.\n- Hemophilia A: factor VIII; B: factor IX. Heterozygous females can bleed or have hemophilia. Confirm clinical status rather than inferring it from a simple pedigree.\n- Carrier-mother/nonvariant-father model: variant inherited by half of sons and half of daughters; affected-son probability among all offspring is 1/4 with equal sex probabilities.\n",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Independent Assortment vs. Gene Linkage aur Crossing Over:**\n- Mendel ka **Law of Independent Assortment** ($9:3:3:1$ ya test cross mein $1:1:1:1$) sirf tab kaam karta hai jab do genes **alag alag chromosomes** par hon.\n- Agar do genes **aik hi chromosome par qareeb** hon (**gene linkage**), toh woh aapas mein jur kar aik saath agli nasl mein jaate hain. Agar crossing over bilkul na ho (**complete linkage**), toh test cross mein $1:1:1:1$ ke bajaye sirf **$1:1$ parental** offspring bante hain.\n- Meiosis ke **Prophase I (pachytene)** mein homologous chromosomes ki **non-sister chromatids** ke darmiyan hisson ka tabadla (**crossing over**) naye recombinant combinations banata hai. Jitna zyada do genes ke darmiyan fasla hoga, utni zyada recombination frequency ($1\\% = 1\\text{ cM}$) hogi—magar observed RF kabhi **$50\\%$ se upar nahi ja sakti**.\n\n**2. Hemophilia aur X-Linked Recessive ke 3 Golden Rules:**\n- **Rule 1 (Hemizygosity):** Mardon ($XY$) mein sirf aik X chromosome hota hai, is liye sirf aik kharab allele ($X^h Y$) se hi hemophilia ho jati hai—mard kabhi normal \"carrier\" nahi ho sakte.\n- **Rule 2 (Baap se Bete ko NAHI):** Baap apne bete ko hamesha **Y chromosome** deta hai aur apni betiyon ko **X chromosome** deta hai. Is liye X-linked hemophilia (ya color blindness) **baap se seedha bete mein kabhi muntaqil nahi hoti**—yeh baap se carrier beti aur phir nawase mein jati hai (**crisscross inheritance**).\n- **Rule 3 (25% vs. 50% ka Exam Trap):** Agar maa carrier ($X^H X^h$) aur baap normal ($X^H Y$) ho, toh **beton (sons) mein se 50%** ko hemophilia ka khatra hai, jabke **kul bachon (all children) mein se 25%** hemophilic bete hone ka imkan hai. Sawal dhyan se parhein ke \"son\" poocha hai ya \"child\"!\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Independent assortment:** Mukhtalif chromosomes par mojood genes ka gamete ban'te waqt aik doosre se azaadana taqseem hona\n- **Gene linkage:** Aik hi chromosome par qareeb mojood genes ka aik saath wirasat mein muntaqil hona\n- **Crossing over:** Prophase I mein homologous chromosomes ki non-sister chromatids ke darmiyan DNA tukron ka tabadla\n- **Hemizygous:** Mard ($XY$) mein X-linked gene ki sirf aik copy hona\n- **Crisscross inheritance:** X-linked khasoosiyat ka baap se beti (carrier) aur phir beti se bete (nawase) mein muntaqil hona\n\n### Zaroori durusti\n50 cM independent assortment ka fixed cutoff nahi. Expected RF aam model mein 50% ke qareeb jata hai; sample mein chance se zyada aa sakta hai. Aik hemophilia variant wali aurat ko bhi bleeding ya hemophilia ho sakti hai. Pedigree ke classroom assumptions clinical diagnosis nahi hain.\n",
+  "flashcards": [
+    {
+      "q": "Which specific meiotic event provides the physical chromosomal basis for Mendel's Law of Segregation versus Law of Independent Assortment?",
+      "a": "Law of Segregation = separation of homologous chromosomes during Anaphase I. Law of Independent Assortment = random, independent alignment of non-homologous bivalents at the equator during Metaphase I."
+    },
+    {
+      "q": "What is a test cross, and what ratios does it yield for a monohybrid heterozygote (Tt) versus an independently assorting dihybrid (RrYy)?",
+      "a": "Crossing an individual of dominant phenotype with a homozygous recessive tester. Monohybrid (Tt x tt) yields 1:1; independently assorting dihybrid (RrYy x rryy) yields 1:1:1:1."
+    },
+    {
+      "q": "Under what exact chromosomal condition does Mendel's Law of Independent Assortment hold valid?",
+      "a": "Unlinked loci assort independently. Distant linked loci may show approximately 50% RF; there is no universal 50 cM cutoff."
+    },
+    {
+      "q": "How does the F2 phenotypic ratio of incomplete dominance differ from complete dominance, and how does human ABO blood group illustrate codominance?",
+      "a": "Incomplete dominance gives a 1:2:1 F2 phenotypic ratio (intermediate heterozygote) instead of 3:1. In ABO blood groups, alleles I^A and I^B are codominant so I^A I^B expresses both A and B antigens fully on RBCs."
+    },
+    {
+      "q": "Define gene linkage and explain how to determine the number of linkage groups in a species.",
+      "a": "Gene linkage is the tendency of genes close together on the same chromosome to be inherited together. The number of linkage groups equals the haploid chromosome number n (in humans: 23 in females; 24 distinct chromosome types in males including X and Y)."
+    },
+    {
+      "q": "At which exact meiotic stage and between which chromatids does genetic crossing over occur?",
+      "a": "During Prophase I (pachytene) of meiosis, strictly between NON-SISTER chromatids of paired homologous chromosomes at chiasmata."
+    },
+    {
+      "q": "How does COMPLETE linkage versus INCOMPLETE linkage alter the 1:1:1:1 ratio of a dihybrid test cross (cis AB/ab x ab/ab)?",
+      "a": "Complete linkage yields 1:1 (100% parental AB and ab, 0% recombinants). Incomplete linkage (with crossing over) yields excess parentals (>50% combined) and a smaller equal proportion of recombinants (<50% combined)."
+    },
+    {
+      "q": "State the formula for recombination frequency (RF) and its relationship to centimorgans (cM).",
+      "a": "RF (%) = (Number of recombinant offspring / Total offspring) x 100%. For short intervals, 1% RF = 1 centimorgan (cM) = 1 map unit."
+    },
+    {
+      "q": "How do expected recombination frequency, map distance and observed sample frequency differ?",
+      "a": "Under the standard model with random chromatid participation and no segregation or viability bias, expected two-point recombination frequency approaches a maximum of 50%. Multiple crossovers can restore parental combinations, hiding exchanges; map distance can exceed 50 cM even though expected RF cannot. A finite observed sample may exceed 50% by chance. One single crossover involves two of four chromatids, but that fact alone is not a proof for every multiple-crossover configuration."
+    },
+    {
+      "q": "Distinguish cis (coupling) from trans (repulsion) phase in a linked dihybrid heterozygote.",
+      "a": "Cis (coupling, AB/ab) places both dominant alleles on one homolog and both recessives on the other; trans (repulsion, Ab/aB) places one dominant and one recessive allele on each homolog."
+    },
+    {
+      "q": "Why are X-linked recessive traits such as hemophilia and red-green color blindness far more frequent in males than in females?",
+      "a": "XY individuals have one copy at most non-pseudoautosomal X-linked loci. Heterozygous females can also show clinical effects, including hemophilia; two variant copies are not required for all female disease."
+    },
+    {
+      "q": "Why is father-to-son transmission IMPOSSIBLE for any X-linked trait (dominant or recessive)?",
+      "a": "A father always transmits his Y chromosome to his sons and his X chromosome exclusively to his daughters; a son's sole X chromosome always comes from his mother."
+    },
+    {
+      "q": "Distinguish the molecular clotting-factor defects in Hemophilia A, Hemophilia B, and Hemophilia C.",
+      "a": "Hemophilia A (~80-85%) = Factor VIII deficiency (X-linked recessive); Hemophilia B (~15-20%) = Factor IX deficiency (X-linked recessive); Hemophilia C = Factor XI deficiency (autosomal recessive, NOT X-linked)."
+    },
+    {
+      "q": "In a cross between a carrier mother (X^H X^h) and a normal father (X^H Y), distinguish the chance of a SON having hemophilia from the chance that an UNBORN CHILD (sex unknown) is a hemophilic son.",
+      "a": "Given the child is a son: 50% (1/2). For an unborn child of unknown sex being a hemophilic son: 25% (1/4 = 1/2 male x 1/2 X^h)."
+    },
+    {
+      "q": "Under a no-new-variant XX/XY model, which parents can produce an X^h X^h daughter?",
+      "a": "Her father MUST be hemophilic (X^h Y) AND her mother MUST be either a carrier (X^H X^h) or affected (X^h X^h). This genotype model does not describe every cause of female hemophilia."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L010-E001",
+      "outcome_ids": [
+        "O42",
+        "O43"
+      ],
+      "prompt": "In garden peas, round seeds (R) are dominant to wrinkled (r), and yellow cotyledons (Y) are dominant to green (y); the two loci lie on different chromosomes. Using independent probability multiplication (without drawing a full 16-box grid), determine the expected phenotypic ratio and the exact probability of genotype Rryy from the cross RrYy x Rryy.",
+      "solution_markdown": "Split into independent loci: Rr x Rr -> 3/4 round (1/4 RR, 1/2 Rr), 1/4 wrinkled (rr); Yy x yy -> 1/2 yellow (Yy), 1/2 green (yy). Using the product rule: Round-yellow = 3/4 x 1/2 = 3/8; Round-green = 3/4 x 1/2 = 3/8; Wrinkled-yellow = 1/4 x 1/2 = 1/8; Wrinkled-green = 1/4 x 1/2 = 1/8 -> phenotypic ratio 3 : 3 : 1 : 1 (sum = 8/8 = 1). Exact genotype Rryy = P(Rr) x P(yy) = 1/2 x 1/2 = 1/4 (25%).",
+      "rubric": [
+        {
+          "criterion": "Correctly separates monohybrid probabilities for Rr x Rr and Yy x yy",
+          "marks": 1
+        },
+        {
+          "criterion": "Applies product rule to obtain exact 3:3:1:1 phenotypic ratio (3/8, 3/8, 1/8, 1/8)",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes exact probability of genotype Rryy = 1/4 (25%)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L010-E002",
+      "outcome_ids": [
+        "O43",
+        "O44",
+        "O45"
+      ],
+      "prompt": "Contrast the expected offspring phenotypic ratios of a dihybrid test cross (AaBb x aabb, assuming cis AB/ab) under three conditions: (a) genes A and B on different chromosomes, (b) complete linkage on the same chromosome, and (c) incomplete linkage with crossing over. Specify the exact meiotic stage and chromatid pair involved in crossing over.",
+      "solution_markdown": "(a) Different chromosomes (independent assortment): 1:1:1:1 (25% each of AaBb, Aabb, aaBb, aabb). (b) Complete linkage (no crossing over): 1:1 (50% AaBb : 50% aabb, 0% recombinants). (c) Incomplete linkage (with crossing over): excess parental phenotypes (>50% combined AaBb + aabb) and smaller equal proportions of recombinants (<50% combined Aabb + aaBb). Crossing over occurs during Prophase I (pachytene) of meiosis strictly between non-sister chromatids of paired homologous chromosomes at chiasmata.",
+      "rubric": [
+        {
+          "criterion": "Correctly gives 1:1:1:1 for independent assortment",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly gives 1:1 parental-only for complete linkage",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly describes >50% parental and <50% recombinant split for incomplete linkage",
+          "marks": 1
+        },
+        {
+          "criterion": "Specifies Prophase I (pachytene) and non-sister chromatids of homologous chromosomes",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L010-E003",
+      "outcome_ids": [
+        "O44",
+        "O45"
+      ],
+      "prompt": "A test cross of a purple-flowered, long-pollen heterozygous sweet pea (PpLl x ppll) yields 800 progeny: 344 purple-long, 336 red-round, 62 purple-round, and 58 red-long. (a) Identify the parental and recombinant classes and determine whether the PpLl parent was in cis (coupling) or trans (repulsion) phase. (b) Calculate the recombination frequency and map distance in centimorgans (cM). Estimate map distance assuming undetected multiple crossovers are negligible.",
+      "solution_markdown": "(a) Parental classes (abundant): 344 purple-long + 336 red-round = 680. Recombinant classes (rare): 62 purple-round + 58 red-long = 120 (total check: 680 + 120 = 800). Because both dominant alleles (P and L) travel together in the parental gametes, the heterozygote is in cis (coupling) phase (PL/pl). (b) RF = (120 / 800) x 100% = 15.0% -> approximate map distance = 15.0 cM under the stated assumption.",
+      "rubric": [
+        {
+          "criterion": "Identifies parentals (680) and recombinants (120) correctly",
+          "marks": 1
+        },
+        {
+          "criterion": "Deduces cis (coupling) arrangement PL/pl correctly",
+          "marks": 1
+        },
+        {
+          "criterion": "Computes RF = 15.0% and approximate distance 15.0 cM under the stated assumption",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L010-E004",
+      "outcome_ids": [
+        "O45"
+      ],
+      "prompt": "Three linked loci have additive genetic map distances A-B = 12 cM, B-C = 5 cM and A-C = 17 cM. Determine their order and distinguish the standard expected two-point RF ceiling from genetic map distance and finite-sample observations.",
+      "solution_markdown": "B lies between A and C: A-B-C or C-B-A, since 12 + 5 = 17. Under the standard model with random chromatid participation and no segregation or viability bias, expected two-point recombination frequency approaches a maximum of 50%. Multiple crossovers can restore parental combinations, hiding exchanges; map distance can exceed 50 cM even though expected RF cannot. A finite observed sample may exceed 50% by chance. One single crossover involves two of four chromatids, but that fact alone is not a proof for every multiple-crossover configuration.",
+      "rubric": [
+        {
+          "criterion": "Determines exact linear order A-B-C (or C-B-A) with additive justification (12 + 5 = 17)",
+          "marks": 2
+        },
+        {
+          "criterion": "Distinguishes expected RF approaching 50%, hidden multiple exchanges, map distance and sampling variation",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L010-E005",
+      "outcome_ids": [
+        "O46",
+        "O47",
+        "O48"
+      ],
+      "prompt": "A phenotypically normal couple has a baby boy diagnosed with Hemophilia A (Factor VIII deficiency). Neither parent has hemophilia. (a) Deduce the exact genotypes of both parents and explain why males are far more frequently affected than females. (b) Calculate the probability that their next child (sex unknown) will be an affected boy, AND the probability that if their next child is a girl, she will be a carrier. (c) Why can the boy's father NOT have been the source of his son's X^h allele? For this classroom calculation, assume no de novo variants or mosaicism, an asymptomatic heterozygous mother, ordinary XX/XY transmission and equal sex probabilities. Clinical carrier status requires testing.",
+      "solution_markdown": "(a) Father is normal -> X^H Y. The affected son (X^h Y) inherited Y from his father and X^h from his phenotypically normal mother -> mother is a carrier (X^H X^h). Males are affected much more often because they are hemizygous (one X chromosome), so one X^h allele causes disease, while female clinical expression varies; heterozygous females may also have bleeding symptoms. (b) From X^H X^h x X^H Y: probability that the next child (sex unknown) is an affected boy = 1/4 (25%); conditional probability that a daughter is a carrier (X^H X^h out of X^H X^H and X^H X^h) = 1/2 (50%). (c) A father always transmits his Y chromosome to his sons and his X chromosome solely to his daughters, so father-to-son X-linked transmission is impossible.",
+      "rubric": [
+        {
+          "criterion": "Deduces parental genotypes (X^H X^h mother, X^H Y father) and explains male hemizygosity",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes 25% (next child is affected boy) and 50% (if girl, she is a carrier) cleanly",
+          "marks": 2
+        },
+        {
+          "criterion": "Explains zero father-to-son transmission via Y-chromosome inheritance",
+          "marks": 1
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L010-Q001",
+      "outcome_ids": [
+        "O42"
+      ],
+      "stem": "Which specific chromosomal event during meiosis provides the physical cellular basis for Mendel's Law of Segregation?",
+      "option_a": "Replication of DNA during the S phase of interphase",
+      "option_b": "Fusion of a haploid sperm nucleus with a haploid egg nucleus",
+      "option_c": "Separation of homologous chromosomes to opposite poles during Anaphase I",
+      "option_d": "Formation of a cell plate by Golgi vesicles during plant cytokinesis",
+      "correct_option": "C",
+      "explanation": "C is correct: the two alleles of a gene sit on homologous chromosomes, which pull apart to opposite poles during Anaphase I of meiosis so each gamete receives only one allele from the pair. A copies chromosomes into sister chromatids. B restores diploidy at fertilization. D divides plant cytoplasm.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q002",
+      "outcome_ids": [
+        "O42"
+      ],
+      "stem": "A tall pea plant (dominant phenotype) is crossed with a homozygous dwarf pea plant (tt) to determine its genotype. Out of 200 offspring, 102 are tall and 98 are dwarf. What is this cross called, and what was the genotype of the tall parent?",
+      "option_a": "Test cross; the tall parent was heterozygous (Tt)",
+      "option_b": "Test cross; the tall parent was homozygous dominant (TT)",
+      "option_c": "Dihybrid self-cross; the tall parent was homozygous recessive (tt)",
+      "option_d": "Reciprocal sex-linked cross; the tall parent was hemizygous",
+      "correct_option": "A",
+      "explanation": "A is correct: crossing an unknown dominant individual with a homozygous recessive tester (tt) is a test cross; the observed ~1:1 ratio (102:98) proves the tall parent produced equal T and t gametes and was heterozygous (Tt). B would produce 100% tall offspring. C and D misidentify the cross type.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q003",
+      "outcome_ids": [
+        "O42"
+      ],
+      "stem": "In a standard Mendelian monohybrid cross between two heterozygous purple-flowered pea plants (Pp x Pp) showing complete dominance, what are the expected F2 phenotypic and genotypic ratios respectively?",
+      "option_a": "Phenotypic 1:2:1; Genotypic 3:1",
+      "option_b": "Phenotypic 1:1; Genotypic 1:1",
+      "option_c": "Phenotypic 9:3:3:1; Genotypic 1:2:1",
+      "option_d": "Phenotypic 3:1; Genotypic 1:2:1",
+      "correct_option": "D",
+      "explanation": "D is correct: Pp x Pp produces 1/4 PP : 2/4 Pp : 1/4 pp (genotypic 1:2:1); because PP and Pp both show the dominant purple phenotype under complete dominance, the phenotypic ratio is 3:1. A swaps phenotypic and genotypic ratios. B is a heterozygote test cross. C is a dihybrid phenotypic ratio.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q004",
+      "outcome_ids": [
+        "O42"
+      ],
+      "stem": "A human individual with blood group AB (genotype I^A I^B) displays both A and B carbohydrate antigens simultaneously on red blood cells, whereas a pink-flowered F1 snapdragon (Rr) shows an intermediate blend between red and white. Which pair of inheritance patterns do these two examples represent?",
+      "option_a": "AB blood group = complete dominance; pink snapdragon = gene linkage",
+      "option_b": "AB blood group = codominance (within a multiple-allele system); pink snapdragon = incomplete dominance",
+      "option_c": "AB blood group = X-linked recessive; pink snapdragon = codominance",
+      "option_d": "Both examples represent complete Mendelian dominance with a 3:1 F2 phenotypic ratio",
+      "correct_option": "B",
+      "explanation": "B is correct: in codominance (I^A I^B), both alleles express fully and distinctly at the same time, whereas in incomplete dominance (Rr), the heterozygote expresses an intermediate blended phenotype (giving a 1:2:1 F2 phenotypic ratio). A, C, and D misclassify these non-Mendelian dominance patterns.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q005",
+      "outcome_ids": [
+        "O43"
+      ],
+      "stem": "Which meiotic event physically accounts for Mendel's Law of Independent Assortment between two genes located on different chromosomes?",
+      "option_a": "Attachment of sister chromatids at a single centromere during S phase",
+      "option_b": "Tight linkage of genes within the same nucleolus",
+      "option_c": "Random, independent orientation of non-homologous chromosome pairs (bivalents) along the metaphase plate during Metaphase I",
+      "option_d": "Elimination of the Y chromosome during oogenesis",
+      "correct_option": "C",
+      "explanation": "C is correct: each homologous pair aligns independently of every other homologous pair at the Metaphase I equator, generating all combinations of maternal and paternal non-homologous chromosomes in gametes with equal probability. A, B, and D do not explain independent assortment.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q006",
+      "outcome_ids": [
+        "O43"
+      ],
+      "stem": "In Mendel's classic dihybrid cross between two heterozygous round-yellow pea plants (RrYy x RrYy, where R and Y assort independently), what fraction of the F2 progeny is expected to be WRINKLED and YELLOW?",
+      "option_a": "3/16",
+      "option_b": "9/16",
+      "option_c": "1/16",
+      "option_d": "6/16",
+      "correct_option": "A",
+      "explanation": "A is correct: P(wrinkled, rr) = 1/4 and P(yellow, Y_) = 3/4; by the product rule, P(rrY_) = 1/4 x 3/4 = 3/16. B (9/16) is round-yellow. C (1/16) is wrinkled-green. D (6/16) adds round-green and wrinkled-yellow together.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q007",
+      "outcome_ids": [
+        "O43"
+      ],
+      "stem": "If two genes R and Y assort completely independently, what phenotypic ratio is expected in the offspring of the dihybrid test cross RrYy x rryy?",
+      "option_a": "9 : 3 : 3 : 1",
+      "option_b": "1 : 1 : 1 : 1",
+      "option_c": "3 : 1",
+      "option_d": "1 : 2 : 1",
+      "correct_option": "B",
+      "explanation": "B is correct: the RrYy parent forms 4 equally frequent gametes (RY, Ry, rY, ry) and the rryy tester forms only ry, giving equal 1/4 proportions (1:1:1:1) of all four phenotypes. A is the F2 self-cross ratio (RrYy x RrYy). C and D are monohybrid F2 ratios.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q008",
+      "outcome_ids": [
+        "O43"
+      ],
+      "stem": "Genes A and B reside on separate autosomal chromosomes. In the cross AaBb x Aabb, what exact fraction of the offspring is expected to have the genotype AAbb?",
+      "option_a": "1/16",
+      "option_b": "1/4",
+      "option_c": "3/8",
+      "option_d": "1/8",
+      "correct_option": "D",
+      "explanation": "D is correct: evaluate each independent locus separately—from Aa x Aa, P(AA) = 1/4; from Bb x bb, P(bb) = 1/2. Multiplying independent probabilities gives P(AAbb) = 1/4 x 1/2 = 1/8 (12.5%). A applies to AaBb x AaBb (1/4 x 1/4). B gives P(Aabb). C gives P(A_bb).",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q009",
+      "outcome_ids": [
+        "O43"
+      ],
+      "stem": "Under which chromosomal condition does Mendel's Law of Independent Assortment FAIL to produce a 9:3:3:1 F2 ratio?",
+      "option_a": "When the two genes lie close together on the same chromosome (gene linkage)",
+      "option_b": "When the two genes lie on two completely different non-homologous autosomes",
+      "option_c": "When both parents are true-breeding homozygotes at separate chromosomal loci",
+      "option_d": "When meiosis proceeds normally with random Metaphase I bivalent orientation",
+      "correct_option": "A",
+      "explanation": "A is correct: physically linked genes located close together on the same chromosome tend to segregate together as a unit during Anaphase I, violating independent assortment and distorting 9:3:3:1 (and 1:1:1:1) ratios. B, C, and D describe conditions where independent assortment holds.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q010",
+      "outcome_ids": [
+        "O44"
+      ],
+      "stem": "What is a 'linkage group' in genetics, and how many linkage groups exist in a normal human female (2n = 46, XX)?",
+      "option_a": "All genes located inside mitochondria; 46 linkage groups",
+      "option_b": "All dominant alleles across the entire genome; 2 linkage groups",
+      "option_c": "All genes located on a single chromosome; 23 linkage groups (equal to the haploid chromosome number n)",
+      "option_d": "All genes that assort independently; 92 linkage groups",
+      "correct_option": "C",
+      "explanation": "C is correct: every chromosome constitutes one linkage group of physically linked loci; because homologous chromosomes share the same loci, linkage groups equal the haploid number n = 23 in human females (22 autosomal pairs + X; males carry 24 distinct chromosomes counting both X and Y). A, B, and D misdefine linkage groups.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q011",
+      "outcome_ids": [
+        "O44"
+      ],
+      "stem": "During which exact meiotic stage, and between which specific chromatids, does genetic crossing over occur?",
+      "option_a": "Anaphase II; between sister chromatids of a single chromosome",
+      "option_b": "Prophase I (pachytene); between non-sister chromatids of paired homologous chromosomes at chiasmata",
+      "option_c": "Metaphase of mitosis; between non-homologous chromosomes",
+      "option_d": "Telophase I; between mitochondrial DNA and nuclear DNA",
+      "correct_option": "B",
+      "explanation": "B is correct: reciprocal DNA exchange occurs during Prophase I (pachytene) of meiosis at chiasmata strictly between non-sister chromatids of synapsed homologous chromosomes. A (sister chromatids in Anaphase II) creates no recombination. C describes an abnormal translocation, not normal crossing over. D is biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q012",
+      "outcome_ids": [
+        "O44"
+      ],
+      "stem": "Why does an exchange of equal chromosomal segments between two SISTER chromatids of the same replicated chromosome fail to produce recombinant gametes?",
+      "option_a": "Because sister chromatids are located on different non-homologous chromosomes",
+      "option_b": "Because sister chromatids contain RNA instead of DNA",
+      "option_c": "Because sister chromatids are destroyed immediately during Prophase I",
+      "option_d": "Because sister chromatids are genetically identical copies synthesized during S phase, so swapping matching pieces leaves the exact same allele combination on both chromatids",
+      "correct_option": "D",
+      "explanation": "D is correct: sister chromatids carry identical maternal (or identical paternal) allele sequences; only swapping segments between NON-SISTER chromatids (one maternal, one paternal) creates new recombinant allele combinations. A, B, and C are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q013",
+      "outcome_ids": [
+        "O45"
+      ],
+      "stem": "Two genes A and B are COMPLETELY LINKED (zero crossing over ever occurs between them) in the cis (coupling) arrangement AB/ab. What phenotypic ratio is expected in a test cross (AB/ab x ab/ab)?",
+      "option_a": "1 : 1 : 1 : 1 (equal parentals and recombinants)",
+      "option_b": "9 : 3 : 3 : 1",
+      "option_c": "3 : 1 (dominant to recessive)",
+      "option_d": "1 : 1 (50% AB parental phenotype : 50% ab parental phenotype, with 0% recombinants)",
+      "correct_option": "D",
+      "explanation": "D is correct: with complete linkage (0% crossing over), AB/ab produces ONLY parental gametes (50% AB and 50% ab), so the test cross yields a 1:1 parental-only ratio instead of 1:1:1:1. A occurs under independent assortment. B is an independently assorting F2 self-cross. C is the F2 self-cross (not test cross) ratio of complete coupling linkage.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q014",
+      "outcome_ids": [
+        "O45"
+      ],
+      "stem": "A dihybrid test cross (AaBb x aabb) produces 1,000 progeny distributed as follows: 440 A_B_, 440 aabb, 60 A_bb, and 60 aaB_. What is the recombination frequency and estimated genetic map distance between genes A and B? Use the short-interval approximation that undetected multiple crossovers are negligible.",
+      "option_a": "6.0% (6.0 cM)",
+      "option_b": "88.0% (88.0 cM)",
+      "option_c": "12.0% (12.0 cM)",
+      "option_d": "50.0% (50.0 cM)",
+      "correct_option": "C",
+      "explanation": "C is correct: the two rare recombinant classes total 60 + 60 = 120 out of 1,000 progeny (check: 440 + 440 + 60 + 60 = 1,000). RF = (120 / 1,000) x 100% = 12.0%, corresponding to a genetic map distance of 12.0 cM (map units). A counts only one of the two recombinant classes. B gives the parental percentage (88%). D assumes independent assortment.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q015",
+      "outcome_ids": [
+        "O45"
+      ],
+      "stem": "A test cross between a dihybrid (AaBb) and aabb yields 1,000 offspring: 425 A_bb, 415 aaB_, 82 A_B_, and 78 aabb. What was the allelic phase of the AaBb parent, and what is the recombination frequency?",
+      "option_a": "Cis (coupling, AB/ab); RF = 84.0%",
+      "option_b": "Trans (repulsion, Ab/aB); RF = 16.0%",
+      "option_c": "Cis (coupling, AB/ab); RF = 16.0%",
+      "option_d": "Unlinked (independent assortment); RF = 50.0%",
+      "correct_option": "B",
+      "explanation": "B is correct: the two abundant parental classes are A_bb (425) and aaB_ (415) (= 840), proving one homolog carried Ab and the other carried aB—the trans (repulsion) phase (Ab/aB). The two rare recombinant classes are A_B_ (82) + aabb (78) = 160, giving RF = (160 / 1,000) x 100% = 16.0%. A and C misread parental vs. recombinant classes. D ignores the strong deviation from 250:250:250:250.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q016",
+      "outcome_ids": [
+        "O45"
+      ],
+      "stem": "Under the standard unbiased two-point linkage model, why does expected recombination frequency approach 50% even when map distance continues to increase?",
+      "option_a": "Multiple exchanges can restore parental combinations; at long distances parental and recombinant marker combinations approach equal expected frequencies",
+      "option_b": "Because chromosomes physically break in half if two genes are farther than 50 cM apart",
+      "option_c": "Because crossing over occurs only in males and never in females",
+      "option_d": "Because 50% of all gametes die automatically whenever crossing over happens",
+      "correct_option": "A",
+      "explanation": "Under the standard model with random chromatid participation and no segregation or viability bias, expected two-point recombination frequency approaches a maximum of 50%. Multiple crossovers can restore parental combinations, hiding exchanges; map distance can exceed 50 cM even though expected RF cannot. A finite observed sample may exceed 50% by chance. One single crossover involves two of four chromatids, but that fact alone is not a proof for every multiple-crossover configuration.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q017",
+      "outcome_ids": [
+        "O45"
+      ],
+      "stem": "Three linked genes have additive genetic map distances X-Y = 14 cM, Y-Z = 6 cM and X-Z = 8 cM. What is their linear order?",
+      "option_a": "X - Z - Y",
+      "option_b": "X - Y - Z",
+      "option_c": "Z - X - Y",
+      "option_d": "The three genes cannot be on the same chromosome",
+      "correct_option": "A",
+      "explanation": "X-Z-Y (or its reverse) fits the stipulated additive distances because 8 + 6 = 14. Raw pairwise recombination percentages need not be additive over long intervals.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q018",
+      "outcome_ids": [
+        "O46"
+      ],
+      "stem": "Why do X-linked recessive traits appear significantly more frequently in human males than in human females?",
+      "option_a": "Because males inherit two X chromosomes from their mothers",
+      "option_b": "Because the Y chromosome carries dominant enhancers that activate all recessive diseases",
+      "option_c": "Because XY males are hemizygous for X-linked loci (carrying only a single X chromosome), so one recessive allele is immediately expressed phenotypically",
+      "option_d": "Because females completely lack all clotting-factor and color-vision genes on their X chromosomes",
+      "correct_option": "C",
+      "explanation": "C is correct: males carry only one X chromosome (hemizygous), so there is no second normal allele on the tiny Y chromosome to mask an X-linked recessive mutation, whereas XX females require two recessive copies (homozygous) to express the trait. A, B, and D are factually false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q019",
+      "outcome_ids": [
+        "O46",
+        "O47"
+      ],
+      "stem": "In Thomas Hunt Morgan's classic Drosophila eye-color experiments, crossing a true-breeding red-eyed female with a white-eyed male produced 100% red-eyed F1 flies, whereas the RECIPROCAL cross (white-eyed female x red-eyed male) produced red-eyed F1 females and 100% white-eyed F1 males. What did this reciprocal-cross asymmetry prove?",
+      "option_a": "Eye color in Drosophila is controlled by mitochondrial DNA only",
+      "option_b": "Eye color is an autosomal trait obeying Mendel's 3:1 ratio identically in both sexes",
+      "option_c": "White eye color is lethal in all male fruit flies",
+      "option_d": "The eye-color gene resides on the X sex chromosome (X-linked inheritance)",
+      "correct_option": "D",
+      "explanation": "D is correct: autosomal genes yield identical results in reciprocal crosses, whereas sex-specific asymmetry in reciprocal crosses (F1 males matching their mother's white-eyed phenotype because males get their sole X from their mother) proved X-linkage. A, B, and C contradict Morgan's findings.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q020",
+      "outcome_ids": [
+        "O47"
+      ],
+      "stem": "In ordinary XX/XY inheritance, which transmission is impossible for a specified variant at a non-pseudoautosomal X-linked locus?",
+      "option_a": "An affected mother passing the trait to her son",
+      "option_b": "Direct transmission of the father's X-linked variant to his son",
+      "option_c": "An affected father passing the trait to all of his daughters",
+      "option_d": "The trait skipping a generation from grandfather to grandson through a carrier daughter",
+      "correct_option": "B",
+      "explanation": "A son receives the paternal Y rather than the paternal X in this model. Affected father and son alone do not prove direct transmission: maternal inheritance or a new variant must be considered.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q021",
+      "outcome_ids": [
+        "O47"
+      ],
+      "stem": "A rare human pedigree shows that every affected father passes a trait to 100% of his daughters and 0% of his sons, while affected heterozygous mothers pass it to roughly 50% of both sons and daughters. Which inheritance pattern fits this pedigree?",
+      "option_a": "Y-linked (holandric) inheritance",
+      "option_b": "X-linked dominant inheritance",
+      "option_c": "X-linked recessive inheritance",
+      "option_d": "Autosomal recessive inheritance",
+      "correct_option": "B",
+      "explanation": "B is correct: an affected male (X^A Y) gives X^A to 100% of daughters (all affected because A is dominant) and Y to 100% of sons (0% affected), while an X^A X^a mother transmits X^A to 50% of all children regardless of sex. A affects males only (father -> 100% of sons). C produces carrier (unaffected) daughters from an affected father and normal mother. D shows father-to-son transmission and unaffected carrier parents.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q022",
+      "outcome_ids": [
+        "O47"
+      ],
+      "stem": "Red-green color blindness is an X-linked recessive trait. A color-blind man (X^c Y) marries a woman with normal color vision who is homozygous (X^C X^C). What phenotypes are expected among their children?",
+      "option_a": "100% of daughters are phenotypically normal obligate carriers (X^C X^c), and 100% of sons have normal color vision (X^C Y)",
+      "option_b": "100% of sons are color-blind and 100% of daughters are normal non-carriers",
+      "option_c": "50% of sons are color-blind and 50% of daughters are color-blind",
+      "option_d": "100% of all children are color-blind",
+      "correct_option": "A",
+      "explanation": "A is correct: every daughter receives X^C from mother and X^c from father (100% X^C X^c normal carriers); every son receives X^C from mother and Y from father (100% X^C Y normal). B, C, and D misassign parental X and Y gamete transmission.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L010-Q023",
+      "outcome_ids": [
+        "O48"
+      ],
+      "stem": "Which statement accurately pairs the major genetic types of human hemophilia with their deficient clotting factors and inheritance modes?",
+      "option_a": "Hemophilia A is caused by deficiency of hemoglobin beta-chains and is Y-linked",
+      "option_b": "Hemophilia A (Factor XI) and Hemophilia B (Factor XII) are both autosomal dominant",
+      "option_c": "Hemophilia A and B are both caused by platelet absence and are inherited strictly from fathers to sons",
+      "option_d": "Hemophilia A (~80-85% of cases, Factor VIII deficiency) and Hemophilia B (~15-20%, Factor IX deficiency) are X-linked recessive, whereas Hemophilia C (Factor XI deficiency) is autosomal",
+      "correct_option": "D",
+      "explanation": "D is correct: classic X-linked recessive hemophilia comprises Hemophilia A (Factor VIII, F8 gene on X) and Hemophilia B (Factor IX, F9 gene on X), whereas Factor XI deficiency (Hemophilia C) is autosomal recessive. A confuses hemophilia with sickle-cell/thalassemia. B and C misstate factors and inheritance modes.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L010-Q024",
+      "outcome_ids": [
+        "O48"
+      ],
+      "stem": "A carrier woman for Hemophilia A (X^H X^h) marries a phenotypically normal man (X^H Y). Which pair of probabilities accurately distinguishes (1) the chance that a SON will have hemophilia from (2) the chance that an UNBORN CHILD (sex not yet known) will be a hemophilic son?",
+      "option_a": "(1) 25% for a son; (2) 50% for an unborn child",
+      "option_b": "(1) 100% for a son; (2) 50% for an unborn child",
+      "option_c": "(1) 50% for a son; (2) 25% for an unborn child",
+      "option_d": "(1) 0% for a son; (2) 0% for an unborn child",
+      "correct_option": "C",
+      "explanation": "C is correct: the four equally likely offspring from X^H X^h x X^H Y are X^H X^H, X^H X^h, X^H Y, and X^h Y. Among sons alone (X^H Y vs. X^h Y), 1/2 = 50% have hemophilia. Among all unborn children (sex unknown), 1/4 = 25% are hemophilic sons. A swaps the two probabilities. B and D miscalculate the cross.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L010-Q025",
+      "outcome_ids": [
+        "O48"
+      ],
+      "stem": "Assuming no new variants or mosaicism in ordinary XX/XY inheritance, which parental combination can produce a daughter with genotype X^h X^h?",
+      "option_a": "Whenever the mother is a carrier (X^H X^h), even if the father is completely normal (X^H Y)",
+      "option_b": "Only when the father is hemophilic (X^h Y) AND the mother is at least a carrier (X^H X^h or X^h X^h)",
+      "option_c": "Never, because X^h X^h is always impossible to form at fertilization",
+      "option_d": "Whenever the father is hemophilic (X^h Y) and the mother is homozygous normal (X^H X^H)",
+      "correct_option": "B",
+      "explanation": "B is correct: to inherit two X^h alleles (X^h X^h), a daughter must receive X^h from her father (requiring father = X^h Y) AND X^h from her mother (requiring mother = X^H X^h or X^h X^h). A and D can only produce carrier daughters (X^H X^h), never affected daughters. C reflects a common textbook myth (X^h X^h females are rare but viable). This is a question about the stated two-variant genotype, not the only way a female can have hemophilia.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L010-Q026",
+      "outcome_ids": [
+        "O48"
+      ],
+      "stem": "In a three-generation pedigree for X-linked recessive Hemophilia A, a woman's father had hemophilia (X^h Y) while her mother had no hemophilia allele (X^H X^H). This woman marries a normal man (X^H Y), and ultrasound confirms she is pregnant with a BOY. What is the probability that this baby boy will have hemophilia?",
+      "option_a": "0%",
+      "option_b": "25%",
+      "option_c": "100%",
+      "option_d": "50%",
+      "correct_option": "D",
+      "explanation": "D is correct: because her father was X^h Y and her mother was X^H X^H, the woman is an obligate carrier (X^H X^h) with 100% certainty. Because the baby is already confirmed to be a boy (inheriting Y from his father), his probability of inheriting X^h from his carrier mother is exactly 1/2 = 50% (crisscross inheritance from grandfather to grandson). A ignores her obligate carrier status. B forgets that the baby's male sex is already confirmed. C would apply only if the mother were X^h X^h.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 10: Inheritance — Outcomes 10.1 to 10.7 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/12-1-mendels-experiments-and-the-laws-of-probability",
+      "title": "OpenStax Biology 2e — Chapters 12 & 13: Mendel's Experiments, Laws of Inheritance, Chromosomal Basis, Linkage, and Sex-Linkage",
+      "locator": "Sections 12.1–12.3 (Segregation, Independent Assortment, Non-Mendelian Dominance, Sex-Linkage) and 13.1 (Linkage, Crossing Over, Recombination Mapping)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.cdc.gov/hemophilia/about/index.html",
+      "title": "Centers for Disease Control and Prevention (CDC) — About Hemophilia (Hemophilia A and B Genetics and Inheritance)",
+      "locator": "What Is Hemophilia & Inheritance Patterns sections",
+      "role": "clinical_guideline",
+      "checked_on": null
+    },
+    {
+      "id": "ED1",
+      "url": "https://www.cdc.gov/hemophilia/about/information-for-women.html",
+      "title": "CDC: Hemophilia in women",
+      "locator": "Female bleeding and carrier expression (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED2",
+      "url": "https://openstax.org/books/biology-2e/pages/13-1-chromosomal-theory-and-genetic-linkage",
+      "title": "OpenStax: Genetic linkage",
+      "locator": "Recombination and maps (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact official Unit 10 page locator not reverified; mapping checked against existing manifest.",
+    "CDC and OpenStax supplementary evidence search indexed; full submitted T1/T2 references remain unverified.",
+    "Academic/medical review needed for all remaining X-linked tables, hemophilia C wording, linkage-group conventions and chromosome/sex-development exceptions.",
+    "Roman Urdu original text and summaries require full consistency and language review; appended corrections do not constitute approval."
+  ],
+  "publication_status": "review_required"
+}

@@ -1,0 +1,54 @@
+{
+  "status": "revision_required_not_published",
+  "counts": {
+    "mcqs": 25,
+    "exercises": 5,
+    "flashcards": 14
+  },
+  "structural_checks": {
+    "unique_assessment_ids": true,
+    "valid_answer_key_letters": true,
+    "all_assessments_map_to_O3": true
+  },
+  "verified_arithmetic": {
+    "palmitate_modern_net_ATP": 106,
+    "palmitate_classical_net_ATP": 129,
+    "laurate_modern_net_ATP": 78,
+    "palmitate_RQ": 0.6956521739130435,
+    "stearate_RQ": 0.6923076923076923
+  },
+  "findings": [
+    {
+      "priority": "required",
+      "location": "notes and Q015",
+      "issue": "Incorrect generalization that all FAD-linked electrons enter through Complex II. Fatty acid oxidation uses ETF and ETF:QO to ubiquinone; rewrite question/answer to explain bypass of Complex I without requiring Complex II.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6699831/"
+    },
+    {
+      "priority": "required",
+      "location": "Q022 and protein fuel discussion",
+      "issue": "Review misleading sequential-only starvation model; do not imply protein contributes only after fat reserves decline. Distinguish overlapping pathways and protein-sparing adaptation."
+    },
+    {
+      "priority": "required",
+      "location": "Q019 and E005",
+      "issue": "Immediate intermembrane-space pH claim is underspecified; state assumptions and time course as proton gradient dissipates rather than asserting instantaneous absolute pH change."
+    },
+    {
+      "priority": "required",
+      "location": "Q024",
+      "issue": "Literal mojibake in approximate-equals sign; replace with valid Unicode or ASCII."
+    },
+    {
+      "priority": "editorial",
+      "location": "Q006 and worked ATP-per-gram comparison",
+      "issue": "Separate chemical energy per gram of dry fuel from extra storage efficiency due to glycogen-associated water; calculated ATP yield is not itself a measurement of dietary caloric yield."
+    },
+    {
+      "priority": "editorial",
+      "location": "Q003 and core notes",
+      "issue": "Scope mitochondrial beta-oxidation statements to humans/animals rather than all eukaryotes; review peroxisomal exceptions and label detailed ATP bookkeeping as supplementary."
+    }
+  ],
+  "next_action": "Revise draft, preserve review_required status; no live database import performed."
+}

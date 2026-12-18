@@ -1,0 +1,965 @@
+{
+  "format": "prepvault-incomplete-authoring-extract-v1",
+  "note": "AST literal extraction only. Submitted Python was not executed. Tuple meanings inferred from visible data; missing builder contract and registry prevent verified import. Not academically reviewed.",
+  "items": [
+    {
+      "number": 246,
+      "objective": "Classify the three purely special-sensory cranial nerves (CN I, CN II, CN VIII) versus motor and mixed cranial nerves.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Among the twelve pairs of cranial nerves, only three carry purely special sensory information without somatic motor fibers. Which triad identifies these three purely sensory cranial nerves?",
+      "options": [
+        "Olfactory (I), optic (II), and vestibulocochlear (VIII)",
+        "Oculomotor (III), trochlear (IV), and abducens (VI)",
+        "Trigeminal (V), facial (VII), and vagus (X)",
+        "Glossopharyngeal (IX), accessory (XI), and hypoglossal (XII)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "CN I (olfaction/smell), CN II (vision), and CN VIII (hearing and equilibrium) are the three strictly special-sensory cranial nerves.",
+        "CN III, IV, and VI are motor cranial nerves controlling extraocular eye muscles (plus parasympathetic pupillary/lens fibers in CN III).",
+        "CN V, VII, and X are classic mixed cranial nerves carrying both sensory and motor fibers.",
+        "CN IX is mixed while CN XI and XII are predominantly somatic motor nerves to neck/shoulder and tongue muscles."
+      ],
+      "foundation_to_review": "Cranial nerve modality groups: Pure sensory = I, II, VIII; Predominantly motor = III, IV, VI, XI, XII; Mixed sensory + motor = V, VII, IX, X.",
+      "common_misconception": "Assuming the trigeminal nerve (CN V) is purely sensory (overlooking its mandibular motor supply to muscles of mastication).",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_nerve_modalities|pure_sensory_cn1_cn2_cn8|trigeminal_pure_sensory_myth|cn_classification",
+      "id": "LOCAL-UHS-006__Q000246",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 247,
+      "objective": "Identify the exact four cranial nerves (III, VII, IX, X) carrying preganglionic parasympathetic autonomic fibers.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Craniosacral parasympathetic outflow exits the brainstem inside exactly four pairs of cranial nerves to regulate pupil constriction, tear/salivary glands, and thoracic/abdominal viscera. Which list names ONLY those four parasympathetic-bearing cranial nerves?",
+      "options": [
+        "CN I, CN II, CN V, and CN VIII",
+        "CN III (oculomotor), CN VII (facial), CN IX (glossopharyngeal), and CN X (vagus)",
+        "CN IV (trochlear), CN VI (abducens), CN XI (accessory), and CN XII (hypoglossal)",
+        "CN V (trigeminal), CN VII (facial), CN VIII (vestibulocochlear), and CN XI (accessory)"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "CN I, II, and VIII are purely special sensory, and CN V carries somatic sensory/motor fibers (its branches merely act as anatomical highways for postganglionic parasympathetic fibers originating from CN III, VII, and IX).",
+        "Preganglionic parasympathetic fibers arise from brainstem nuclei and exit strictly in CN III (pupil sphincter & ciliary muscle), CN VII (lacrimal, submandibular, sublingual glands), CN IX (parotid gland), and CN X (heart, lungs, and most GI viscera).",
+        "CN IV, VI, XI, and XII carry somatic motor fibers without parasympathetic outflow.",
+        "CN V, VIII, and XI do not originate preganglionic parasympathetic fibers in the brainstem."
+      ],
+      "foundation_to_review": "Cranial parasympathetic outflow (1973 mnemonic: X, IX, VII, III): CN III (pupil/lens), CN VII (tears + submandibular/sublingual saliva), CN IX (parotid saliva), CN X (thoracoabdominal viscera).",
+      "common_misconception": "Including the trigeminal nerve (CN V) among the preganglionic parasympathetic cranial nerves.",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S18"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_parasympathetics|four_nerves_cn3_cn7_cn9_cn10|trigeminal_parasympathetic_myth|craniosacral_outflow",
+      "id": "LOCAL-UHS-006__Q000247",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 248,
+      "objective": "Apply the extraocular muscle innervation rule (LR6 SO4, all others CN III) to match cranial nerves III, IV, and VI with their target eye muscles.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Six extrinsic skeletal muscles move each eyeball inside the bony orbit under the control of three cranial nerves (III, IV, and VI). Which pairing accurately assigns each nerve to its specific extraocular muscle(s)?",
+      "options": [
+        "CN VI (abducens) -> lateral rectus; CN IV (trochlear) -> superior oblique; CN III (oculomotor) -> superior/inferior/medial recti, inferior oblique, and levator palpebrae superioris",
+        "CN IV (trochlear) -> lateral rectus; CN VI (abducens) -> superior oblique; CN III -> inferior rectus only",
+        "CN III (oculomotor) -> all six extraocular muscles equally with no contribution from CN IV or VI",
+        "CN II (optic) -> medial and lateral recti; CN V (trigeminal) -> superior and inferior obliques"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The standard anatomical formula LR6 SO4 R3 specifies that abducens (CN VI) innervates the lateral rectus (eye abduction), trochlear (CN IV) innervates the superior oblique (passing through its pulley/trochlea), and oculomotor (CN III) innervates the remaining four extraocular muscles plus levator palpebrae superioris (upper eyelid elevation) and parasympathetic pupillary/lens muscles.",
+        "This swaps the specific muscles supplied by CN IV (trochlear -> superior oblique) and CN VI (abducens -> lateral rectus).",
+        "CN III supplies four of the six extraocular muscles—excluding lateral rectus (CN VI) and superior oblique (CN IV).",
+        "CN II is purely visual sensory and CN V provides ocular/facial sensation rather than extraocular muscle motor innervation."
+      ],
+      "foundation_to_review": "Extraocular muscle innervation (LR6 SO4, rest CN III): CN VI = lateral rectus; CN IV = superior oblique; CN III = medial/superior/inferior recti, inferior oblique, levator palpebrae superioris, plus pupil constriction.",
+      "common_misconception": "Swapping trochlear (CN IV) and abducens (CN VI) target muscles or assigning eye movement to the optic nerve (CN II).",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": true,
+      "dedup_fingerprint": "extraocular_nerves|lr6_abducens_so4_trochlear_rest_oculomotor_cn3|cn4_cn6_muscle_swap|orbital_motor_anatomy",
+      "id": "LOCAL-UHS-006__Q000248",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 249,
+      "objective": "Distinguish the three divisions of the trigeminal nerve (V1, V2, V3) by sensory facial territory and identify which division carries motor fibers for mastication.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The large trigeminal nerve (CN V) divides into three major divisions—ophthalmic (V1), maxillary (V2), and mandibular (V3). Which statement accurately distinguishes their sensory versus motor roles?",
+      "options": [
+        "All three divisions carry motor fibers to the muscles of facial expression",
+        "V1 supplies the chin, V2 supplies the forehead, and V3 is purely sensory to the cornea",
+        "V1 (forehead/cornea/upper nose) and V2 (cheek/upper teeth/palate) are purely sensory, whereas ONLY V3 (lower jaw/anterior tongue general sensation) is mixed—supplying motor innervation to the muscles of mastication",
+        "V1 supplies taste to the entire tongue, while V2 and V3 control swallowing in the esophagus"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Muscles of facial expression are innervated by the facial nerve (CN VII), not the trigeminal nerve (CN V), and only V3 carries motor axons.",
+        "This reverses the vertical facial bands of V1 (upper/forehead) and V3 (lower/chin), and V3 is mixed rather than purely sensory.",
+        "CN V provides general cutaneous and mucosal sensation across the face in three bands—V1 (ophthalmic, purely sensory), V2 (maxillary, purely sensory), and V3 (mandibular, mixed sensory + motor to masseter, temporalis, and pterygoid chewing muscles).",
+        "Taste is carried by CN VII, IX, and X—not V1—and swallowing/esophagus are driven by CN IX and X."
+      ],
+      "foundation_to_review": "Trigeminal nerve (CN V): V1 (ophthalmic, sensory), V2 (maxillary, sensory), V3 (mandibular, sensory + motor to muscles of mastication). Facial expression = CN VII (not CN V).",
+      "common_misconception": "Confusing muscles of mastication (CN V3) with muscles of facial expression (CN VII).",
+      "primary_source_id": "S16",
+      "additional_source_ids": [
+        "S17"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "trigeminal_divisions|v1_v2_sensory_only_v3_mixed_mastication|cn5_vs_cn7_facial_muscles_confusion|facial_innervation",
+      "id": "LOCAL-UHS-006__Q000249",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 250,
+      "objective": "Identify the motor, special sensory (taste), and parasympathetic glandular targets of the facial nerve (CN VII), explicitly excluding the parotid gland.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The facial nerve (CN VII) exits the skull through the stylomastoid foramen and branches inside the parotid gland across the face. Which combination accurately lists its true functional targets?",
+      "options": [
+        "Motor to muscles of facial expression; taste from the anterior two-thirds of the tongue; parasympathetic secretomotor to lacrimal, submandibular, and sublingual glands (NOT the parotid gland)",
+        "Motor to muscles of mastication; taste from the posterior one-third of the tongue; parasympathetic secretomotor to the parotid gland",
+        "Purely somatic sensory to the facial skin with no motor or glandular functions",
+        "Motor strictly to the lower jaw chewing muscles and lateral rectus eye muscle"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "CN VII drives all muscles of facial expression (forehead, eye closure, smile), conveys taste from the anterior two-thirds of the tongue (via chorda tympani), and supplies parasympathetic innervation to the lacrimal, nasal, submandibular, and sublingual glands; even though CN VII traverses the parotid gland, parotid secretomotor control belongs to CN IX.",
+        "Mastication is CN V3, while posterior one-third tongue taste and parotid secretion belong to the glossopharyngeal nerve (CN IX).",
+        "Facial skin general sensation is mediated by CN V (trigeminal), whereas CN VII is predominantly motor, taste, and parasympathetic.",
+        "Chewing muscles belong to CN V3 and lateral rectus belongs to CN VI."
+      ],
+      "foundation_to_review": "Facial nerve (CN VII): muscles of facial expression + anterior 2/3 tongue taste + lacrimal/submandibular/sublingual glands. Parotid gland secretion = CN IX (glossopharyngeal).",
+      "common_misconception": "Assuming CN VII stimulates parotid gland salivation simply because its motor branches pass through the parotid gland.",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": true,
+      "dedup_fingerprint": "facial_nerve_targets|facial_expression_ant23_taste_lacrimal_submandibular_excludes_parotid|cn7_parotid_secretomotor_fallacy|cranial_nerve_7",
+      "id": "LOCAL-UHS-006__Q000250",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 251,
+      "objective": "Identify the skull passage and dual inner-ear sensory divisions of the vestibulocochlear nerve (CN VIII).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Through which temporal bone opening does the vestibulocochlear nerve (CN VIII) enter the cranial cavity (accompanied by the facial nerve), and which two special senses do its two divisions transmit?",
+      "options": [
+        "Optic canal; vision and pupillary light constriction",
+        "Internal acoustic meatus (petrous temporal bone); hearing (cochlear branch) and equilibrium/head position (vestibular branch)",
+        "Foramen magnum; taste and tongue protrusion",
+        "Cribriform plate; olfaction and nasal mucosal touch"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The optic canal transmits CN II for vision, not CN VIII.",
+        "Both CN VIII and CN VII traverse the internal acoustic meatus of the petrous temporal bone; CN VIII splits peripherally into the cochlear nerve (auditory signals from the spiral organ of Corti) and vestibular nerve (balance and head-motion signals from the vestibule and semicircular canals).",
+        "The foramen magnum transmits the spinal cord and spinal accessory roots, not CN VIII.",
+        "The ethmoid cribriform plate transmits olfactory nerve filaments (CN I)."
+      ],
+      "foundation_to_review": "Vestibulocochlear nerve (CN VIII): traverses internal acoustic meatus (with CN VII); cochlear branch = hearing, vestibular branch = balance/equilibrium.",
+      "common_misconception": "Thinking CN VIII mediates only hearing and forgetting its vestibular equilibrium division.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [
+        "S19"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "vestibulocochlear_nerve|internal_acoustic_meatus_cochlear_hearing_vestibular_equilibrium|cn8_hearing_only_omission|cranial_nerve_8",
+      "id": "LOCAL-UHS-006__Q000251",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 252,
+      "objective": "Identify the sensory, parasympathetic, and viscerosensory targets of the glossopharyngeal nerve (CN IX).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Exiting the posterior cranial fossa via the jugular foramen alongside CN X and XI, the glossopharyngeal nerve (CN IX) integrates pharyngeal, lingual, and cardiovascular signals. Which set of anatomical roles belongs to CN IX?",
+      "options": [
+        "General sensation and taste from the posterior one-third of the tongue, afferent limb of the gag reflex, carotid sinus/body baroreceptor and chemoreceptor afferents, and parasympathetic secretomotor supply to the parotid gland",
+        "Taste from the anterior two-thirds of the tongue, facial smiling muscles, and lacrimal gland secretion",
+        "Sole motor supply to all intrinsic tongue muscles and trapezius muscle",
+        "Pure special sensory vision and eye abduction"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "CN IX carries both general sensation and taste from the posterior one-third of the tongue, detects pharyngeal touch (afferent gag reflex), relays blood pressure/oxygen signals from the carotid sinus and carotid body, and provides parasympathetic secretomotor drive to the parotid salivary gland.",
+        "Anterior two-thirds tongue taste, facial expression, and lacrimation belong to the facial nerve (CN VII).",
+        "Intrinsic tongue muscles are supplied by CN XII (hypoglossal) and trapezius by CN XI (accessory).",
+        "Vision is CN II and eye abduction is CN VI."
+      ],
+      "foundation_to_review": "Glossopharyngeal nerve (CN IX, jugular foramen): posterior 1/3 tongue (taste + general sensation), pharyngeal gag afferent, carotid sinus/body afferents, and parotid gland secretomotor.",
+      "common_misconception": "Assigning parotid gland secretion to CN VII or confusing anterior vs. posterior tongue sensory nerves.",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "glossopharyngeal_nerve|post13_tongue_parotid_carotid_sinus_gag_afferent|cn9_vs_cn7_parotid_swap|cranial_nerve_9",
+      "id": "LOCAL-UHS-006__Q000252",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 253,
+      "objective": "Identify the unique upper-cervical spinal origin and two major target muscles of the accessory nerve (CN XI).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Unlike other cranial nerves arising solely inside the skull, the spinal root of the accessory nerve (CN XI) originates from upper cervical spinal cord segments (C1–C5), ascends through the foramen magnum, and exits through the jugular foramen. Which two large superficial neck/shoulder muscles does CN XI innervate?",
+      "options": [
+        "Masseter and temporalis",
+        "Diaphragm and external intercostals",
+        "Sternocleidomastoid (head rotation) and trapezius (shoulder elevation/shrugging)",
+        "Pectoralis major and latissimus dorsi"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Masseter and temporalis are muscles of mastication innervated by the mandibular division of the trigeminal nerve (CN V3).",
+        "The diaphragm is innervated by the phrenic nerve (C3–C5) and intercostals by thoracic spinal nerves.",
+        "CN XI provides somatic motor innervation to the sternocleidomastoid (turning the head contralaterally) and trapezius (elevating/shrugging the shoulders and rotating the scapula).",
+        "Pectoralis major and latissimus dorsi are innervated by branches of the brachial plexus (pectoral and thoracodorsal nerves)."
+      ],
+      "foundation_to_review": "Accessory nerve (CN XI): arises from C1-C5, enters via foramen magnum, exits via jugular foramen -> innervates sternocleidomastoid and trapezius.",
+      "common_misconception": "Confusing CN XI (sternocleidomastoid/trapezius) with the phrenic nerve (diaphragm) or brachial plexus shoulder nerves.",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "accessory_nerve|cn11_sternocleidomastoid_trapezius_jugular_foramen|cn11_phrenic_or_mastication_confusion|cranial_nerve_11",
+      "id": "LOCAL-UHS-006__Q000253",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 254,
+      "objective": "Explain why unilateral injury to the hypoglossal nerve (CN XII) causes a protruded tongue to deviate toward the injured (ipsilateral) side.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The hypoglossal nerve (CN XII) exits the skull through the hypoglossal canal to innervate the intrinsic and nearly all extrinsic muscles of the tongue (including genioglossus, which thrusts the tongue forward). If the RIGHT hypoglossal nerve is damaged, which direction does the tip of the tongue point when the patient protrudes it straight out, and why?",
+      "options": [
+        "Points straight ahead without deviation because both sides share one midline muscle belly",
+        "Deviates toward the LEFT (healthy) side because the injured right muscle pulls harder",
+        "Deviates toward the RIGHT (injured) side because the unopposed healthy LEFT genioglossus pushes the tongue forward and across toward the weak side",
+        "Cannot taste sweet or salty flavors on the anterior tongue while tongue movement stays normal"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Each half of the tongue has paired right and left genioglossus muscles innervated by its respective ipsilateral CN XII.",
+        "A denervated muscle becomes weak/flaccid and cannot pull harder than the intact side.",
+        "Each genioglossus protrudes the tongue forward and slightly toward the opposite side; when the right CN XII is weak, the intact left genioglossus pushes unopposed, causing the protruded tongue tip to deviate TOWARD the injured right side.",
+        "CN XII is strictly somatic motor to tongue musculature and carries no taste fibers."
+      ],
+      "foundation_to_review": "Hypoglossal nerve (CN XII, hypoglossal canal): motor to intrinsic & extrinsic tongue muscles (except palatoglossus = CN X). Unilateral LMN injury -> tongue deviates TOWARD the weak/injured side.",
+      "common_misconception": "Assuming the intact muscle pulls the tongue toward the healthy side rather than pushing it toward the weak side.",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": true,
+      "dedup_fingerprint": "hypoglossal_deviation|unilateral_cn12_lesion_tongue_deviates_ipsilateral_weak_side|pulls_toward_healthy_side_error|cranial_nerve_12",
+      "id": "LOCAL-UHS-006__Q000254",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 255,
+      "objective": "Synthesize the four distinct cranial nerves responsible for general sensation, taste, and motor innervation of the tongue.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Because the tongue develops from multiple embryonic pharyngeal arches, four different cranial nerves divide its sensory and motor duties. Which summary accurately assigns anterior two-thirds general sensation, anterior two-thirds taste, posterior one-third general sensation/taste, and tongue motor control?",
+      "options": [
+        "Anterior 2/3 general sensation: CN V3 (lingual nerve); anterior 2/3 taste: CN VII (chorda tympani); posterior 1/3 general sensation & taste: CN IX; tongue motor: CN XII (except palatoglossus via CN X)",
+        "Anterior 2/3 general sensation and taste: CN XII; posterior 1/3 sensation: CN V1; tongue motor: CN VII",
+        "All tongue sensation, taste, and motor movement are supplied exclusively by the hypoglossal nerve (CN XII)",
+        "Anterior 2/3 taste: CN V3; posterior 1/3 taste: CN XII; tongue motor: CN IX"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Anterior two-thirds of the tongue splits general touch/pain/temperature (CN V3 lingual nerve) from special taste (CN VII chorda tympani); the posterior one-third uses CN IX for both general sensation and taste (with CN X near the epiglottis); somatic motor control belongs to CN XII (except palatoglossus by CN X).",
+        "CN XII carries zero sensation or taste, V1 serves the forehead/cornea, and CN VII moves facial—not tongue—muscles.",
+        "No single cranial nerve handles all modalities of the tongue.",
+        "This scrambles V3, VII, IX, and XII tongue modalities."
+      ],
+      "foundation_to_review": "Tongue 4-nerve map: Ant 2/3 touch = V3; Ant 2/3 taste = VII; Post 1/3 touch + taste = IX; Motor = XII (palatoglossus = X).",
+      "common_misconception": "Assuming one nerve (CN XII or CN V) provides both movement and taste for the entire tongue.",
+      "primary_source_id": "S17",
+      "additional_source_ids": [
+        "S16"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "tongue_four_nerves|v3_ant_touch_vii_ant_taste_ix_post_both_xii_motor|single_nerve_tongue_myth|integrated_cranial_nerves",
+      "id": "LOCAL-UHS-006__Q000255",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 256,
+      "objective": "Identify the four major spinal nerve plexuses formed by ventral rami and explain why thoracic spinal nerves T2–T12 do not form plexuses.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Most anterior (ventral) rami of spinal nerves interweave into four major peripheral nerve plexuses (cervical, brachial, lumbar, and sacral), ensuring that limb muscles receive fibers from multiple spinal cord segments. Which spinal nerve ventral rami do NOT form a nerve plexus, and what nerves do they become instead?",
+      "options": [
+        "Cervical nerves C5–C8; they become straight neck nerves without branching",
+        "Thoracic nerves T2–T12; they run directly in segmental paths around the chest and abdominal wall as intercostal nerves (and T12 subcostal nerve)",
+        "Lumbar nerves L1–L4; they pass straight to the toes without mixing",
+        "Sacral nerves S2–S4; they terminate strictly inside the vertebral body"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "C5–C8 (plus T1) form the large brachial plexus supplying the upper limb.",
+        "Because the thoracic rib cage and intercostal spaces are arranged segmentally rather than as complex multi-joint limbs, the ventral rami of T2 through T12 bypass plexus formation and travel straight around the body wall as intercostal nerves (T2–T11) and the subcostal nerve (T12).",
+        "L1–L4 interweave into the lumbar plexus supplying the anterior/medial thigh and lower abdominal wall.",
+        "S2–S4 contribute to the sacral plexus and pudendal/pelvic nerves rather than terminating inside bone."
+      ],
+      "foundation_to_review": "Ventral rami form 4 plexuses (cervical C1–C4, brachial C5–T1, lumbar L1–L4, sacral L4–S4); ONLY thoracic T2–T12 stay segmental as intercostal/subcostal nerves. Dorsal rami never form plexuses.",
+      "common_misconception": "Assuming all 31 pairs of spinal nerves join a plexus or that dorsal rami form limb plexuses.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "spinal_plexuses_exception|t2_t12_ventral_rami_intercostal_no_plexus|all_spinal_nerves_in_plexus_myth|ventral_rami_organization",
+      "id": "LOCAL-UHS-006__Q000256",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 257,
+      "objective": "Order the five anatomical organizational levels of the brachial plexus from spinal roots C5–T1 to terminal upper-limb branches.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Ventral rami of C5, C6, C7, C8, and T1 reorganize as they pass from the neck across the first rib into the axilla to supply the upper limb. Which sequence correctly orders the five structural tiers of the brachial plexus from proximal to distal?",
+      "options": [
+        "Roots -> Cords -> Divisions -> Trunks -> Branches",
+        "Trunks -> Roots -> Cords -> Divisions -> Branches",
+        "Roots -> Trunks -> Divisions -> Cords -> Terminal branches",
+        "Divisions -> Roots -> Trunks -> Branches -> Cords"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Cords lie distally in the axilla around the axillary artery, after trunks and divisions—not directly after roots.",
+        "Spinal roots (ventral rami C5–T1) are the proximal starting point preceding trunks.",
+        "From proximal (neck) to distal (axilla), the brachial plexus reorganizes sequentially as Roots (C5–T1) -> Trunks (superior, middle, inferior) -> Divisions (anterior and posterior) -> Cords (lateral, posterior, medial—named around the axillary artery) -> Terminal branches.",
+        "Divisions split trunks in the clavicular region rather than originating directly at the spinal cord."
+      ],
+      "foundation_to_review": "Brachial plexus tiers (C5–T1): Roots -> Trunks -> Divisions -> Cords (named relative to axillary artery) -> Terminal branches.",
+      "common_misconception": "Swapping the positions of trunks, divisions, and cords in the brachial plexus.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "brachial_plexus_tiers|roots_trunks_divisions_cords_branches_c5_t1|trunks_cords_order_swap|upper_limb_plexus",
+      "id": "LOCAL-UHS-006__Q000257",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 258,
+      "objective": "Match the three major distal terminal nerves of the brachial plexus (radial, median, ulnar) with their forearm/hand compartments and classic functional deficits.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Three major terminal branches of the brachial plexus travel down the forearm to supply distinct muscle compartments and hand movements. Which pairing accurately links each nerve with its primary motor territory and classic loss-of-function pattern?",
+      "options": [
+        "Radial nerve: posterior arm/forearm extensors (injury -> wrist drop); Median nerve: most anterior forearm flexors & lateral thenar thumb muscles (injury -> loss of thumb opposition); Ulnar nerve: medial forearm flexors & most intrinsic hand muscles (injury -> ulnar clawing of 4th/5th digits)",
+        "Radial nerve: intrinsic palm muscles (ulnar clawing); Ulnar nerve: posterior triceps and wrist extensors (wrist drop); Median nerve: shoulder deltoid abduction",
+        "Median nerve: posterior wrist extensors only; Radial nerve: thumb opposition only; Ulnar nerve: anterior biceps brachii flexion",
+        "All three nerves share identical motor innervation across both anterior flexors and posterior extensors of the forearm"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The radial nerve (posterior cord) innervates all posterior arm/forearm extensors (loss produces wrist drop); the median nerve innervates most anterior forearm flexors plus the thenar eminence (loss impairs thumb opposition); the ulnar nerve innervates flexor carpi ulnaris, medial flexor digitorum profundus, and most intrinsic hand muscles (interossei/hypothenar; loss causes clawing of the ring and little fingers).",
+        "This scrambles all three nerve territories, and deltoid abduction is driven by the axillary nerve (not median).",
+        "Anterior biceps brachii flexion is supplied by the musculocutaneous nerve, not the ulnar nerve.",
+        "Each terminal brachial plexus nerve supplies distinct, non-redundant muscular compartments."
+      ],
+      "foundation_to_review": "Brachial plexus terminal nerves: Axillary (deltoid/teres minor), Musculocutaneous (anterior arm flexors), Radial (ALL posterior extensors -> wrist drop), Median (most anterior flexors + thenar thumb opposition), Ulnar (most intrinsic hand muscles -> claw hand).",
+      "common_misconception": "Confusing radial (posterior extensor/wrist drop), median (thenar/carpal tunnel), and ulnar (intrinsic hand/claw) territories.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [
+        "S30"
+      ],
+      "clinical_review_required": true,
+      "dedup_fingerprint": "brachial_terminal_nerves|radial_extensors_median_thenar_ulnar_intrinsic_hand|radial_median_ulnar_territory_scramble|upper_limb_motor_map",
+      "id": "LOCAL-UHS-006__Q000258",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 259,
+      "objective": "Identify the spinal levels of the cervical plexus (C1–C4) and its primary muscular and cutaneous branches (phrenic nerve and ansa cervicalis).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Deep to the sternocleidomastoid muscle in the upper neck, ventral rami of C1 through C4 form the cervical plexus. Besides its crucial diaphragmatic branch (phrenic nerve, C3–C5), which structures are supplied by the cervical plexus and its nerve loop (ansa cervicalis)?",
+      "options": [
+        "Cutaneous sensation to the posterior scalp, neck, and upper shoulder plus motor innervation via the ansa cervicalis to the infrahyoid strap muscles",
+        "Motor innervation to all intrinsic muscles of the fingers and palm",
+        "Parasympathetic innervation to the urinary bladder and descending colon",
+        "Motor control of all six extraocular eye muscles inside the orbit"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The cervical plexus (C1–C4) supplies skin of the neck, ear/posterior scalp, and shoulder cape via superficial cutaneous branches (lesser occipital, great auricular, transverse cervical, supraclavicular), supplies the diaphragm via the phrenic nerve (C3–C5), and innervates the infrahyoid ('strap') neck muscles via the ansa cervicalis (C1–C3).",
+        "Intrinsic hand muscles are supplied by the lower trunk (C8–T1) of the brachial plexus (ulnar and median nerves), not the cervical plexus.",
+        "Pelvic parasympathetic outflow comes from sacral levels S2–S4 (pelvic splanchnic nerves).",
+        "Extraocular eye muscles are controlled by cranial nerves III, IV, and VI."
+      ],
+      "foundation_to_review": "Cervical plexus (C1–C4): cutaneous sensation to neck/ear/shoulder cape, motor loop ansa cervicalis (C1–C3) to infrahyoid strap muscles, and phrenic nerve (C3–C5) to diaphragm.",
+      "common_misconception": "Confusing the cervical plexus (C1–C4, neck & diaphragm) with the brachial plexus (C5–T1, upper limb).",
+      "primary_source_id": "S16",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cervical_plexus|c1_c4_neck_cutaneous_ansa_cervicalis_infrahyoid_phrenic|cervical_vs_brachial_plexus_confusion|neck_nerve_plexus",
+      "id": "LOCAL-UHS-006__Q000259",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 260,
+      "objective": "Contrast the two largest terminal branches of the lumbar plexus (femoral nerve vs obturator nerve) by pelvic exit route and thigh muscle compartment.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Arising from lumbar ventral rami L1 through L4 within the psoas major muscle, the lumbar plexus gives off two major lower-limb nerves (both carrying L2–L4 fibers). Which pairing accurately contrasts the femoral nerve and the obturator nerve?",
+      "options": [
+        "Femoral nerve passes posterior to the hip joint to supply the hamstrings; obturator nerve passes anterior to the patella to supply the quadriceps",
+        "Femoral nerve passes beneath the inguinal ligament into the anterior thigh (quadriceps femoris knee extensors & saphenous medial leg skin), whereas the obturator nerve passes through the obturator foramen into the medial thigh (hip adductors)",
+        "Both femoral and obturator nerves exit through the greater sciatic foramen to supply the sole of the foot",
+        "Obturator nerve innervates the anterior abdominal diaphragm, while femoral nerve innervates the urinary bladder"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Hamstrings lie in the posterior thigh supplied by the sciatic nerve (sacral plexus), while quadriceps lie anteriorly supplied by the femoral nerve.",
+        "Emerging lateral to psoas major, the femoral nerve passes under the inguinal ligament (lateral to the femoral artery) to supply anterior thigh flexors/extensors (iliacus, sartorius, quadriceps femoris) and continues cutaneously as the saphenous nerve; emerging medial to psoas major, the obturator nerve exits the obturator canal to innervate the medial thigh adductor compartment.",
+        "The greater sciatic foramen transmits sacral plexus nerves (such as the sciatic and pudendal nerves), not the femoral or obturator nerves.",
+        "Neither lumbar plexus limb nerve supplies the diaphragm or urinary bladder."
+      ],
+      "foundation_to_review": "Lumbar plexus (L1–L4) major limb nerves: Femoral nerve (under inguinal ligament -> anterior thigh/quadriceps) vs. Obturator nerve (through obturator foramen -> medial thigh/adductors).",
+      "common_misconception": "Assigning the hamstrings or gluteal muscles to the femoral nerve instead of the sacral plexus.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [
+        "S30"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lumbar_plexus_nerves|femoral_anterior_quadriceps_vs_obturator_medial_adductors|femoral_hamstring_error|lower_limb_lumbar_plexus",
+      "id": "LOCAL-UHS-006__Q000260",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 261,
+      "objective": "Identify the two terminal divisions of the sciatic nerve (tibial and common fibular) and explain why injury at the fibular neck causes foot drop.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Emerging from the sacral plexus (L4–S3) through the greater sciatic foramen inferior to the piriformis muscle, the massive sciatic nerve is actually two nerves wrapped inside one sheath that typically split above the popliteal fossa. Which pairing accurately identifies these two divisions and the specific motor deficit produced when the superficial branch wrapping around the lateral neck of the fibula is compressed?",
+      "options": [
+        "Tibial nerve (posterior calf plantarflexors & sole of foot) and common fibular/peroneal nerve (anterior/lateral leg dorsiflexors & evertors); compression of the common fibular nerve at the fibular neck causes FOOT DROP (inability to dorsiflex the ankle)",
+        "Femoral nerve and obturator nerve; compression at the fibular neck causes inability to flex the hip",
+        "Tibial nerve (anterior ankle dorsiflexors) and saphenous nerve (posterior hamstrings); compression causes inability to extend the knee",
+        "Pudendal nerve and superior gluteal nerve; compression at the fibular neck causes wrist drop"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The sciatic nerve divides into the tibial nerve (innervating posterior leg plantarflexors such as gastrocnemius/soleus and plantar foot muscles) and the common fibular (peroneal) nerve, which winds superficially around the lateral neck of the fibula before splitting into deep (anterior dorsiflexors) and superficial (lateral evertors) branches—making it vulnerable to tight casts or prolonged leg crossing, resulting in foot drop.",
+        "Femoral and obturator nerves originate from the lumbar plexus in the upper thigh, not from the sciatic nerve.",
+        "This reverses tibial and fibular leg compartments; the saphenous nerve is purely cutaneous from the femoral nerve.",
+        "Pudendal and superior gluteal nerves remain in the pelvis/gluteal region, and wrist drop is an upper-limb radial nerve sign."
+      ],
+      "foundation_to_review": "Sciatic nerve (L4–S3) = Tibial nerve (posterior calf plantarflexors) + Common fibular/peroneal nerve (wraps superficially around fibular neck -> anterior dorsiflexors & lateral evertors; injury -> foot drop).",
+      "common_misconception": "Confusing tibial and common fibular compartments or overlooking the superficial vulnerability of the common fibular nerve at the lateral knee/fibular neck.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [
+        "S30"
+      ],
+      "clinical_review_required": true,
+      "dedup_fingerprint": "sciatic_divisions|tibial_plantarflexors_vs_common_fibular_neck_foot_drop|tibial_fibular_compartment_swap|sacral_plexus_sciatic",
+      "id": "LOCAL-UHS-006__Q000261",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 262,
+      "objective": "Distinguish PNS ganglia from CNS nuclei and contrast dorsal root sensory ganglia with autonomic motor ganglia.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Peripheral Nervous System: Cranial Nerves and Spinal Nerve Plexuses",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In neuroanatomy, precise terminology separates clusters of neuron cell bodies inside the CNS from those outside in the PNS. Which pairing accurately defines a ganglion versus a nucleus, and notes where synapses occur?",
+      "options": [
+        "Nucleus = cluster of neuron cell bodies in the PNS; Ganglion = bundle of myelinated axons in the CNS",
+        "Ganglion = cluster of neuron cell bodies in the PNS (dorsal root ganglia house unipolar sensory cell bodies WITHOUT synapses; autonomic ganglia house multipolar motor cell bodies WITH synapses); Nucleus = cluster of neuron cell bodies inside the CNS",
+        "Dorsal root ganglia house multipolar voluntary skeletal motor neurons with dense cholinergic synapses",
+        "Both ganglia and nuclei refer strictly to glial scar tissue lacking neuron cell bodies"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This swaps CNS and PNS definitions and misidentifies a nucleus/ganglion as myelinated axons (bundles of axons are tracts in the CNS and nerves in the PNS).",
+        "Inside the CNS, gray-matter cell body clusters are nuclei (and axon bundles are tracts); outside in the PNS, cell body clusters are ganglia (and axon bundles are nerves). Sensory dorsal root ganglia contain unipolar sensory somata without synapses, whereas autonomic ganglia are synaptic relay stations between preganglionic and postganglionic motor neurons.",
+        "Dorsal root ganglia are strictly sensory (unipolar/pseudounipolar neurons) and contain no synapses; somatic skeletal motor neurons sit inside the CNS ventral gray horn.",
+        "Both ganglia and nuclei are functional collections of living neuron cell bodies."
+      ],
+      "foundation_to_review": "CNS vs PNS vocabulary: Cell bodies = Nucleus (CNS) vs Ganglion (PNS). Axon bundles = Tract (CNS) vs Nerve (PNS). Dorsal root ganglia = sensory, no synapses; Autonomic ganglia = visceral motor, synaptic relay.",
+      "common_misconception": "Thinking synapses occur inside sensory dorsal root ganglia or mixing up tracts, nerves, nuclei, and ganglia.",
+      "primary_source_id": "S16",
+      "additional_source_ids": [
+        "S25"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cns_pns_terminology|nucleus_tract_cns_vs_ganglion_nerve_pns_synapse_distinction|drg_synapse_or_nucleus_ganglion_swap|neuroanatomy_vocabulary",
+      "id": "LOCAL-UHS-006__Q000262",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 263,
+      "objective": "Contrast the single-neuron efferent somatic motor pathway with the two-neuron efferent autonomic motor pathway.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Structurally, how does the peripheral motor pathway from the central nervous system to a skeletal muscle fiber differ from the autonomic motor pathway to cardiac muscle, smooth muscle, or a gland?",
+      "options": [
+        "Somatic motor uses a SINGLE heavily myelinated lower motor neuron running uninterrupted from CNS to skeletal muscle; Autonomic motor uses a TWO-NEURON chain (preganglionic neuron in CNS synapsing in a peripheral autonomic ganglion onto a postganglionic neuron reaching the visceral target)",
+        "Somatic motor requires a three-neuron chain synapsing in two peripheral ganglia; Autonomic motor uses a single uninterrupted neuron from brain to gut",
+        "Both somatic and autonomic motor pathways synapse inside the dorsal root ganglion before reaching muscles",
+        "Autonomic motor pathways consist solely of heavily myelinated somatic axons innervating skeletal limb muscles"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "In the somatic motor system, one myelinated lower motor neuron extends directly from the ventral horn (or brainstem) straight to skeletal muscle; in the autonomic system (except the adrenal medulla), a lightly myelinated preganglionic neuron exits the CNS to synapse in an autonomic ganglion onto an unmyelinated postganglionic neuron that innervates smooth muscle, cardiac muscle, or glands.",
+        "This reverses the one-neuron somatic and two-neuron autonomic architectures.",
+        "Dorsal root ganglia are purely sensory—never efferent motor synaptic stations.",
+        "Autonomic pathways innervate visceral smooth/cardiac muscle and glands (not skeletal limb muscles), and postganglionic autonomic axons are unmyelinated."
+      ],
+      "foundation_to_review": "Efferent wiring: Somatic = 1 neuron (CNS -> skeletal muscle, myelinated); Autonomic = 2 neurons in series (preganglionic CNS -> autonomic ganglion -> postganglionic unmyelinated -> smooth/cardiac muscle or gland).",
+      "common_misconception": "Assuming autonomic nerves run straight from the spinal cord to the heart or gut without a peripheral ganglionic synapse.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "somatic_vs_autonomic_chain|one_neuron_somatic_vs_two_neuron_autonomic_ganglion|single_neuron_autonomic_myth|efferent_wiring",
+      "id": "LOCAL-UHS-006__Q000263",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 264,
+      "objective": "Contrast the anatomical CNS origins, ganglion locations, and relative preganglionic vs postganglionic axon lengths of the sympathetic and parasympathetic divisions.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The sympathetic and parasympathetic divisions of the autonomic nervous system exhibit contrasting anatomical layouts. Which comparison accurately differentiates them?",
+      "options": [
+        "Sympathetic: craniosacral origin with long preganglionic axons and ganglia inside target organs; Parasympathetic: thoracolumbar origin with short preganglionic axons",
+        "Sympathetic: thoracolumbar origin (T1–L2), ganglia close to the spine (short preganglionic, long postganglionic axons, widespread divergence); Parasympathetic: craniosacral origin (CN III/VII/IX/X and S2–S4), ganglia near or inside target organs (long preganglionic, short postganglionic axons, localized action)",
+        "Both divisions arise uniformly from cervical segments C1–C8 and synapse exclusively in the sympathetic chain",
+        "Parasympathetic fibers arise strictly from lumbar segments L1–L5 to innervate blood vessels of the skin"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This completely swaps the anatomical origins, ganglion positions, and fiber lengths of the sympathetic and parasympathetic divisions.",
+        "Sympathetic (thoracolumbar T1–L2) synapses near the vertebral column (chain or collateral ganglia -> short preganglionic, long branching postganglionic axons enabling mass activation), whereas parasympathetic (craniosacral CN III/VII/IX/X + S2–S4) travels almost all the way to terminal/intramural ganglia near or inside effector walls (long preganglionic, very short postganglionic axons enabling focal control).",
+        "Neither autonomic division originates in cervical spinal cord segments C1–C8.",
+        "Cutaneous blood vessels receive sympathetic (not parasympathetic) innervation, and sacral parasympathetic outflow arises from S2–S4 (not L1–L5)."
+      ],
+      "foundation_to_review": "Sympathetic = thoracolumbar (T1–L2), ganglia near spine, SHORT pre / LONG post. Parasympathetic = craniosacral (CN III, VII, IX, X + S2–S4), terminal/intramural ganglia at organ, LONG pre / SHORT post.",
+      "common_misconception": "Swapping preganglionic and postganglionic fiber lengths or mixing up thoracolumbar and craniosacral origins.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sympathetic_vs_parasympathetic_layout|thoracolumbar_short_pre_long_post_vs_craniosacral_long_pre_short_post|fiber_length_origin_swap|ans_divisions",
+      "id": "LOCAL-UHS-006__Q000264",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 265,
+      "objective": "Distinguish sympathetic paravertebral chain ganglia from abdominal prevertebral (collateral) ganglia (celiac, superior mesenteric, inferior mesenteric).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Preganglionic sympathetic axons leaving the T1–L2 spinal cord can synapse in two distinct sets of peripheral ganglia. Where are the unpaired abdominal prevertebral (collateral) ganglia situated anatomically, and which nerve trunks carry preganglionic fibers straight through the sympathetic chain to reach them?",
+      "options": [
+        "Situated inside the cranial orbit; reached via cranial nerve III",
+        "Situated strictly inside the skin dermis; reached via dorsal cutaneous rami",
+        "Situated anterior to the abdominal aorta at the roots of its major unpaired digestive arteries (celiac, superior mesenteric, inferior mesenteric ganglia); reached via abdominopelvic splanchnic nerves",
+        "Situated inside the cerebellum; reached via the cerebellar peduncles"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The ciliary ganglion inside the orbit is a parasympathetic ganglion belonging to CN III, not a sympathetic prevertebral ganglion.",
+        "Sympathetic fibers to skin sweat glands and vessels synapse inside the paravertebral sympathetic chain rather than dermal prevertebral ganglia.",
+        "While paravertebral (chain) ganglia flank the vertebral column vertically, the three classic prevertebral (collateral) ganglia—celiac, superior mesenteric, and inferior mesenteric—sit anteriorly over the abdominal aorta at the origins of those eponymous arteries; preganglionic sympathetic fibers pass WITHOUT synapsing through the chain as thoracic/lumbar splanchnic nerves to synapse in these collateral ganglia.",
+        "Prevertebral sympathetic ganglia sit in the abdomen anterior to the aorta, never inside the cerebellum."
+      ],
+      "foundation_to_review": "Sympathetic ganglia: Paravertebral chain (flanking spine -> body wall, limbs, head, thorax) vs. Prevertebral/collateral (celiac, SMA, IMA on anterior abdominal aorta, reached via splanchnic nerves -> abdominopelvic viscera).",
+      "common_misconception": "Thinking all sympathetic fibers must synapse inside the paravertebral sympathetic trunk before reaching abdominal organs.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sympathetic_ganglia_types|paravertebral_chain_vs_prevertebral_celiac_sma_ima_splanchnic|chain_only_sympathetic_synapse_myth|abdominal_autonomic_ganglia",
+      "id": "LOCAL-UHS-006__Q000265",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 266,
+      "objective": "Distinguish white rami communicantes (myelinated preganglionic, T1–L2 only) from gray rami communicantes (unmyelinated postganglionic, all 31 spinal nerves).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Sympathetic fibers enter and exit the paravertebral sympathetic chain via short connecting branches called rami communicantes. Why do ALL 31 pairs of spinal nerves possess GRAY rami communicantes, whereas ONLY spinal nerves T1 through L2 possess WHITE rami communicantes?",
+      "options": [
+        "White rami carry myelinated preganglionic sympathetic axons exiting ONLY the T1–L2 lateral horn into the sympathetic trunk, whereas gray rami carry unmyelinated postganglionic sympathetic axons back out from the chain to EVERY spinal nerve (C1–Co1) so skin vessels, sweat glands, and arrector pili across the entire body receive sympathetic supply",
+        "Gray rami carry voluntary skeletal motor axons to the head, whereas white rami carry sensory pain from the feet",
+        "White rami occur only in cervical nerves C1–C8, whereas gray rami occur only in sacral nerves S1–S5",
+        "White rami are blood vessels nourishing the chain, whereas gray rami are fibrous ligaments anchoring ribs"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Because preganglionic sympathetic neurons arise exclusively in T1–L2, myelinated preganglionic entry bridges (white rami communicantes) exist ONLY at T1–L2; once inside the sympathetic trunk, fibers ascend/descend to cervical, lumbar, and sacral chain ganglia and send unmyelinated postganglionic axons back via gray rami communicantes to ALL 31 spinal nerves to reach cutaneous effectors head-to-toe.",
+        "Neither white nor gray rami communicantes carry voluntary skeletal motor or somatic pain pathways.",
+        "This reverses the anatomical distribution: white rami are restricted to T1–L2, while gray rami connect to all 31 spinal nerves.",
+        "Rami communicantes are neural axon bridges linking spinal nerves to the sympathetic trunk, not blood vessels or rib ligaments."
+      ],
+      "foundation_to_review": "Rami communicantes: White (myelinated preganglionic IN to chain -> ONLY T1–L2) vs. Gray (unmyelinated postganglionic OUT to spinal nerves -> ALL 31 levels C1–Co1).",
+      "common_misconception": "Assuming white and gray rami communicantes occur in identical pairs at every single vertebral level from C1 to coccyx.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "rami_communicantes|white_myelinated_t1_l2_in_vs_gray_unmyelinated_all_31_out|universal_white_rami_myth|sympathetic_trunk_connections",
+      "id": "LOCAL-UHS-006__Q000266",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 267,
+      "objective": "Distinguish parasympathetic pelvic splanchnic nerves (S2–S4) from sympathetic thoracic and lumbar splanchnic nerves.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Although the word 'splanchnic' means visceral and most splanchnic nerves (greater, lesser, least, lumbar, and sacral splanchnic) are SYMPATHETIC, one famous pelvic set is the sole PARASYMPATHETIC exception. Which nerves supply parasympathetic innervation to the distal colon (from splenic flexure onward), rectum, bladder, and erectile tissues?",
+      "options": [
+        "Greater thoracic splanchnic nerves (T5–T9)",
+        "Pelvic splanchnic nerves arising from sacral spinal segments S2, S3, and S4",
+        "Lumbar splanchnic nerves arising from L1–L2",
+        "Vagus nerve (CN X) extending all the way down to the urinary bladder and erectile tissues"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The greater, lesser, and least thoracic splanchnic nerves carry preganglionic SYMPATHETIC fibers to the celiac/aorticorenal ganglia and adrenal medulla.",
+        "Pelvic splanchnic nerves (nervi erigentes, S2–S4) represent the sacral half of craniosacral parasympathetic outflow, supplying the hindgut (descending/sigmoid colon, rectum), urinary bladder detrusor contraction, and genital vascular erection.",
+        "Lumbar splanchnic nerves (L1–L2) carry SYMPATHETIC preganglionic fibers to the inferior mesenteric ganglion.",
+        "Vagal (CN X) parasympathetic innervation of the GI tract ends near the left colic (splenic) flexure and does NOT supply the hindgut, bladder, or pelvic reproductive organs."
+      ],
+      "foundation_to_review": "Splanchnic exception: Thoracic, lumbar, and sacral splanchnic nerves = SYMPATHETIC. PELVIC splanchnic nerves (S2–S4) = PARASYMPATHETIC (hindgut beyond splenic flexure, bladder, reproductive organs).",
+      "common_misconception": "Assuming the vagus nerve supplies the entire GI tract down to the rectum and bladder, or thinking all splanchnic nerves are sympathetic.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [
+        "S30"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pelvic_splanchnic_exception|s2_s4_pelvic_splanchnic_parasympathetic_hindgut_bladder|vagus_supplies_bladder_rectum_myth|splanchnic_nerve_divisions",
+      "id": "LOCAL-UHS-006__Q000267",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 268,
+      "objective": "Identify the two intrinsic nerve plexuses of the enteric nervous system within the gastrointestinal wall and their exact tunic locations.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Embedded intrinsically within the wall of the gastrointestinal tract from esophagus to anus is the semi-autonomous enteric nervous system. Which pairing accurately locates its two intramural nerve plexuses and matches each with its primary regulatory role?",
+      "options": [
+        "Myenteric (Auerbach) plexus lies between circular and longitudinal layers of the muscularis externa (controls GI motility/peristalsis); submucosal (Meissner) plexus lies in the submucosa (controls mucosal secretion and local blood flow)",
+        "Submucosal plexus lies outside the serosa in the mesentery (controls skeletal muscle); myenteric plexus lies inside the lumen (absorbs lipids)",
+        "Both enteric plexuses sit inside the thoracic sympathetic chain outside the abdominal cavity",
+        "Myenteric plexus controls glandular secretion only, whereas submucosal plexus controls voluntary external anal sphincter tone"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The myenteric (Auerbach) plexus sits sandwiched between the inner circular and outer longitudinal smooth muscle layers of the muscularis externa to coordinate peristalsis and segmentation, whereas the submucosal (Meissner) plexus sits in the submucosa to regulate local epithelial secretion, absorption, and mucosal blood flow.",
+        "Both enteric plexuses are intrinsic to the GI wall itself (never floating outside in the mesentery or inside the hollow lumen).",
+        "Enteric plexuses reside inside the gut wall from esophagus to anus and operate autonomously even though modulated by sympathetic and parasympathetic inputs.",
+        "This swaps the motility and secretion roles of the two plexuses, and external anal sphincter tone is somatic (pudendal nerve)."
+      ],
+      "foundation_to_review": "Enteric nervous system (intrinsic GI wall): Myenteric (Auerbach) plexus = in muscularis externa (between circular & longitudinal layers -> motility); Submucosal (Meissner) plexus = in submucosa (-> secretion & local blood flow).",
+      "common_misconception": "Swapping the locations and functions of the myenteric (motility) and submucosal (secretion) plexuses.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [
+        "S30"
+      ],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "enteric_nervous_system|myenteric_muscularis_motility_vs_submucosal_secretion|auerbach_meissner_swap|gi_intrinsic_plexuses",
+      "id": "LOCAL-UHS-006__Q000268",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 269,
+      "objective": "Identify visceral effectors that receive SYMPATHETIC innervation ONLY without parasympathetic dual innervation.",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Although organs like the heart, iris, and intestines receive dual sympathetic and parasympathetic innervation, several major autonomic targets are regulated exclusively by changes in SYMPATHETIC tone alone. Which list consists exclusively of effectors receiving sympathetic innervation WITHOUT parasympathetic fibers?",
+      "options": [
+        "Heart SA node, bronchiolar smooth muscle, and salivary glands",
+        "Most systemic vascular smooth muscle (arterioles), eccrine sweat glands, arrector pili muscles, and the adrenal medulla",
+        "Pupillary constrictor muscle, ciliary focusing muscle, and urinary bladder detrusor",
+        "Stomach gastric glands, lacrimal glands, and esophageal smooth muscle"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The heart, bronchioles, and salivary glands all receive classic dual sympathetic and parasympathetic innervation.",
+        "Most systemic blood vessel smooth muscle (vasomotor tone), cutaneous sweat glands (sympathetic cholinergic), hair-raising arrector pili muscles, and adrenal medullary chromaffin cells receive sympathetic innervation ONLY—adjusting activity by increasing or decreasing baseline sympathetic firing.",
+        "Pupillary constriction, lens accommodation, and detrusor bladder emptying are strongly driven by parasympathetic outflow.",
+        "Gastric glands, lacrimal glands, and GI smooth muscle receive prominent parasympathetic stimulation."
+      ],
+      "foundation_to_review": "Sympathetic-ONLY effectors (no parasympathetic supply): most systemic arterioles/veins, eccrine sweat glands, arrector pili muscles, adrenal medulla (and kidneys/adipose largely sympathetic).",
+      "common_misconception": "Assuming every single autonomic effector in the body has both a sympathetic and a parasympathetic nerve attached to it.",
+      "primary_source_id": "S18",
+      "additional_source_ids": [],
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sympathetic_only_effectors|vascular_smooth_muscle_sweat_glands_arrector_pili_adrenal_medulla|universal_dual_innervation_myth|ans_effector_exceptions",
+      "id": "LOCAL-UHS-006__Q000269",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    },
+    {
+      "number": 270,
+      "objective": "Explain the neuroanatomical basis of visceral referred pain (convergence of visceral and somatic afferents onto shared spinal cord segments).",
+      "submitted_lesson_title": null,
+      "suggested_lesson_title": "Autonomic Nervous System and Special Senses Anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Inflammation of the central diaphragm can be perceived as aching at the top of the shoulder, and myocardial ischemia is classically perceived across the left chest and medial left arm. Which spinal neuroanatomical mechanism explains referred visceral pain?",
+      "options": [
+        "Visceral pain fibers bypass the spinal cord completely and attach straight to skin hair follicles",
+        "Skeletal skin nerves grow inward through the ribs to attach directly onto the heart and diaphragm",
+        "Visceral sensory afferents enter the SAME spinal cord dorsal horn segments as somatic cutaneous afferents from specific dermatomes (e.g., central diaphragm via C3–C5 phrenic nerve -> shoulder tip; heart via T1–T4 -> left chest/medial arm), causing the brain to mislocalize internal distress to the more familiar skin surface",
+        "Referred pain occurs strictly because blood vessels stop flowing into the painful skin patch"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Visceral sensory axons travel along autonomic/phrenic pathways into the dorsal horn of the spinal cord rather than attaching to skin follicles.",
+        "Cutaneous somatic nerves remain in the body wall and limbs rather than growing onto internal viscera.",
+        "Because visceral sensory fibers and somatic skin fibers converge onto shared second-order projection neurons in the same spinal cord segments (e.g., C3–C5 for diaphragm/shoulder tip; T1–T4 for heart/left chest and medial arm), the somatosensory cortex—which receives far richer daily input from skin—interprets the signal as arising from the corresponding somatic dermatome.",
+        "Referred pain is a central spinal-convergence phenomenon rather than local cutaneous ischemia."
+      ],
+      "foundation_to_review": "Referred pain anatomical basis: visceral afferents converge onto the same spinal cord segments as somatic cutaneous afferents (central diaphragm C3–C5 -> shoulder; heart T1–T4 -> chest/medial left arm; gallbladder/liver -> right shoulder/scapula).",
+      "common_misconception": "Assuming referred pain means the skin or arm tissue itself is physically damaged or ischemic.",
+      "primary_source_id": "S19",
+      "additional_source_ids": [
+        "S18"
+      ],
+      "clinical_review_required": true,
+      "dedup_fingerprint": "visceral_referred_pain|shared_spinal_segment_convergence_c3_c5_diaphragm_t1_t4_heart|local_skin_damage_referred_pain_myth|visceral_sensory_anatomy",
+      "id": "LOCAL-UHS-006__Q000270",
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "quality_flags": [
+        "source_registry_missing",
+        "builder_contract_unverified",
+        "academic_review_pending",
+        "suggested_lesson_not_created"
+      ]
+    }
+  ]
+}

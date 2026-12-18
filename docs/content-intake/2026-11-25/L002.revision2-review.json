@@ -1,0 +1,25 @@
+{
+  "status": "draft_received_not_published",
+  "structural_checks": "Valid JSON; unique assessment IDs; valid answer-key letters; all assessments map to O3; source IDs resolve. This is not certification of every answer.",
+  "counts": {
+    "mcqs": 25,
+    "exercises": 5,
+    "flashcards": 14
+  },
+  "resolved": [
+    "ETF electron pathway",
+    "overlapping fuel use",
+    "pH assumptions and timescale",
+    "Q024 encoding",
+    "separate storage and chemical energy explanations"
+  ],
+  "editorial_change": "Removed unsupported sixfold whole-body storage-mass multiplier in working draft; original submission preserved.",
+  "remaining": [
+    "Academic review of complete lesson and detailed mechanisms, including cyanide wording and cellular scope",
+    "T4 exact section verification: supplied NCBI URL returned browser challenge",
+    "Roman Urdu review",
+    "Separate supplementary biochemical detail from core official outcome"
+  ],
+  "next_lesson": "L003",
+  "live_database_changed": false
+}

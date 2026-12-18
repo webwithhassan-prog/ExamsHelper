@@ -1,0 +1,1117 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 11,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000245",
+    "next_id": "LOCAL-UHS-006__Q000271"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior search snippets exposed Basic Anatomy Units I to X topic titles; full PDF was not opened, so exact page locators, official outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF was not opened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Confirms separate 4-Year Generic BSN and Post-RN listings; full 4-Year Generic BSN PDF was not opened."
+    },
+    {
+      "source_id": "S46",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Nervous System, Autonomic Nervous System, Muscle Tissue, Bone Tissue, Joints, Respiratory, Digestive/Liver/Pancreas, Urinary, and Lymphatic Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Standard anatomy textbook reference mapped for Batch 11 foundation drafts (Q000246-Q000270); live page/section verification was not performed in this turn and remains pending editorial review."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000246",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three purely special sensory cranial nerves and distinguish them from mixed cranial nerves.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The twelve pairs of cranial nerves vary widely in functional composition: some carry purely special sensory information, some are predominantly motor, and others are mixed sensory and motor nerves. Which triad consists EXCLUSIVELY of purely sensory cranial nerves?",
+      "options": [
+        "Olfactory (CN I), optic (CN II), and vestibulocochlear (CN VIII)",
+        "Optic (CN II), oculomotor (CN III), and trigeminal (CN V)",
+        "Olfactory (CN I), facial (CN VII), and glossopharyngeal (CN IX)",
+        "Trochlear (CN IV), abducens (CN VI), and hypoglossal (CN XII)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "CN I (smell), CN II (vision), and CN VIII (hearing and equilibrium) carry special sensory afferent fibers exclusively without somatic or visceral motor output.",
+        "Although CN II is purely sensory, CN III is a motor/parasympathetic nerve to eye muscles and CN V is a mixed nerve supplying facial sensation and muscles of mastication.",
+        "CN VII and CN IX are classic mixed nerves carrying special/general sensory, somatic/branchial motor, and parasympathetic fibers.",
+        "CN IV, CN VI, and CN XII are predominantly somatic motor nerves (eye movement and tongue movement) rather than purely sensory nerves."
+      ],
+      "foundation_to_review": "Cranial nerve modality groups: Purely special sensory = CN I, II, VIII; Predominantly motor = CN III, IV, VI, XI, XII (with CN III also parasympathetic); Mixed sensory + motor = CN V, VII, IX, X.",
+      "common_misconception": "Classifying the trigeminal nerve (CN V) as purely sensory because of its prominent facial sensory divisions while overlooking its mandibular motor fibers to mastication muscles.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_nerve_modalities|purely_sensory_cn1_cn2_cn8|cn5_purely_sensory_myth|twelve_cranial_nerves",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000247",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the four cranial nerves carrying parasympathetic outflow and match each to its primary visceral target.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Only four of the twelve pairs of cranial nerves distribute parasympathetic (visceral motor) fibers to smooth muscle and glands. Which grouping accurately pairs all four parasympathetic cranial nerves with representative target organs?",
+      "options": [
+        "CN II (retina), CN V (masseter), CN VIII (cochlea), and CN XII (tongue)",
+        "CN III (pupillary sphincter/ciliary muscle), CN VII (lacrimal, submandibular, and sublingual glands), CN IX (parotid gland), and CN X (heart, lungs, and most GI viscera)",
+        "CN I (nasal mucosa), CN IV (superior oblique), CN VI (lateral rectus), and CN XI (trapezius)",
+        "CN III (lateral rectus), CN V (parotid gland), CN VII (heart), and CN X (pupillary dilator)"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "CN II and CN VIII are purely special sensory, while CN V and CN XII supply skeletal muscles rather than originating cranial parasympathetic outflow.",
+        "Cranial parasympathetic outflow travels via CN III (ciliary ganglion → pupillary constriction and lens accommodation), CN VII (pterygopalatine & submandibular ganglia → lacrimal, nasal, submandibular, and sublingual glands), CN IX (otic ganglion → parotid gland), and CN X (intramural ganglia → thoracic and most abdominal viscera).",
+        "CN I is sensory for smell, while CN IV, CN VI, and CN XI are somatic motor nerves without parasympathetic fibers.",
+        "CN V carries sensory fibers and acts only as a hitchhiking highway for postganglionic fibers from CN VII/IX; CN VII does not supply the heart, and pupillary dilation is sympathetic rather than CN X."
+      ],
+      "foundation_to_review": "Cranial parasympathetic outflow = CN III, VII, IX, X (1973 mnemonic): III → eye (pupil/lens); VII → lacrimal + submandibular/sublingual glands; IX → parotid gland; X → thoracic & abdominal viscera.",
+      "common_misconception": "Assuming the facial nerve (CN VII) provides parasympathetic secretomotor control to the parotid gland because CN VII passes physically through the parotid (CN IX actually supplies the parotid).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_parasympathetic|cn3_cn7_cn9_cn10_targets_parotid_by_cn9|cn7_supplies_parotid_secretomotor_myth|cranial_visceral_motor",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000248",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match the six extraocular skeletal muscles and levator palpebrae superioris to CN III, CN IV, and CN VI.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Six strap-like extraocular muscles rotate each eyeball inside the bony orbit. Which statement accurately assigns the cranial nerve innervation of these muscles and predicts the primary deficit of an isolated abducens nerve (CN VI) injury?",
+      "options": [
+        "CN IV innervates lateral rectus, CN VI innervates superior oblique, and CN III innervates only the medial rectus; CN VI injury causes complete ptosis",
+        "CN II innervates all four rectus muscles while CN V1 innervates both oblique muscles; CN VI injury causes blindness",
+        "CN VI innervates lateral rectus, CN IV innervates superior oblique, and CN III innervates superior/inferior/medial recti, inferior oblique, and levator palpebrae superioris; CN VI injury impairs lateral abduction of the affected eye",
+        "CN III innervates all six extraocular muscles equally; CN VI controls strictly pupillary constriction"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This swaps CN IV and CN VI (LR6, SO4—not LR4, SO6), undercounts CN III muscles, and misattributes eyelid ptosis (CN III / levator palpebrae superioris) to CN VI.",
+        "CN II (optic) and CN V1 (ophthalmic trigeminal) are sensory nerves with no somatic motor fibers to extraocular muscles.",
+        "Remembered by the standard formula LR6(SO4)3: CN VI (abducens) innervates only the lateral rectus (so CN VI palsy impairs lateral gaze/abduction), CN IV (trochlear) innervates only the superior oblique, and CN III (oculomotor) innervates the remaining four extraocular muscles plus levator palpebrae superioris (and parasympathetic pupillary constriction).",
+        "CN III does NOT innervate the lateral rectus or superior oblique, and pupillary constriction belongs to CN III rather than CN VI."
+      ],
+      "foundation_to_review": "Extraocular muscle innervation — LR6(SO4)3: Lateral Rectus = CN VI; Superior Oblique = CN IV; Superior/Inferior/Medial Recti + Inferior Oblique + Levator Palpebrae Superioris = CN III.",
+      "common_misconception": "Swapping CN IV (superior oblique) and CN VI (lateral rectus) or assuming CN II moves the eyeball.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "extraocular_muscles|lr6_so4_rest_cn3_abducens_lateral_gaze|cn4_cn6_muscle_swap|orbital_motor_innervation",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000249",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the CNS origin levels, ganglion locations, and pre- versus postganglionic axon lengths of the sympathetic and parasympathetic divisions.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Both divisions of the autonomic nervous system use a two-neuron efferent chain from the CNS to smooth muscle, cardiac muscle, or glands, yet their gross anatomical architectures differ sharply. Which comparison accurately contrasts the sympathetic and parasympathetic divisions?",
+      "options": [
+        "Sympathetic: craniosacral origin with long preganglionic axons synapsing inside target organs; parasympathetic: thoracolumbar origin with short preganglionic axons in a paravertebral chain",
+        "Sympathetic: cervical C1–C8 origin only with one-neuron pathways; parasympathetic: lumbar L1–L5 origin only",
+        "Both divisions arise uniformly from all 31 spinal cord segments and synapse exclusively inside dorsal root ganglia",
+        "Sympathetic: thoracolumbar (T1–L2) origin with short preganglionic / long postganglionic axons synapsing in paravertebral or prevertebral ganglia; parasympathetic: craniosacral (CN III, VII, IX, X and S2–S4) origin with long preganglionic / short postganglionic axons synapsing in terminal or intramural ganglia"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This completely swaps the anatomical origins, ganglion sites, and axon-length proportions of the sympathetic and parasympathetic systems.",
+        "Neither autonomic division arises exclusively from C1–C8 or L1–L5, and autonomic motor pathways use two neurons in series (except preganglionic fibers to adrenal chromaffin cells).",
+        "Autonomic preganglionic cell bodies are regionally restricted (T1–L2 or brainstem/S2–S4) and synapse in autonomic motor ganglia, never in sensory dorsal root ganglia.",
+        "Sympathetic (thoracolumbar T1–L2) preganglionic neurons arise in spinal lateral horns and synapse close to the spine in paravertebral chain or prevertebral ganglia (yielding short preganglionic and long postganglionic axons with wide divergence), whereas parasympathetic (craniosacral CN III/VII/IX/X and S2–S4) preganglionic axons travel nearly all the way to terminal/intramural ganglia on or inside target organs (yielding long preganglionic and very short postganglionic axons)."
+      ],
+      "foundation_to_review": "ANS gross layout: Sympathetic = thoracolumbar (T1–L2), paravertebral/prevertebral ganglia, short pre / long post; Parasympathetic = craniosacral (CN III, VII, IX, X + S2–S4), terminal/intramural ganglia, long pre / short post.",
+      "common_misconception": "Reversing preganglionic vs. postganglionic axon lengths between the sympathetic and parasympathetic divisions or confusing dorsal root ganglia with autonomic ganglia.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "ans_gross_layout|sympathetic_thoracolumbar_short_pre_vs_parasympathetic_craniosacral_long_pre|pre_post_axon_length_reversal|autonomic_divisions",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000250",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish white rami communicantes from gray rami communicantes by myelination, fiber type, and spinal-level distribution.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Although sympathetic preganglionic neurons exit the spinal cord only between T1 and L2, every spinal nerve from C1 to Co1 distributes sympathetic fibers to sweat glands, arrector pili muscles, and skin blood vessels. How do white and gray rami communicantes accomplish this whole-body distribution?",
+      "options": [
+        "White rami communicantes (restricted to T1–L2) carry myelinated preganglionic sympathetic fibers INTO the sympathetic trunk, which then ascend or descend and synapse so unmyelinated postganglionic fibers exit via gray rami communicantes present at ALL spinal nerve levels",
+        "Gray rami communicantes (restricted to T1–L2) carry myelinated preganglionic fibers into the trunk, while white rami communicantes exist at every cervical and sacral level",
+        "White rami carry parasympathetic fibers to the limbs, while gray rami carry somatic voluntary motor axons to skeletal muscle",
+        "Both white and gray rami communicantes exist exclusively in the cervical spine and bypass the sympathetic chain"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Myelinated preganglionic sympathetic axons exit T1–L2 spinal nerves via white rami communicantes into the paravertebral sympathetic chain; there they can synapse at the same level or travel up/down the trunk to cervical, lower lumbar, or sacral ganglia, from which unmyelinated postganglionic axons rejoin EVERY spinal nerve via gray rami communicantes.",
+        "This swaps both myelination and spinal-level restriction between white and gray rami communicantes.",
+        "Neither limb skin/sweat glands nor rami communicantes carry parasympathetic fibers, and somatic voluntary axons stay inside spinal nerves without entering rami communicantes.",
+        "Rami communicantes are specifically the communicating bridges between spinal nerves and the sympathetic chain; white rami are restricted to T1–L2 while gray rami span all spinal levels."
+      ],
+      "foundation_to_review": "Sympathetic rami communicantes: White rami = myelinated preganglionic fibers entering trunk (T1–L2 ONLY); Gray rami = unmyelinated postganglionic fibers exiting trunk to ALL spinal nerves (C1–Co1).",
+      "common_misconception": "Assuming both white and gray rami communicantes exist at every spinal cord level or reversing which ramus carries preganglionic versus postganglionic fibers.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sympathetic_rami|white_rami_t1_l2_preganglionic_vs_gray_rami_all_levels_postganglionic|white_gray_ramus_swap|sympathetic_chain_bridges",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000251",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish sympathetic thoracic/lumbar splanchnic nerves targeting prevertebral ganglia from parasympathetic pelvic splanchnic nerves.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In gross autonomic anatomy, nerves named 'splanchnic' carry visceral fibers to abdominal and pelvic organs, yet not all splanchnic nerves belong to the same autonomic division. Which statement accurately distinguishes thoracic/lumbar splanchnic nerves from pelvic splanchnic nerves?",
+      "options": [
+        "All splanchnic nerves (thoracic, lumbar, and pelvic) carry strictly parasympathetic fibers from the vagus nerve",
+        "Thoracic and lumbar splanchnic nerves carry postganglionic parasympathetic fibers to the heart, whereas pelvic splanchnic nerves carry sympathetic fibers to the stomach",
+        "Thoracic and lumbar splanchnic nerves carry preganglionic sympathetic fibers (passing through the sympathetic trunk without synapsing) to midline prevertebral ganglia (celiac, superior/inferior mesenteric), whereas pelvic splanchnic nerves (S2–S4) carry preganglionic PARASYMPATHETIC fibers to the hindgut and pelvic viscera",
+        "Splanchnic nerves are purely somatic motor nerves innervating the rectus abdominis and pelvic floor skeletal muscles"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Thoracic (greater, lesser, least) and lumbar splanchnic nerves are sympathetic—not parasympathetic—and arise from spinal cord segments rather than the vagus nerve.",
+        "This reverses both divisions and organ targets: pelvic splanchnic nerves are parasympathetic (serving pelvic organs and distal colon), not sympathetic to the stomach.",
+        "Thoracic and lumbar splanchnic nerves transmit preganglionic sympathetic axons straight through paravertebral ganglia without synapsing to reach prevertebral collateral ganglia around abdominal aortic branches (celiac, SMA, IMA) or the adrenal medulla; by contrast, pelvic splanchnic nerves (S2–S4) represent the sacral parasympathetic outflow supplying the descending/sigmoid colon, rectum, bladder, and erectile tissues.",
+        "Splanchnic nerves are autonomic visceral nerves, distinct from somatic body-wall nerves and the somatic pudendal nerve."
+      ],
+      "foundation_to_review": "Splanchnic nerve trap: Thoracic & lumbar splanchnic nerves = preganglionic SYMPATHETIC (to prevertebral celiac/SMA/IMA ganglia); Pelvic splanchnic nerves (S2–S4) = preganglionic PARASYMPATHETIC (hindgut + pelvic organs).",
+      "common_misconception": "Assuming every nerve containing the word 'splanchnic' is sympathetic and missing that pelvic splanchnic nerves (S2–S4) are parasympathetic.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "autonomic_splanchnic_nerves|thoracic_lumbar_sympathetic_prevertebral_vs_pelvic_s2_s4_parasympathetic|all_splanchnic_sympathetic_myth|prevertebral_ganglia",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000252",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate the three paired/midline structures of the diencephalon (thalamus, hypothalamus, epithalamus) surrounding the third ventricle.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Surrounding the narrow midline third ventricle deep inside the forebrain sits the diencephalon, composed of three major anatomical regions. Which statement accurately matches the thalamus, hypothalamus, and epithalamus with their primary roles?",
+      "options": [
+        "Thalamus is the primary sensory relay and sorting gateway to the cerebral cortex (for all senses except olfaction); hypothalamus regulates autonomic, endocrine, thermal, and fluid homeostasis; epithalamus forms the posterior roof housing the pineal gland",
+        "Hypothalamus relays all visual and auditory pathways directly to the spinal cord; thalamus secretes melatonin; epithalamus controls voluntary skeletal muscle strength",
+        "Thalamus lies inferior to the pons; hypothalamus forms the outer gray fold of the occipital lobe; epithalamus consists exclusively of the corpus callosum",
+        "All three diencephalic structures belong to the brainstem and generate primary respiratory rhythm"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The egg-shaped paired thalami form roughly 80 percent of the diencephalon and relay/edit ascending sensory pathways (except direct olfactory input) to the cortex; the inferior hypothalamus forms the floor/lower walls of the third ventricle governing homeostasis, circadian rhythm, autonomic drive, and pituitary control; the superior-posterior epithalamus houses the pineal gland and third-ventricle choroid plexus.",
+        "Melatonin is secreted by the pineal gland inside the epithalamus (not the thalamus), and voluntary skeletal muscle drive originates in cortical motor pathways.",
+        "The diencephalon sits superior to the midbrain—not inferior to the pons—and the corpus callosum is a cerebral commissure rather than the epithalamus.",
+        "The diencephalon is part of the forebrain superior to the brainstem, while basic respiratory rhythmogenesis resides in the pons and medulla."
+      ],
+      "foundation_to_review": "Diencephalon (walls/floor/roof of 3rd ventricle): Thalamus = cortical sensory relay (except olfaction); Hypothalamus = visceral/endocrine/homeostatic master hub; Epithalamus = pineal gland + choroid plexus.",
+      "common_misconception": "Assuming EVERY sensory modality—including smell (olfaction)—must synapse in the thalamus before reaching the primary cortex, or misclassifying the diencephalon as part of the brainstem.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "diencephalon_anatomy|thalamus_sensory_relay_except_olfaction_hypothalamus_epithalamus|olfaction_thalamus_rule_error|third_ventricle_walls",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000253",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the gross architecture, brainstem peduncular connections, and ipsilateral motor-coordination rule of the cerebellum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Situated in the posterior cranial fossa dorsal to the pons and medulla, the cerebellum fine-tunes balance, posture, and smooth motor timing. Which anatomical description accurately characterizes its internal architecture, brainstem links, and laterality of motor control?",
+      "options": [
+        "Contains inner gray matter and outer white matter, connects to the cerebrum solely via the corpus callosum, and controls strictly contralateral limb strength",
+        "Comprises two lateral hemispheres joined by a midline vermis, displays folded folia over branching inner white matter (arbor vitae), connects to the brainstem via three paired cerebellar peduncles, and coordinates IPSILATERAL body movement",
+        "Initiates conscious voluntary muscle paralysis via direct axons descending down the lateral corticospinal tract into lumbar ventral horns",
+        "Lies superior to the tentorium cerebelli inside the anterior cranial fossa directly above the orbits"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Like the cerebrum, the cerebellum has an outer gray cortex and inner white matter (not inverted like the spinal cord); it links via brainstem peduncles (not the corpus callosum) and acts ipsilaterally rather than contralaterally.",
+        "The cerebellum features a midline vermis flanked by two hemispheres sculpted into thin parallel folia over tree-like internal white matter (arbor vitae); three paired fiber tracts (superior, middle, inferior cerebellar peduncles) link it to the midbrain, pons, and medulla, and because of double-crossing loops, each cerebellar hemisphere coordinates posture and movement on the SAME (ipsilateral) side of the body.",
+        "The cerebellum compares intended motor plans with real-time proprioception to refine timing and precision; it does not send axons directly down the spinal cord or cause paralysis when damaged (injury causes ipsilateral ataxia/dysmetria rather than weakness).",
+        "The cerebellum sits inferior to the dural tentorium cerebelli inside the posterior cranial fossa, far posterior to the orbits."
+      ],
+      "foundation_to_review": "Cerebellum (posterior cranial fossa beneath tentorium cerebelli): midline vermis + lateral hemispheres, outer folia + inner arbor vitae, superior/middle/inferior peduncles to midbrain/pons/medulla, IPSILATERAL coordination.",
+      "common_misconception": "Assuming a left cerebellar lesion causes right-sided clumsiness like a cerebral motor cortex lesion (cerebellar control is ipsilateral!).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cerebellum_anatomy|vermis_arbor_vitae_three_peduncles_ipsilateral_coordination|contralateral_cerebellar_control_myth|posterior_fossa_hindbrain",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000254",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three primary subcortical gray matter masses forming the basal nuclei and their spatial relation to the internal capsule.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "On a horizontal (axial) brain section through the cerebral hemispheres, paired islands of deep subcortical gray matter—the basal nuclei (basal ganglia)—nestle beside the V-shaped white-matter projection band called the internal capsule. Which list accurately identifies the three core cerebral basal nuclei and their structural groupings?",
+      "options": [
+        "Medulla, pons, and midbrain forming the lentiform nucleus",
+        "Hippocampus, amygdala, and olfactory bulb forming the internal capsule",
+        "Thalamus, hypothalamus, and pineal gland forming the corpus callosum",
+        "Caudate nucleus, putamen, and globus pallidus (with putamen + globus pallidus forming the lentiform nucleus, and caudate + putamen forming the striatum flanking the internal capsule)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Medulla, pons, and midbrain are the three divisions of the brainstem rather than cerebral basal nuclei.",
+        "Hippocampus and amygdala belong to the limbic system rather than forming the white-matter internal capsule.",
+        "Thalamus, hypothalamus, and pineal gland belong to the diencephalon rather than the commissural corpus callosum.",
+        "Deep within each cerebral hemisphere sit the C-shaped caudate nucleus, the lateral putamen, and the medial globus pallidus: together, putamen and globus pallidus form the wedge-shaped lentiform nucleus lateral to the internal capsule, while caudate and putamen form the striatum—modulating motor initiation and suppression through thalamocortical loops (supported by functionally linked midbrain substantia nigra and diencephalic subthalamic nucleus)."
+      ],
+      "foundation_to_review": "Core cerebral basal nuclei: Caudate nucleus + Putamen (= Striatum) and Putamen + Globus pallidus (= Lentiform nucleus), split by the projection fibers of the internal capsule.",
+      "common_misconception": "Confusing the deep cerebral gray-matter basal nuclei with peripheral autonomic ganglia or mistaking the white-matter internal capsule for a gray-matter nucleus.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "basal_nuclei_anatomy|caudate_putamen_globus_pallidus_lentiform_internal_capsule|basal_ganglia_peripheral_or_diencephalon_confusion|axial_brain_deep_gray",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000255",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the primary anatomical structures forming the limbic system ring and link the hippocampus and amygdala to their core functions.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Encircling the upper brainstem and corpus callosum along the medial margin of each cerebral hemisphere lies a functional ring of cortical and subcortical structures known as the limbic system. Which pairing accurately identifies key anatomical structures of the limbic system and matches the hippocampus and amygdala to their primary roles?",
+      "options": [
+        "Cingulate gyrus, parahippocampal gyrus, hippocampus, amygdala, fornix, and mammillary bodies; hippocampus consolidates new declarative memories while amygdala processes fear, threat, and emotional salience",
+        "Precentral gyrus, cerebellar vermis, and internal capsule; hippocampus controls knee extension while amygdala filters cerebrospinal fluid",
+        "Occipital calcarine cortex, cochlear nuclei, and pons; hippocampus processes pure visual acuity while amygdala regulates blood pressure reflexively",
+        "Corpus callosum, dorsal column nuclei, and cauda equina; both hippocampus and amygdala act solely as spinal reflex arcs"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The medial C-shaped limbic ring unites the cingulate and parahippocampal gyri, temporal-lobe hippocampus (crucial for converting short-term experiences into long-term declarative memories), almond-shaped amygdala (evaluating emotional significance, especially fear and threat), arching white-matter fornix, and hypothalamic mammillary bodies.",
+        "The precentral gyrus and cerebellar vermis serve somatic motor control rather than forming the limbic system, and choroid plexuses—not the amygdala—produce CSF.",
+        "Occipital calcarine cortex mediates primary vision and brainstem baroreceptor nuclei regulate blood pressure.",
+        "Dorsal column nuclei and cauda equina belong to spinal somatosensory and peripheral root pathways outside the forebrain limbic ring."
+      ],
+      "foundation_to_review": "Limbic system medial ring: cingulate gyrus + parahippocampal gyrus + hippocampus (declarative memory consolidation) + amygdala (emotion/fear) + fornix (arching tract) + mammillary bodies.",
+      "common_misconception": "Thinking the limbic system is a single discrete lobe of the brain rather than a distributed ring spanning medial cerebral cortex and deep subcortical nuclei.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "limbic_system_anatomy|cingulate_hippocampus_memory_amygdala_emotion_fornix|limbic_single_lobe_myth|medial_forebrain_ring",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000256",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Map major functional cortical areas (primary motor, primary somatosensory, Broca, Wernicke, and primary visual) to their exact cerebral gyri and lobes.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Specific folded ridges (gyri) of the cerebral cortex specialize in distinct motor, sensory, and language operations. Which statement accurately maps these primary cortical areas to their anatomical lobes and gyri?",
+      "options": [
+        "Primary motor cortex sits in the postcentral gyrus (parietal lobe); primary somatosensory cortex sits in the precentral gyrus (frontal lobe); Broca area sits in the occipital lobe",
+        "Primary visual cortex sits in the superior temporal gyrus; Wernicke speech-comprehension area sits in the anterior frontal pole",
+        "Primary motor cortex sits in the precentral gyrus (frontal lobe); primary somatosensory cortex sits in the postcentral gyrus (parietal lobe); Broca motor-speech area sits in the inferior frontal gyrus (usually left) while Wernicke comprehension area sits in the posterior superior temporal region; primary visual cortex surrounds the calcarine sulcus (occipital lobe)",
+        "All primary motor, visual, auditory, and speech areas reside symmetrically inside the parietal lobe alone"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the precentral and postcentral gyri across the central sulcus and misplaces Broca motor-speech area into the occipital lobe.",
+        "The superior temporal gyrus houses the primary auditory cortex (not primary visual cortex), and Wernicke area lies posteriorly in the temporoparietal junction rather than at the frontal pole.",
+        "Bordering the central sulcus, the anterior precentral gyrus (frontal lobe) drives contralateral voluntary motor output while the posterior postcentral gyrus (parietal lobe) receives contralateral somatic sensation; in the dominant (usually left) hemisphere, Broca area (inferior frontal gyrus) coordinates speech production while Wernicke area (posterior superior temporal gyrus) handles language comprehension, and primary visual cortex borders the occipital calcarine sulcus.",
+        "Each lobe specializes in distinct modalities: frontal (motor/executive/Broca), parietal (somatosensory), temporal (auditory/Wernicke), and occipital (visual)."
+      ],
+      "foundation_to_review": "Cortical map: Precentral gyrus (frontal) = primary motor; Postcentral gyrus (parietal) = primary somatosensory; Inferior frontal gyrus = Broca (speech production); Posterior superior temporal = Wernicke (speech comprehension); Occipital calcarine sulcus = primary visual.",
+      "common_misconception": "Swapping precentral (motor) and postcentral (sensory) gyri, or confusing Broca area (frontal speech production) with Wernicke area (temporal speech comprehension).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cortical_functional_areas|precentral_motor_postcentral_sensory_broca_wernicke_visual|precentral_postcentral_or_broca_wernicke_swap|cerebral_gyri_map",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000257",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the spinal cord white-matter column locations and decussation levels of the dorsal column, spinothalamic, and lateral corticospinal tracts.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Three major long white-matter pathways travel through the spinal cord, each crossing the midline (decussating) at a characteristic CNS level. Which pairing accurately matches each tract with its modality and level of decussation?",
+      "options": [
+        "All three ascending and descending tracts cross strictly inside the corpus callosum between the two cerebral hemispheres",
+        "Spinothalamic tract (fine touch and vibration) ascends ipsilaterally to the midbrain without crossing; dorsal column tract (pain) crosses immediately in the spinal cord",
+        "Lateral corticospinal tract carries ascending pain signals from skin to cortex and crosses in the lumbar cauda equina",
+        "Dorsal column–medial lemniscus (fine touch, vibration, conscious proprioception) decussates in the caudal medulla; spinothalamic/anterolateral tract (pain and temperature) decussates within 1–2 segments of spinal cord entry; lateral corticospinal tract (voluntary skilled motor) decussates at the medullary pyramids"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The corpus callosum connects homologous areas of right and left cerebral cortices rather than serving as the decussation point for spinal long tracts.",
+        "This swaps both sensory modalities and crossing levels between the dorsal column and spinothalamic tracts.",
+        "The lateral corticospinal tract is a DESCENDING voluntary motor pathway (not ascending pain) and decussates in the medulla rather than in peripheral cauda equina roots.",
+        "Dorsal column (fasciculus gracilis/cuneatus) axons ascend IPSILATERALLY in the posterior funiculus and decussate high in the medulla; spinothalamic second-order axons decussate low via the anterior white commissure within 1–2 spinal cord levels of entering; and ~85–90 percent of descending lateral corticospinal axons decussate at the pyramidal decussation of the lower medulla before descending contralaterally in the lateral funiculus."
+      ],
+      "foundation_to_review": "Spinal tract decussations: Dorsal column (touch/vibration/proprioception) → crosses in medulla; Spinothalamic (pain/temperature) → crosses near entry in spinal cord; Lateral corticospinal (voluntary motor) → crosses in lower medullary pyramids.",
+      "common_misconception": "Assuming both ascending sensory pathways cross at the same level, or forgetting why a hemisection of the spinal cord produces ipsilateral touch/motor loss with contralateral pain/temperature loss.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "spinal_cord_tracts|dcml_medulla_spinothalamic_cord_corticospinal_pyramids_decussation|sensory_tract_modality_crossing_swap|long_white_matter_tracts",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000258",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical layers forming the blood-brain barrier and explain why select circumventricular organs lack this tight barrier.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Central nervous system neurons are shielded from bloodborne toxins and rapid plasma ion shifts by the blood-brain barrier (BBB). Which anatomical triad forms the BBB, and why do specialized midline circumventricular organs (such as the hypothalamic median eminence and medullary area postrema) have fenestrated capillaries lacking a tight BBB?",
+      "options": [
+        "Sinusoidal capillaries, oligodendrocyte myelin sheaths, and bony skull plates; circumventricular organs lack a BBB solely due to developmental trauma",
+        "Continuous brain capillary endothelium linked by tight junctions, a thick continuous basement membrane, and perivascular astrocyte end-feet; circumventricular organs use fenestrated capillaries so the brain can directly sample circulating hormones, osmolarity, or bloodborne toxins",
+        "Cranial dura mater, arachnoid granulations, and microglial cells; circumventricular organs allow whole red blood cells to flood the ventricles continuously",
+        "Stratified squamous epithelium, collagen tendons, and Schwann cells; circumventricular organs prevent water from entering the hypothalamus"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Brain capillaries are continuous (NOT wide-gap sinusoidal), oligodendrocytes form myelin rather than capillary perivascular cuffs, and circumventricular fenestrations are normal physiological windows rather than trauma.",
+        "The BBB restricts paracellular leakage using non-fenestrated continuous capillary endothelial cells sealed by extensive tight junctions, supported by a thick basal lamina and surrounding astrocyte perivascular foot processes; conversely, circumventricular organs (e.g., area postrema vomiting center, posterior pituitary, median eminence) intentionally possess fenestrated capillaries so neurons can monitor blood composition or release neurohormones directly into blood.",
+        "Dura mater and arachnoid granulations are external meningeal/CSF structures rather than the microscopic capillary-level BBB, and red blood cells do not normally enter CSF ventricles.",
+        "Stratified squamous epithelium and Schwann cells do not exist inside the brain parenchyma."
+      ],
+      "foundation_to_review": "Blood-brain barrier = continuous capillary tight junctions + thick basement membrane + astrocyte perivascular foot processes. Circumventricular organs (e.g., area postrema, median eminence, neurohypophysis) lack tight BBB to sense blood signals/secrete hormones.",
+      "common_misconception": "Thinking the BBB is a single thick fibrous membrane outside the brain (like dura mater) or assuming the BBB is 100 percent uniform across every brain region.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "blood_brain_barrier|continuous_tight_junctions_basement_membrane_astrocytes_circumventricular|bbb_is_dura_or_uniform_myth|cns_microvascular_barrier",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000259",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate the four CNS neuroglia from the two PNS neuroglia, including the myelination ratio of oligodendrocytes versus Schwann cells.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Supportive neuroglial cells outnumber neurons in nervous tissue and differ between the central nervous system (CNS) and peripheral nervous system (PNS). Which comparison accurately distinguishes CNS myelinating glia and resident CNS phagocytes from PNS myelinating glia?",
+      "options": [
+        "Schwann cells myelinate multiple CNS axons simultaneously; astrocytes act as bone-marrow-derived CNS macrophages; oligodendrocytes wrap PNS nerves",
+        "Ependymal cells myelinate peripheral nerves; microglia produce cerebrospinal fluid inside ventricles; satellite cells form the blood-brain barrier",
+        "Oligodendrocytes myelinate segments of MULTIPLE axons in the CNS and microglia act as resident CNS immune phagocytes, whereas each Schwann cell myelinates only a SINGLE axon internode in the PNS",
+        "Both CNS and PNS axons are myelinated identically by astrocytes, while neurons themselves form myelin sheaths in the spinal cord"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses CNS and PNS myelinating cells (oligodendrocytes = CNS; Schwann cells = PNS) and confuses astrocytes with phagocytic microglia.",
+        "Ependymal cells line CNS ventricles and assist CSF production/circulation (not peripheral myelination), microglia are resident phagocytes (not CSF producers), and satellite cells cushion PNS ganglion cell bodies.",
+        "In the CNS, one oligodendrocyte extends multiple arms to myelinate segments of many neighboring axons (while astrocytes maintain ionic/BBB support, ependymal cells line ventricles, and microglia serve as immune phagocytes); in the PNS, one Schwann cell wraps around only ONE internodal segment of a single myelinated axon (and satellite cells surround ganglion somas).",
+        "Astrocytes do not form myelin sheaths, and neurons rely on glial cells rather than wrapping themselves in myelin."
+      ],
+      "foundation_to_review": "Neuroglia: CNS = astrocytes (BBB/ions), oligodendrocytes (myelinate multiple axons), microglia (phagocytes), ependymal cells (CSF/ventricles). PNS = Schwann cells (1 cell : 1 myelinated internode), satellite cells (ganglion support).",
+      "common_misconception": "Swapping oligodendrocytes and Schwann cells between CNS and PNS, or assuming one Schwann cell myelinates multiple axons like an oligodendrocyte.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "neuroglia_comparison|oligodendrocyte_multi_axon_cns_microglia_vs_schwann_single_internode_pns|oligodendrocyte_schwann_swap|cns_vs_pns_glia",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000260",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the structural bands of a skeletal muscle sarcomere and determine which bands shorten versus remain constant during contraction.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Under electron microscopy, a skeletal muscle myofibril is divided into repeating contractile sarcomeres extending from one Z disc to the next Z disc. As thin actin filaments slide inward past thick myosin filaments during contraction, which sarcomere band maintains a CONSTANT width while the other zones shorten?",
+      "options": [
+        "The light I band stays constant while the dark A band shrinks by half",
+        "The central H zone widens dramatically while the Z discs move farther apart",
+        "Both the A band and the individual thick myosin filaments physically fold and shorten by 50 percent",
+        "The dark A band (full length of thick myosin filaments) remains CONSTANT in width, while the light I band and central H zone narrow as the Z discs pull closer together"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The light I band (thin actin filaments only) narrows markedly as actin slides deeper into the myosin array, whereas the A band stays unchanged.",
+        "During active contraction, Z discs move closer together and the actin-free central H zone narrows (or disappears) rather than widening.",
+        "Under the sliding filament model, neither thick myosin nor thin actin filaments change their own molecular length; they slide past each other.",
+        "Because the dark A band spans the exact end-to-end length of thick myosin filaments (which do not shorten), the A band width remains strictly constant during contraction while the thin-only I band and thick-only H zone shrink as Z discs are pulled toward the central M line."
+      ],
+      "foundation_to_review": "Sarcomere (Z disc to Z disc): A band = full thick myosin length (CONSTANT during contraction); I band = thin actin only (shortens); H zone = thick myosin only around M line (shortens).",
+      "common_misconception": "Thinking the thick and thin filaments themselves shorten during muscle contraction, causing the A band to shrink.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sarcomere_histology|a_band_constant_i_band_h_zone_shorten_z_disc_to_z_disc|filament_shortening_a_band_shrink_myth|sliding_filament_bands",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000261",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the ultrastructural triad of skeletal muscle with the dyad of cardiac muscle, including sarcomeric placement.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Excitation-contraction coupling in striated muscle depends on deep plasma-membrane invaginations (T-tubules) juxtaposed to calcium-storing sarcoplasmic reticulum (SR). Which ultrastructural comparison accurately contrasts skeletal muscle triads with cardiac muscle dyads?",
+      "options": [
+        "Skeletal muscle forms triads (one T-tubule flanked by two large SR terminal cisternae) located at the A–I band junctions, whereas cardiac muscle forms dyads (one wider T-tubule paired with one small SR cisterna) located at the Z discs",
+        "Skeletal muscle lacks T-tubules completely, whereas cardiac muscle forms dense triads exclusively at the M line",
+        "Cardiac muscle relies on giant fused SR terminal cisternae at the A–I junction with zero extracellular calcium entry, whereas skeletal muscle uses Z-disc dyads",
+        "Both skeletal and cardiac muscle lack sarcoplasmic reticulum and store all contractile calcium inside intercalated discs"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "In skeletal muscle, narrow T-tubules invaginate at every A–I band junction (two per sarcomere) wedged between two expanded SR terminal cisternae to form a triad (releasing virtually all contractile Ca2+ from SR); in cardiac muscle, wider T-tubules invaginate at the Z discs (one per sarcomere) paired with a single smaller SR terminal cisterna to form a dyad (reflecting cardiac dependence on extracellular Ca2+ influx alongside SR release).",
+        "Both skeletal and cardiac striated muscles possess T-tubules (smooth muscle lacks T-tubules, using shallow caveolae instead).",
+        "This completely swaps the ultrastructural features and positions of skeletal and cardiac muscle.",
+        "Both striated muscle types rely on sarcoplasmic reticulum for intracellular calcium storage; intercalated discs are mechanical/electrical cell-to-cell junctions in cardiac muscle."
+      ],
+      "foundation_to_review": "Striated muscle SR-T-tubule coupling: Skeletal = Triad (1 T-tubule + 2 SR terminal cisternae) at A–I junction; Cardiac = Dyad (1 wider T-tubule + 1 smaller SR cisterna) at Z disc; Smooth muscle = no T-tubules (uses caveolae).",
+      "common_misconception": "Assuming cardiac and skeletal muscle share identical triads at the same sarcomere position or forgetting that smooth muscle lacks T-tubules.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "muscle_ultrastructure|skeletal_triad_a_i_junction_vs_cardiac_dyad_z_disc|identical_triads_in_cardiac_muscle_myth|t_tubule_sr_coupling",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000262",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast intramembranous ossification with endochondral ossification in terms of developmental template and representative bones.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Human skeletal bones develop through two distinct ossification pathways during fetal life and childhood. Which statement accurately contrasts intramembranous ossification with endochondral ossification?",
+      "options": [
+        "Intramembranous ossification replaces a hyaline cartilage model to form the femur and humerus, whereas endochondral ossification forms flat cranial vault bones directly from fibrous membranes",
+        "Intramembranous ossification forms bone directly within mesenchymal fibrous connective tissue (producing flat skull bones, mandible, and clavicles), whereas endochondral ossification progressively replaces a hyaline cartilage template (producing most axial and limb long bones)",
+        "Both pathways convert adult elastic cartilage directly into bone marrow after puberty",
+        "Endochondral ossification occurs strictly in the cranial sutures, whereas intramembranous ossification occurs strictly inside synovial joint cavities"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This reverses the developmental templates and bone examples of the two ossification modes.",
+        "In intramembranous ossification, mesenchymal cells differentiate directly into osteoblasts inside fibrous connective tissue sheets without a cartilage precursor—forming the flat bones of the skull vault, facial bones/mandible, and clavicles; in endochondral ossification, a miniature hyaline cartilage model is gradually replaced from primary (diaphyseal) and secondary (epiphyseal) ossification centers to form virtually all bones below the skull base (such as femur, tibia, vertebrae, and pelvis).",
+        "Elastic cartilage (ear, epiglottis) does not normally ossify into bone, and bone development begins in early embryonic/fetal life rather than after puberty.",
+        "Synovial joint cavities remain fluid-filled and lined by hyaline articular cartilage rather than ossifying."
+      ],
+      "foundation_to_review": "Bone formation: Intramembranous = direct mesenchymal membrane → bone (flat skull vault bones, facial bones, clavicles); Endochondral = hyaline cartilage model → bone (limb long bones, vertebrae, ribs, skull base).",
+      "common_misconception": "Assuming every bone in the human skeleton starts out as a cartilage model, or placing the clavicle in purely endochondral ossification.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "bone_ossification|intramembranous_flat_skull_clavicle_vs_endochondral_hyaline_model|all_bones_from_cartilage_myth|skeletal_development",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000263",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the five histological zones of a growing long-bone epiphyseal plate from the epiphyseal side toward the diaphysis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Longitudinal lengthening of a child's femur occurs at the hyaline-cartilage epiphyseal growth plate (physis) until skeletal maturity replaces it with an epiphyseal line. Which sequence accurately orders the five microscopic zones of the epiphyseal plate moving from the EPIPHYSIS toward the DIAPHYSIS?",
+      "options": [
+        "Zone of ossification → calcified cartilage → hypertrophic zone → proliferative zone → reserve (resting) zone",
+        "Proliferative zone → calcified cartilage → reserve zone → hypertrophic zone → ossification zone",
+        "Reserve (resting) cartilage → proliferative (stacked coin) zone → hypertrophic (maturation) zone → calcified matrix zone → ossification (osteogenic) zone",
+        "Articular cartilage → Haversian osteon zone → periosteal zone → medullary fat zone → reserve zone"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the progression from the diaphyseal bone-deposition side backward toward the epiphyseal reserve cartilage.",
+        "This scrambles the biological life cycle of chondrocytes: cells must divide (proliferate) and enlarge (hypertrophy) BEFORE matrix calcification and chondrocyte death occur.",
+        "From epiphysis toward diaphysis, the epiphyseal plate progresses logically: (1) reserve/resting zone anchoring to epiphyseal bone, (2) proliferative zone where chondrocytes divide rapidly into vertical stacks ('stacks of coins'), (3) hypertrophic zone where older chondrocytes enlarge, (4) calcified matrix zone where matrix mineralizes and chondrocytes die, and (5) ossification zone where capillaries and osteoblasts invade to deposit bone on calcified cartilage spicules.",
+        "Articular cartilage covers the outer joint surface and Haversian osteons characterize mature compact bone rather than the five growth-plate zones."
+      ],
+      "foundation_to_review": "Epiphyseal growth plate zones (epiphysis → diaphysis): Reserve → Proliferative (mitotic stacks) → Hypertrophic (enlarging) → Calcified cartilage (chondrocyte death) → Ossification (osteoblast bone deposition).",
+      "common_misconception": "Thinking chondrocytes turn directly into osteocytes at the growth plate (instead, chondrocytes die in the calcified zone and osteoblasts invade via blood vessels to lay down new bone).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "epiphyseal_plate_histology|reserve_proliferative_hypertrophic_calcified_ossification_order|chondrocytes_become_osteocytes_myth|long_bone_growth_zones",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000264",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the microscopic structure of the synovial membrane, its cell types, its exclusion from articular cartilage, and the function of bursae and tendon sheaths.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Inside a freely movable synovial joint such as the knee or shoulder, the inner synovial membrane produces lubricating synovial fluid. Which histological statement accurately describes the synovial membrane and its associated friction-reducing accessory structures?",
+      "options": [
+        "The synovial membrane is a stratified squamous epithelial sheet resting on a thick basement membrane that completely covers all hyaline articular cartilage surfaces",
+        "The synovial membrane is a rigid fibrocartilaginous ring lacking blood vessels, while bursae are solid bony knobs projecting from muscle tendons",
+        "Type A synoviocytes secrete bone minerals into the joint space, whereas tendon sheaths are nerve sheaths wrapping the spinal cord",
+        "The synovial membrane is a vascularized connective-tissue lining (lacking a true epithelial basement membrane) containing macrophage-like type A and hyaluronan-secreting type B synoviocytes, stopping at the edges of articular cartilage; bursae (flattened sacs) and elongated tendon sheaths use similar synovial linings to reduce friction where soft tissues glide over bone"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The synovial membrane is a connective tissue membrane (NOT a true epithelium with a basement membrane) and terminates at the margins of hyaline articular cartilage rather than covering weight-bearing gliding surfaces.",
+        "Synovial membrane is richly vascularized (providing plasma filtrate for synovial fluid), and bursae are flattened fluid-filled synovial sacs rather than bony knobs.",
+        "Type A synoviocytes are phagocytic (clearing joint debris), type B synoviocytes secrete hyaluronan/lubricin, and tendon sheaths wrap tendons across high-friction areas like the wrist and digits.",
+        "Because the synovial intima consists of modified mesenchymal connective-tissue cells without a continuous basement membrane—phagocytic macrophage-like type A cells and fibroblast-like hyaluronan-producing type B cells over vascularized subintima—it produces slippery synovial fluid while ending at the articular cartilage rims; bursae and tubular tendon sheaths share this synovial architecture to cushion tendons, ligaments, and skin over bony prominences."
+      ],
+      "foundation_to_review": "Synovial membrane = vascular connective-tissue membrane (no true epithelial basement membrane; type A phagocytic + type B hyaluronan-secreting synoviocytes), absent over articular cartilage. Bursae & tendon sheaths = synovial-lined friction reducers.",
+      "common_misconception": "Assuming the synovial membrane is an epithelial sheet covering the smooth articular cartilage itself.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "synovial_joint_histology|connective_synovium_type_a_b_cells_stops_at_articular_cartilage_bursae|synovium_covers_articular_cartilage_myth|joint_capsule_microscopy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000265",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the progressive histological wall modifications from trachea and bronchi down to terminal and respiratory bronchioles.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Moving distally from the trachea through intrapulmonary bronchi, conducting bronchioles, and terminal bronchioles into respiratory bronchioles, the airway wall undergoes a coordinated microscopic transition. Which sequence accurately describes these progressive histological changes?",
+      "options": [
+        "Cartilage thickens into continuous bony tubes in terminal bronchioles while smooth muscle disappears completely from all bronchioles",
+        "Goblet cells multiply into thick sheets inside respiratory bronchioles while cilia vanish in the primary bronchi so mucus pools freely inside alveoli",
+        "Hyaline cartilage C-rings become irregular cartilage plates in bronchi and vanish in bronchioles; goblet cells disappear before cilia disappear (preventing mucus drowning of alveoli); and dome-shaped club (Clara) cells appear in terminal/respiratory bronchioles as epithelium thins from pseudostratified columnar to simple cuboidal",
+        "Simple squamous epithelium lines the trachea and gradually thickens into keratinized stratified squamous epithelium inside alveolar ducts"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Cartilage vanishes in bronchioles while smooth muscle becomes the predominant wall component regulating airflow resistance.",
+        "If goblet cells persisted distal to ciliated cells, mucus would accumulate in alveoli without mucociliary clearance.",
+        "Histological airway progression matches physiological safety: tracheal C-rings become irregular hyaline cartilage plates in bronchi and disappear entirely in bronchioles (where relative smooth muscle peaks); critically, mucus-producing goblet cells disappear proximal to terminal bronchioles while cilia persist slightly farther down so no mucus is secreted without cilia to sweep it upward, and non-ciliated club (Clara) cells emerge to secrete protective surfactant-like proteins and detoxify inhaled agents as epithelium thins to simple cuboidal.",
+        "This completely reverses the epithelial thinning gradient from pseudostratified columnar (trachea) down to simple squamous (alveoli)."
+      ],
+      "foundation_to_review": "Airway microscopy gradient: Trachea (C-rings, PSCC + goblet) → Bronchi (cartilage plates, spiral smooth muscle) → Bronchioles (no cartilage, prominent smooth muscle, goblet cells vanish BEFORE cilia) → Terminal/respiratory bronchioles (simple cuboidal + club/Clara cells) → Alveoli (simple squamous).",
+      "common_misconception": "Assuming goblet cells and cilia disappear at the exact same level or thinking alveoli still contain goblet cells and ciliated epithelium.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "respiratory_histology_gradient|cartilage_vanishes_goblet_disappears_before_cilia_club_cells|goblet_cells_in_alveoli_or_after_cilia_error|airway_wall_progression",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000266",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the microscopic morphology and functions of type I alveolar cells, type II alveolar cells, and alveolar macrophages.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Three distinct cell populations maintain the delicate gas-exchange surface of pulmonary alveoli. Which pairing accurately matches type I pneumocytes, type II pneumocytes, and alveolar macrophages (dust cells) to their morphology and roles?",
+      "options": [
+        "Type I cells are tall cuboidal cells secreting pulmonary surfactant; type II cells are flat squamous sheets forming 95 percent of the gas-exchange surface; dust cells secrete mucus",
+        "Type I alveolar cells are thin simple squamous cells covering ~95 percent of the alveolar surface for rapid gas diffusion; type II alveolar cells are rounded cuboidal cells secreting surface-tension-lowering surfactant (and regenerating type I cells); alveolar macrophages patrol the lumen phagocytosing inhaled debris",
+        "Type I cells are multinucleated skeletal myocytes pumping air; type II cells are capillary red blood cells; alveolar macrophages form hyaline cartilage rings",
+        "All alveolar walls consist solely of thick goblet cells and ciliated pseudostratified columns"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This swaps the morphology and roles of type I (flat squamous gas-exchange) and type II (cuboidal surfactant-secreting) pneumocytes.",
+        "Extremely attenuated simple squamous type I pneumocytes form roughly 95 percent of the alveolar surface area to minimize the blood-air barrier; scattered rounded/cuboidal type II pneumocytes contain lamellar bodies that secrete phospholipid-rich surfactant (reducing surface tension to prevent alveolar collapse) and serve as stem progenitors replacing damaged type I cells; wandering alveolar macrophages (dust cells) engulf fine particulates reaching the alveoli.",
+        "Alveoli contain no skeletal muscle or cartilage rings, and type II pneumocytes are epithelial cells rather than erythrocytes.",
+        "Goblet cells and ciliated pseudostratified epithelium end higher in the conducting airways rather than lining the alveoli."
+      ],
+      "foundation_to_review": "Alveolar microscopy trio: Type I pneumocytes = thin squamous (~95% surface, gas diffusion); Type II pneumocytes = cuboidal (lamellar bodies → surfactant + stem regeneration of type I); Alveolar macrophages (dust cells) = phagocytosis.",
+      "common_misconception": "Reversing type I and type II alveolar cell roles or assuming alveoli rely on mucus and cilia instead of surfactant and macrophages.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "alveolar_histology|type_1_squamous_diffusion_type_2_cuboidal_surfactant_macrophages|type_1_type_2_pneumocyte_swap|blood_air_barrier_cells",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000267",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the microscopic architecture of a classic hepatic lobule and contrast the opposite flow directions of blood and bile.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Under light microscopy, liver parenchyma is arranged into hexagonal classic hepatic lobules centered around a central vein with portal triads (branches of hepatic artery, hepatic portal vein, and bile duct) at the corners. How do blood and bile flow across a hepatic lobule, and what specialized resident macrophages line the hepatic sinusoids?",
+      "options": [
+        "Blood flows outward from the central vein toward the portal triad while bile flows inward into the central vein; Langerhans cells line the sinusoids",
+        "Both blood and bile flow inward together into the central vein so bile exits into the inferior vena cava; Paneth cells line the sinusoids",
+        "Mixed arterial and portal venous blood flows INWARD (centripetally) through fenestrated sinusoids from peripheral portal triads to the central vein, whereas hepatocyte-secreted bile flows OUTWARD (centrifugally) through bile canaliculi toward peripheral portal bile ducts; stellate Kupffer cells line the sinusoids",
+        "Only oxygenated arterial blood enters hepatic sinusoids while portal venous blood flows directly into bile canaliculi; Schwann cells line the sinusoids"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This completely reverses both blood and bile flow directions (bile never empties into the central vein!), and Langerhans cells belong to the skin epidermis.",
+        "Bile and blood remain strictly separated inside the liver (bile leaves via hepatic ducts to the GI tract, never into the IVC), and Paneth cells belong to small-intestinal crypts.",
+        "Inside each classic hexagonal lobule, oxygen-rich hepatic arteriolar blood and nutrient-rich portal venular blood mix at the peripheral portal triads and flow centripetally through discontinuous sinusoids (past phagocytic Kupffer macrophages and the perisinusoidal space of Disse housing vitamin A-storing stellate/Ito cells) into the central vein (→ hepatic veins → IVC); meanwhile, bile synthesized by hepatocytes flows in the exact OPPOSITE direction—centrifugally—through microscopic bile canaliculi into peripheral bile ducts at the portal triads.",
+        "Both hepatic arterial and portal venous blood mix inside hepatic sinusoids, portal blood never enters bile canaliculi, and Schwann cells belong to peripheral nerves."
+      ],
+      "foundation_to_review": "Classic hepatic lobule: Blood flows centripetally (portal triad → sinusoids [Kupffer macrophages + space of Disse] → central vein → hepatic veins → IVC); Bile flows centrifugally (hepatocyte bile canaliculi → portal triad bile ductules).",
+      "common_misconception": "Assuming blood and bile flow in the same direction toward the central vein, or mistaking Kupffer macrophages for hepatocytes.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "hepatic_lobule_histology|centripetal_sinusoid_blood_vs_centrifugal_bile_kupffer_cells|same_direction_blood_bile_flow_myth|liver_microanatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000268",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate histological slides of the exocrine pancreas from the parotid salivary gland using diagnostic ductal and endocrine features.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In a histology practical, students frequently confuse the pancreas with the parotid salivary gland because both organs are packed with densely stained, purely serous secretory acini. Which combination of microscopic landmarks definitively identifies the PANCREAS rather than the parotid gland?",
+      "options": [
+        "Abundant striated ducts, prominent myoepithelial cells, large numbers of intralobular adipocytes, and complete absence of endocrine clusters",
+        "Numerous pale mucus-filled demilunes mixed with stratified squamous lining and hyaline cartilage rings",
+        "Hexagonal lobules radiating from central veins with peripheral portal triads and bile canaliculi",
+        "Pale-staining centroacinar cells sitting inside acinar lumens (beginnings of intercalated ducts), scattered pale endocrine pancreatic islets (islets of Langerhans), and ABSENCE of striated ducts"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Prominent striated (ion-modifying) ducts, myoepithelial cells, abundant intralobular fat cells in adults, and absence of endocrine islets are the exact hallmarks of the PAROTID salivary gland, not the pancreas.",
+        "Serous demilunes over mucous acini characterize mixed salivary glands (submandibular/sublingual), and cartilage rings belong to airways.",
+        "Central veins and portal triads identify the liver rather than the pancreas or parotid gland.",
+        "Although both pancreas and parotid are purely serous acinar glands, the pancreas is unmistakably distinguished by (1) pale centroacinar cells (the invaginated beginning of intercalated ducts inside serous acini), (2) scattered pale endocrine pancreatic islets, and (3) complete absence of the eosinophilic striated ducts prominent in salivary glands."
+      ],
+      "foundation_to_review": "Serous gland histology differential: Pancreas = serous acini + centroacinar cells + islets of Langerhans + NO striated ducts; Parotid gland = serous acini + prominent striated ducts + abundant adipocytes + NO islets/centroacinar cells.",
+      "common_misconception": "Assuming all serous acinar glands have identical duct systems or mistaking empty-looking intralobular adipocytes in the parotid for pancreatic islets.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pancreas_vs_parotid_histology|centroacinar_cells_islets_no_striated_ducts_pancreas|serous_acini_parotid_pancreas_confusion|exocrine_gland_differential",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000269",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three microscopic layers of the renal glomerular filtration membrane and the two specialized cell groups of the juxtaglomerular apparatus.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Inside each renal corpuscle, blood plasma is filtered across a three-layered glomerular filtration membrane while an adjacent juxtaglomerular apparatus (JGA) monitors filtrate flow and arteriolar pressure. Which statement accurately identifies BOTH the three filtration layers and the two primary JGA cell populations?",
+      "options": [
+        "Filtration membrane: fenestrated glomerular endothelium, fused negatively charged glomerular basement membrane, and podocyte foot processes (pedicels) with filtration slits; JGA: chemoreceptive macula densa cells of the distal tubule wall and renin-secreting juxtaglomerular (granular) smooth muscle cells of the afferent arteriole",
+        "Filtration membrane: continuous tight-junction endothelium, adipose capsule, and transitional urothelium; JGA: Kupffer cells and chief cells",
+        "Filtration membrane: hyaline cartilage, smooth detrusor muscle, and simple columnar brush border; JGA: podocytes and Schwann cells",
+        "Filtration membrane: parietal Bowman epithelium, renal fascia, and peritubular venules; JGA: beta cells and Sertoli cells"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Plasma filtrate crosses (1) fenestrated glomerular capillary endothelial cells (blocking blood cells), (2) the fused negatively charged glomerular basement membrane (restricting large negatively charged proteins like albumin), and (3) filtration slits spanned by slit diaphragms between interlocking visceral podocyte pedicels; right at the vascular pole where the ascending limb/distal tubule contacts the afferent arteriole sit the tall NaCl-sensing macula densa cells and modified renin-secreting smooth muscle juxtaglomerular (granular) cells.",
+        "Glomerular capillaries are fenestrated (not continuous tight-junction like the BBB), transitional urothelium lines calyces/ureter/bladder rather than the glomerulus, and Kupffer/chief cells belong to liver and stomach.",
+        "Hyaline cartilage, detrusor muscle, and Schwann cells do not form the glomerular filtration membrane or JGA.",
+        "Parietal Bowman epithelium forms the outer capsule wall (not the filtration barrier—the VISCERAL layer of podocytes forms the barrier), and beta/Sertoli cells belong to pancreas and testis."
+      ],
+      "foundation_to_review": "Glomerular filtration barrier (blood → Bowman space): fenestrated endothelium → fused glomerular basement membrane → podocyte pedicels/slit diaphragms. JGA = macula densa (distal tubule NaCl sensor) + juxtaglomerular granular cells (afferent arteriole renin).",
+      "common_misconception": "Confusing the outer parietal layer of Bowman capsule (simple squamous) with the inner visceral layer of podocytes that actually forms the filtration slits.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "renal_microscopy|glomerular_fenestrated_gbm_podocytes_jga_macula_densa_granular_cells|parietal_vs_visceral_bowman_error|nephron_filtration_barrier",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000270",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the microscopic wall architecture of blind-ended lymphatic capillaries with blood capillaries to explain one-way interstitial fluid uptake.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Excess interstitial fluid, escaped plasma proteins, and migrating immune cells enter blind-ended lymphatic capillaries without leaking back out when interstitial pressure rises. Which microscopic features distinguish lymphatic capillaries from typical continuous blood capillaries?",
+      "options": [
+        "Lymphatic capillaries have thick multi-layered smooth muscle walls and tightly fused continuous basement membranes that block all proteins",
+        "Lymphatic capillaries have overlapping endothelial edges acting as one-way flap mini-valves, an absent or incomplete basement membrane, and collagenous anchoring filaments that pull the mini-valves wider open as surrounding tissue swells",
+        "Lymphatic capillaries circulate red blood cells directly from arterioles into venules via open bidirectional pores",
+        "Lymphatic capillaries are reinforced externally by C-shaped hyaline cartilage rings to prevent collapse during edema"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Thick smooth muscle and tight continuous membranes would block entry of interstitial fluid and large proteins; lymphatic capillaries are actually MORE permeable than continuous blood capillaries.",
+        "Blind-ended lymphatic capillaries are lined by loosely overlapping endothelial cells forming one-way hinged mini-valves over an absent/discontinuous basement membrane; collagen anchoring filaments tether those endothelial flaps to surrounding extracellular matrix so when interstitial fluid accumulates (edema), outward pull widens the flaps to admit fluid, proteins, and pathogens, while higher internal lymph pressure pushes the flaps shut.",
+        "Lymphatic vessels carry interstitial lymph (not arterial red blood cells) and are one-way drainage channels rather than arteriovenous loops.",
+        "Hyaline cartilage rings reinforce conducting respiratory airways, not microscopic lymphatic capillaries."
+      ],
+      "foundation_to_review": "Lymphatic capillary microscopy: blind-ended, wider & more permeable than blood capillaries, incomplete/absent basement membrane, overlapping endothelial one-way mini-valves tethered by collagen anchoring filaments.",
+      "common_misconception": "Assuming swelling (edema) crushes lymphatic capillaries shut instead of recognizing that anchoring filaments pull their overlapping mini-valves open to drain excess fluid.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lymphatic_capillary_histology|overlapping_minivalves_anchoring_filaments_absent_basement_membrane|edema_crushes_lymphatic_capillaries_myth|interstitial_drainage_microscopy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 270,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000271",
+    "remaining_outcomes": [
+      "Open and audit compasscurriculumv113062025.pdf, UHSNewsletter,November2025.pdf, and PNMC 4-Year Generic BSN PDF to verify official outcome codes, PDF page locators, and written-exam blueprint rules",
+      "Perform live section verification on unverified textbook sources (S11-S16, S46) and complete independent nursing-educator & clinical review on all 270 Basic Anatomy drafts",
+      "Reconcile external Batch 8 ledger (LOCAL-UHS-006__Q000171 to Q000195) saved locally by user to verify global cross-batch deduplication",
+      "Additional Basic Anatomy depth opportunities within defensible scope (~800-1,500 distinct conceptual MCQs total): hand/foot intrinsic muscle & arch anatomy, cranial venous/cavernous sinus relations, facial/pharyngeal muscles, fetal organogenesis highlights, and surface anatomy palpation landmarks",
+      "Remaining 83 catalog courses across Semesters 1 to 8 have 0 drafted items in this package"
+    ],
+    "blocked_items": [
+      "Global cross-batch deduplication against externally saved Batch 8 (LOCAL-UHS-006__Q000171 to Q000195) remains unverified because Batch 8 was not provided in this conversation.",
+      "All 25 Batch 11 items (Q000246-Q000270) carry source_unverified and official_outcome_unverified flags pending direct textbook section lookup and UHS PDF audit."
+    ]
+  }
+}

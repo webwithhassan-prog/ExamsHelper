@@ -1,0 +1,53 @@
+{
+  "source_url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf#page=10",
+  "sha256": "d75d1f97fe7d10413da42040f71ca376252c5403f0d2b57269115ea1d462d942",
+  "checked_at": "2026-12-01",
+  "page": 10,
+  "policy": {
+    "status": "general_policy_confirmed",
+    "source_url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf#page=10",
+    "checked_at": "2026-12-01",
+    "source_locator": "November 2025 newsletter, page 10 of 14",
+    "summary": "UHS announces a move to MCQ-only written examinations from 2026 and reports MCQ assessment training for nursing faculty.",
+    "bsn_paper_blueprint_verified": false,
+    "question_count": null,
+    "duration_minutes": null,
+    "negative_marking": null,
+    "pass_mark": null,
+    "note": "Batch-specific implementation and paper parameters remain unverified. MCQ practice does not replace supervised practical assessment."
+  },
+  "inventory_without_paid_entitlement": {
+    "1": {
+      "subjects": 11,
+      "accessible_unique_question_entries": 29
+    },
+    "2": {
+      "subjects": 11,
+      "accessible_unique_question_entries": 26
+    },
+    "3": {
+      "subjects": 14,
+      "accessible_unique_question_entries": 25
+    },
+    "4": {
+      "subjects": 11,
+      "accessible_unique_question_entries": 17
+    },
+    "5": {
+      "subjects": 11,
+      "accessible_unique_question_entries": 13
+    },
+    "6": {
+      "subjects": 11,
+      "accessible_unique_question_entries": 15
+    },
+    "7": {
+      "subjects": 8,
+      "accessible_unique_question_entries": 12
+    },
+    "8": {
+      "subjects": 9,
+      "accessible_unique_question_entries": 13
+    }
+  }
+}

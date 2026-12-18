@@ -1,0 +1,819 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L015",
+  "unit_number": 15,
+  "title": "Unit 15: Homeostasis",
+  "outcome_ids": [
+    "O59",
+    "O60",
+    "O61",
+    "O62",
+    "O63",
+    "O64",
+    "O65",
+    "O66"
+  ],
+  "prerequisites": [
+    "Water's high specific heat capacity, high heat of vaporization, and solvent/osmotic properties (Unit 3).",
+    "Enzyme temperature sensitivity (optimum ~37 degrees C and thermal denaturation) from Unit 6.",
+    "Amino acid deamination and hepatic urea-cycle synthesis of urea from toxic ammonia (Unit 2 and Unit 14).",
+    "Hypothalamic homeostatic integration (Unit 5) and capillary hydrostatic vs. blood colloid osmotic (Starling) forces (Unit 11)."
+  ],
+  "objectives": [
+    "Describe the organs of the human urinary system and relate gross and microscopic kidney architecture (cortex, medulla, pyramids, renal pelvis, and cortical vs. juxtamedullary nephrons) to urine formation (O59).",
+    "Explain glomerular filtration (including Net Filtration Pressure and GFR), selective tubular reabsorption (including transport maximum), and tubular secretion across nephron segments (O60).",
+    "Justify the dual homeostatic role of the kidneys in metabolic excretion and osmoregulation via the countercurrent multiplier, ADH (aquaporin-2), and aldosterone (O61).",
+    "Compare the anatomy, pressure regimes, and physiological functions of glomerular capillaries versus peritubular capillaries and vasa recta (O62).",
+    "Explain the chemical causes, common crystal compositions, risk factors, and principal medical/procedural treatments of kidney stones (nephrolithiasis) (O63).",
+    "Outline prerenal, intrinsic renal, and postrenal causes of acute and chronic kidney failure, and contrast renal replacement options (hemodialysis, peritoneal dialysis, and transplantation) (O64).",
+    "Describe thermoregulation in endotherms, explain its enzymatic and membrane necessity, and trace hypothalamic negative-feedback responses to heat and cold stress (O65).",
+    "Identify and compare the major nitrogenous waste compounds excreted by animals (ammonia, urea, uric acid, plus human urinary creatinine and minor uric acid) by toxicity, water cost, and energy cost (O66)."
+  ],
+  "notes_markdown": "# Unit 15: Homeostasis (Urinary System, Renal Physiology, Thermoregulation, and Excretion)\n\n## 1. Human Urinary System and Kidney Structure–Function Relationship (Outcome O59)\n\n**Homeostasis** is the dynamic maintenance of a relatively stable internal environment (extracellular fluid volume, osmolarity, ion balance, pH, waste concentration, and core temperature) within narrow physiological limits despite fluctuating external conditions, regulated predominantly through **negative feedback loops**.\n\n### A. Four Organs of the Human Urinary System\n1. **Kidneys (Paired):** Bean-shaped, retroperitoneal organs (~11 cm long, ~150 g each) flanking the lower thoracic/upper lumbar vertebral column (T12–L3; the right kidney sits slightly lower due to the liver). They filter blood plasma, adjust water/electrolyte/acid-base balance, produce urine, and secrete endocrine factors (**erythropoietin** for RBC synthesis; **renin** for BP regulation; activation of **Vitamin D** to calcitriol).\n2. **Ureters (Paired):** ~25–30 cm narrow fibromuscular tubes transporting urine from each renal pelvis to the bladder via **smooth-muscle peristalsis** (not solely gravity), entering the bladder obliquely to act as physiological flap valves preventing upward urine reflux.\n3. **Urinary Bladder (Single):** Collapsible hollow pelvic sac lined by stretchable **transitional epithelium (urothelium)** and surrounded by smooth **detrusor muscle** (~400–600 mL typical physiological capacity) that stores urine temporarily until micturition.\n4. **Urethra (Single):** Terminal canal draining the bladder to the exterior, guarded by an **involuntary internal urethral sphincter** (smooth muscle) and a **voluntary external urethral sphincter** (skeletal muscle). Shorter in females (~4 cm, contributing to higher urinary tract infection susceptibility) and longer in males (~20 cm, shared sequentially with semen).\n\n### B. Macroscopic Kidney Architecture\nAt the medial indentation (**hilum**), the **renal artery** enters while the **renal vein** and **ureter** exit. A coronal section reveals three concentric regions:\n- **Renal Cortex (Outer granular zone):** Houses all **renal corpuscles** (glomeruli + Bowman's capsules), proximal convoluted tubules (PCTs), and distal convoluted tubules (DCTs).\n- **Renal Medulla (Inner striated zone):** Organized into cone-shaped **renal pyramids** whose apices (**renal papillae**) point inward; houses the **loops of Henle** and **collecting ducts** that establish the deep medullary salt/urea osmotic gradient.\n- **Renal Pelvis (Funnel-shaped cavity):** Receives urine dripping from papillary ducts via **minor calyces $\\to$ major calyces $\\to$ renal pelvis $\\to$ ureter**.\n\n### C. The Nephron: Structural and Functional Unit (~1 Million per Kidney)\nEach kidney contains roughly **1 million nephrons**, each consisting of a **renal corpuscle** (glomerulus + Bowman's capsule) and a continuous **renal tubule** (PCT $\\to$ Loop of Henle $\\to$ DCT) emptying into shared **collecting ducts**.\n- **Cortical Nephrons (~80–85%):** Short loops of Henle dipping only slightly into the outer medulla; handle bulk filtration and routine reabsorption.\n- **Juxtamedullary Nephrons (~15–20%):** Renal corpuscles sit near the corticomedullary border with **long loops of Henle** plunging deep into the inner medulla alongside straight capillaries (**vasa recta**). **Why they matter:** Juxtamedullary nephrons are essential for building the steep medullary osmotic gradient that allows humans to produce **concentrated (hypertonic) urine** during dehydration.\n\n---\n\n## 2. Urine Formation: Filtration, Selective Reabsorption, and Secretion (Outcome O60)\n\nAlthough the kidneys represent $<1\\%$ of body weight, they receive **~20–25% of resting cardiac output** (~$1.1\\text{–}1.2\\text{ L/min}$). Urine formation follows the exact mass-balance identity:\n$$\\text{Excretion} = \\text{Filtration} - \\text{Reabsorption} + \\text{Secretion}$$\n\n```mermaid\nflowchart LR\n  AA[Afferent Arteriole - Wider] --> GL[Glomerulus: High-Pressure Ultrafiltration ~180 L/day -> Filtrate in Bowman's Capsule]\n  GL --> EA[Efferent Arteriole - Narrower]\n  EA --> PC[Peritubular Capillaries & Vasa Recta - Low Pressure]\n  GL -.->|1. Filtration| PCT[PCT: ~65-70% H2O/Na+, ~100% Glucose & Amino Acids Reabsorbed]\n  PCT --> LH[Loop of Henle: Descending = H2O out; Ascending = NaCl out, Impermeable to H2O]\n  LH --> DCT[DCT & Collecting Duct: Hormonal Fine-Tuning via Aldosterone & ADH + Tubular Secretion of H+, K+, Drugs]\n  PCT -.->|2. Reabsorption| PC\n  LH -.->|2. Reabsorption| PC\n  DCT -.->|2. Reabsorption| PC\n  PC -.->|3. Secretion| DCT\n  DCT --> UR[Renal Pelvis -> Ureter -> Urine ~1.5 L/day]\n```\n\n### Step 1: Glomerular Filtration (Ultrafiltration — Selective by Size and Barrier Properties)\nInside the renal corpuscle, blood plasma is forced across the three-layer **filtration membrane**—(1) **fenestrated glomerular endothelium**, (2) negatively charged **fused basement membrane**, and (3) **podocyte filtration slits (pedicels)** of Bowman's visceral layer.\n- **What passes into glomerular filtrate:** Water, glucose, amino acids, electrolytes ($\\text{Na}^+, \\text{K}^+, \\text{Cl}^-, \\text{HCO}_3^-$), urea, uric acid, creatinine, and small drugs.\n- **What is RETAINED in blood:** **Red and white blood cells, platelets, and large plasma proteins** (e.g., albumin, globulins—repelled by both small pore size and negative basement-membrane charge). Proteinuria or hematuria warrants evaluation but does not by itself localize disease to the glomerulus; urinary tract and transient causes also exist.\n- **Net Filtration Pressure (NFP):** Driven by Starling forces across the glomerular capillary (assuming negligible Bowman's capsule oncotic pressure $\\pi_{BS} \\approx 0$):\n  $$NFP = P_{GC} - (P_{BS} + \\pi_{GC})$$\n  Typical values: $P_{GC} \\approx 55\\text{ mmHg}$ (high glomerular capillary hydrostatic pressure, maintained because the **afferent arteriole is wider than the efferent arteriole**), $P_{BS} \\approx 15\\text{ mmHg}$ (capsular hydrostatic pressure opposing filtration), and $\\pi_{GC} \\approx 30\\text{ mmHg}$ (blood colloid osmotic pressure pulling water back in) $\\implies NFP = 55 - (15 + 30) = \\mathbf{+10\\text{ mmHg}}$.\n- **Glomerular Filtration Rate (GFR):** Healthy adult GFR is **$\\approx 125\\text{ mL/min}$**, filtering **$\\approx 180\\text{ L/day}$** (~60 times total blood plasma volume!).\n\n### Step 2: Selective Tubular Reabsorption (Reclaiming Vital Solutes & ~99% of Water)\nTubular reabsorption prevents the enormous loss of water and solutes that filtration alone would cause. In the illustrative 180 L/day filtered and 1.5 L/day urine model, net water reabsorption is 178.5 L/day.\n- **Proximal Convoluted Tubule (PCT — Bulk Workhorse):** Lined by cuboidal cells packed with **dense apical microvilli (brush border)** and abundant **mitochondria** for active transport. Reabsorbs **~100% of filtered glucose and amino acids** (via $\\text{Na}^+$-coupled secondary active cotransporters), **~65–70% of filtered $\\text{Na}^+$, $\\text{Cl}^-$, and water** (obligatory osmotic reabsorption), and ~80–85% of $\\text{HCO}_3^-$.\n  - **Transport maximum and glucose threshold:** In the stipulated sharp-saturation model, filtered glucose = plasma concentration × GFR; reabsorption = min(filtered load, Tm), with zero secretion. Tm/GFR = 375/125 = 3 mg/mL = 300 mg/dL. Actual glucose can appear below that theoretical threshold because nephrons saturate gradually (splay); values vary between people.\n- **Loop of Henle (Countercurrent Multiplier):**\n  - **Thin Descending Limb:** Freely **permeable to water** (via aquaporin-1) but virtually impermeable to salts $\\implies$ water leaves osmotically into the salty medulla, concentrating tubular filtrate (~$1,200\\text{ mOsm/L}$ at the hairpin tip).\n  - **Thick Ascending Limb:** **IMPERMEABLE to water**, actively pumps $\\text{Na}^+, \\text{K}^+, 2\\text{Cl}^-$ out into the medullary interstitium $\\implies$ dilutes the tubular fluid (~$100\\text{ mOsm/L}$) while building the hypertonic medullary salt gradient.\n- **Distal Convoluted Tubule (DCT) & Collecting Duct (Hormonal Fine-Tuning):** Adjust final water and electrolyte excretion precisely under **aldosterone** (adrenal cortex: increases $\\text{Na}^+$ reabsorption and $\\text{K}^+$ secretion) and **ADH / vasopressin** (posterior pituitary: inserts **aquaporin-2** water channels into collecting-duct apical membranes).\n\n### Step 3: Tubular Secretion (Active Clearance From Blood Into Lumen)\nRenal tubular epithelial cells mediate secretion into the lumen. Organic anions/drugs are secreted mainly in the PCT; K+ secretion is prominent in the late distal nephron. H+ secretion and renal production/excretion of ammonium support acid-base regulation. Protein-bound drugs must dissociate before transport; intact protein-drug complexes are not secreted wholesale.\n\n---\n\n## 3. Dual Role of Kidneys: Excretion AND Osmoregulation (Outcome O61)\n\nThe kidneys are **never merely waste filters**—they execute two tightly coupled homeostatic jobs simultaneously:\n1. **Excretion:** Permanently clear nitrogenous end-products (**urea**, **creatinine**, **uric acid**), excess organic acids, and water-soluble xenobiotics/drugs before they accumulate to toxic levels.\n2. **Osmoregulation (Water & Solute Balance):** Maintain extracellular fluid osmolarity closely near **$\\approx 300\\text{ mOsm/L}$** (and regulate blood volume/pressure) by varying urine concentration dynamically from dilute (~$50\\text{ mOsm/L}$) to highly concentrated (~$1,200\\text{ mOsm/L}$):\n   - **During Dehydration / High Salt Intake (Hyperosmolar Plasma):** Hypothalamic **osmoreceptors** shrink and trigger **posterior pituitary release of ADH (antidiuretic hormone / vasopressin)**. ADH binds collecting-duct receptors, inserting **aquaporin-2** channels so water flows osmotically out of the collecting duct into the hypertonic medulla (built by the Loop of Henle + urea recycling) $\\implies$ **small volume of concentrated, dark-yellow (hypertonic) urine**.\n   - **During Overhydration (Hypoosmolar Plasma):** Osmoreceptors suppress **ADH release**. Collecting-duct membranes remain impermeable to water, so dilute fluid exiting the ascending Loop of Henle passes straight to the bladder $\\implies$ **large volume of dilute, pale (hypotonic) urine**.\n   - *(Clinical contrast: Deficiency of ADH or renal ADH unresponsiveness causes **Diabetes Insipidus**—massive excretion of dilute, glucose-free urine and intense thirst—distinct from **Diabetes Mellitus**, which involves insulin/hyperglycemia and glucosuria.)*\n\n---\n\n## 4. Glomerular Capillaries vs. Peritubular Capillaries & Vasa Recta (Outcome O62)\n\nRenal blood passes through **TWO capillary beds in series** separated by the **efferent arteriole**—a renal portal-like microvascular arrangement allowing each capillary bed to specialize for an opposite fluid direction:\n\n| Feature | Glomerular Capillaries | Peritubular Capillaries (& Vasa Recta) |\n|---|---|---|\n| **Vascular Position** | Between **afferent arteriole** (entry) and **efferent arteriole** (exit) — strictly arteriolar-to-arteriolar! | Arise from **efferent arteriole** and surround PCT/DCT (peritubular) or deep Loops of Henle (**vasa recta**), draining into **renal venules** |\n| **Hydrostatic Blood Pressure** | **Exceptionally HIGH (~55 mmHg)** because wider afferent arteriole feeds narrower high-resistance efferent arteriole | **VERY LOW (~10–15 mmHg)** because blood has already dropped pressure passing through the narrow efferent arteriole |\n| **Dominant Starling Force** | Outward hydrostatic pressure ($P_{GC} = 55$) exceeds inward oncotic + capsular forces ($30 + 15 = 45$) $\\implies$ **NET FILTRATION ($+10\\text{ mmHg}$)** | Inward oncotic pressure ($\\pi \\approx 30\\text{–}35\\text{ mmHg}$, concentrated by upstream water loss!) exceeds low hydrostatic pressure ($\\sim 10\\text{–}15\\text{ mmHg}$) $\\implies$ **NET REABSORPTION** |\n| **Primary Physiological Functions** | **High-volume ultrafiltration** of water and small solutes into Bowman's capsule | **Rapid reabsorption** of ~99% of filtered water/solutes back into blood; **tubular secretion** of $\\text{H}^+$, $\\text{K}^+$, drugs; nutrient/$\\text{O}_2$ supply to tubular cells; **vasa recta** act as a **countercurrent exchanger** preserving the medullary osmotic gradient |\n\n---\n\n## 5. Kidney Stones (Nephrolithiasis): Causes & Treatments (Outcome O63)\n\n**Kidney stones (renal calculi / nephrolithiasis)** are hard, solid mineral-and-salt crystals that precipitate inside the renal calyces or renal pelvis when urine becomes **supersaturated** with stone-forming solutes relative to urine water volume and crystallization inhibitors (such as **citrate**).\n\n### A. Major Stone Compositions & Causes\n- **Calcium Oxalate (~70–80%, most common)** & **Calcium Phosphate:** Driven by chronic **dehydration** (low urine volume — especially prevalent in hot climates like Pakistan's summer), **hypercalciuria** (excess urinary calcium from hyperparathyroidism, high dietary sodium, or excess Vitamin D), **hyperoxaluria** (high oxalate intake e.g. spinach/nuts/tea or gut malabsorption), and low urinary citrate.\n- **Uric Acid Stones (~5–10%):** Driven by persistently acidic urine and high uric acid excretion (gout, high-purine diet, metabolic syndrome).\n- **Struvite (Magnesium Ammonium Phosphate) Stones (~10%):** Driven by chronic **urinary tract infections (UTIs)** with **urease-producing bacteria** (e.g., *Proteus mirabilis*), which split urea into ammonia, making urine strongly alkaline and forming large branching \"staghorn\" calculi.\n- **Cystine Stones (~1%):** Rare autosomal recessive genetic defect in tubular cystine reabsorption.\n- **Typical symptoms:** Severe waves of flank/loin-to-groin pain (**renal colic**) when a stone migrates into the narrow ureter, accompanied by nausea and blood in urine (**hematuria**).\n\n### B. Principal Treatment Approaches *(Educational Overview — Clinical Supervision Required)*\n1. **Conservative management:** Selected small stones may pass with clinician-directed observation, pain control and appropriate fluids. Management depends on size, location, symptoms and obstruction/infection; forced hydration is not a universal treatment. Obstruction or severe symptoms may require urgent care (ED1).\n2. **Extracorporeal Shock Wave Lithotripsy (ESWL):** **Non-invasive** focused high-energy acoustic shock waves transmitted externally through body tissues to shatter medium-sized kidney stones into tiny sand-like fragments that may pass in urine; passage can be painful.\n3. **Ureteroscopy (URS) with Laser Lithotripsy:** A thin flexible endoscope is passed through the urethra and bladder into the ureter/kidney to fragment and retrieve stones directly without skin incisions.\n4. **Percutaneous Nephrolithotomy (PCNL) / Surgery:** Minimally invasive key-hole flank incision into the renal pelvis to remove very large ($>2\\text{ cm}$) or complex staghorn calculi.\n\n---\n\n## 6. Causes of Kidney Failure & Renal Replacement Concepts (Outcome O64)\n\n**Kidney (renal) failure** is a severe loss of glomerular filtration and tubular homeostatic function causing blood accumulation of nitrogenous wastes (**uremia / azotemia**), fluid overload (edema), dangerous **hyperkalemia** (risking cardiac arrhythmia), and **metabolic acidosis**.\n\n### A. Classification of Causes\n- **Acute Kidney Injury (AKI — Sudden onset over hours to days; often potentially reversible):**\n  1. **Prerenal causes** *(most common AKI cause — reduced blood flow to kidneys)*: Severe dehydration, massive hemorrhage, shock, severe burns, or acute heart failure dropping $P_{GC}$ so GFR plummets.\n  2. **Intrinsic (Intrarenal) causes** *(direct parenchymal damage)*: Acute tubular necrosis from ischemia or **nephrotoxins** (certain antibiotics e.g. aminoglycosides, heavy metals, excessive NSAIDs, contrast dyes), or acute **glomerulonephritis** (immune-complex inflammation damaging filtration membranes).\n  3. **Postrenal causes** *(urinary tract obstruction)*: Bilateral ureteral kidney stones, enlarged prostate (**benign prostatic hyperplasia**), or pelvic tumors backing up pressure into Bowman's capsule ($P_{BS} \\uparrow \\implies NFP \\downarrow$).\n- **Chronic kidney disease (CKD):** Kidney structure/function abnormalities persisting at least three months with health implications. Progression varies; CKD is not synonymous with kidney failure or inevitable rapid decline (ED3).\n  - Leading global causes: **1. Uncontrolled Diabetes Mellitus** (*diabetic nephropathy* — chronic hyperglycemia damages glomerular capillaries) and **2. Chronic Uncontrolled Hypertension** (*hypertensive nephrosclerosis* — high pressure scars renal arterioles/glomeruli).\n  - Additional causes: Chronic glomerulonephritis, **polycystic kidney disease (PKD)** (inherited fluid-filled cysts destroying nephrons), recurrent obstructive kidney stones/infections, and chronic analgesic abuse.\n\n### B. Overview of Renal Replacement Therapies *(Educational Scope)*\nWhen end-stage renal disease (ESRD) occurs, life is sustained by:\n- **Hemodialysis:** Hemodialysis removes small wastes by diffusion across a membrane and excess water by pressure-driven ultrafiltration. Dialysate composition is prescribed to correct electrolyte and acid-base disturbances; it does not simply match every plasma electrolyte or guarantee zero glucose loss. Cells and most large proteins are retained. Treatment schedule is individualized (ED2).\n- **Peritoneal Dialysis:** Sterile dialysate is infused into the abdominal cavity via a catheter, using the patient's own richly vascularized **peritoneal membrane** as the exchange surface.\n- **Kidney Transplantation:** Definitive long-term replacement from a compatible living or deceased donor (requiring **donor compatibility assessment, including HLA typing and crossmatching** and lifelong medical immunosuppression to prevent T-cell graft rejection, Unit 12).\n\n---\n\n## 7. Thermoregulation and Its Physiological Necessity (Outcome O65)\n\n**Thermoregulation** is the homeostatic regulation of internal core body temperature within an organism's optimal physiological range (in humans, **$\\approx 36.5\\text{–}37.5^\\circ\\text{C}$**, set-point $\\approx 37.0^\\circ\\text{C}$).\n\n### A. Why Thermoregulation Is Physiologically Necessary\n1. **Enzymes and cellular function:** Body temperature affects reaction rates, protein stability and membrane function. Different enzymes have different temperature responses; there is no universal 37-degree optimum or single denaturation threshold. Severe heat illness can injure multiple organs. Heatstroke involves severe hyperthermia with central nervous system dysfunction and is a medical emergency.\n2. **Cell Membrane Fluidity:** Excess cold solidifies phospholipid bilayers (impairing membrane pumps and ion channels), whereas excess heat makes bilayers overly fluid and leaky.\n\n### B. Thermal Strategies & Human Hypothalamic Negative Feedback\n- **Endotherms (Mammals, Birds):** Generate most heat metabolically; many maintain relatively stable core temperature, but endothermy is distinct from homeothermy primarily via high internal metabolic heat production and physiological/behavioral mechanisms—allowing sustained activity in both winter cold and summer heat, at a high caloric cost.\n- **Ectotherms (Fish, Amphibians, Reptiles, Invertebrates):** Rely predominantly on external environmental heat and behavioral thermoregulation (basking/shade); require far less food energy.\n- **Human Control Center:** The **hypothalamus** integrates signals from peripheral skin thermoreceptors and central blood-temperature sensors to trigger coordinated autonomic and somatic responses:\n\n| Thermal Stress | Effector Mechanisms Triggered by Hypothalamus | Physical Heat-Transfer Principle |\n|---|---|---|\n| **Heat stress** | Skin vasodilation, sweating and behavioral cooling | Skin vasodilation transfers heat toward the surface; net radiation/convection cool the body only when the relevant surroundings are cooler than skin. At 44 degrees C, hot air can add heat, so evaporation is crucial. Sweat must evaporate to cool; humidity limits evaporation. |\n| **Cold Stress (Core $T < 37^\\circ\\text{C}$)** | 1. **Cutaneous vasoconstriction** (dermal arterioles narrow $\\to$ shunts warm blood inward to vital core organs; pale skin).<br>2. **Shivering thermogenesis** (rapid involuntary rhythmic skeletal muscle contractions converting ATP to heat).<br>3. **Non-shivering thermogenesis** (thyroid hormones & epinephrine raise cellular metabolism; brown adipose tissue uncoupling in infants).<br>4. **Piloerection** (goosebumps — traps insulating air in furry mammals; vestigial in humans). | Minimizes surface heat loss; generates rapid internal metabolic heat. |\n\n*(Distinction: **Fever [pyrexia]** is a regulated upward reset of the hypothalamic thermostat set-point by immune cytokines/pyrogens—which is why a patient feels cold and shivers while fever rises—whereas **heatstroke** is uncontrolled failure of thermoregulation where core temperature climbs above a normal $37^\\circ\\text{C}$ set-point.)*\n\n---\n\n## 8. Nitrogenous Compounds Excreted During Excretion (Outcome O66)\n\nCatabolism of **amino acids** (deamination) and **nucleic acids** (purine breakdown) generates nitrogenous wastes that must be eliminated because free nitrogenous ammonia rapidly disrupts brain pH, cellular respiration, and neurotransmitter balance.\n\n### A. Three Major Comparative Nitrogenous Wastes Across Animals\n| Compound | Chemical Formula | Relative Toxicity | Water Required to Excrete | Metabolic ATP Cost to Synthesize | Excreting Animal Groups & Ecological Logic |\n|---|---|---|---|---|---|\n| **Ammonia/ammonium** (ammonotelic) | NH3 / NH4+ | High; depends on concentration and pH | High, species-dependent | No conversion to urea/uric acid; transport can still cost energy | Many aquatic animals |\n| **Urea** (ureotelic) | CO(NH2)2 | Less acutely toxic than ammonia; high accumulation is harmful | Moderate, species-dependent | Requires energy for synthesis | Mammals, adult amphibians, sharks/rays |\n| **Uric acid** (uricotelic) | C5H4N4O3 | Low solubility supports low-water excretion; crystals can cause disease | Low, species-dependent | Energetically costly synthesis | Birds, many reptiles and insects |\n\n### B. Nitrogenous Compounds Excreted Specifically in Human Urine\nAlthough humans are **ureotelic**, healthy human urine contains four distinct nitrogenous excretory products:\n1. **Urea** (~80–85% of urinary nitrogen; synthesized in the **liver** from amino acid deamination).\n2. **Creatinine** (metabolic breakdown product of skeletal muscle **creatine phosphate**; produced at a steady rate proportional to muscle mass and cleared almost entirely by glomerular filtration + minor secretion, making serum creatinine a standard clinical marker of kidney function/GFR).\n3. **Uric Acid** (small amount derived from breakdown of **purine bases — adenine and guanine** of nucleic acids; excess blood levels cause gout or uric-acid kidney stones).\n4. **Ammonium ions ($\\text{NH}_4^+$)** (small amount synthesized by renal tubular cells primarily to buffer and excrete excess metabolic $\\text{H}^+$ acid).\n\n---\n\n## 9. Worked Examples\n\n### Worked Example 1: Net Filtration Pressure, Daily Filtrate Accounting, and Hypovolemic Edge Case\n**Problem:** A healthy adult has glomerular Starling pressures of $P_{GC} = 55\\text{ mmHg}$, $P_{BS} = 15\\text{ mmHg}$, and $\\pi_{GC} = 30\\text{ mmHg}$ (with $\\pi_{BS} \\approx 0$), maintaining a healthy $GFR = 125\\text{ mL/min}$ and excreting **$1.5\\text{ L/day}$** of urine.\n(a) Calculate the **Net Filtration Pressure (NFP)**, total **daily filtrate volume (L/day)**, volume **reabsorbed (L/day)**, and **percentage of filtrate reabsorbed**.\n(b) **Edge case (Prerenal AKI):** After severe hemorrhage, systemic blood pressure falls sharply so $P_{GC}$ drops to **$42\\text{ mmHg}$** (while $P_{BS} = 15\\text{ mmHg}$ and $\\pi_{GC} = 30\\text{ mmHg}$ remain unchanged). Calculate the new NFP and predict the immediate effect on GFR and urine output.\n\n**Step-by-Step Solution:**\n1. **Healthy baseline:**\n   - $NFP = P_{GC} - P_{BS} - \\pi_{GC} = 55 - 15 - 30 = \\mathbf{+10\\text{ mmHg}}$ (positive $\\implies$ outward filtration).\n   - Daily filtrate $= 125\\text{ mL/min} \\times 60\\text{ min/h} \\times 24\\text{ h/day} = 125 \\times 1,440 = 180,000\\text{ mL/day} = \\mathbf{180\\text{ L/day}}$.\n   - Volume reabsorbed $= 180 - 1.5 = \\mathbf{178.5\\text{ L/day}}$.\n   - Percentage reabsorbed $= \\frac{178.5}{180} \\times 100\\% = \\mathbf{99.17\\%}$ ($\\approx 99.2\\%$).\n   - *Check:* Unreabsorbed urine fraction $= 1.5 / 180 = 0.83\\%$; $99.17\\% + 0.83\\% = 100.0\\%$. Exact!\n2. **Hemorrhagic edge case ($P_{GC} = 42\\text{ mmHg}$):**\n   - $NFP = 42 - 15 - 30 = \\mathbf{-3\\text{ mmHg}}$.\n   - The fixed-pressure model gives -3 mmHg and therefore no positive outward filtration drive under its assumptions. It cannot establish a measured whole-kidney GFR of zero or diagnose anuria: pressures, renal blood flow and oncotic pressure change in vivo.\n\n### Worked Example 2: Glucose Transport Maximum ($T_m$) & Selective Vasoconstriction Analysis\n**Problem:**\n(a) A kidney has $GFR = 125\\text{ mL/min}$ and a PCT glucose transport maximum of **$T_m = 375\\text{ mg/min}$**. Calculate the rate of glucose **filtered**, **reabsorbed**, and **excreted in urine** at: (i) normal fasting plasma glucose ($1.0\\text{ mg/mL} = 100\\text{ mg/dL}$), and (ii) uncontrolled diabetic hyperglycemia ($4.0\\text{ mg/mL} = 400\\text{ mg/dL}$).\n(b) Predict the opposite effects on $P_{GC}$ and GFR of selectively constricting the **afferent arteriole** versus mildly constricting the **efferent arteriole**.\n\n**Step-by-Step Solution:**\n1. **Glucose balance ($\\text{Filtered Load} = \\text{Plasma Concentration} \\times GFR$):**\n   - **(i) Normal ($1.0\\text{ mg/mL}$):** Filtered $= 1.0 \\times 125 = 125\\text{ mg/min}$. Since $125 < T_m (375)$, PCT reabsorbs all **$125\\text{ mg/min}$** $\\implies$ Excreted in urine $= \\mathbf{0\\text{ mg/min}}$ (100% reclaimed).\n   - **(ii) Hyperglycemia ($4.0\\text{ mg/mL}$):** Filtered $= 4.0 \\times 125 = 500\\text{ mg/min}$. Since $500 > T_m (375)$, PCT transporters saturate at **$375\\text{ mg/min}$** $\\implies$ Excreted in urine $= 500 - 375 = \\mathbf{125\\text{ mg/min}}$ (**glucosuria**, causing osmotic diuresis).\n   - *Check:* $375 + 125 = 500\\text{ mg/min}$. Exact!\n2. **Afferent vs. Efferent arteriole constriction:**\n   - **Constricting the AFFERENT arteriole** restricts blood entering the glomerulus $\\implies P_{GC} \\downarrow \\implies NFP \\downarrow \\implies \\mathbf{GFR \\downarrow}$.\n   - **Mildly constricting the EFFERENT arteriole** dams up blood leaving the glomerulus $\\implies P_{GC} \\uparrow \\implies NFP \\uparrow \\implies \\mathbf{GFR \\uparrow}$ (a key compensatory mechanism during mild blood-pressure drops, mediated by angiotensin II).\n\n---\n\n## 10. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"The kidneys manufacture urea from ammonia.\"\n   - **Why it is wrong:** **Urea is synthesized in the LIVER** via the urea cycle (Unit 2 & 14); the kidneys simply **filter and excrete** urea arriving in the bloodstream.\n2. **Misconception:** \"High ADH levels increase urine volume so the body flushes out more water.\"\n   - **Why it is wrong:** *Anti-diuretic* literally means \"against urination\"! **High ADH** inserts aquaporin-2 channels in collecting ducts, **increasing water reabsorption** back into blood and producing a **smaller volume of concentrated urine**.\n3. **Misconception:** \"Both the descending and ascending limbs of the Loop of Henle reabsorb water.\"\n   - **Why it is wrong:** Only the **thin descending limb** is permeable to water; the **thick ascending limb is strictly IMPERMEABLE to water** and actively pumps out salts ($\\text{NaCl}$), which is the exact asymmetry required for the countercurrent multiplier.\n4. **Misconception:** \"Peritubular capillaries have high blood pressure just like glomerular capillaries.\"\n   - **Why it is wrong:** Glomerular capillaries are high-pressure (~55 mmHg) for **filtration**, whereas peritubular capillaries sit *downstream* of the narrow high-resistance efferent arteriole and have **low pressure (~10–15 mmHg)** favoring **reabsorption**.\n5. **Misconception:** \"Uric acid is excreted ONLY by birds and reptiles, never by humans.\"\n   - **Why it is wrong:** While birds/reptiles are *uricotelic* (using uric acid as their main protein waste), humans also excrete small amounts of **uric acid** from **purine (nucleic acid) breakdown**—and excess uric acid causes gout and uric-acid kidney stones.\n6. **Misconception:** \"Fever and heatstroke are the same physiological state.\"\n   - **Why it is wrong:** **Fever** is a controlled *elevation* of the hypothalamic set-point triggered by immune pyrogens (thermoregulation still works, targeting e.g. $39^\\circ\\text{C}$), whereas **heatstroke** is a dangerous *failure* of cooling mechanisms where core temperature rises uncontrollably above a normal $37^\\circ\\text{C}$ set-point.\n\n### Model limits and physiology qualifications\n- GFR and urine volumes here refer to both kidneys together, not a single nephron. Numeric values are illustrative, not diagnostic thresholds. GFR also depends on the filtration coefficient.\n- Glomerular pressure depends on adjustable afferent/efferent resistance and systemic pressure, not permanently fixed vessel widths. Mild efferent constriction can maintain or raise GFR; stronger constriction can reduce it.\n- ADH is synthesized in the hypothalamus and released from the posterior pituitary. Low ADH reduces collecting-duct water permeability; it does not abolish every water flux.\n- Thin descending-limb permeability varies by segment; the thick ascending limb uses secondary active NKCC2 transport driven by basolateral Na+/K+-ATPase.\n- Urine without glucose does not diagnose diabetes insipidus by itself, and diabetes mellitus does not always produce glucosuria.\n- Azotemia is biochemical nitrogenous-waste elevation; uremia is the associated clinical syndrome, not a synonym.\n- In the stipulated sharp-saturation model, filtered glucose = plasma concentration × GFR; reabsorption = min(filtered load, Tm), with zero secretion. Tm/GFR = 375/125 = 3 mg/mL = 300 mg/dL. Actual glucose can appear below that theoretical threshold because nephrons saturate gradually (splay); values vary between people.\n",
+  "practice_markdown": "## L015-E001\n(a) List the four organs of the human urinary system in flow order and distinguish the structural regions of the kidney (cortex, medulla, renal pelvis). (b) Contrast glomerular capillaries and peritubular capillaries across vascular position, hydrostatic pressure, dominant Starling process, and physiological function.\n\n### Solution\n(a) Urinary organs: Kidneys -> Ureters -> Urinary bladder -> Urethra. Outer renal cortex houses renal corpuscles, PCTs, and DCTs; inner medulla (renal pyramids) houses Loops of Henle and collecting ducts; central renal pelvis collects urine from calyces into the ureter. (b) Glomerular capillaries sit between a wider afferent arteriole and narrower efferent arteriole at high hydrostatic pressure (~55 mmHg), driving net ultrafiltration into Bowman's capsule. Peritubular capillaries arise downstream of the high-resistance efferent arteriole at low hydrostatic pressure (~10-15 mmHg), where elevated blood oncotic pressure drives net reabsorption of ~99% of filtrate and supports tubular secretion (while vasa recta act as countercurrent exchangers preserving medullary hypertonicity).\n\n### Marking\n- Orders all four urinary organs accurately and distinguishes cortex, medulla, and renal pelvis (2 marks)\n- Accurately contrasts vascular position, hydrostatic pressure, Starling direction, and primary functions of glomerular vs. peritubular capillaries (4 marks)\n\n## L015-E002\nAn illustrative renal model operates with P_GC = 60 mmHg, P_BS = 18 mmHg, and pi_GC = 30 mmHg (pi_BS ≈ 0), generating a total kidney GFR = 120 mL/min. If the person excretes 1.8 L/day of urine: (a) calculate the Net Filtration Pressure (NFP), daily filtrate volume (L/day), volume reabsorbed (L/day), and percentage reabsorbed (to one decimal place). (b) Name two substances normally absent from glomerular filtrate and two substances added specifically by tubular secretion.\n\n### Solution\n(a) NFP = 60 - 18 - 30 = +12 mmHg. Daily filtrate = 120 mL/min x 1,440 min/day = 172,800 mL/day = 172.8 L/day. Volume reabsorbed = 172.8 - 1.8 = 171.0 L/day. Percentage reabsorbed = (171.0 / 172.8) x 100% = 98.96% ≈ 99.0%. (b) Normally excluded from filtrate: blood cells (RBCs/WBCs/platelets) and large plasma proteins (albumin/globulins). Added by tubular secretion: H+ ions, K+ ions, creatinine, NH4+, or organic drugs such as penicillin.\n\n### Marking\n- Computes exact NFP (+12 mmHg), daily filtrate (172.8 L), reabsorbed volume (171.0 L), and percentage (~99.0%) (1 mark each) (4 marks)\n- Lists two normally excluded blood components and two tubularly secreted solutes (1 mark each pair) (2 marks)\n\n## L015-E003\nA marathon runner loses 2 liters of sweat on a hot afternoon without drinking water, raising plasma osmolarity above 300 mOsm/L. Trace the exact ADH osmoregulatory negative-feedback loop (sensor, hormone source, molecular action in the collecting duct, role of juxtamedullary Loops of Henle, and resulting urine volume/concentration), and justify why kidneys serve a dual role in both excretion and osmoregulation.\n\n### Solution\nElevated plasma osmolarity shrinks hypothalamic osmoreceptors -> triggers posterior pituitary secretion of ADH (vasopressin) -> ADH binds collecting-duct cells and inserts aquaporin-2 water channels into apical membranes -> water diffuses osmotically out of the collecting duct into the hypertonic renal medulla (established by countercurrent multiplication in juxtamedullary Loops of Henle) and returns to blood via vasa recta -> plasma osmolarity drops toward 300 mOsm/L while a small volume of concentrated (hypertonic) urine is excreted. Dual role: kidneys must continuously clear toxic nitrogenous wastes (urea, creatinine, uric acid — excretion) even while dynamically conserving or shedding water and electrolytes to stabilize plasma osmolarity and blood volume (osmoregulation).\n\n### Marking\n- Traces complete ADH loop (hypothalamic osmoreceptors -> posterior pituitary ADH -> aquaporin-2 + medullary osmotic gradient -> concentrated low-volume urine) (3 marks)\n- Justifies simultaneous metabolic waste excretion and dynamic water/solute osmoregulation (2 marks)\n\n## L015-E004\n(a) Identify the most common chemical type of human kidney stone, list three contributing risk factors, and explain how ESWL (Extracorporeal Shock Wave Lithotripsy) treats medium-sized stones non-invasively. (b) Classify kidney failure causes into prerenal, intrinsic renal, and postrenal categories (one clear example each), name the top two global causes of Chronic Kidney Disease (CKD), and explain the diffusion principle of hemodialysis.\n\n### Solution\n(a) Most common stone: calcium oxalate (~70-80%). Risk factors: chronic dehydration (low urine volume), hypercalciuria, high dietary oxalate/sodium, low urinary citrate (or urease-positive UTIs for struvite / gout for uric acid). ESWL directs focused external acoustic shock waves through body tissues to shatter medium-sized stones into tiny sand-like fragments that pass naturally in urine without surgery. (b) AKI categories: Prerenal (severe dehydration, hemorrhage, shock reducing renal perfusion); Intrinsic renal (acute tubular necrosis from ischemia/nephrotoxins or glomerulonephritis); Postrenal (bilateral stones or enlarged prostate obstructing outflow). Top two CKD causes: uncontrolled diabetes mellitus and chronic hypertension. Hemodialysis removes small wastes by diffusion across a membrane and excess water by pressure-driven ultrafiltration. Dialysate composition is prescribed to correct electrolyte and acid-base disturbances; it does not simply match every plasma electrolyte or guarantee zero glucose loss. Cells and most large proteins are retained.\n\n### Marking\n- Identifies calcium oxalate, three valid risk factors, and accurate ESWL mechanism (2 marks)\n- Gives one valid example each for prerenal, intrinsic, and postrenal failure plus diabetes and hypertension for CKD (2 marks)\n- Explains diffusion of small wastes and prescribed dialysate composition, with pressure-driven fluid removal (2 marks)\n\n## L015-E005\n(a) Explain why core temperature regulation near 37 degrees C is physiologically necessary for enzymes and cell membranes, and contrast two autonomic heat-loss mechanisms with two cold-defense mechanisms controlled by the hypothalamus. (b) Compare ammonia, urea, and uric acid across toxicity, water cost, ATP synthesis cost, and animal group, and identify the four nitrogenous wastes present in normal human urine.\n\n### Solution\n(a) Body temperature affects reaction rates, protein stability and membrane function. Different enzymes have different temperature responses; there is no universal 37-degree optimum or single denaturation threshold. Severe heat illness can injure multiple organs. Heatstroke involves severe hyperthermia with central nervous system dysfunction and is a medical emergency. Skin vasodilation transfers heat toward the surface; net radiation/convection cool the body only when the relevant surroundings are cooler than skin. At 44 degrees C, hot air can add heat, so evaporation is crucial. Sweat must evaporate to cool; humidity limits evaporation. Cold defenses include skin vasoconstriction and shivering; non-shivering metabolism also produces heat. (b) Ammonia excretion generally has high water demand; conversion to urea reduces toxicity and water demand at an energy cost. Uric-acid excretion conserves water but is energetically costly and crystals are not harmless. These are qualitative animal comparisons. Human urine contains urea, creatinine, uric acid and ammonium.\n\n### Marking\n- Explains enzyme/membrane necessity and contrasts two heat-loss vs. two cold-defense hypothalamic mechanisms (3 marks)\n- Accurately compares ammonia, urea, and uric acid trade-offs and names all four human urinary nitrogenous wastes (3 marks)",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 15: Homeostasis\n\n- **Urinary System & Kidney Anatomy (O59):** **Kidneys $\\to$ Ureters (peristalsis) $\\to$ Bladder (urothelium + detrusor) $\\to$ Urethra**. **Cortex** = renal corpuscles, PCT, DCT; **Medulla (pyramids)** = Loops of Henle, collecting ducts; **Renal pelvis** = calyces $\\to$ ureter. **Juxtamedullary nephrons (~15–20%)** have long Loops of Henle + **vasa recta** for concentrating urine.\n- **3 Urine-Formation Steps (O60):** $\\text{Excretion} = \\text{Filtration} - \\text{Reabsorption} + \\text{Secretion}$.\n  1. **Glomerular Filtration:** Size/charge-selective ultrafiltration (blocks RBCs, WBCs, platelets, large proteins). **$NFP = P_{GC}(55) - P_{BS}(15) - \\pi_{GC}(30) = +10\\text{ mmHg}$**. Healthy **GFR $\\approx 125\\text{ mL/min} = 180\\text{ L/day}$**.\n  2. **Selective Reabsorption:** Reclaims **~99% (~178.5 L/day)** of water. **PCT** (microvilli + mitochondria) reabsorbs **~100% glucose/amino acids** (up to $T_m \\approx 375\\text{ mg/min}$; exceeding $T_m \\implies$ **glucosuria**), ~65–70% $\\text{Na}^+/\\text{H}_2\\text{O}$. **Loop of Henle:** descending = $\\text{H}_2\\text{O}$ out; **ascending = salt out, IMPERMEABLE to $\\text{H}_2\\text{O}$**.\n  3. **Tubular Secretion:** Active transfer of $\\text{H}^+$, $\\text{K}^+$, creatinine, $\\text{NH}_4^+$, penicillin from peritubular blood into lumen.\n- **Dual Role — Excretion & Osmoregulation (O61):** Clears metabolic wastes while holding plasma near **$300\\text{ mOsm/L}$**. Dehydration $\\to$ hypothalamic osmoreceptors $\\to$ posterior pituitary **ADH** $\\to$ **aquaporin-2** in collecting ducts $\\to$ small concentrated urine. **Aldosterone** $\\to$ $\\text{Na}^+$ reabsorption & $\\text{K}^+$ secretion in DCT/CD.\n- **Glomerular vs. Peritubular Capillaries (O62):** **Glomerular** (between wider afferent & narrower efferent arterioles) = **high pressure (~55 mmHg)** $\\implies$ **filtration**. **Peritubular / vasa recta** (downstream of efferent arteriole) = **low pressure (~10–15 mmHg)** $\\implies$ **reabsorption + secretion**.\n- **Kidney Stones (O63):** Supersaturated urine crystals (**~70–80% calcium oxalate**, also calcium phosphate, uric acid, **struvite** from urease UTIs, cystine). Causes: dehydration, hypercalciuria, hyperoxaluria, low citrate. Treatments: hydration (small $<4\\text{–}5\\text{ mm}$), **ESWL** (external shock waves), **ureteroscopy/laser**, **PCNL** (large/staghorn).\n- **Kidney Failure (O64):** **AKI** = **prerenal** (dehydration/hemorrhage/shock), **intrinsic** (ATN/nephrotoxins/glomerulonephritis), **postrenal** (stones/prostate obstruction). **CKD** top 2 causes = **diabetes mellitus & hypertension** (also PKD, chronic glomerulonephritis). Therapies: **hemodialysis**, **peritoneal dialysis**, **kidney transplant**.\n- **Thermoregulation (O65):** Core $36.5\\text{–}37.5^\\circ\\text{C}$ protects **enzyme kinetics/folding** and **membrane fluidity**. **Hypothalamus** drives **vasodilation + sweating** (heat) vs. **vasoconstriction + shivering + non-shivering thermogenesis** (cold). Fever = raised set-point; heatstroke = cooling failure.\n- **Nitrogenous Wastes (O66):** **Ammonia** (most toxic, most water, 0 synthesis ATP — aquatic/fish); **Urea** (moderate water/ATP, made in **liver** — mammals/humans); **Uric acid** (least toxic, minimal water, highest ATP — birds/reptiles/insects). Human urine contains **urea** (main), **creatinine**, **uric acid** (purines), and **$\\text{NH}_4^+$**.\n\n**Important qualifications:** In the stipulated sharp-saturation model, filtered glucose = plasma concentration × GFR; reabsorption = min(filtered load, Tm), with zero secretion. Tm/GFR = 375/125 = 3 mg/mL = 300 mg/dL. Actual glucose can appear below that theoretical threshold because nephrons saturate gradually (splay); values vary between people. Hemodialysis removes small wastes by diffusion across a membrane and excess water by pressure-driven ultrafiltration. Dialysate composition is prescribed to correct electrolyte and acid-base disturbances; it does not simply match every plasma electrolyte or guarantee zero glucose loss. Cells and most large proteins are retained. Skin vasodilation transfers heat toward the surface; net radiation/convection cool the body only when the relevant surroundings are cooler than skin. At 44 degrees C, hot air can add heat, so evaporation is crucial. Sweat must evaporate to cool; humidity limits evaporation.\n\nCKD requires persistent abnormalities for at least three months. Proteinuria/hematuria do not alone identify a glomerular cause. Stone management is individualized; fragments may pass painfully.\n",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Urea Liver mein Banta hai, Kidneys sirf Filter Karti hain:**\nAam ghalti yeh hai ke students samajhte hain gurde (kidneys) urea banate hain. Asal mein amino acids ki deamination se ban'ne wali zehreeli ammonia ko **liver (jigar)** urea cycle ke zariye **urea** mein badalta hai; **kidneys** is urea ko khoon se chhaan (filter) kar urine mein nikalne aur paani ka tawazun (**osmoregulation**) rakhne ka dohra kaam karti hain.\n\n**2. Glomerular vs. Peritubular Capillaries aur Loop of Henle ka Asool:**\n- **Glomerulus** mein aane wali **afferent arteriole chaudi** aur nikalne wali **efferent arteriole tang** hoti hai, is liye andar **high blood pressure (~55 mmHg)** banta hai jo **ultrafiltration** (180 L/day) karwata hai. Efferent arteriole se guzarne ke baad **peritubular capillaries** mein pressure bohat kam (~10–15 mmHg) ho jata hai, is liye wahan **~99% paani aur glucose dobara khoon mein jazb (reabsorb)** ho jaate hain.\n- **Loop of Henle** ka neeche jane wala hissa (**descending limb**) sirf paani bahar nikalta hai, jabke upar aane wala hissa (**ascending limb**) **paani ke liye impermeable** hota hai aur sirf namak ($\\text{NaCl}$) pump karta hai—yehi medullary gradient banata hai.\n- **ADH (Anti-Diuretic Hormone):** Jab jism mein paani kam ho (dehydration), toh ADH collecting duct mein **aquaporin-2** channels khol kar paani wapas khoon mein khinch leta hai, jis se kam magar gaadha (**concentrated**) peshab banta hai.\n\n**3. Kidney Stones (ESWL) aur Nitrogenous Wastes:**\nSab se aam pathri **calcium oxalate** ki hoti hai (garmi aur kam paani peene se risk barhta hai). **ESWL** mein bahar se acoustic shock waves maar kar bina operation ke pathri ko rait ke zarron mein tora jata hai. Janwaron mein **ammonia** sab se zehreeli (zyada paani chahiye — machliyan), **urea** darmiyani (insan/mammals), aur **uric acid** sab se kam paani leti hai (parinday, reptiles, keede).\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Osmoregulation:** Jism mein paani aur namkiyat (solutes) ke tawazun ko barqarar rakhna\n- **Ultrafiltration:** Glomerulus mein high pressure ke zariye khoon ke plasma ka chhan'na (bade proteins aur cells peeche chhor kar)\n- **Antidiuretic hormone (ADH):** Peshab mein paani ka zaya kam kar ke paani wapas jazb karwane wala hormone\n- **Lithotripsy (ESWL):** Bahar se tez aawaz ki lehron (shock waves) se gurde ki pathri todne ka ghair-jarrahi tareeqa\n- **Thermoregulation:** Enzymes aur cells ki hifazat ke liye jism ka andarooni darja-hararat (~37°C) qaim rakhna\n\n**Wazahat:** Arterioles ki resistance badalti rehti hai; un ki chaudai hamesha fixed nahin hoti. Dialysate ke electrolytes patient ki zaroorat ke mutabiq set hote hain. 44°C hawa jism ko garmi de sakti hai; paseenay ka evaporate hona cooling ke liye zaroori hai. ESWL ke baad tukray nikalte waqt dard ho sakta hai.\n",
+  "flashcards": [
+    {
+      "q": "Trace the path of urine from a nephron's collecting duct to the outside of the body, naming all four urinary system organs.",
+      "a": "Collecting duct -> papillary duct -> minor & major calyces -> renal pelvis (inside KIDNEY) -> URETER (via peristalsis) -> URINARY BLADDER -> URETHRA."
+    },
+    {
+      "q": "How do cortical nephrons (~80-85%) and juxtamedullary nephrons (~15-20%) differ structurally and functionally?",
+      "a": "Cortical nephrons have short loops of Henle handling bulk filtration/reabsorption; juxtamedullary nephrons have long loops of Henle plunging deep into the inner medulla (with vasa recta) to build the hypertonic medullary gradient needed to concentrate urine."
+    },
+    {
+      "q": "State the Net Filtration Pressure (NFP) equation with typical resting values, and identify what blood components are normally excluded from glomerular filtrate.",
+      "a": "NFP = P_GC (55 mmHg) - P_BS (15 mmHg) - pi_GC (30 mmHg) = +10 mmHg (generating GFR ~125 mL/min = 180 L/day). Blood cells (RBCs/WBCs/platelets) and large plasma proteins (albumin/globulins) are normally retained in blood."
+    },
+    {
+      "q": "Why does uncontrolled diabetes mellitus cause glucose to spill into urine (glucosuria) even though healthy PCTs reabsorb 100% of filtered glucose?",
+      "a": "In the stipulated sharp-saturation model, filtered glucose = plasma concentration × GFR; reabsorption = min(filtered load, Tm), with zero secretion. Tm/GFR = 375/125 = 3 mg/mL = 300 mg/dL. Actual glucose can appear below that theoretical threshold because nephrons saturate gradually (splay); values vary between people."
+    },
+    {
+      "q": "Contrast the permeability and transport behavior of the descending limb versus the thick ascending limb of the Loop of Henle.",
+      "a": "The descending limb generally permits water movement; permeability varies by segment. The thick ascending limb is water-impermeable and reabsorbs salt through secondary active NKCC2 transport."
+    },
+    {
+      "q": "How do glomerular capillaries and peritubular capillaries differ in hydrostatic pressure, vascular location, and dominant Starling direction?",
+      "a": "Glomerular capillaries lie between a wider afferent and narrower efferent arteriole at HIGH pressure (~55 mmHg) driving net FILTRATION. Peritubular capillaries lie downstream of the efferent arteriole at LOW pressure (~10-15 mmHg) where high oncotic pressure drives net REABSORPTION (and tubular secretion)."
+    },
+    {
+      "q": "How does Antidiuretic Hormone (ADH) conserve body water during dehydration?",
+      "a": "High plasma osmolarity triggers hypothalamic osmoreceptors -> posterior pituitary releases ADH -> ADH inserts aquaporin-2 water channels into collecting-duct apical membranes -> water flows osmotically out into the hypertonic medulla -> small volume of concentrated urine."
+    },
+    {
+      "q": "Distinguish Diabetes Insipidus from Diabetes Mellitus physiologically.",
+      "a": "Diabetes insipidus involves deficient ADH secretion or renal response, often causing dilute polyuria. Diabetes mellitus involves hyperglycemia from insulin defects; glucosuria depends on glucose level, renal handling and medication. These urine findings alone do not establish diagnosis."
+    },
+    {
+      "q": "What is the most common chemical type of human kidney stone, what type is caused by urease-producing UTIs, and how does ESWL work?",
+      "a": "Calcium oxalate (~70-80%) is most common; struvite (magnesium ammonium phosphate) stones result from urease-positive bacterial UTIs. ESWL uses non-invasive external acoustic shock waves to shatter stones into tiny passable fragments."
+    },
+    {
+      "q": "Distinguish prerenal, intrinsic renal, and postrenal causes of Acute Kidney Injury (AKI) with one clear example each.",
+      "a": "Prerenal = reduced kidney blood flow (hemorrhage/dehydration/shock); Intrinsic = direct nephron damage (acute tubular necrosis from toxins/ischemia or glomerulonephritis); Postrenal = urinary tract obstruction (bilateral kidney stones or enlarged prostate)."
+    },
+    {
+      "q": "How does hemodialysis remove waste and adjust fluid/electrolyte balance?",
+      "a": "Hemodialysis removes small wastes by diffusion across a membrane and excess water by pressure-driven ultrafiltration. Dialysate composition is prescribed to correct electrolyte and acid-base disturbances; it does not simply match every plasma electrolyte or guarantee zero glucose loss. Cells and most large proteins are retained."
+    },
+    {
+      "q": "Why is maintaining human core temperature near 37 degrees C biologically essential?",
+      "a": "Body temperature affects reaction rates, protein stability and membrane function. Different enzymes have different temperature responses; there is no universal 37-degree optimum or single denaturation threshold. Severe heat illness can injure multiple organs. Heatstroke involves severe hyperthermia with central nervous system dysfunction and is a medical emergency."
+    },
+    {
+      "q": "Compare the hypothalamus's autonomic responses to heat stress versus cold stress.",
+      "a": "Skin vasodilation transfers heat toward the surface; net radiation/convection cool the body only when the relevant surroundings are cooler than skin. At 44 degrees C, hot air can add heat, so evaporation is crucial. Sweat must evaporate to cool; humidity limits evaporation. Cold responses include vasoconstriction and shivering."
+    },
+    {
+      "q": "How does physiological fever differ from heatstroke?",
+      "a": "Fever is a regulated upward shift of the hypothalamic thermostat set-point triggered by immune pyrogens; heatstroke is an uncontrolled breakdown of cooling mechanisms where core temperature climbs above a normal 37 degrees C set-point."
+    },
+    {
+      "q": "Compare ammonia, urea, and uric acid across toxicity, water cost, and ATP cost—and list the four nitrogenous wastes in human urine.",
+      "a": "Ammonia: highest toxicity & water cost, lowest ATP (aquatic fish). Urea: low-moderate toxicity, moderate water/ATP (mammals/humans). Uric acid: lowest toxicity & water cost, highest ATP (birds/reptiles/insects). Human urine contains urea (main), creatinine, uric acid (purines), and NH4+."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L015-E001",
+      "outcome_ids": [
+        "O59",
+        "O62"
+      ],
+      "prompt": "(a) List the four organs of the human urinary system in flow order and distinguish the structural regions of the kidney (cortex, medulla, renal pelvis). (b) Contrast glomerular capillaries and peritubular capillaries across vascular position, hydrostatic pressure, dominant Starling process, and physiological function.",
+      "solution_markdown": "(a) Urinary organs: Kidneys -> Ureters -> Urinary bladder -> Urethra. Outer renal cortex houses renal corpuscles, PCTs, and DCTs; inner medulla (renal pyramids) houses Loops of Henle and collecting ducts; central renal pelvis collects urine from calyces into the ureter. (b) Glomerular capillaries sit between a wider afferent arteriole and narrower efferent arteriole at high hydrostatic pressure (~55 mmHg), driving net ultrafiltration into Bowman's capsule. Peritubular capillaries arise downstream of the high-resistance efferent arteriole at low hydrostatic pressure (~10-15 mmHg), where elevated blood oncotic pressure drives net reabsorption of ~99% of filtrate and supports tubular secretion (while vasa recta act as countercurrent exchangers preserving medullary hypertonicity).",
+      "rubric": [
+        {
+          "criterion": "Orders all four urinary organs accurately and distinguishes cortex, medulla, and renal pelvis",
+          "marks": 2
+        },
+        {
+          "criterion": "Accurately contrasts vascular position, hydrostatic pressure, Starling direction, and primary functions of glomerular vs. peritubular capillaries",
+          "marks": 4
+        }
+      ]
+    },
+    {
+      "id": "L015-E002",
+      "outcome_ids": [
+        "O60"
+      ],
+      "prompt": "An illustrative renal model operates with P_GC = 60 mmHg, P_BS = 18 mmHg, and pi_GC = 30 mmHg (pi_BS ≈ 0), generating a total kidney GFR = 120 mL/min. If the person excretes 1.8 L/day of urine: (a) calculate the Net Filtration Pressure (NFP), daily filtrate volume (L/day), volume reabsorbed (L/day), and percentage reabsorbed (to one decimal place). (b) Name two substances normally absent from glomerular filtrate and two substances added specifically by tubular secretion.",
+      "solution_markdown": "(a) NFP = 60 - 18 - 30 = +12 mmHg. Daily filtrate = 120 mL/min x 1,440 min/day = 172,800 mL/day = 172.8 L/day. Volume reabsorbed = 172.8 - 1.8 = 171.0 L/day. Percentage reabsorbed = (171.0 / 172.8) x 100% = 98.96% ≈ 99.0%. (b) Normally excluded from filtrate: blood cells (RBCs/WBCs/platelets) and large plasma proteins (albumin/globulins). Added by tubular secretion: H+ ions, K+ ions, creatinine, NH4+, or organic drugs such as penicillin.",
+      "rubric": [
+        {
+          "criterion": "Computes exact NFP (+12 mmHg), daily filtrate (172.8 L), reabsorbed volume (171.0 L), and percentage (~99.0%) (1 mark each)",
+          "marks": 4
+        },
+        {
+          "criterion": "Lists two normally excluded blood components and two tubularly secreted solutes (1 mark each pair)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L015-E003",
+      "outcome_ids": [
+        "O61"
+      ],
+      "prompt": "A marathon runner loses 2 liters of sweat on a hot afternoon without drinking water, raising plasma osmolarity above 300 mOsm/L. Trace the exact ADH osmoregulatory negative-feedback loop (sensor, hormone source, molecular action in the collecting duct, role of juxtamedullary Loops of Henle, and resulting urine volume/concentration), and justify why kidneys serve a dual role in both excretion and osmoregulation.",
+      "solution_markdown": "Elevated plasma osmolarity shrinks hypothalamic osmoreceptors -> triggers posterior pituitary secretion of ADH (vasopressin) -> ADH binds collecting-duct cells and inserts aquaporin-2 water channels into apical membranes -> water diffuses osmotically out of the collecting duct into the hypertonic renal medulla (established by countercurrent multiplication in juxtamedullary Loops of Henle) and returns to blood via vasa recta -> plasma osmolarity drops toward 300 mOsm/L while a small volume of concentrated (hypertonic) urine is excreted. Dual role: kidneys must continuously clear toxic nitrogenous wastes (urea, creatinine, uric acid — excretion) even while dynamically conserving or shedding water and electrolytes to stabilize plasma osmolarity and blood volume (osmoregulation).",
+      "rubric": [
+        {
+          "criterion": "Traces complete ADH loop (hypothalamic osmoreceptors -> posterior pituitary ADH -> aquaporin-2 + medullary osmotic gradient -> concentrated low-volume urine)",
+          "marks": 3
+        },
+        {
+          "criterion": "Justifies simultaneous metabolic waste excretion and dynamic water/solute osmoregulation",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L015-E004",
+      "outcome_ids": [
+        "O63",
+        "O64"
+      ],
+      "prompt": "(a) Identify the most common chemical type of human kidney stone, list three contributing risk factors, and explain how ESWL (Extracorporeal Shock Wave Lithotripsy) treats medium-sized stones non-invasively. (b) Classify kidney failure causes into prerenal, intrinsic renal, and postrenal categories (one clear example each), name the top two global causes of Chronic Kidney Disease (CKD), and explain the diffusion principle of hemodialysis.",
+      "solution_markdown": "(a) Most common stone: calcium oxalate (~70-80%). Risk factors: chronic dehydration (low urine volume), hypercalciuria, high dietary oxalate/sodium, low urinary citrate (or urease-positive UTIs for struvite / gout for uric acid). ESWL directs focused external acoustic shock waves through body tissues to shatter medium-sized stones into tiny sand-like fragments that pass naturally in urine without surgery. (b) AKI categories: Prerenal (severe dehydration, hemorrhage, shock reducing renal perfusion); Intrinsic renal (acute tubular necrosis from ischemia/nephrotoxins or glomerulonephritis); Postrenal (bilateral stones or enlarged prostate obstructing outflow). Top two CKD causes: uncontrolled diabetes mellitus and chronic hypertension. Hemodialysis removes small wastes by diffusion across a membrane and excess water by pressure-driven ultrafiltration. Dialysate composition is prescribed to correct electrolyte and acid-base disturbances; it does not simply match every plasma electrolyte or guarantee zero glucose loss. Cells and most large proteins are retained.",
+      "rubric": [
+        {
+          "criterion": "Identifies calcium oxalate, three valid risk factors, and accurate ESWL mechanism",
+          "marks": 2
+        },
+        {
+          "criterion": "Gives one valid example each for prerenal, intrinsic, and postrenal failure plus diabetes and hypertension for CKD",
+          "marks": 2
+        },
+        {
+          "criterion": "Explains diffusion of small wastes and prescribed dialysate composition, with pressure-driven fluid removal",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L015-E005",
+      "outcome_ids": [
+        "O65",
+        "O66"
+      ],
+      "prompt": "(a) Explain why core temperature regulation near 37 degrees C is physiologically necessary for enzymes and cell membranes, and contrast two autonomic heat-loss mechanisms with two cold-defense mechanisms controlled by the hypothalamus. (b) Compare ammonia, urea, and uric acid across toxicity, water cost, ATP synthesis cost, and animal group, and identify the four nitrogenous wastes present in normal human urine.",
+      "solution_markdown": "(a) Body temperature affects reaction rates, protein stability and membrane function. Different enzymes have different temperature responses; there is no universal 37-degree optimum or single denaturation threshold. Severe heat illness can injure multiple organs. Heatstroke involves severe hyperthermia with central nervous system dysfunction and is a medical emergency. Skin vasodilation transfers heat toward the surface; net radiation/convection cool the body only when the relevant surroundings are cooler than skin. At 44 degrees C, hot air can add heat, so evaporation is crucial. Sweat must evaporate to cool; humidity limits evaporation. Cold defenses include skin vasoconstriction and shivering; non-shivering metabolism also produces heat. (b) Ammonia excretion generally has high water demand; conversion to urea reduces toxicity and water demand at an energy cost. Uric-acid excretion conserves water but is energetically costly and crystals are not harmless. These are qualitative animal comparisons. Human urine contains urea, creatinine, uric acid and ammonium.",
+      "rubric": [
+        {
+          "criterion": "Explains enzyme/membrane necessity and contrasts two heat-loss vs. two cold-defense hypothalamic mechanisms",
+          "marks": 3
+        },
+        {
+          "criterion": "Accurately compares ammonia, urea, and uric acid trade-offs and names all four human urinary nitrogenous wastes",
+          "marks": 3
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L015-Q001",
+      "outcome_ids": [
+        "O59"
+      ],
+      "stem": "Which sequence traces the EXACT anatomical flow of urine from the renal cortex/medulla out of the human body?",
+      "option_a": "Renal pelvis -> collecting duct -> urethra -> urinary bladder -> ureter",
+      "option_b": "Collecting duct -> minor & major calyces -> renal pelvis -> ureter -> urinary bladder -> urethra",
+      "option_c": "Bowman's capsule -> ureter -> renal pelvis -> urethra -> urinary bladder",
+      "option_d": "Ureter -> renal pelvis -> collecting duct -> urinary bladder -> urethra",
+      "correct_option": "B",
+      "explanation": "B is correct: urine drains from collecting ducts through papillary ducts into minor/major calyces, funnels into the renal pelvis, travels down the muscular ureter by peristalsis to the urinary bladder, and exits via the urethra. A, C, and D scramble ureters, urethra, and renal pelvis.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q002",
+      "outcome_ids": [
+        "O59"
+      ],
+      "stem": "Which specialized subset of human nephrons (~15-20% of the total) possesses long Loops of Henle plunging deep into the inner renal medulla alongside vasa recta, enabling the production of concentrated urine?",
+      "option_a": "Superficial cortical nephrons",
+      "option_b": "Hepatic portal lobules",
+      "option_c": "Pulmonary alveolar ducts",
+      "option_d": "Juxtamedullary nephrons",
+      "correct_option": "D",
+      "explanation": "D is correct: juxtamedullary nephrons sit near the corticomedullary junction and extend long Loops of Henle deep into the renal pyramids, generating the steep medullary osmotic gradient (up to ~1,200 mOsm/L) required for urine concentration. A have short loops confined mostly to the cortex/outer medulla. B and C belong to liver and lungs.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q003",
+      "outcome_ids": [
+        "O59"
+      ],
+      "stem": "In a coronal section of a healthy human kidney, which nephron structures are located strictly within the outer RENAL CORTEX rather than inside the renal medullary pyramids?",
+      "option_a": "All renal corpuscles (glomeruli and Bowman's capsules), proximal convoluted tubules (PCTs), and distal convoluted tubules (DCTs)",
+      "option_b": "All papillary ducts and major calyces",
+      "option_c": "All deep hairpin turns of juxtamedullary Loops of Henle",
+      "option_d": "The urinary bladder detrusor muscle and internal urethral sphincter",
+      "correct_option": "A",
+      "explanation": "A is correct: the granular appearance of the renal cortex reflects millions of renal corpuscles, PCTs, and DCTs, whereas the striated medullary pyramids house parallel Loops of Henle and collecting ducts. B, C, and D belong to the medulla, pelvis, or lower urinary tract.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q004",
+      "outcome_ids": [
+        "O59"
+      ],
+      "stem": "How does urine normally travel down the human ureters from the kidneys into the urinary bladder, even when a person is lying flat in bed?",
+      "option_a": "Purely by downward gravitational pull",
+      "option_b": "By active osmotic pumping across skeletal muscle rings",
+      "option_c": "By coordinated rhythmic smooth-muscle peristalsis in the ureteral walls, with oblique bladder entry preventing backflow",
+      "option_d": "By negative intrapleural suction generated by the diaphragm",
+      "correct_option": "C",
+      "explanation": "C is correct: ureteral smooth muscle generates active peristaltic waves propelling urine into the bladder regardless of body posture, and oblique entry through the bladder wall acts as a physiological flap valve against reflux. A fails when supine. B and D are anatomically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q005",
+      "outcome_ids": [
+        "O60"
+      ],
+      "stem": "Which combination of blood components is normally BLOCKED from entering Bowman's capsule during glomerular ultrafiltration in a healthy kidney?",
+      "option_a": "Water, Na+, Cl-, and glucose",
+      "option_b": "Urea, creatinine, and free amino acids",
+      "option_c": "Red and white blood cells, platelets, and large plasma proteins (such as albumin and globulins)",
+      "option_d": "Bicarbonate ions (HCO3-) and potassium ions (K+)",
+      "correct_option": "C",
+      "explanation": "C is correct: the intact filtration barrier strongly restricts cells and large proteins. Hematuria/proteinuria alone cannot prove glomerular damage; other urinary tract causes and transient findings exist. Small unbound solutes and water are filtered much more readily.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q006",
+      "outcome_ids": [
+        "O60"
+      ],
+      "stem": "In a healthy human glomerulus, glomerular capillary hydrostatic pressure (P_GC) is 55 mmHg, Bowman's capsule hydrostatic pressure (P_BS) is 15 mmHg, and glomerular blood colloid osmotic pressure (pi_GC) is 30 mmHg (with pi_BS ≈ 0). What is the Net Filtration Pressure (NFP)?",
+      "option_a": "+10 mmHg (favoring net filtration into Bowman's capsule)",
+      "option_b": "+40 mmHg",
+      "option_c": "+100 mmHg",
+      "option_d": "-10 mmHg (net reabsorption into glomerular capillaries)",
+      "correct_option": "A",
+      "explanation": "A is correct: NFP = P_GC - P_BS - pi_GC = 55 - 15 - 30 = +10 mmHg outward into Bowman's capsule. B forgets to subtract pi_GC (30 mmHg). C adds all pressures together. D reverses the sign.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q007",
+      "outcome_ids": [
+        "O60"
+      ],
+      "stem": "Which nephron segment possesses a dense brush border of apical microvilli and abundant mitochondria, and reabsorbs ~100% of filtered glucose and amino acids along with ~65-70% of filtered water and Na+?",
+      "option_a": "Thin descending limb of the Loop of Henle",
+      "option_b": "Thick ascending limb of the Loop of Henle",
+      "option_c": "Medullary collecting duct",
+      "option_d": "Proximal convoluted tubule (PCT)",
+      "correct_option": "D",
+      "explanation": "D is correct: the PCT is the bulk reabsorption workhorse of the nephron, using vast microvillar surface area and mitochondrial ATP to reclaim ~100% of glucose/amino acids (secondary active transport) and ~65-70% of water/Na+. A and B establish the medullary gradient. C performs final ADH-regulated water fine-tuning.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q008",
+      "outcome_ids": [
+        "O60"
+      ],
+      "stem": "What is the primary physiological purpose of TUBULAR SECRETION (the third step of urine formation) along the PCT and DCT?",
+      "option_a": "To return filtered glucose and amino acids back into the bloodstream",
+      "option_b": "To move selected solutes through tubular epithelial cells into the lumen, supporting acid-base balance, potassium balance and drug elimination",
+      "option_c": "To pump red blood cells out of peritubular capillaries into urine",
+      "option_d": "To synthesize new urea molecules inside Bowman's capsule",
+      "correct_option": "B",
+      "explanation": "B is correct. Secretion is mediated by renal epithelial transport, with segment-specific pathways. Ammonium is also produced by tubular metabolism. A describes reabsorption; the other alternatives do not describe secretion.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q009",
+      "outcome_ids": [
+        "O61"
+      ],
+      "stem": "After walking several hours in Lahore's summer heat without water, a student's blood plasma osmolarity rises significantly. Which hormonal response restores water balance?",
+      "option_a": "Hypothalamic osmoreceptors trigger posterior pituitary ADH release, inserting aquaporin-2 water channels into collecting ducts to boost water reabsorption and produce a small volume of concentrated urine",
+      "option_b": "ADH secretion shuts off completely so collecting ducts flush out 5 liters of dilute urine",
+      "option_c": "Glomerular capillaries stop filtering urea completely while excreting 100% of filtered glucose",
+      "option_d": "Aldosterone opens aquaporin-2 channels inside the stomach wall",
+      "correct_option": "A",
+      "explanation": "A is correct: hyperosmolar plasma stimulates hypothalamic osmoreceptors -> posterior pituitary releases ADH (vasopressin) -> aquaporin-2 insertion renders collecting ducts water-permeable so water moves osmotically into the hypertonic medulla, conserving water and concentrating urine. B describes overhydration. C and D are physiologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q010",
+      "outcome_ids": [
+        "O61"
+      ],
+      "stem": "How does the permeability asymmetry between the two limbs of the Loop of Henle act as a countercurrent multiplier to build a hypertonic renal medulla?",
+      "option_a": "Both limbs actively pump water out into the renal pelvis using ATP",
+      "option_b": "The descending limb pumps out NaCl while remaining impermeable to water, and the ascending limb reabsorbs only water",
+      "option_c": "Both limbs are completely impermeable to both water and NaCl",
+      "option_d": "The thin descending limb is freely permeable to water (water exits osmotically) while the thick ascending limb is IMPERMEABLE to water and actively pumps Na+, K+, and Cl- out into the medullary interstitium",
+      "correct_option": "D",
+      "explanation": "D is correct: water exits the descending limb while active salt extrusion occurs in the water-impermeable thick ascending limb; countercurrent flow multiplies this single-step salt difference down the length of the pyramid to ~1,200 mOsm/L. A is false (water moves passively by osmosis, never active ATP pumping). B reverses the two limbs. C prevents gradient formation.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q011",
+      "outcome_ids": [
+        "O61"
+      ],
+      "stem": "A patient excretes 8 liters per day of extremely dilute, pale urine containing ZERO glucose, accompanied by constant intense thirst. Which disorder and hormonal defect best match this presentation?",
+      "option_a": "Diabetes Mellitus caused by excess ADH secretion",
+      "option_b": "Diabetes Insipidus caused by deficiency of posterior pituitary ADH (or unresponsiveness of collecting-duct ADH receptors)",
+      "option_c": "Gouty arthritis caused by excess aldosterone secretion",
+      "option_d": "Struvite nephrolithiasis caused by overactive aquaporin-2 channels",
+      "correct_option": "B",
+      "explanation": "B is correct: without functional ADH signaling, collecting ducts remain water-impermeable so massive volumes of dilute, glucose-free urine are lost (Diabetes Insipidus). A (Diabetes Mellitus) is marked by insulin defects and glucosuria (glucose IN urine). C and D do not produce dilute polyuria.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q012",
+      "outcome_ids": [
+        "O60"
+      ],
+      "stem": "Using a sharp-saturation model with no glucose secretion, total GFR 125 mL/min, Tm 375 mg/min and plasma glucose 4.0 mg/mL, what is urinary glucose excretion?",
+      "option_a": "0 mg/min (all 500 mg/min is reabsorbed)",
+      "option_b": "375 mg/min",
+      "option_c": "125 mg/min (filtered load = 500 mg/min minus saturated reabsorption of 375 mg/min)",
+      "option_d": "500 mg/min (zero glucose is reabsorbed once plasma exceeds 180 mg/dL)",
+      "correct_option": "C",
+      "explanation": "C is correct: filtered glucose load = 4.0 mg/mL x 125 mL/min = 500 mg/min. Because PCT carriers saturate at Tm = 375 mg/min, the difference (500 - 375 = 125 mg/min) spills into urine (glucosuria). A ignores saturation. B gives the reabsorbed amount instead of the excreted amount. D wrongly assumes reabsorption shuts down completely once Tm is exceeded. This idealization ignores splay.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q013",
+      "outcome_ids": [
+        "O62"
+      ],
+      "stem": "Why is capillary hydrostatic blood pressure exceptionally HIGH (~55 mmHg) in glomerular capillaries yet VERY LOW (~10-15 mmHg) in peritubular capillaries just downstream?",
+      "option_a": "Because glomerular capillaries lie downstream of the renal vein",
+      "option_b": "Because peritubular capillaries pump blood actively using skeletal muscle fibers",
+      "option_c": "Because glomerular capillaries have zero plasma proteins inside them",
+      "option_d": "Resistance across the efferent arteriole helps maintain glomerular pressure and produces a pressure drop before the peritubular capillaries",
+      "correct_option": "D",
+      "explanation": "D is correct: adjustable arteriolar resistances support high glomerular and lower downstream capillary pressures. Vessel widths are not fixed anatomical constants.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q014",
+      "outcome_ids": [
+        "O62"
+      ],
+      "stem": "How do the VASA RECTA—specialized straight peritubular capillaries running alongside long juxtamedullary Loops of Henle—avoid washing away the hypertonic medullary osmotic gradient while supplying oxygen to medullary cells?",
+      "option_a": "By carrying blood completely outside the kidney capsule",
+      "option_b": "By acting as a sluggish countercurrent exchanger: descending blood gains salt/loses water and ascending blood loses salt/gains water, preserving the steep medullary salt gradient",
+      "option_c": "By sealing their capillary walls with impermeable bone lamellae",
+      "option_d": "By actively pumping all medullary NaCl straight into the renal vein",
+      "correct_option": "B",
+      "explanation": "B is correct: slow hairpin countercurrent flow in the vasa recta equilibrates passively with surrounding medullary fluid on both legs, returning reabsorbed water to circulation without dissipating the medullary salt gradient. A, C, and D contradict renal microvascular physiology.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q015",
+      "outcome_ids": [
+        "O62"
+      ],
+      "stem": "In a simplified hemodynamic comparison with other factors initially held constant, what effects are expected from afferent constriction versus mild efferent constriction?",
+      "option_a": "Afferent constriction DECREASES P_GC and GFR; mild efferent constriction INCREASES P_GC and GFR",
+      "option_b": "Afferent constriction INCREASES P_GC and GFR; efferent constriction DECREASES P_GC and GFR",
+      "option_c": "Both afferent and efferent constriction identically triple GFR",
+      "option_d": "Neither arteriole affects glomerular pressure or filtration rate",
+      "correct_option": "A",
+      "explanation": "A is correct: pinching the incoming afferent hose reduces flow and pressure inside the glomerulus (GFR falls), whereas mildly pinching the outgoing efferent hose backs pressure up inside the glomerulus (P_GC and GFR rise). B reverses the two arterioles. C and D contradict Starling hemodynamics. Strong efferent constriction may instead reduce GFR; the mild case is not a universal rule.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q016",
+      "outcome_ids": [
+        "O63"
+      ],
+      "stem": "Which common kidney-stone composition is promoted by low urine volume and supersaturation?",
+      "option_a": "Sodium chloride; excessive water consumption",
+      "option_b": "Cystine; high Vitamin C intake in cold climates",
+      "option_c": "Calcium oxalate; chronic dehydration (low urine volume concentrating stone-forming solutes)",
+      "option_d": "Glucose crystals; low dietary sodium intake",
+      "correct_option": "C",
+      "explanation": "C is correct: calcium oxalate is a common stone component and low urine volume promotes supersaturation. Composition frequencies vary by population; dehydration is one of several risk factors.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L015-Q017",
+      "outcome_ids": [
+        "O63"
+      ],
+      "stem": "How does Extracorporeal Shock Wave Lithotripsy (ESWL) treat medium-sized kidney stones?",
+      "option_a": "By injecting concentrated hydrochloric acid directly into the renal artery",
+      "option_b": "By focusing non-invasive external high-energy acoustic shock waves through body tissues to break the stone into tiny sand-like fragments that pass out in urine",
+      "option_c": "By surgically removing the entire affected kidney",
+      "option_d": "By replacing the renal pelvis with a synthetic dialysis filter",
+      "correct_option": "B",
+      "explanation": "B is correct: ESWL ('outside-the-body stone-crushing') transmits focused acoustic shock waves non-invasively to pulverize kidney stones into small passable debris without skin incisions. A, C, and D do not describe ESWL.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L015-Q018",
+      "outcome_ids": [
+        "O63"
+      ],
+      "stem": "Which type of kidney stone is specifically associated with chronic urinary tract infections (UTIs) caused by urease-producing bacteria (such as Proteus mirabilis) that alkalinize urine and can grow into large 'staghorn' calculi?",
+      "option_a": "Uric acid stones",
+      "option_b": "Cystine stones",
+      "option_c": "Calcium oxalate stones",
+      "option_d": "Struvite (magnesium ammonium phosphate) stones",
+      "correct_option": "D",
+      "explanation": "D is correct: bacterial urease splits urinary urea into ammonia, raising urine pH sharply and precipitating magnesium ammonium phosphate (struvite) stones that often fill the renal pelvis in a staghorn shape. A forms in acidic urine. B is genetic. C is the most common non-infection stone.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L015-Q019",
+      "outcome_ids": [
+        "O64"
+      ],
+      "stem": "Which pair comprises major causes of chronic kidney disease?",
+      "option_a": "Uncontrolled diabetes mellitus (diabetic nephropathy) and chronic uncontrolled hypertension",
+      "option_b": "Short-term mild exercise and drinking 2 liters of water daily",
+      "option_c": "Seasonal pollen allergy and lactose intolerance",
+      "option_d": "Acute viral rhinitis and minor ankle sprains",
+      "correct_option": "A",
+      "explanation": "A is correct: diabetes and hypertension are major causes of CKD. Their relative contribution varies by population.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L015-Q020",
+      "outcome_ids": [
+        "O64"
+      ],
+      "stem": "A patient suffers massive blood loss in a traffic accident, dropping systemic blood pressure drastically and halting urine output even though the kidney nephrons themselves are structurally intact. How is this acute kidney failure classified?",
+      "option_a": "Postrenal acute kidney injury",
+      "option_b": "Inherited polycystic kidney disease",
+      "option_c": "Prerenal acute kidney injury (caused by severely reduced renal blood perfusion dropping P_GC and NFP)",
+      "option_d": "Uricotelic adaptation",
+      "correct_option": "C",
+      "explanation": "C is correct: severe hemorrhage can reduce renal perfusion and cause prerenal AKI. A simple pressure calculation alone cannot establish clinical anuria or zero GFR.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L015-Q021",
+      "outcome_ids": [
+        "O64"
+      ],
+      "stem": "Which statement correctly explains hemodialysis and dialysate composition?",
+      "option_a": "So glucose diffuses out of the patient's blood into the waste drain while urea stays in the blood",
+      "option_b": "Small wastes diffuse into dialysate, whose composition is prescribed to correct fluid and electrolyte disturbances; excess water is removed by ultrafiltration",
+      "option_c": "Because dialysate pumps red blood cells into the urine",
+      "option_d": "Because urea can only cross semipermeable membranes by ATP-driven active transport",
+      "correct_option": "B",
+      "explanation": "B is correct. Hemodialysis removes small wastes by diffusion across a membrane and excess water by pressure-driven ultrafiltration. Dialysate composition is prescribed to correct electrolyte and acid-base disturbances; it does not simply match every plasma electrolyte or guarantee zero glucose loss. Cells and most large proteins are retained.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2",
+        "ED2"
+      ]
+    },
+    {
+      "id": "L015-Q022",
+      "outcome_ids": [
+        "O65"
+      ],
+      "stem": "Why is tight regulation of human core body temperature near 37 degrees C (thermoregulation) biologically indispensable for survival?",
+      "option_a": "Because human bones melt into liquid at 39 degrees C",
+      "option_b": "Because red blood cells can only bind O2 when core temperature reaches 50 degrees C",
+      "option_c": "Because cellular DNA evaporates if core temperature drops to 35 degrees C",
+      "option_d": "Temperature regulation supports suitable reaction rates, protein stability and membrane function",
+      "correct_option": "D",
+      "explanation": "D is correct. Body temperature affects reaction rates, protein stability and membrane function. Different enzymes have different temperature responses; there is no universal 37-degree optimum or single denaturation threshold. Severe heat illness can injure multiple organs. Heatstroke involves severe hyperthermia with central nervous system dysfunction and is a medical emergency.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T3"
+      ]
+    },
+    {
+      "id": "L015-Q023",
+      "outcome_ids": [
+        "O65"
+      ],
+      "stem": "On a 44 degrees C afternoon in Multan, which coordinated autonomic responses does the human HYPOTHALAMUS trigger to prevent core overheating?",
+      "option_a": "Skin vasodilation and sweating, with evaporation providing essential cooling when air is hotter than skin",
+      "option_b": "Cutaneous vasoconstriction and vigorous skeletal muscle shivering",
+      "option_c": "Piloerection (goosebumps) and doubling of thyroid-hormone-driven brown-fat heat generation",
+      "option_d": "Complete cessation of blood flow to the skin and lungs",
+      "correct_option": "A",
+      "explanation": "A is correct. Skin vasodilation transfers heat toward the surface; net radiation/convection cool the body only when the relevant surroundings are cooler than skin. At 44 degrees C, hot air can add heat, so evaporation is crucial. Sweat must evaporate to cool; humidity limits evaporation.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T3"
+      ]
+    },
+    {
+      "id": "L015-Q024",
+      "outcome_ids": [
+        "O65"
+      ],
+      "stem": "Why does a person with an early bacterial infection shiver and feel freezing cold even while their thermometer already reads 38.5 degrees C (fever), and how does this differ from heatstroke?",
+      "option_a": "Fever permanently destroys the hypothalamus, whereas heatstroke lowers the set-point to 32 degrees C",
+      "option_b": "Shivering cools the skin rapidly during fever, whereas heatstroke occurs only in freezing winter weather",
+      "option_c": "Immune pyrogens reset the hypothalamic thermostat set-point UPWARD (e.g., to 39.5 degrees C), so the body actively shivers to reach the new target; heatstroke is uncontrolled failure of cooling above a normal 37 degrees C set-point",
+      "option_d": "Fever and heatstroke have identical mechanisms and both occur solely from high ambient humidity",
+      "correct_option": "C",
+      "explanation": "C is correct: during fever onset, 38.5 degrees C is perceived as 'too cold' relative to an elevated 39.5 degrees C hypothalamic set-point, triggering shivering and vasoconstriction until the new set-point is reached—whereas heatstroke is a dangerous collapse of thermoregulation above a normal set-point. A, B, and D misrepresent fever vs. heatstroke.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L015-Q025",
+      "outcome_ids": [
+        "O66"
+      ],
+      "stem": "In the conventional comparative-biology model, which order runs from high water-demand ammonia excretion to lower-water urea and uric-acid excretion?",
+      "option_a": "Uric acid -> Urea -> Ammonia",
+      "option_b": "Ammonia -> Urea -> Uric acid",
+      "option_c": "Urea -> Ammonia -> Uric acid",
+      "option_d": "Ammonia -> Uric acid -> Urea",
+      "correct_option": "B",
+      "explanation": "B is correct: ammonia, urea, then uric acid is the standard qualitative order. Water requirements and toxic effects depend on concentration, species and conditions; these are not fixed numerical ratios.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T3"
+      ]
+    },
+    {
+      "id": "L015-Q026",
+      "outcome_ids": [
+        "O66"
+      ],
+      "stem": "Although humans are predominantly ureotelic (excreting urea as ~80-85% of urinary nitrogen), which complete list accurately names the nitrogenous compounds present in normal human urine along with their biochemical origins?",
+      "option_a": "Urea only (humans never excrete uric acid or creatinine)",
+      "option_b": "Ammonia (90%) and glucose (10%) synthesized in the gallbladder",
+      "option_c": "Hemoglobin, albumin, and glycogen synthesized in Bowman's capsule",
+      "option_d": "Urea (liver urea cycle from amino acid deamination), creatinine (muscle creatine phosphate breakdown), uric acid (purine nucleic acid breakdown), and minor NH4+ (renal acid buffering)",
+      "correct_option": "D",
+      "explanation": "D is correct: human urine contains predominantly hepatic urea alongside steady muscle-derived creatinine (a clinical GFR marker), small amounts of purine-derived uric acid, and tubular ammonium ions (NH4+) for acid excretion. A ignores creatinine, uric acid, and NH4+. B and C list incorrect organs or non-excretory molecules.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 15: Homeostasis — Outcomes 15.1 to 15.8 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-1-internal-and-external-anatomy-of-the-kidney",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapter 25: The Urinary System (Sections 25.1–25.9)",
+      "locator": "Sections 25.1–25.5 (Kidney Anatomy, Nephrons, Glomerular vs Peritubular Capillaries, NFP/GFR, Reabsorption, Secretion, ADH/Osmoregulation) and Section 1.5 (Thermoregulation Homeostasis)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones",
+      "title": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK / NIH) — Kidney Stones & Kidney Failure Health Information",
+      "locator": "Kidney Stones (Causes, Types, ESWL/URS/PCNL Treatments) and Chronic Kidney Disease / Dialysis / Transplant Overviews",
+      "role": "clinical_guideline",
+      "checked_on": null
+    },
+    {
+      "id": "T3",
+      "url": "https://openstax.org/books/biology-2e/pages/41-1-osmoregulation-and-osmotic-balance",
+      "title": "OpenStax Biology 2e — Chapter 41 (Osmotic Regulation and Excretion) & Chapter 33 (Thermoregulation)",
+      "locator": "Sections 41.3 (Nitrogenous Wastes: Ammonia, Urea, Uric Acid) and 33.3 (Homeostasis & Thermoregulation)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "ED1",
+      "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/treatment",
+      "title": "NIDDK Kidney Stones Treatment",
+      "locator": "Treatment by size/location; obstruction and procedures, directly read",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "ED2",
+      "url": "https://www.niddk.nih.gov/health-information/kidney-disease/kidney-failure/hemodialysis",
+      "title": "NIDDK Hemodialysis",
+      "locator": "Filter and individualized dialysate sections, directly read",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "ED3",
+      "url": "https://www.kidney.org/what-criteria-ckd",
+      "title": "National Kidney Foundation CKD Criteria",
+      "locator": "Search-indexed duration and definition",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "ED4",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/25-6-tubular-reabsorption",
+      "title": "OpenStax Tubular Reabsorption",
+      "locator": "PCT transport and saturation, directly read; submitted whole chapter not verified",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "ED5",
+      "url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+      "title": "CDC Heat-related Illnesses",
+      "locator": "Search-indexed heatstroke signs",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-27"
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 15 (Outcomes 15.1–15.8) inside S3 require direct full-PDF inspection.",
+    "External teaching/clinical references T1, T2, and T3 were not live-browsed in this turn (checked_on is null); verify URLs and latest NIDDK kidney stone and CKD/dialysis overview wording during editorial review.",
+    "Clinical descriptions of kidney stone management (conservative, ESWL, ureteroscopy, PCNL), acute/chronic kidney failure, and hemodialysis/peritoneal dialysis/transplantation require qualified medical/faculty review before publication.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor.",
+    "Official Unit 15 PDF retrieval timed out. O59-O66 checked against existing manifest; exact locators and current curriculum applicability not reverified.",
+    "Full T1/T3 chapters not verified. ED1/ED2/ED4 direct excerpts and ED3/ED5 search-indexed claims checked.",
+    "Qualified academic/clinical review remains required for renal anatomy, barrier charge selectivity, acid-base handling, stone proportions, transplantation and comparative nitrogen metabolism.",
+    "Review condensed tables, distractors and Roman Urdu for remaining simplifications. Eight mapped outcomes with this assessment count does not establish adequate practice depth."
+  ],
+  "publication_status": "review_required"
+}

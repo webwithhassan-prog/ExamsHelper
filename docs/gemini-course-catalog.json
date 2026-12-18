@@ -1,0 +1,2163 @@
+{
+  "purpose": "Course identity catalog for original draft content generation. Placements are not proof of complete detailed syllabus verification.",
+  "curricula": {
+    "PU_BSCS_SNAPSHOT_2026_11": {
+      "track_id": 7,
+      "name": "Punjab University BSCS — published scheme snapshot",
+      "source_url": "https://pu.edu.pk/home/bos2_pro/267/160",
+      "version": "Published scheme, checked 15 Nov 2026",
+      "batch_note": "Affiliated-college scheme. Confirm admission-batch applicability with your college. Later-semester major slots are not named in this source.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "GENG-101",
+          "key": "english",
+          "name": "Functional English",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "GE-167",
+          "key": "discrete",
+          "name": "Discrete Structures",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "GE-169",
+          "key": "physics",
+          "name": "Applied Physics",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "MS-251",
+          "key": "statistics",
+          "name": "Probability & Statistics",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "GE-160A",
+          "key": "ict",
+          "name": "Applications of Information and Communication Technologies",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "MD-001",
+          "key": "math-deficiency-1",
+          "name": "Math Deficiency I (where required)",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "CC-112",
+          "key": "programming-c",
+          "name": "Programming Fundamentals",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "MD-002",
+          "key": "math-deficiency-2",
+          "name": "Math Deficiency II (where required)",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "CC-112L",
+          "key": "programming-c-lab",
+          "name": "Programming Fundamentals Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 2,
+          "code": "CC-110",
+          "key": "digital-logic",
+          "name": "Digital Logic Design",
+          "credits": 2.0
+        },
+        {
+          "semester": 2,
+          "code": "CC-110L",
+          "key": "digital-logic-lab",
+          "name": "Digital Logic Design Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 2,
+          "code": "MS-252",
+          "key": "linear-algebra",
+          "name": "Linear Algebra",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "GENG-201",
+          "key": "writing",
+          "name": "Expository Writing",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "GISL-101",
+          "key": "islamic",
+          "name": "Islamic Studies",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "GPST-201",
+          "key": "pakistan",
+          "name": "Pakistan Studies",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "CC-211",
+          "key": "oop",
+          "name": "Object Oriented Programming",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "CC-211-L",
+          "key": "oop-lab",
+          "name": "Object Oriented Programming Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 3,
+          "code": "CC-215",
+          "key": "databases",
+          "name": "Database Systems",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "CC-215-L",
+          "key": "databases-lab",
+          "name": "Database Systems Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 3,
+          "code": "CC-210N",
+          "key": "assembly",
+          "name": "Computer Organization & Assembly Language",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "GE-162",
+          "key": "calculus",
+          "name": "Calculus & Analytical Geometry",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "GE-192",
+          "key": "management",
+          "name": "Introduction to Management",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "HQ-003N",
+          "key": "quran-1",
+          "name": "Fehm-e-Quran I (Fall 2025 onward)",
+          "credits": 1.0
+        },
+        {
+          "semester": 4,
+          "code": "CC-212",
+          "key": "software-engineering",
+          "name": "Software Engineering",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "CC-213",
+          "key": "data-structures",
+          "name": "Data Structures",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "CC-213L",
+          "key": "data-structures-lab",
+          "name": "Data Structures Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 4,
+          "code": "CC-214",
+          "key": "networks",
+          "name": "Computer Networks",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "CC-312",
+          "key": "security",
+          "name": "Information Security",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "DC-220",
+          "key": "advanced-databases",
+          "name": "Advanced Database Management Systems",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "HQ-004N",
+          "key": "quran-2",
+          "name": "Fehm-e-Quran II (Fall 2025 onward)",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "CC-310",
+          "key": "ai",
+          "name": "Artificial Intelligence",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "CC-310L",
+          "key": "ai-lab",
+          "name": "Artificial Intelligence Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "CC-313",
+          "key": "algorithms",
+          "name": "Analysis of Algorithms",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "DC-320",
+          "key": "automata",
+          "name": "Theory of Automata and Formal Languages",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "DC-321",
+          "key": "hci",
+          "name": "Human Computer Interaction",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "DC-321L",
+          "key": "hci-lab",
+          "name": "Human Computer Interaction Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "DC-322",
+          "key": "architecture",
+          "name": "Computer Architecture",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "DC-322L",
+          "key": "architecture-lab",
+          "name": "Computer Architecture Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "EC-330",
+          "key": "web",
+          "name": "Web Technologies",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "EC-330L",
+          "key": "web-lab",
+          "name": "Web Technologies Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "HQ-005",
+          "key": "quran-3",
+          "name": "Tarjuma-e-Quran",
+          "credits": 0.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-PU-6-I1",
+          "key": "elective",
+          "name": "Interdisciplinary slot 1 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-PU-6-I2",
+          "key": "elective",
+          "name": "Interdisciplinary slot 2 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-PU-6-M1",
+          "key": "elective",
+          "name": "Major slot 1 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-PU-6-M2",
+          "key": "elective",
+          "name": "Major slot 2 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-PU-6-M3",
+          "key": "elective",
+          "name": "Major slot 3 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "HQ-006",
+          "key": "quran-4",
+          "name": "Tarjuma-e-Quran",
+          "credits": 1.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-PU-7-INT",
+          "key": "internship",
+          "name": "Fieldwork / Internship",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-PU-7-M1",
+          "key": "elective",
+          "name": "Major slot 1 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-PU-7-M2",
+          "key": "elective",
+          "name": "Major slot 2 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-PU-7-M3",
+          "key": "elective",
+          "name": "Major slot 3 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-PU-7-M4",
+          "key": "elective",
+          "name": "Major slot 4 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "HQ-007",
+          "key": "quran-5",
+          "name": "Tarjuma-e-Quran",
+          "credits": 0.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-PU-8-CAP",
+          "key": "capstone",
+          "name": "Capstone Project",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-PU-8-M1",
+          "key": "elective",
+          "name": "Major slot 1 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-PU-8-M2",
+          "key": "elective",
+          "name": "Major slot 2 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-PU-8-M3",
+          "key": "elective",
+          "name": "Major slot 3 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-PU-8-M4",
+          "key": "elective",
+          "name": "Major slot 4 — college selection required",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "HQ-008",
+          "key": "quran-6",
+          "name": "Tarjuma-e-Quran",
+          "credits": 1.0
+        }
+      ]
+    },
+    "FAST_BSCS_TENTATIVE_2026_11": {
+      "track_id": 7,
+      "name": "FAST-NUCES BSCS — tentative published plan",
+      "source_url": "https://www.nu.edu.pk/Program/BS(CS)",
+      "version": "Tentative plan, checked 15 Nov 2026",
+      "batch_note": "Tentative plan, not a guarantee for every campus or intake. Internship can be registered after semester 3 through semester 8; listed in semester 8 here as in the source. Electives require campus confirmation.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "SS1019",
+          "key": "seerah",
+          "name": "Understanding of Sirat-Un-Nabi PBUH (non-credit)",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "MT1003",
+          "key": "calculus",
+          "name": "Calculus and Analytical Geometry",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "CL1000",
+          "key": "ict-lab",
+          "name": "Introduction to Information and Communication Technology",
+          "credits": 1.0
+        },
+        {
+          "semester": 1,
+          "code": "CS1002",
+          "key": "programming",
+          "name": "Programming Fundamentals",
+          "credits": 4.0
+        },
+        {
+          "semester": 1,
+          "code": "SS1012",
+          "key": "english",
+          "name": "Functional English",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "SS1013",
+          "key": "constitution",
+          "name": "Ideology and Constitution of Pakistan",
+          "credits": 2.0
+        },
+        {
+          "semester": 1,
+          "code": "SS1007",
+          "key": "islamic",
+          "name": "Islamic Studies / Ethics",
+          "credits": 2.0
+        },
+        {
+          "semester": 2,
+          "code": "SS1015",
+          "key": "pakistan",
+          "name": "Pakistan Studies",
+          "credits": 2.0
+        },
+        {
+          "semester": 2,
+          "code": "MTxxxx-I",
+          "key": "reasoning-1",
+          "name": "Qualitative Reasoning I (source wording)",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "NSxxxx",
+          "key": "elective",
+          "name": "Natural Science Elective",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "CS1004",
+          "key": "oop",
+          "name": "Object Oriented Programming",
+          "credits": 4.0
+        },
+        {
+          "semester": 2,
+          "code": "SS1014",
+          "key": "writing",
+          "name": "Expository Writing",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "SS1021",
+          "key": "quran-1",
+          "name": "Understanding of Holy Quran I",
+          "credits": 1.0
+        },
+        {
+          "semester": 2,
+          "code": "SS1022",
+          "key": "quran-2",
+          "name": "Understanding of Holy Quran II",
+          "credits": 1.0
+        },
+        {
+          "semester": 3,
+          "code": "MTxxxx-II",
+          "key": "reasoning-2",
+          "name": "Qualitative Reasoning II (source wording)",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "EE1005",
+          "key": "digital-logic",
+          "name": "Digital Logic Design",
+          "credits": 4.0
+        },
+        {
+          "semester": 3,
+          "code": "CS2001",
+          "key": "data-structures",
+          "name": "Data Structures",
+          "credits": 4.0
+        },
+        {
+          "semester": 3,
+          "code": "MG4011",
+          "key": "entrepreneurship",
+          "name": "Entrepreneurship",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "AHX21",
+          "key": "elective",
+          "name": "Arts and Humanities Elective I",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "SSX31",
+          "key": "elective",
+          "name": "Social Science Elective I",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "MT1004",
+          "key": "linear-algebra",
+          "name": "Linear Algebra",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "EE2003",
+          "key": "assembly",
+          "name": "Computer Organization and Assembly Language",
+          "credits": 4.0
+        },
+        {
+          "semester": 4,
+          "code": "CS2006",
+          "key": "operating-systems",
+          "name": "Operating Systems",
+          "credits": 4.0
+        },
+        {
+          "semester": 4,
+          "code": "CS3004",
+          "key": "software-design",
+          "name": "Software Design and Analysis",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "CS3005",
+          "key": "automata",
+          "name": "Theory of Automata",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "SS2043",
+          "key": "civics",
+          "name": "Civics and Community Engagement",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "CSX01",
+          "key": "elective",
+          "name": "CS Elective I",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "CS3001",
+          "key": "networks",
+          "name": "Computer Networks",
+          "credits": 4.0
+        },
+        {
+          "semester": 5,
+          "code": "CS2009",
+          "key": "algorithms",
+          "name": "Design and Analysis of Algorithms",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-FAST-IDS1",
+          "key": "elective",
+          "name": "Interdisciplinary Elective I",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "AI2002",
+          "key": "ai",
+          "name": "Artificial Intelligence",
+          "credits": 4.0
+        },
+        {
+          "semester": 6,
+          "code": "CSX02",
+          "key": "elective",
+          "name": "CS Elective II",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "CSX03",
+          "key": "elective",
+          "name": "CS Elective III",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "CS2005",
+          "key": "databases",
+          "name": "Database Systems",
+          "credits": 4.0
+        },
+        {
+          "semester": 6,
+          "code": "CS3009",
+          "key": "software-engineering",
+          "name": "Software Engineering",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "CS3002",
+          "key": "security",
+          "name": "Information Security",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "CSX04",
+          "key": "elective",
+          "name": "CS Elective IV",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "CSX05",
+          "key": "elective",
+          "name": "CS Elective V",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-FAST-IDS2",
+          "key": "elective",
+          "name": "Interdisciplinary Elective II",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "CS4091",
+          "key": "capstone-1",
+          "name": "Final Year Project I",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "CS4075",
+          "key": "cloud",
+          "name": "Cloud Computing",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-FAST-CS6",
+          "key": "elective",
+          "name": "CS Elective VI",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "CSX07",
+          "key": "elective",
+          "name": "CS Elective VII",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "CSX08",
+          "key": "elective",
+          "name": "CS Elective VIII",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "CS4092",
+          "key": "capstone-2",
+          "name": "Final Year Project II",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-FAST-CERT",
+          "key": "certification",
+          "name": "Professional Certification",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "CS2019",
+          "key": "internship",
+          "name": "Computing Internship (semester flexible)",
+          "credits": 1.0
+        }
+      ]
+    },
+    "UHS_BSN_COMPASS_2025": {
+      "track_id": 6,
+      "name": "UHS BS Nursing — COMPASS 2025",
+      "source_url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "version": "COMPASS 2025, scheme pp. 19–22",
+      "batch_note": "For colleges implementing COMPASS 2025. The source scheme has no course codes; LOCAL codes are app identifiers. Clinical work requires supervised institutional assessment. COMPASS 7 credit total is transcribed as printed (0.5); confirm the inconsistent split with UHS.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-001",
+          "key": "arts",
+          "name": "Arts and Humanities",
+          "credits": 2.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-002",
+          "key": "natural-science",
+          "name": "Natural Sciences",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-003",
+          "key": "english",
+          "name": "Functional English",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-004",
+          "key": "constitution",
+          "name": "Ideology and Constitution of Pakistan",
+          "credits": 2.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-005",
+          "key": "reasoning-1",
+          "name": "Quantitative Reasoning I",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-006",
+          "key": "anatomy",
+          "name": "Basic Anatomy",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-007",
+          "key": "nursing-fundamentals-1",
+          "name": "Fundamental of Nursing I",
+          "credits": 2.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-008",
+          "key": "nursing-fundamentals-1-lab",
+          "name": "Fundamental of Nursing I Lab",
+          "credits": 2.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-009",
+          "key": "clinical-1",
+          "name": "Clinical Training",
+          "credits": 6.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-010",
+          "key": "social-science",
+          "name": "Social Sciences",
+          "credits": 2.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-011",
+          "key": "writing",
+          "name": "Expository Writing",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-012",
+          "key": "reasoning-2",
+          "name": "Quantitative Reasoning II",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-013",
+          "key": "islamic",
+          "name": "Islamic Studies",
+          "credits": 2.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-014",
+          "key": "biochemistry",
+          "name": "Basic Biochemistry",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-015",
+          "key": "physiology",
+          "name": "Basic Physiology",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-016",
+          "key": "nursing-fundamentals-2",
+          "name": "Fundamental of Nursing II",
+          "credits": 2.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-017",
+          "key": "nursing-fundamentals-2-clinical",
+          "name": "Fundamental of Nursing II Clinical",
+          "credits": 3.0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-018",
+          "key": "clinical-2",
+          "name": "Clinical Training",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-019",
+          "key": "pathophysiology-1",
+          "name": "General Pathology / Pathophysiology I",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-020",
+          "key": "ict",
+          "name": "ICT (Computer Sciences)",
+          "credits": 3.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-021",
+          "key": "civics",
+          "name": "Civics and Community Engagement",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-022",
+          "key": "entrepreneurship",
+          "name": "Entrepreneurship",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-023",
+          "key": "adult-health-1",
+          "name": "Adult Health Nursing I",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-024",
+          "key": "adult-health-1-clinical",
+          "name": "Adult Health Nursing I Clinical",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-025",
+          "key": "health-assessment-1",
+          "name": "Health Assessment I",
+          "credits": 1.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-026",
+          "key": "health-assessment-1-lab",
+          "name": "Health Assessment I Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-027",
+          "key": "pharmacology-1",
+          "name": "Pharmacology I",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-028",
+          "key": "microbiology",
+          "name": "Microbiology",
+          "credits": 1.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-029",
+          "key": "epc-1",
+          "name": "English Proficiency Course 1",
+          "credits": 2.0
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-030",
+          "key": "clinical-3",
+          "name": "Clinical Training",
+          "credits": 4.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-031",
+          "key": "pathophysiology-2",
+          "name": "Special Pathology / Pathophysiology II",
+          "credits": 3.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-032",
+          "key": "adult-health-2",
+          "name": "Adult Health Nursing II",
+          "credits": 4.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-033",
+          "key": "adult-health-2-clinical",
+          "name": "Adult Health Nursing II Clinical",
+          "credits": 4.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-034",
+          "key": "health-assessment-2",
+          "name": "Health Assessment II",
+          "credits": 1.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-035",
+          "key": "health-assessment-2-lab",
+          "name": "Health Assessment II Lab",
+          "credits": 1.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-036",
+          "key": "pharmacology-2",
+          "name": "Pharmacology II",
+          "credits": 2.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-037",
+          "key": "developmental-psychology",
+          "name": "Developmental Psychology",
+          "credits": 2.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-038",
+          "key": "epc-2",
+          "name": "English Proficiency Course 2",
+          "credits": 2.0
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-039",
+          "key": "clinical-4",
+          "name": "Clinical Training",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-040",
+          "key": "pediatric-1",
+          "name": "Pediatric Health Nursing I",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-041",
+          "key": "pediatric-1-clinical",
+          "name": "Pediatric Health Nursing I Clinical",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-042",
+          "key": "community-health-1",
+          "name": "Community Health Nursing I",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-043",
+          "key": "community-health-1-clinical",
+          "name": "Community Health Nursing I Clinical",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-044",
+          "key": "reproductive-health",
+          "name": "Reproductive Health",
+          "credits": 2.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-045",
+          "key": "reproductive-health-clinical",
+          "name": "Reproductive Health Clinical",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-046",
+          "key": "teaching",
+          "name": "Teaching / Learning: Principles / Practices",
+          "credits": 3.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-047",
+          "key": "nursing-ethics",
+          "name": "Nursing Ethics",
+          "credits": 1.0
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-048",
+          "key": "epc-3",
+          "name": "English Proficiency Course 3",
+          "credits": 2.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-049",
+          "key": "pediatric-2",
+          "name": "Pediatric Health Nursing II",
+          "credits": 2.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-050",
+          "key": "pediatric-2-clinical",
+          "name": "Pediatric Health Nursing II Clinical",
+          "credits": 2.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-051",
+          "key": "mental-health",
+          "name": "Mental Health Nursing",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-052",
+          "key": "mental-health-clinical",
+          "name": "Mental Health Nursing Clinical",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-053",
+          "key": "epidemiology",
+          "name": "Epidemiology",
+          "credits": 2.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-054",
+          "key": "nursing-theories",
+          "name": "Nursing Theories & Models",
+          "credits": 2.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-055",
+          "key": "nursing-leadership",
+          "name": "Leadership / Management in Nursing",
+          "credits": 3.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-056",
+          "key": "nutrition",
+          "name": "Applied Nutrition",
+          "credits": 1.0
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-057",
+          "key": "epc-4",
+          "name": "English Proficiency Course 4",
+          "credits": 2.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-058",
+          "key": "nursing-research",
+          "name": "Nursing Research",
+          "credits": 3.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-059",
+          "key": "critical-care",
+          "name": "Critical Nursing Care",
+          "credits": 4.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-060",
+          "key": "critical-care-clinical",
+          "name": "Critical Nursing Care Clinical",
+          "credits": 4.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-061",
+          "key": "diagnostics",
+          "name": "Diagnostic Procedures",
+          "credits": 2.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-062",
+          "key": "epc-5",
+          "name": "English Proficiency Course 5",
+          "credits": 2.0
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-063",
+          "key": "internship",
+          "name": "Internship / Field Experience",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-064",
+          "key": "community-health-2",
+          "name": "Community Health Nursing II",
+          "credits": 2.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-065",
+          "key": "community-health-2-clinical",
+          "name": "Community Health Nursing II Clinical",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-066",
+          "key": "oncology-palliative",
+          "name": "Oncology and Palliative Care Nursing",
+          "credits": 2.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-067",
+          "key": "oncology-palliative-clinical",
+          "name": "Oncology and Palliative Care Nursing Clinical",
+          "credits": 2.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-068",
+          "key": "epc-6",
+          "name": "English Proficiency Course 6",
+          "credits": 2.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-069",
+          "key": "arabic",
+          "name": "Arabic Language Course",
+          "credits": 3.0
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-070",
+          "key": "capstone",
+          "name": "Capstone Project",
+          "credits": 3.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-PERLS-1",
+          "key": "perls-1",
+          "name": "PERLS 1",
+          "credits": 1
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-UHS-COMPASS-1",
+          "key": "compass-1",
+          "name": "COMPASS 1",
+          "credits": 1
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-PERLS-2",
+          "key": "perls-2",
+          "name": "PERLS 2",
+          "credits": 1
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-UHS-COMPASS-2",
+          "key": "compass-2",
+          "name": "COMPASS 2",
+          "credits": 1
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-PERLS-3",
+          "key": "perls-3",
+          "name": "PERLS 3",
+          "credits": 1
+        },
+        {
+          "semester": 3,
+          "code": "LOCAL-UHS-COMPASS-3",
+          "key": "compass-3",
+          "name": "COMPASS 3",
+          "credits": 1
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-PERLS-4",
+          "key": "perls-4",
+          "name": "PERLS 4",
+          "credits": 1
+        },
+        {
+          "semester": 4,
+          "code": "LOCAL-UHS-COMPASS-4",
+          "key": "compass-4",
+          "name": "COMPASS 4",
+          "credits": 1
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-PERLS-5",
+          "key": "perls-5",
+          "name": "PERLS 5",
+          "credits": 1
+        },
+        {
+          "semester": 5,
+          "code": "LOCAL-UHS-COMPASS-5",
+          "key": "compass-5",
+          "name": "COMPASS 5",
+          "credits": 1
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-PERLS-6",
+          "key": "perls-6",
+          "name": "PERLS 6",
+          "credits": 1
+        },
+        {
+          "semester": 6,
+          "code": "LOCAL-UHS-COMPASS-6",
+          "key": "compass-6",
+          "name": "COMPASS 6",
+          "credits": 1
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-PERLS-7",
+          "key": "perls-7",
+          "name": "PERLS 7",
+          "credits": 1
+        },
+        {
+          "semester": 7,
+          "code": "LOCAL-UHS-COMPASS-7",
+          "key": "compass-7",
+          "name": "COMPASS 7",
+          "credits": 0.5
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-PERLS-8",
+          "key": "perls-8",
+          "name": "PERLS 8",
+          "credits": 1
+        },
+        {
+          "semester": 8,
+          "code": "LOCAL-UHS-COMPASS-8",
+          "key": "compass-8",
+          "name": "COMPASS 8",
+          "credits": 1
+        }
+      ]
+    },
+    "NUST_NET_ENGINEERING_2026_11": {
+      "track_id": 5,
+      "name": "NUST NET Engineering",
+      "version": "Weighting page checked 15 Nov 2026",
+      "source_url": "https://nust.edu.pk/admissions/undergraduates/subjects-included-in-net-with-weightings/",
+      "batch_note": "NET Engineering only: Mathematics 50%, Physics 30%, English 20%. Not an ECAT or FAST admission-test scheme. Credit hours do not apply.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-NET-MATH",
+          "key": "net-math",
+          "name": "Mathematics (50%)",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-NET-PHYS",
+          "key": "net-physics",
+          "name": "Physics (30%)",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-NET-ENG",
+          "key": "net-english",
+          "name": "English (20%)",
+          "credits": 0.0
+        }
+      ]
+    },
+    "FBISE_HSSC_MEDICAL_2024": {
+      "track_id": 1,
+      "name": "FBISE HSSC Medical Group",
+      "version": "Inclusive Scheme of Studies 2024",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "batch_note": "FBISE only. Part I implemented from academic session 2025, Part II from 2026; previous-scheme students remain on their original scheme. Credit hours do not apply. General Science/CS students select three electives from the listed group; regional-language requirements apply where relevant. Subject-level frameworks and practical assessments still need mapping.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-1",
+          "key": "hssc-1-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-2",
+          "key": "hssc-1-english",
+          "name": "English — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-3",
+          "key": "hssc-1-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-4",
+          "key": "hssc-1-islamic",
+          "name": "Islamiat / Religious Education — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-5",
+          "key": "hssc-1-physics",
+          "name": "Physics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-6",
+          "key": "hssc-1-chemistry",
+          "name": "Chemistry — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-1-1-7",
+          "key": "hssc-1-biology",
+          "name": "Biology — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-1",
+          "key": "hssc-2-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-2",
+          "key": "hssc-2-english",
+          "name": "English — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-3",
+          "key": "hssc-2-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-4",
+          "key": "hssc-2-pakistan",
+          "name": "Pakistan Studies — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-5",
+          "key": "hssc-2-physics",
+          "name": "Physics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-6",
+          "key": "hssc-2-chemistry",
+          "name": "Chemistry — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-1-2-7",
+          "key": "hssc-2-biology",
+          "name": "Biology — Part 2",
+          "credits": 0
+        }
+      ]
+    },
+    "FBISE_HSSC_ENGINEERING_2024": {
+      "track_id": 2,
+      "name": "FBISE HSSC Engineering Group",
+      "version": "Inclusive Scheme of Studies 2024",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "batch_note": "FBISE only. Part I implemented from academic session 2025, Part II from 2026; previous-scheme students remain on their original scheme. Credit hours do not apply. General Science/CS students select three electives from the listed group; regional-language requirements apply where relevant. Subject-level frameworks and practical assessments still need mapping.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-1",
+          "key": "hssc-1-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-2",
+          "key": "hssc-1-english",
+          "name": "English — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-3",
+          "key": "hssc-1-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-4",
+          "key": "hssc-1-islamic",
+          "name": "Islamiat / Religious Education — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-5",
+          "key": "hssc-1-physics",
+          "name": "Physics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-6",
+          "key": "hssc-1-chemistry",
+          "name": "Chemistry — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-7",
+          "key": "hssc-1-math",
+          "name": "Mathematics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-1",
+          "key": "hssc-2-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-2",
+          "key": "hssc-2-english",
+          "name": "English — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-3",
+          "key": "hssc-2-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-4",
+          "key": "hssc-2-pakistan",
+          "name": "Pakistan Studies — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-5",
+          "key": "hssc-2-physics",
+          "name": "Physics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-6",
+          "key": "hssc-2-chemistry",
+          "name": "Chemistry — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-7",
+          "key": "hssc-2-math",
+          "name": "Mathematics — Part 2",
+          "credits": 0
+        }
+      ]
+    },
+    "FBISE_HSSC_CS_2024": {
+      "track_id": 2,
+      "name": "FBISE HSSC General Science / Computer Science",
+      "version": "Inclusive Scheme of Studies 2024",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "batch_note": "FBISE only. Part I implemented from academic session 2025, Part II from 2026; previous-scheme students remain on their original scheme. Credit hours do not apply. General Science/CS students select three electives from the listed group; regional-language requirements apply where relevant. Subject-level frameworks and practical assessments still need mapping.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-1",
+          "key": "hssc-1-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-2",
+          "key": "hssc-1-english",
+          "name": "English — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-3",
+          "key": "hssc-1-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-4",
+          "key": "hssc-1-islamic",
+          "name": "Islamiat / Religious Education — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-5",
+          "key": "hssc-1-physics",
+          "name": "Physics (elective option) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-6",
+          "key": "hssc-1-math",
+          "name": "Mathematics (elective option) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-7",
+          "key": "hssc-1-economics",
+          "name": "Economics (elective option) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-8",
+          "key": "hssc-1-computer-science",
+          "name": "Computer Science & Entrepreneurship (elective option) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-2-1-9",
+          "key": "hssc-1-statistics",
+          "name": "Statistics (elective option) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-1",
+          "key": "hssc-2-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-2",
+          "key": "hssc-2-english",
+          "name": "English — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-3",
+          "key": "hssc-2-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-4",
+          "key": "hssc-2-pakistan",
+          "name": "Pakistan Studies — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-5",
+          "key": "hssc-2-physics",
+          "name": "Physics (elective option) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-6",
+          "key": "hssc-2-math",
+          "name": "Mathematics (elective option) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-7",
+          "key": "hssc-2-economics",
+          "name": "Economics (elective option) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-8",
+          "key": "hssc-2-computer-science",
+          "name": "Computer Science & Entrepreneurship (elective option) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-2-2-9",
+          "key": "hssc-2-statistics",
+          "name": "Statistics (elective option) — Part 2",
+          "credits": 0
+        }
+      ]
+    },
+    "FBISE_SSC_SCIENCE_2024": {
+      "track_id": 3,
+      "name": "FBISE SSC Science",
+      "version": "Inclusive Scheme of Studies 2024",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "batch_note": "FBISE only. Part I implemented from academic session 2025, Part II from 2026; previous-scheme students remain on their original scheme. Credit hours do not apply. General Science/CS students select three electives from the listed group; regional-language requirements apply where relevant. Subject-level frameworks and practical assessments still need mapping.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-1",
+          "key": "ssc-1-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-2",
+          "key": "ssc-1-english",
+          "name": "English — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-3",
+          "key": "ssc-1-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-4",
+          "key": "ssc-1-islamic",
+          "name": "Islamiat / Religious Education — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-5",
+          "key": "ssc-1-math",
+          "name": "Mathematics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-6",
+          "key": "ssc-1-physics",
+          "name": "Physics — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-7",
+          "key": "ssc-1-chemistry",
+          "name": "Chemistry — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-8",
+          "key": "ssc-1-biology",
+          "name": "Biology (choose Biology or Computer Science) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-FBISE-3-1-9",
+          "key": "ssc-1-computer-science",
+          "name": "Computer Science & Entrepreneurship (choose Biology or Computer Science) — Part 1",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-1",
+          "key": "ssc-2-urdu",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-2",
+          "key": "ssc-2-english",
+          "name": "English — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-3",
+          "key": "ssc-2-quran",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-4",
+          "key": "ssc-2-pakistan",
+          "name": "Pakistan Studies — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-5",
+          "key": "ssc-2-math",
+          "name": "Mathematics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-6",
+          "key": "ssc-2-physics",
+          "name": "Physics — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-7",
+          "key": "ssc-2-chemistry",
+          "name": "Chemistry — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-8",
+          "key": "ssc-2-biology",
+          "name": "Biology (choose Biology or Computer Science) — Part 2",
+          "credits": 0
+        },
+        {
+          "semester": 2,
+          "code": "LOCAL-FBISE-3-2-9",
+          "key": "ssc-2-computer-science",
+          "name": "Computer Science & Entrepreneurship (choose Biology or Computer Science) — Part 2",
+          "credits": 0
+        }
+      ]
+    },
+    "PMDC_MDCAT_2025": {
+      "track_id": 4,
+      "name": "PMDC MDCAT 2025 subject structure",
+      "version": "MDCAT 2025 — confirm year-specific notice",
+      "source_url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2025.pdf",
+      "batch_note": "Separate subject sections; 2025 pattern: 180 questions, no negative marking. Biology 81, Chemistry 45, Physics 36, English 9, Logical Reasoning 9. This source is not a verified question bank or a complete topic-by-topic syllabus.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-BIO",
+          "key": "mdcat-biology",
+          "name": "Biology",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-CHEM",
+          "key": "mdcat-chemistry",
+          "name": "Chemistry",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-PHYS",
+          "key": "mdcat-physics",
+          "name": "Physics",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-ENG",
+          "key": "mdcat-english",
+          "name": "English",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-LOGIC",
+          "key": "mdcat-logic",
+          "name": "Logical Reasoning",
+          "credits": 0.0
+        }
+      ]
+    },
+    "PMDC_MDCAT_2026": {
+      "track_id": 4,
+      "name": "PMDC MDCAT 2026 — 2025 syllabus retained",
+      "version": "MDCAT 2026; syllabus applicability checked 2026-11-16",
+      "source_url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2026%20Date%20Announcement.pdf",
+      "batch_note": "PMDC notice dated 19 May 2026 explicitly applies the 2025 syllabus to MDCAT 2026. Original revision material remains partial; no 2027 syllabus equivalence is assumed.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-BIO",
+          "key": "mdcat-biology",
+          "name": "Biology",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-CHEM",
+          "key": "mdcat-chemistry",
+          "name": "Chemistry",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-PHYS",
+          "key": "mdcat-physics",
+          "name": "Physics",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-ENG",
+          "key": "mdcat-english",
+          "name": "English",
+          "credits": 0.0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-MDCAT-LOGIC",
+          "key": "mdcat-logic",
+          "name": "Logical Reasoning",
+          "credits": 0.0
+        }
+      ]
+    },
+    "UET_ECAT_ENGINEERING_2026": {
+      "track_id": 5,
+      "name": "UET ECAT — Mathematics, Physics, Chemistry",
+      "version": "UET Fall 2026 published FAQ",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "batch_note": "100 questions in 100 minutes: English 10; each selected science subject 30. Correct +4, incorrect/blank 0 in the cited 2026 FAQ. Choose the combination matching your eligibility; appearing does not confer admission eligibility. DAE options are restricted by UET. Verify the notice for your test year.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-ENGINEERING-ENGLISH",
+          "key": "ecat-english",
+          "name": "English (10 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-ENGINEERING-MATH",
+          "key": "ecat-math",
+          "name": "Mathematics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-ENGINEERING-PHYSICS",
+          "key": "ecat-physics",
+          "name": "Physics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-ENGINEERING-CHEMISTRY",
+          "key": "ecat-chemistry",
+          "name": "Chemistry (30 questions)",
+          "credits": 0
+        }
+      ]
+    },
+    "UET_ECAT_COMPUTING_2026": {
+      "track_id": 5,
+      "name": "UET ECAT — Mathematics, Physics, Computer Science",
+      "version": "UET Fall 2026 published FAQ",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "batch_note": "100 questions in 100 minutes: English 10; each selected science subject 30. Correct +4, incorrect/blank 0 in the cited 2026 FAQ. Choose the combination matching your eligibility; appearing does not confer admission eligibility. DAE options are restricted by UET. Verify the notice for your test year.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-COMPUTING-ENGLISH",
+          "key": "ecat-english",
+          "name": "English (10 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-COMPUTING-MATH",
+          "key": "ecat-math",
+          "name": "Mathematics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-COMPUTING-PHYSICS",
+          "key": "ecat-physics",
+          "name": "Physics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-COMPUTING-COMPUTER-SCIENCE",
+          "key": "ecat-computer-science",
+          "name": "Computer Science (30 questions)",
+          "credits": 0
+        }
+      ]
+    },
+    "UET_ECAT_STATISTICS_2026": {
+      "track_id": 5,
+      "name": "UET ECAT — Mathematics, Physics, Statistics",
+      "version": "UET Fall 2026 published FAQ",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "batch_note": "100 questions in 100 minutes: English 10; each selected science subject 30. Correct +4, incorrect/blank 0 in the cited 2026 FAQ. Choose the combination matching your eligibility; appearing does not confer admission eligibility. DAE options are restricted by UET. Verify the notice for your test year.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-STATISTICS-ENGLISH",
+          "key": "ecat-english",
+          "name": "English (10 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-STATISTICS-MATH",
+          "key": "ecat-math",
+          "name": "Mathematics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-STATISTICS-PHYSICS",
+          "key": "ecat-physics",
+          "name": "Physics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-STATISTICS-STATISTICS",
+          "key": "ecat-statistics",
+          "name": "Statistics (30 questions)",
+          "credits": 0
+        }
+      ]
+    },
+    "UET_ECAT_MEDICAL_2026": {
+      "track_id": 5,
+      "name": "UET ECAT — Biology, Physics, Chemistry",
+      "version": "UET Fall 2026 published FAQ",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "batch_note": "100 questions in 100 minutes: English 10; each selected science subject 30. Correct +4, incorrect/blank 0 in the cited 2026 FAQ. Choose the combination matching your eligibility; appearing does not confer admission eligibility. DAE options are restricted by UET. Verify the notice for your test year.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MEDICAL-ENGLISH",
+          "key": "ecat-english",
+          "name": "English (10 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MEDICAL-BIOLOGY",
+          "key": "ecat-biology",
+          "name": "Biology (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MEDICAL-PHYSICS",
+          "key": "ecat-physics",
+          "name": "Physics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MEDICAL-CHEMISTRY",
+          "key": "ecat-chemistry",
+          "name": "Chemistry (30 questions)",
+          "credits": 0
+        }
+      ]
+    },
+    "UET_ECAT_MATH_STATS_CS_2026": {
+      "track_id": 5,
+      "name": "UET ECAT — Mathematics, Statistics, Computer Science",
+      "version": "UET Fall 2026 published FAQ",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "batch_note": "100 questions in 100 minutes: English 10; each selected science subject 30. Correct +4, incorrect/blank 0 in the cited 2026 FAQ. Choose the combination matching your eligibility; appearing does not confer admission eligibility. DAE options are restricted by UET. Verify the notice for your test year.",
+      "courses": [
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-ENGLISH",
+          "key": "ecat-english",
+          "name": "English (10 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-MATH",
+          "key": "ecat-math",
+          "name": "Mathematics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-STATISTICS",
+          "key": "ecat-statistics",
+          "name": "Statistics (30 questions)",
+          "credits": 0
+        },
+        {
+          "semester": 1,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-COMPUTER-SCIENCE",
+          "key": "ecat-computer-science",
+          "name": "Computer Science (30 questions)",
+          "credits": 0
+        }
+      ]
+    }
+  }
+}

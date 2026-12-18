@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "06905a9d5e4f8d11f0e18affaefd76464701076bc23f3995fe8b9341f758b70f",
+  "item_count": 25,
+  "edited_items": 8,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000024",
+      "field": "stem",
+      "before": "Intervertebral discs and the menisci of the knee withstand repeated heavy axial compression combined with tensile shear forces. Which cartilage subtype is structurally adapted to these sites because of its dense bundles of thick collagen fibers?",
+      "after": "The outer annulus fibrosus of intervertebral discs and the menisci of the knee withstand repeated heavy axial compression combined with tensile shear forces. Which cartilage subtype is structurally adapted to these sites because of its dense bundles of thick collagen fibers?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000024",
+      "field": "option_explanations",
+      "before": [
+        "Fibrocartilage contains tightly packed, parallel bundles of thick collagen fibers within its matrix, giving it superior resistance to both compressive shock and tearing tension in intervertebral discs, knee menisci, and the pubic symphysis.",
+        "Elastic cartilage is rich in branching elastin fibers that prioritize flexible shape recovery in structures like the external ear (auricle) and epiglottis rather than heavy weight-bearing compression.",
+        "Hyaline cartilage has a smooth glassy matrix with fine collagen fibrils well suited for low-friction articular surfaces and tracheal rings, but it lacks the dense reinforcing fiber bundles of fibrocartilage.",
+        "Calcified endosteal cartilage is not one of the three histological cartilage subtypes; the endosteum lines internal bone cavities rather than forming shock-absorbing menisci."
+      ],
+      "after": [
+        "Fibrocartilage reinforces the annulus fibrosus of intervertebral discs and the knee menisci against combined tensile and compressive loading. The central nucleus pulposus is distinct from the fibrous outer annulus.",
+        "Elastic cartilage is rich in branching elastin fibers that prioritize flexible shape recovery in structures like the external ear (auricle) and epiglottis rather than heavy weight-bearing compression.",
+        "Hyaline cartilage has a smooth glassy matrix with fine collagen fibrils well suited for low-friction articular surfaces and tracheal rings, but it lacks the dense reinforcing fiber bundles of fibrocartilage.",
+        "Calcified endosteal cartilage is not one of the three histological cartilage subtypes; the endosteum lines internal bone cavities rather than forming shock-absorbing menisci."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000031",
+      "field": "option_explanations",
+      "before": [
+        "Above the diaphragm, the esophagus lies outside the peritoneal cavity and is anchored to surrounding mediastinal structures by dense fibrous connective tissue called adventitia; inside the peritoneal cavity, the jejunum is covered by a smooth, mesothelium-surfaced serosa (visceral peritoneum) to permit frictionless peristaltic motion.",
+        "Both the esophagus and jejunum possess all four GI wall layers (mucosa, submucosa, muscularis externa, and outer covering); only the outermost layer differs between adventitia and serosa.",
+        "Visceral peritoneum exists only inside the abdominopelvic cavity, not around the thoracic esophagus, and the jejunum hangs freely from the mesentery rather than attaching to the sternum.",
+        "Hyaline cartilage rings reinforce the anterior trachea rather than the esophagus, and stratified squamous epithelium lines the esophageal lumen (mucosa), not the outer surface of the jejunum."
+      ],
+      "after": [
+        "The thoracic esophagus has an adventitial connective-tissue covering. The jejunum has a serosal covering of visceral peritoneum with mesothelium, allowing adjacent surfaces to move with reduced friction. Intraperitoneal organs do not occupy the potential space between the peritoneal layers.",
+        "Both the esophagus and jejunum possess all four GI wall layers (mucosa, submucosa, muscularis externa, and outer covering); only the outermost layer differs between adventitia and serosa.",
+        "Visceral peritoneum exists only inside the abdominopelvic cavity, not around the thoracic esophagus, and the jejunum hangs freely from the mesentery rather than attaching to the sternum.",
+        "Hyaline cartilage rings reinforce the anterior trachea rather than the esophagus, and stratified squamous epithelium lines the esophageal lumen (mucosa), not the outer surface of the jejunum."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000033",
+      "field": "option_explanations",
+      "before": [
+        "The duodenum—not the jejunum—is the first C-shaped segment immediately distal to the pyloric sphincter.",
+        "This completely reverses the anatomical order from the large intestine back toward the stomach; the ileum is the terminal segment opening into the cecum.",
+        "Chyme exits the stomach into the duodenum (shortest, ~25 cm, receiving common bile and main pancreatic ducts at the major duodenal papilla), continues through the jejunum, and ends in the ileum at the ileocecal junction.",
+        "The jejunum precedes the ileum, and digestive secretions from the liver and pancreas enter immediately in the duodenum to neutralize acidic gastric chyme and initiate enzymatic digestion."
+      ],
+      "after": [
+        "The duodenum—not the jejunum—is the first C-shaped segment immediately distal to the pyloric sphincter.",
+        "This completely reverses the anatomical order from the large intestine back toward the stomach; the ileum is the terminal segment opening into the cecum.",
+        "Chyme exits the stomach into the duodenum (shortest, ~25 cm, receiving common bile and main pancreatic ducts at the major duodenal papilla), continues through the jejunum, and ends in the ileum at the ileocecal junction.",
+        "The jejunum precedes the ileum. Bile and pancreatic secretions enter the duodenum, where they support further digestion; enzymatic digestion has already begun upstream."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000036",
+      "field": "stem",
+      "before": "During abdominal anatomy review, an instructor contrasts organs suspended freely inside the peritoneal cavity by mesenteries with retroperitoneal organs fixed against the posterior abdominal wall behind the parietal peritoneum. Which group consists primarily of retroperitoneal structures?",
+      "after": "An instructor contrasts organs largely covered by visceral peritoneum and attached by peritoneal folds with organs lying behind the parietal peritoneum. Which group consists primarily of retroperitoneal structures?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000036",
+      "field": "option_explanations",
+      "before": [
+        "The stomach, jejunum, ileum, and transverse colon are all intraperitoneal organs wrapped by visceral peritoneum and suspended by omenta or mesenteries.",
+        "The spleen, stomach, sigmoid colon, and almost the entire liver are intraperitoneal structures inside the peritoneal cavity rather than retroperitoneal.",
+        "The jejunum and ileum are classic mobile intraperitoneal loops suspended by the mesentery proper.",
+        "The kidneys are primarily retroperitoneal, and the ascending colon, descending colon, most of the duodenum, and most of the pancreas become fixed retroperitoneally behind the parietal peritoneum against the posterior abdominal wall."
+      ],
+      "after": [
+        "The stomach, jejunum, ileum, and transverse colon are all intraperitoneal organs wrapped by visceral peritoneum and suspended by omenta or mesenteries.",
+        "The spleen, stomach and sigmoid colon are intraperitoneal. The liver is largely covered by visceral peritoneum, with exceptions including its bare area. These organs do not lie inside the peritoneal potential space.",
+        "The jejunum and ileum are classic mobile intraperitoneal loops suspended by the mesentery proper.",
+        "The kidneys are primarily retroperitoneal, and the ascending colon, descending colon, most of the duodenum, and most of the pancreas become fixed retroperitoneally behind the parietal peritoneum against the posterior abdominal wall."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000039",
+      "field": "option_explanations",
+      "before": [
+        "Both kidneys lie retroperitoneally against the posterior abdominal wall (roughly T12 to L3, partially shielded by the 11th and 12th ribs), and the bulk of the right lobe of the liver displaces the right kidney slightly lower than the left.",
+        "Both kidneys are retroperitoneal organs anchored against the posterior abdominal wall; neither is suspended freely by a mesentery.",
+        "The sigmoid colon lies in the left lower quadrant and pelvis and does not elevate the left kidney into the thoracic cavity.",
+        "The abdominal aorta lies slightly to the left of the midline (making the right renal artery longer than the left), and vascular length does not pull the right kidney inferiorly."
+      ],
+      "after": [
+        "Both kidneys are retroperitoneal. The liver contributes to the right kidney lying lower than the left. Rib relations differ between sides, so they should not be described as identical.",
+        "Both kidneys are retroperitoneal organs anchored against the posterior abdominal wall; neither is suspended freely by a mesentery.",
+        "The sigmoid colon lies in the left lower quadrant and pelvis and does not elevate the left kidney into the thoracic cavity.",
+        "The abdominal aorta lies slightly to the left of the midline (making the right renal artery longer than the left), and vascular length does not pull the right kidney inferiorly."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000039",
+      "field": "foundation_to_review",
+      "before": "Kidneys are paired retroperitoneal organs spanning roughly T12–L3, partially protected by floating ribs 11 and 12, with the right kidney slightly lower due to the overlying right hepatic lobe.",
+      "after": "Kidneys lie retroperitoneally against the posterior abdominal wall; the right is normally lower than the left because of the liver."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000040",
+      "field": "stem",
+      "before": "Three supportive tissue layers protect and anchor each kidney against the posterior abdominal wall. Which sequence correctly orders these layers from innermost (directly adhering to the renal cortex) to outermost?",
+      "after": "Considering the fibrous renal capsule, perirenal fat and renal fascia, which sequence orders these three coverings from deep to superficial?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000040",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the order from outermost to innermost; the renal fascia is the outermost anchoring envelope rather than the layer directly contacting the renal cortex.",
+        "The perirenal fat capsule cushions the outside of the fibrous capsule rather than lying deep to it against the parenchyma.",
+        "The kidneys are retroperitoneal (not wrapped completely in visceral peritoneum), and the renal pelvis is an internal urine-collecting funnel rather than an external covering.",
+        "Moving from deep to superficial: the dense fibrous (renal) capsule clings directly to the kidney surface, the perirenal fat capsule surrounds it as a shock-absorbing cushion, and the outer renal fascia anchors the kidney and adrenal gland to surrounding structures."
+      ],
+      "after": [
+        "This reverses the order of the three specified coverings. Renal fascia lies outside perirenal fat; additional pararenal fat may lie beyond the fascia.",
+        "The perirenal fat capsule cushions the outside of the fibrous capsule rather than lying deep to it against the parenchyma.",
+        "The kidneys are retroperitoneal (not wrapped completely in visceral peritoneum), and the renal pelvis is an internal urine-collecting funnel rather than an external covering.",
+        "Moving from deep to superficial: the dense fibrous (renal) capsule clings directly to the kidney surface, the perirenal fat capsule surrounds it as a shock-absorbing cushion, and the outer renal fascia anchors the kidney and adrenal gland to surrounding structures."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000043",
+      "field": "objective",
+      "before": "Relate the oblique intramural course of the ureter through the bladder wall to prevention of urine reflux and identify anatomical ureteral narrowings.",
+      "after": "Relate the oblique intramural course of the ureter through the bladder wall to resistance to urine reflux."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000043",
+      "field": "foundation_to_review",
+      "before": "Ureters narrow anatomically at the ureteropelvic junction, pelvic brim/iliac vessel crossing, and oblique ureterovesical entry; the oblique intramural path creates a pressure-activated functional antireflux valve.",
+      "after": "The ureter passes obliquely through the bladder wall. Compression of this intramural segment helps resist backward urine flow; it is not a discrete cartilaginous flap valve."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000043",
+      "field": "option_explanations",
+      "before": [
+        "Each ureter tunnels obliquely through the muscular detrusor wall of the posterior bladder; as bladder pressure increases during filling and voiding, the muscular wall compresses this oblique intramural segment shut, preventing vesicoureteral reflux.",
+        "Ureters are muscular retroperitoneal tubes without cartilaginous flap valves; instead they rely on smooth muscle peristalsis and the oblique ureterovesical tunnel.",
+        "Neither the renal pelvis nor the ureters contain voluntary skeletal muscle sphincters; ureteral motility is involuntary smooth muscle peristalsis.",
+        "Gravity alone does not prevent reflux—for example, when lying supine or during high-pressure voiding—which is why the oblique anatomical entry at the ureterovesical junction (also one of the ureter's three narrowings) is essential."
+      ],
+      "after": [
+        "Each ureter tunnels obliquely through the muscular detrusor wall of the posterior bladder; as bladder pressure increases during filling and voiding, the muscular wall compresses this oblique intramural segment shut, preventing vesicoureteral reflux.",
+        "Ureters are muscular retroperitoneal tubes without cartilaginous flap valves; instead they rely on smooth muscle peristalsis and the oblique ureterovesical tunnel.",
+        "Neither the renal pelvis nor the ureters contain voluntary skeletal muscle sphincters; ureteral motility is involuntary smooth muscle peristalsis.",
+        "Gravity alone cannot prevent reflux in different body positions. The oblique intramural ureter contributes to the antireflux mechanism."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000045",
+      "field": "options",
+      "before": [
+        "The female urethra is approximately 18 to 20 cm long with three named segments, whereas the male urethra is approximately 4 cm long and conducts urine only",
+        "Both female and male urethrae are identical in length (~10 cm) and share both urinary and reproductive pathways",
+        "The female urethra is short (~3 to 4 cm), strictly urinary, and opens anterior to the vaginal orifice, whereas the male urethra is much longer (~18 to 20 cm), comprises prostatic, membranous, and spongy segments, and conducts both urine and semen",
+        "The female urethra passes posteriorly through the rectum before opening at the perineum, whereas the male urethra bypasses the prostate gland entirely"
+      ],
+      "after": [
+        "The female urethra is approximately 18 to 20 cm long with three named segments, whereas the male urethra is approximately 4 cm long and conducts urine only",
+        "Both female and male urethrae are identical in length (~10 cm) and share both urinary and reproductive pathways",
+        "The female urethra is short (about 3 to 4 cm), carries urine and opens anterior to the vaginal orifice; the male urethra is longer (about 18 to 20 cm) and carries urine and semen at different times",
+        "The female urethra passes posteriorly through the rectum before opening at the perineum, whereas the male urethra bypasses the prostate gland entirely"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000045",
+      "field": "option_explanations",
+      "before": [
+        "This reverses female and male urethral dimensions and functions: the male urethra is the longer (~18–20 cm) three-segment conduit, whereas the female urethra is short and exclusively urinary.",
+        "Female and male urethrae differ markedly in length, curvature, and function; the female urethra serves the urinary system exclusively.",
+        "The adult female urethra measures roughly 3 to 4 cm, travels straight anteriorly to open in the vestibule between the clitoris and vaginal orifice (contributing to higher ascending urinary tract infection susceptibility), whereas the adult male urethra measures roughly 18 to 20 cm across prostatic, membranous, and spongy (penile) segments and serves both urinary and reproductive tracts.",
+        "The female urethra lies anterior to the vagina and never passes through the rectum, and the proximal male urethra runs directly through the prostate gland (prostatic urethra)."
+      ],
+      "after": [
+        "This reverses the typical lengths: the female urethra is much shorter than the male urethra.",
+        "Female and male urethrae differ markedly in length, curvature, and function; the female urethra serves the urinary system exclusively.",
+        "The adult female urethra measures roughly 3 to 4 cm, travels straight anteriorly to open in the vestibule between the clitoris and vaginal orifice (contributing to higher ascending urinary tract infection susceptibility), whereas the adult male urethra measures roughly 18 to 20 cm across prostatic, membranous, and spongy (penile) segments and serves both urinary and reproductive tracts.",
+        "The female urethra lies anterior to the vagina and never passes through the rectum, and the proximal male urethra runs directly through the prostate gland (prostatic urethra)."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000045",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the typical lengths: the female urethra is much shorter than the male urethra.",
+        "Female and male urethrae differ markedly in length, curvature, and function; the female urethra serves the urinary system exclusively.",
+        "The adult female urethra measures roughly 3 to 4 cm, travels straight anteriorly to open in the vestibule between the clitoris and vaginal orifice (contributing to higher ascending urinary tract infection susceptibility), whereas the adult male urethra measures roughly 18 to 20 cm across prostatic, membranous, and spongy (penile) segments and serves both urinary and reproductive tracts.",
+        "The female urethra lies anterior to the vagina and never passes through the rectum, and the proximal male urethra runs directly through the prostate gland (prostatic urethra)."
+      ],
+      "after": [
+        "This reverses the typical lengths: the female urethra is much shorter than the male urethra.",
+        "Female and male urethrae differ markedly in length, curvature, and function; the female urethra serves the urinary system exclusively.",
+        "The female urethra opens in the vestibule anterior to the vaginal orifice. The longer male urethra carries urine and semen at different times. OpenStax describes four regions: preprostatic, prostatic, membranous and spongy; some teaching schemes group it into three principal regions.",
+        "The female urethra lies anterior to the vagina and never passes through the rectum, and the proximal male urethra runs directly through the prostate gland (prostatic urethra)."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000045",
+      "field": "foundation_to_review",
+      "before": "Female urethra (~3–4 cm, straight, urinary only, anterior to vaginal orifice) vs. male urethra (~18–20 cm, S-curved, prostatic + membranous + spongy segments, shared urinary/reproductive tract).",
+      "after": "Compare approximate lengths, outlet positions and functions. Regional counts depend on whether the short preprostatic segment is listed separately; the cited OpenStax chapter uses four regions."
+    }
+  ],
+  "answer_distribution": {
+    "C": 7,
+    "B": 6,
+    "D": 6,
+    "A": 6
+  },
+  "mapped_count": 1,
+  "exact_existing_stem_duplicates": [],
+  "combined_count": 45,
+  "database_writes": 0,
+  "global_semantic_deduplication_verified": false,
+  "source_conflicts": [
+    {
+      "id": "LOCAL-UHS-006__Q000042",
+      "detail": "OpenStax 25.3 prose lists artery-vein-pelvis; submitted answer uses vein-artery-pelvis. Requires authoritative corroboration before publication; original key retained."
+    }
+  ]
+}

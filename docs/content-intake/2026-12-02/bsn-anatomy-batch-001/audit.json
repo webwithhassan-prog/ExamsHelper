@@ -1,0 +1,332 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "f3c88e90dfd3f1ee35d6d414bb569c348c820dad25291173bbfbdac3c4b3f4bb",
+  "item_count": 20,
+  "edited_items": 13,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000001",
+      "field": "option_explanations",
+      "before": [
+        "Relaxed standing posture places the palms against the thighs (medially), which rotates the radius across the ulna and does not represent standard anatomical position.",
+        "Standard anatomical position requires the body upright with arms at the sides and forearms supinated so the palms face forward (anteriorly) and thumbs point laterally, establishing a fixed reference for anterior forearm surfaces.",
+        "Flexing the elbows changes limb joint alignment and is not part of the universal anatomical reference posture.",
+        "Abducting the arms to shoulder height with pronated, posteriorly facing palms reverses the standard reference orientation of the forearm."
+      ],
+      "after": [
+        "Palms facing medially toward the thighs do not match the palms-forward orientation of standard anatomical position.",
+        "Standard anatomical position requires the body upright with arms at the sides and forearms supinated so the palms face forward (anteriorly) and thumbs point laterally, establishing a fixed reference for anterior forearm surfaces.",
+        "Flexing the elbows changes limb joint alignment and is not part of the universal anatomical reference posture.",
+        "Abducting the arms to shoulder height with pronated, posteriorly facing palms reverses the standard reference orientation of the forearm."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000002",
+      "field": "stem",
+      "before": "A thoracic cross-sectional diagram displays both the right and left lungs alongside the heart in a view that separates the anterior chest wall from the posterior vertebral column. Along which anatomical plane is this section oriented?",
+      "after": "A thoracic anatomical section displays both the right and left lungs alongside the heart in a view that separates the anterior chest wall from the posterior vertebral column. Along which anatomical plane is this section oriented?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000002",
+      "field": "option_explanations",
+      "before": [
+        "A midsagittal (median) plane runs vertically down the midline to divide the body into equal right and left halves rather than separating anterior from posterior structures.",
+        "A parasagittal plane divides the body vertically into unequal right and left portions, so a single slice cannot display both lungs symmetrically side by side.",
+        "A transverse (horizontal) plane divides the body into superior and inferior portions rather than separating the anterior chest wall from the posterior spine.",
+        "A frontal (coronal) plane runs vertically from side to side, dividing the thorax into anterior and posterior sections and displaying both lungs and the heart together."
+      ],
+      "after": [
+        "A midsagittal (median) plane runs vertically down the midline to divide the body into equal right and left halves rather than separating anterior from posterior structures.",
+        "A parasagittal plane divides the body into unequal right and left portions, rather than anterior and posterior portions.",
+        "A transverse (horizontal) plane divides the body into superior and inferior portions rather than separating the anterior chest wall from the posterior spine.",
+        "A frontal (coronal) plane runs vertically from side to side, dividing the thorax into anterior and posterior sections and displaying both lungs and the heart together."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000006",
+      "field": "option_explanations",
+      "before": [
+        "The right pleural cavity is a subdivision of the thoracic cavity, which belongs to the ventral body cavity and encloses the right lung, regardless of whether entry occurred through the posterior chest wall.",
+        "Although entry occurred from the posterior surface, the dorsal (vertebral) cavity contains only the spinal cord inside the bony vertebral canal, not the pleural cavity.",
+        "The abdominopelvic cavity lies inferior to the diaphragm; because the diaphragm was not crossed, the liver is not inside the entered pleural cavity.",
+        "The dorsal cranial cavity is located inside the skull and houses the brain and brainstem, far superior to the thorax."
+      ],
+      "after": [
+        "The pleural space lies in the thorax, within the ventral body cavity. It is the potential space between visceral and parietal pleura; the adjacent right lung is at risk. Entry from behind does not make it part of the dorsal cavity.",
+        "Although entry occurred from the posterior surface, the dorsal (vertebral) cavity contains only the spinal cord inside the bony vertebral canal, not the pleural cavity.",
+        "The abdominopelvic cavity lies inferior to the diaphragm; because the diaphragm was not crossed, the liver is not inside the entered pleural cavity.",
+        "The dorsal cranial cavity is located inside the skull and houses the brain and brainstem, far superior to the thorax."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000006",
+      "field": "option_explanations",
+      "before": [
+        "The pleural space lies in the thorax, within the ventral body cavity. It is the potential space between visceral and parietal pleura; the adjacent right lung is at risk. Entry from behind does not make it part of the dorsal cavity.",
+        "Although entry occurred from the posterior surface, the dorsal (vertebral) cavity contains only the spinal cord inside the bony vertebral canal, not the pleural cavity.",
+        "The abdominopelvic cavity lies inferior to the diaphragm; because the diaphragm was not crossed, the liver is not inside the entered pleural cavity.",
+        "The dorsal cranial cavity is located inside the skull and houses the brain and brainstem, far superior to the thorax."
+      ],
+      "after": [
+        "The pleural space lies in the thorax, within the ventral body cavity. It is the potential space between visceral and parietal pleura; the adjacent right lung is at risk. Entry from behind does not make it part of the dorsal cavity.",
+        "The vertebral canal houses the spinal cord and associated structures, including meninges and nerve roots. It is distinct from the pleural space.",
+        "The abdominopelvic cavity lies inferior to the diaphragm; because the diaphragm was not crossed, the liver is not inside the entered pleural cavity.",
+        "The dorsal cranial cavity is located inside the skull and houses the brain and brainstem, far superior to the thorax."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000008",
+      "field": "stem",
+      "before": "Why are pulmonary alveoli and blood capillary walls lined by simple squamous epithelium rather than stratified squamous epithelium?",
+      "after": "Why do the type I alveolar cells forming most of the gas-exchange surface and the endothelial cells lining pulmonary capillaries have a simple squamous shape rather than forming a stratified lining?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000008",
+      "field": "option_explanations",
+      "before": [
+        "Multiple stacked layers describe stratified epithelium, which increases barrier thickness and would severely impede gas diffusion.",
+        "Simple squamous cells are flat and scale-like rather than tall and columnar, and diffusion relies on thinness rather than intracellular storage.",
+        "Simple squamous epithelium consists of a single layer of thin, flattened cells that creates an extremely short diffusion path (about 0.5 micrometers across the respiratory membrane) for rapid gas and solute exchange.",
+        "Collagen bundles belong to connective tissue extracellular matrix, not epithelial cell layers, and would obstruct rather than facilitate capillary exchange."
+      ],
+      "after": [
+        "Multiple stacked layers describe stratified epithelium, which increases barrier thickness and would severely impede gas diffusion.",
+        "Simple squamous cells are flat and scale-like rather than tall and columnar, and diffusion relies on thinness rather than intracellular storage.",
+        "A single layer of flattened cells shortens the diffusion path. Type I alveolar cells and capillary endothelial cells contribute to the thin gas-exchange barrier; alveoli also contain type II cells.",
+        "Collagen bundles belong to connective tissue extracellular matrix, not epithelial cell layers, and would obstruct rather than facilitate capillary exchange."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000009",
+      "field": "option_explanations",
+      "before": [
+        "Because every cell rests on the basal lamina despite nuclei sitting at varied heights, the tissue is pseudostratified ciliated columnar epithelium; goblet cells secrete mucus to trap debris and cilia sweep it upward toward the laryngopharynx.",
+        "Truly stratified epithelium has upper cell layers that do not contact the basal lamina, and abrasion from solid food is resisted by stratified squamous epithelium in the oropharynx and esophagus.",
+        "Simple cuboidal epithelium consists of single-layered box-like cells with central round nuclei, typical of kidney tubules and gland ducts rather than the trachea.",
+        "Transitional epithelium is specialized for stretching in the urinary tract (such as the bladder) rather than mucociliary clearance in the trachea."
+      ],
+      "after": [
+        "Because every cell rests on the basal lamina despite nuclei sitting at varied heights, the tissue is pseudostratified ciliated columnar epithelium; goblet cells secrete mucus to trap debris and cilia sweep it upward toward the pharynx.",
+        "Truly stratified epithelium has upper cell layers that do not contact the basal lamina, and abrasion from solid food is resisted by stratified squamous epithelium in the oropharynx and esophagus.",
+        "Simple cuboidal epithelium consists of single-layered box-like cells with central round nuclei, typical of kidney tubules and gland ducts rather than the trachea.",
+        "Transitional epithelium is specialized for stretching in the urinary tract (such as the bladder) rather than mucociliary clearance in the trachea."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000010",
+      "field": "option_explanations",
+      "before": [
+        "Thick straight collagen fibers excel at resisting linear stretching in tendons and ligaments, rather than creating a fine three-dimensional mesh around soft organ cells.",
+        "Reticular fibers are narrow collagen-subunit fibers arranged in a branching network that anchors and supports the parenchyma, blood vessels, and nerves of soft organs like the liver and spleen.",
+        "Elastic fibers composed of elastin allow stretch and recoil in structures such as skin and elastic arteries, not the reticular stroma of soft parenchymal organs.",
+        "Mineralized lamellae characterize supportive bone tissue, which would make a soft visceral organ rigid and non-compliant."
+      ],
+      "after": [
+        "Thick straight collagen fibers excel at resisting linear stretching in tendons and ligaments, rather than creating a fine three-dimensional mesh around soft organ cells.",
+        "Reticular fibers form a fine branching collagen network supporting cells within soft organs such as the spleen and liver.",
+        "Elastic fibers composed of elastin allow stretch and recoil in structures such as skin and elastic arteries, not the reticular stroma of soft parenchymal organs.",
+        "Mineralized lamellae characterize supportive bone tissue, which would make a soft visceral organ rigid and non-compliant."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000011",
+      "field": "stem",
+      "before": "A student compares the lining of the nasal cavity, the lining of a freely movable knee joint capsule, and the covering of the lungs. Which classification accurately pairs each site with its tissue-membrane category?",
+      "after": "A student compares the lining of the respiratory region of the nasal cavity, the lining of a freely movable knee joint capsule, and the covering of the lungs. Which classification accurately pairs each site with its tissue-membrane category?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000011",
+      "field": "option_explanations",
+      "before": [
+        "Each site is mismatched: serous membranes line closed cavities (not the external-opening nasal cavity), mucous membranes do not line joint capsules, and the cutaneous membrane is skin.",
+        "The nasal cavity is lined by a moist mucous membrane rather than dry cutaneous skin, while lung surfaces are covered by serous pleura rather than mucus-secreting epithelium.",
+        "Synovial membranes line freely movable joint capsules and are connective tissue membranes (not epithelial), whereas the nasal cavity is lined by an epithelial mucous membrane.",
+        "Passageways open to the exterior (nasal cavity) have mucous membranes; freely movable joint capsules have connective-tissue synovial membranes secreting lubricating hyaluronan-rich fluid; closed thoracic organs (lungs) are covered by serous membranes."
+      ],
+      "after": [
+        "Each site is mismatched: serous membranes line closed cavities (not the external-opening nasal cavity), mucous membranes do not line joint capsules, and the cutaneous membrane is skin.",
+        "The specified respiratory region has a mucous membrane. The nasal vestibule has skin, but it is not the region asked about. Lung surfaces have serous pleura.",
+        "Synovial membranes line freely movable joint capsules and are connective tissue membranes (not epithelial), whereas the nasal cavity is lined by an epithelial mucous membrane.",
+        "Passageways open to the exterior (nasal cavity) have mucous membranes; freely movable joint capsules have connective-tissue synovial membranes secreting lubricating hyaluronan-rich fluid; closed thoracic organs (lungs) are covered by serous membranes."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000012",
+      "field": "objective",
+      "before": "Identify the shared epicardial layer connecting the heart wall and serous pericardium, including its mesothelial surface.",
+      "after": "Identify the epicardium as the visceral serous pericardium and identify its surface epithelium."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000012",
+      "field": "stem",
+      "before": "During an anatomy laboratory review of thoracic serous membranes, a student notes that the outermost layer of the heart wall is directly shared with the surrounding pericardial sac. Which pairing accurately identifies this shared layer and its surface epithelium?",
+      "after": "The epicardium is the outermost layer of the heart wall. Which pairing correctly identifies its relationship to the serous pericardium and its surface epithelium?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000012",
+      "field": "options",
+      "before": [
+        "Endocardium shared with the fibrous pericardium; surfaced by stratified squamous epithelium",
+        "Myocardium shared with the parietal pericardium; surfaced by pseudostratified columnar epithelium",
+        "Epicardium (visceral pericardium) shared between the heart wall and serous pericardium; surfaced by simple squamous mesothelium",
+        "Parietal pleura shared with the endocardium; surfaced by simple cuboidal epithelium"
+      ],
+      "after": [
+        "Endocardium shared with the fibrous pericardium; surfaced by stratified squamous epithelium",
+        "Myocardium shared with the parietal pericardium; surfaced by pseudostratified columnar epithelium",
+        "Epicardium is the visceral layer of serous pericardium; surfaced by simple squamous mesothelium",
+        "Parietal pleura shared with the endocardium; surfaced by simple cuboidal epithelium"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000013",
+      "field": "option_explanations",
+      "before": [
+        "Pulmonary veins carry highly oxygenated blood back toward the heart (left atrium) from the lungs, the opposite of both flow direction and oxygenation asked here.",
+        "Arteries are defined by carrying blood away from the heart; the pulmonary trunk and its right and left pulmonary arteries are the only postnatal arteries carrying relatively deoxygenated blood to pulmonary capillaries.",
+        "Systemic arteries branching from the aorta carry oxygenated blood away from the left ventricle to body tissues rather than to pulmonary gas-exchange capillaries.",
+        "The superior and inferior venae cavae carry relatively deoxygenated blood toward the right atrium from systemic tissues, not away from the heart toward the lungs."
+      ],
+      "after": [
+        "Pulmonary veins carry highly oxygenated blood back toward the heart (left atrium) from the lungs, the opposite of both flow direction and oxygenation asked here.",
+        "Pulmonary arteries carry blood from the right ventricle toward lung capillaries. Arteries are classified by flow away from the heart, rather than oxygen content.",
+        "Systemic arteries branching from the aorta carry oxygenated blood away from the left ventricle to body tissues rather than to pulmonary gas-exchange capillaries.",
+        "The superior and inferior venae cavae carry relatively deoxygenated blood toward the right atrium from systemic tissues, not away from the heart toward the lungs."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000014",
+      "field": "option_explanations",
+      "before": [
+        "Systemic venous blood from the inferior vena cava enters the right atrium, flows into the right ventricle, travels through the pulmonary circuit to the lungs, returns via pulmonary veins to the left atrium, and enters the left ventricle for ejection into the aorta.",
+        "Atria are receiving chambers that precede ventricles; blood never flows from a ventricle back into an atrium under normal anatomy.",
+        "Starting in the left atrium corresponds to oxygenated pulmonary venous return rather than deoxygenated blood entering from the inferior vena cava.",
+        "In normal postnatal anatomy, the interatrial septum separates the right and left atria so blood does not cross directly from right atrium to left atrium."
+      ],
+      "after": [
+        "Systemic venous blood from the inferior vena cava enters the right atrium, flows into the right ventricle, travels through the pulmonary circuit to the lungs, returns via pulmonary veins to the left atrium, and enters the left ventricle for ejection into the aorta.",
+        "Normal forward flow proceeds from each atrium into its corresponding ventricle; this option reverses that sequence.",
+        "Starting in the left atrium corresponds to oxygenated pulmonary venous return rather than deoxygenated blood entering from the inferior vena cava.",
+        "In normal postnatal anatomy, the interatrial septum separates the right and left atria so blood does not cross directly from right atrium to left atrium."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000015",
+      "field": "stem",
+      "before": "While examining an anatomical heart model, a student identifies a left-sided atrioventricular valve anchored by chordae tendineae to two papillary muscles (anterior and posterior). Which chamber boundary does this valve guard?",
+      "after": "On a heart model, a student identifies an atrioventricular valve whose chordae tendineae attach to papillary muscles in the left ventricle. Which chamber boundary does this valve guard?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000015",
+      "field": "option_explanations",
+      "before": [
+        "The right atrioventricular (tricuspid) valve guards the right atrium-to-right ventricle opening and is anchored to three papillary muscles rather than two.",
+        "The pulmonary semilunar valve guards the junction between the right ventricle and pulmonary trunk and has pocket-like cusps without chordae tendineae or papillary muscles.",
+        "The mitral (bicuspid) valve sits between the left atrium and left ventricle and is stabilized against eversion during ventricular contraction by chordae tendineae attached to two left ventricular papillary muscles.",
+        "The aortic semilunar valve guards the outflow from the left ventricle into the ascending aorta and lacks chordae tendineae and papillary muscles."
+      ],
+      "after": [
+        "The tricuspid valve guards the right atrium-to-right ventricle opening, rather than the left-sided opening described.",
+        "The pulmonary semilunar valve guards the junction between the right ventricle and pulmonary trunk and has pocket-like cusps without chordae tendineae or papillary muscles.",
+        "The mitral (bicuspid) valve sits between the left atrium and left ventricle and is stabilized against eversion during ventricular contraction by chordae tendineae attached to two left ventricular papillary muscles.",
+        "The aortic semilunar valve guards the outflow from the left ventricle into the ascending aorta and lacks chordae tendineae and papillary muscles."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000015",
+      "field": "foundation_to_review",
+      "before": "Only atrioventricular valves (tricuspid with three papillary muscles on the right; mitral/bicuspid with two papillary muscles on the left) attach to chordae tendineae.",
+      "after": "Atrioventricular valves attach to chordae tendineae and papillary muscles. Semilunar valves do not have those attachments."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000016",
+      "field": "options",
+      "before": [
+        "Left lung has three lobes separated by two fissures; indented laterally by the costal surface",
+        "Left lung has one continuous lobe without fissures; indented superiorly by the lung apex",
+        "Left lung has four lobes matching the pulmonary veins; indented inferiorly by the diaphragmatic base",
+        "Left lung has two lobes (superior and inferior); indented medially by the cardiac notch"
+      ],
+      "after": [
+        "Left lung has three lobes separated by two fissures; indented laterally by the costal surface",
+        "Left lung has one continuous lobe without fissures; indented superiorly by the lung apex",
+        "Left lung has four lobes matching the pulmonary veins; indented inferiorly by the diaphragmatic base",
+        "Left lung has two lobes (superior and inferior); its anterior border has a cardiac notch"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000016",
+      "field": "option_explanations",
+      "before": [
+        "Three lobes (superior, middle, inferior) characterize the right lung, not the left lung, and the costal surface borders the ribs laterally rather than the heart.",
+        "The left lung is divided by an oblique fissure into two distinct lobes, and the apex is its superior tip rather than a cardiac indentation.",
+        "Neither human lung has four lobes, and the inferior base rests on the diaphragm rather than forming the indentation for the heart.",
+        "Because the heart extends slightly into the left hemithorax, the left lung has two lobes (superior and inferior) and features a medial indentation called the cardiac notch."
+      ],
+      "after": [
+        "Three lobes (superior, middle, inferior) characterize the right lung, not the left lung, and the costal surface borders the ribs laterally rather than the heart.",
+        "The left lung is divided by an oblique fissure into two distinct lobes, and the apex is its superior tip rather than a cardiac indentation.",
+        "Neither human lung has four lobes, and the inferior base rests on the diaphragm rather than forming the indentation for the heart.",
+        "The left lung normally has superior and inferior lobes. The cardiac notch interrupts its anterior border to accommodate the heart; this differs from the broader cardiac impression on the mediastinal surface."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000018",
+      "field": "option_explanations",
+      "before": [
+        "The two pleural cavities do not communicate across the midline; a single shared sac would allow fluid or infection to pass freely from one lung space to the other.",
+        "Each lung sits inside its own closed serous pleural sac (visceral pleura on the lung surface continuous with parietal pleura at the hilum), and the central mediastinum separates the right and left pleural cavities.",
+        "Lung surfaces are soft parenchymal tissue covered by visceral pleura and contain no bony midline septa.",
+        "The diaphragm forms a horizontal dome separating the thoracic cavity superiorly from the abdominopelvic cavity inferiorly, not a vertical wall between the two lungs."
+      ],
+      "after": [
+        "The two pleural cavities do not communicate across the midline; a single shared sac would allow fluid or infection to pass freely from one lung space to the other.",
+        "Separate right and left pleural sacs flank the mediastinum. Each pleural cavity is the potential space between parietal and visceral layers, which are continuous at the lung root.",
+        "Lung surfaces are soft parenchymal tissue covered by visceral pleura and contain no bony midline septa.",
+        "The diaphragm forms a horizontal dome separating the thoracic cavity superiorly from the abdominopelvic cavity inferiorly, not a vertical wall between the two lungs."
+      ]
+    }
+  ],
+  "answer_distribution": {
+    "B": 5,
+    "D": 5,
+    "A": 5,
+    "C": 5
+  },
+  "difficulty_distribution": {
+    "Easy": 5,
+    "Medium": 11,
+    "Hard": 4
+  },
+  "cognitive_distribution": {
+    "recall": 4,
+    "application": 10,
+    "reasoning": 6
+  },
+  "exact_existing_stem_duplicates": [],
+  "lesson_ids": {
+    "LOCAL-UHS-006__Q000001": 4385,
+    "LOCAL-UHS-006__Q000002": 4385,
+    "LOCAL-UHS-006__Q000003": 4385,
+    "LOCAL-UHS-006__Q000004": 4385,
+    "LOCAL-UHS-006__Q000005": 4385,
+    "LOCAL-UHS-006__Q000006": 4385,
+    "LOCAL-UHS-006__Q000007": 4541,
+    "LOCAL-UHS-006__Q000008": 4541,
+    "LOCAL-UHS-006__Q000009": 4541,
+    "LOCAL-UHS-006__Q000010": 4541,
+    "LOCAL-UHS-006__Q000011": 4541,
+    "LOCAL-UHS-006__Q000012": 4541,
+    "LOCAL-UHS-006__Q000013": 4542,
+    "LOCAL-UHS-006__Q000014": 4542,
+    "LOCAL-UHS-006__Q000015": 4542,
+    "LOCAL-UHS-006__Q000016": 4542,
+    "LOCAL-UHS-006__Q000017": 4542,
+    "LOCAL-UHS-006__Q000018": 4542,
+    "LOCAL-UHS-006__Q000019": null,
+    "LOCAL-UHS-006__Q000020": null
+  },
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0,
+  "note": "Source claims narrowed and review flags added. No answer keys changed. Difficulty is uncalibrated."
+}

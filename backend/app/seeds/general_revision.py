@@ -1,0 +1,128 @@
+"""Original worked revision. Shared concepts are reused only where relevant.
+
+These are topic selections, not a transcription of every syllabus outcome. The
+source is a curriculum/reference link, never evidence that these are past papers.
+"""
+HEC = 'https://www.hec.gov.pk/english/services/universities/HEDP/Documents/UGE-Policy.pdf'
+MATH_SOURCE = 'https://openstax.org/subjects/math'
+PHYS_SOURCE = 'https://openstax.org/details/books/university-physics-volume-1'
+FBISE = 'https://mail.fbise.edu.pk/curriculum_model_paper.php'
+
+ALGEBRA = [
+('Ratios, percentages and units', 'Convert quantities consistently and distinguish a percentage change from a percentage point change.',
+ 'A ratio compares quantities on the same basis. A percentage is a ratio with denominator 100. Percentage change divides the change by the original amount; percentage points subtract two percentages. Write units through each calculation. A dimensionless ratio can still be misleading if its populations or time periods differ.',
+ 'A class pass rate changes from 60% to 75%. The increase is 15 percentage points and 15/60 × 100 = 25% relative to the old rate. A 2.5 km journey is 2500 m, because 1 km = 1000 m.',
+ 'A price rises from 800 to 920. Find its percentage increase and the multiplier for the new price.',
+ 'The rise is 120. 120/800 × 100 = 15%; the new price is 1.15 times the old price.',
+ 'A rate rises from 40% to 50%. What is the increase in percentage points?', ['10','25','50','90'], 'A', 'Subtract the percentages: 50 − 40 = 10 percentage points. The relative increase is 25%.'),
+('Equations, inequalities and domains', 'Solve an equation and check restrictions before accepting a solution.',
+ 'Equality permits the same reversible operation on both sides. Dividing by a variable requires checking that it is not zero. A rational expression excludes denominator zero; a real square root requires a nonnegative radicand. Multiplying an inequality by a negative number reverses its direction. Substitution into the original statement catches extraneous roots.',
+ 'For 3(x−2)=12, divide by 3 then add 2: x=6. For −2x<8, divide by −2 and reverse the sign: x>−4. For 1/(x−3), the domain excludes x=3.',
+ 'Solve sqrt(x+1)=x−1 over the real numbers, checking the original equation.',
+ 'The right side must be nonnegative, so x≥1. Squaring gives x+1=x²−2x+1, hence x(x−3)=0. Only x=3 satisfies the domain and original equation.',
+ 'What happens when both sides of an inequality are divided by −3?', ['The sign stays unchanged','The inequality direction reverses','The sides become equal','All solutions disappear'], 'B', 'Order reverses under multiplication or division by a negative quantity.'),
+('Functions, quadratics and graphs', 'Interpret a function and identify the roots and vertex of a quadratic.',
+ 'A function assigns one output to each allowed input. Domain and range differ. The graph of ax²+bx+c has vertical axis x=−b/(2a) when a is nonzero. Completing the square exposes the vertex; factoring exposes zeros. Composition f(g(x)) applies g first. An inverse function requires one-to-one behavior on the chosen domain.',
+ 'f(x)=x²−4x+3=(x−2)²−1=(x−1)(x−3). Its vertex is (2,−1), roots are 1 and 3, and minimum is −1. On all real numbers it has no single-valued inverse; restricting x≥2 resolves that ambiguity.',
+ 'For g(x)=2x+1 and f(x)=x², compute f(g(2)) and g(f(2)).',
+ 'g(2)=5, so f(g(2))=25. f(2)=4, so g(f(2))=9. Composition order matters.',
+ 'What are the roots of x²−5x+6?', ['−2 and −3','0 and 6','2 and 3','1 and 6'], 'C', 'Factoring gives (x−2)(x−3); a product is zero when one factor is zero.'),
+('Trigonometry and vectors', 'Use right-triangle ratios and resolve a two-dimensional vector.',
+ 'In a right triangle, sine is opposite/hypotenuse and cosine is adjacent/hypotenuse. On the unit circle they give y and x coordinates, extending beyond acute angles. Use radians for calculus. A vector of magnitude F at angle θ from positive x has components F cos θ and F sin θ. Components add independently; vector magnitudes generally do not.',
+ 'For a vector (3,4), magnitude is sqrt(3²+4²)=5. A magnitude-10 vector at 30° has x component 5sqrt(3) and y component 5. The identity sin²θ+cos²θ=1 follows from the unit circle.',
+ 'Add vectors (2,−1) and (−2,4), then find the magnitude of the result.',
+ 'The sum is (0,3). Its magnitude is 3, not the sum of the two original magnitudes.',
+ 'Which is the vertical component of magnitude F at angle θ from the positive horizontal axis?', ['F/cos θ','F cos θ','F tan θ','F sin θ'], 'D', 'The vertical side is opposite θ; the horizontal side is adjacent.'),
+('Sequences, exponents and logarithms', 'Distinguish additive from multiplicative change and solve a logarithmic equation.',
+ 'An arithmetic sequence has constant difference; a geometric sequence has constant ratio. Exponents encode repeated multiplication. A logarithm log_b(x)=y means b^y=x, with b>0, b≠1 and x>0. Logarithms turn products into sums, not sums into products. For compound growth the base is 1+r, with r written as a decimal.',
+ 'Starting with 100 and increasing 10% twice gives 100(1.1)²=121. The sequence 3,6,12,24 has ratio 2, so its nth term is 3×2^(n−1). log_2(8)=3.',
+ 'Solve log_10(x−1)=2 and state the domain restriction.',
+ 'The argument requires x>1. x−1=10²=100, so x=101, which is allowed.',
+ 'A quantity doubles each period. Which model fits an initial value 5 after n periods?', ['5×2^n','5+2n','2+5n','5n²'], 'A', 'Repeated doubling is multiplicative, so each period contributes another factor of 2.'),
+]
+
+CALCULUS = [
+('Limits and continuity', 'Compute a removable limit without confusing it with the function value.',
+ 'A limit describes nearby behavior. It can exist even when the function is undefined at the point. Continuity at a requires a defined value, an existing limit, and equality between them. Canceling a factor is valid away from the point where that factor is zero; the simplified expression then helps determine the limit. Different left and right limits mean the two-sided limit does not exist.',
+ 'For x≠2, (x²−4)/(x−2)=x+2. As x approaches 2, the ratio approaches 4, although the original expression is undefined at 2. Defining its value as 4 fills the removable discontinuity.',
+ 'Find lim as x→3 of (x²−9)/(x−3), and explain why direct substitution initially fails.',
+ 'Substitution yields the indeterminate form 0/0. Factor and cancel for x≠3 to get x+3; the limit is 6.',
+ 'A removable discontinuity can be repaired when which condition holds?', ['Both one-sided limits differ','A finite common limit exists and the point value can be set to it','Every nearby value is zero','The function has no domain'], 'B', 'Continuity is restored by matching the function value to the common finite limit.'),
+('Derivatives and rates of change', 'Differentiate a composition and interpret its units.',
+ 'The derivative is the limiting ratio of output change to input change. For x^n it is nx^(n−1). The chain rule multiplies the outer derivative by the inner derivative. A derivative of position with respect to time is velocity, with units of distance per time. A zero derivative identifies a stationary point but does not by itself establish a maximum or minimum.',
+ 'For y=(3x+1)², dy/dx=2(3x+1)×3=6(3x+1). For position s(t)=t³−3t in metres, v(t)=3t²−3 m/s; at t=2, velocity is 9 m/s.',
+ 'Differentiate y=(x²+2)³ and find the derivative at x=1.',
+ 'dy/dx=3(x²+2)²×2x=6x(x²+2)². At x=1 the derivative is 54.',
+ 'Which derivative correctly applies the chain rule to sin(2x)?', ['cos(2x)','sin(2)','2cos(2x)','2sin(x)'], 'C', 'Differentiate sine to cosine and multiply by the derivative 2 of its argument.'),
+('Integration and accumulation', 'Use an antiderivative to evaluate a definite integral and explain signed area.',
+ 'An indefinite integral represents a family of antiderivatives with constant C. The fundamental theorem connects accumulation and differentiation. Evaluate a definite integral as F(b)−F(a). A definite integral is signed: portions below the axis subtract. To calculate geometric area when the function crosses zero, split at crossings and integrate absolute values.',
+ 'Integral from 0 to 2 of 3x² dx is [x³] from 0 to 2 = 8. Integral from −1 to 1 of x dx is 0 by cancellation; the geometric area is 1.',
+ 'Find the displacement from t=0 to t=3 when v(t)=2t+1 m/s.',
+ 'Integrate velocity: [t²+t] from 0 to 3 = 12 m. Velocity is positive here, so distance traveled also equals 12 m.',
+ 'What is an antiderivative of 4x³?', ['12x²','x⁴/4','4x⁴','x⁴+C'], 'D', 'Differentiating x⁴+C gives 4x³.'),
+('Optimization and analytical geometry', 'Form an objective, identify feasible inputs and compare candidates.',
+ 'An optimization model requires a quantity to maximize or minimize and constraints. Substitute constraints to reduce variables, identify the feasible domain, then compare stationary points and boundary values. A tangent-line approximation f(a)+f′(a)(x−a) is local and its error can grow away from a. Geometry supplies useful constraints such as area and perimeter.',
+ 'A rectangle has perimeter 20: y=10−x for 0<x<10. Area A=x(10−x) has derivative 10−2x, zero at x=5. Since A″=−2, the maximum occurs at a 5 by 5 square with area 25.',
+ 'A right triangle has vertices (0,0), (6,0), and (0,8). Find its area and hypotenuse.',
+ 'Area is 6×8/2=24 square units. The hypotenuse is sqrt(36+64)=10 units.',
+ 'Why must endpoints be checked in optimization on a closed interval?', ['An absolute extremum may occur at an endpoint','All derivatives are undefined','Endpoints always give the minimum','Interior points are never feasible'], 'A', 'Stationary-point tests cover interior candidates; boundaries can hold the absolute extrema.'),
+]
+
+LINEAR = [
+('Linear systems and elimination', 'Solve simultaneous equations and detect inconsistent systems.',
+ 'Row operations preserve a linear system’s solutions: swap equations, scale a row by a nonzero number, or add a multiple of one row to another. A row 0=nonzero signals inconsistency; a zero row may leave free variables. A square system has a unique solution when its coefficient matrix has full rank. Never divide by a zero pivot.',
+ 'For x+y=5 and x−y=1, adding gives 2x=6, so x=3 and y=2. In contrast, x+y=2 and 2x+2y=5 imply 0=1 and have no solution.',
+ 'Solve 2x+y=7 and x−y=2.',
+ 'Adding gives 3x=9, hence x=3 and y=1. Substitution verifies both equations.',
+ 'What does a reduced row [0,0 | 3] imply?', ['Exactly one solution','No solution','Every pair is a solution','The determinant equals 3'], 'B', 'The row requires 0=3, which is impossible.'),
+('Matrices and linear transformations', 'Multiply conformable matrices and interpret the result as composition.',
+ 'An m×n matrix maps n-coordinate inputs to m-coordinate outputs. AB is defined when columns of A match rows of B. Its entries are row-column dot products. Matrix multiplication is generally not commutative. The identity transformation preserves every vector. An inverse, when it exists, reverses a square transformation.',
+ 'A=[[1,2],[0,1]] sends (3,4) to (11,4). The first output is 1×3+2×4; the second is 0×3+1×4. A followed by a different transformation can change results when the order changes.',
+ 'Multiply [[2,0],[0,3]] by column vector (4,−1).',
+ 'The result is (8,−3), scaling the horizontal coordinate by 2 and the vertical by 3.',
+ 'What is the shape of a (2×3) matrix multiplied by a (3×4) matrix?', ['3×3','4×2','2×4','The product is undefined'], 'C', 'The inner dimensions match and the result uses the outer dimensions.'),
+('Independence, eigenvectors and projections', 'Recognize independent vectors and verify an eigenpair.',
+ 'Vectors are independent when only the zero combination sums to zero. A basis spans the space and is independent. An eigenvector v is nonzero and satisfies Av=λv: the transformation scales its direction. For a nonzero u, the projection of v onto u is ((v·u)/(u·u))u. Orthogonal vectors have zero dot product.',
+ 'For A=diag(2,3), v=(1,0) is an eigenvector with eigenvalue 2 because Av=(2,0). Projecting (3,4) onto u=(1,0) gives (3,0). The residual (0,4) is perpendicular to u.',
+ 'Are (1,2) and (2,4) independent? Verify whether (0,1) is an eigenvector of diag(2,3).',
+ 'They are dependent because the second is twice the first. diag(2,3)(0,1)=(0,3), so (0,1) is an eigenvector with eigenvalue 3.',
+ 'Which vector is excluded from the definition of an eigenvector?', ['(1,0)','(0,1)','(1,1)','The zero vector'], 'D', 'Zero satisfies A0=λ0 for every λ, so it cannot identify an eigenvalue.'),
+]
+
+STATISTICS = [
+('Describing data and sampling', 'Choose a summary appropriate to skew and explain sampling bias.',
+ 'The mean uses every value and is sensitive to outliers. The median is the middle ordered value; the interquartile range describes the middle half. A sample supports inference about a population only when its selection and measurement are appropriate. A large convenience sample can remain biased. Describe units, missing data, and the population before calculating.',
+ 'For 2,3,3,4,18 the mean is 6 but the median is 3. The high value pulls the mean upward. Surveying only library visitors cannot automatically estimate all students’ library use.',
+ 'Find the mean and median of 1,2,3,4,20. Explain which better represents a typical observation here.',
+ 'Mean=30/5=6; median=3. The median is less distorted by 20, although the appropriate summary depends on the question.',
+ 'Which selection creates a risk of systematic sampling bias?', ['Randomly choosing IDs from the complete student list','Including every eligible student','Recording units consistently','Surveying only volunteers in a study club'], 'D', 'Study-club volunteers may differ systematically from the wider student population.'),
+('Probability and conditional probability', 'Compute conditional probability with the correct denominator.',
+ 'Probability lies between 0 and 1. For nonzero P(B), P(A|B)=P(A∩B)/P(B). Conditioning changes the reference group. Independence means P(A∩B)=P(A)P(B); mutually exclusive events cannot occur together and are generally not independent unless one has probability zero. Use a table or tree to keep denominators visible.',
+ 'Among 100 students, 40 use a bus and 10 of those are late. The probability of being late given bus use is 10/40=0.25. Dividing by all 100 instead gives the joint probability of both bus use and lateness.',
+ 'A fair die is known to show an even number. What is the probability that it shows 6?',
+ 'The conditioned sample space is {2,4,6}. One of three equally likely outcomes is 6, so probability is 1/3.',
+ 'For P(B)>0, which formula defines P(A|B)?', ['P(A∩B)/P(B)','P(A)+P(B)','P(B)/P(A∩B)','1−P(A)'], 'A', 'Conditional probability divides the intersection by the conditioning event’s probability.'),
+('Random variables and expectation', 'Calculate a binomial expectation and distinguish it from a guaranteed result.',
+ 'A random variable assigns a number to an outcome. Its expectation is a probability-weighted average, not necessarily a possible observation. A binomial variable counts successes in a fixed number n of independent trials with common probability p. Its mean is np and variance np(1−p). Dependence or changing probabilities invalidate this simple model.',
+ 'For five independent trials with p=0.2, the expected successes are 1 and variance is 0.8. This does not promise exactly one success. A fair die’s expected value is 3.5 even though no single roll shows 3.5.',
+ 'A quiz has 4 independent questions with four equally likely choices and one correct answer each. Find the expected correct answers from random guessing.',
+ 'n=4 and p=1/4, so E(X)=1. The actual score may be any integer from 0 to 4.',
+ 'Which is required for a binomial model?', ['An unlimited random number of trials','Independent trials with the same success probability','Every outcome must be a success','The expected value must be an integer'], 'B', 'A fixed number of independent Bernoulli trials with common p defines the binomial model.'),
+('Inference, uncertainty and correlation', 'Interpret an interval and avoid causal conclusions from association alone.',
+ 'A sample statistic estimates a population parameter with uncertainty. Under a repeated-sampling interpretation, a 95% confidence procedure covers the fixed true parameter in about 95% of comparable repetitions. It does not make 95% of observations fall inside the interval. Correlation describes linear association; confounding, selection, and reverse causation can produce it without a causal effect.',
+ 'A survey estimates a mean of 50 with a standard error of 2. A rough large-sample 95% interval is 50±1.96×2, or 46.08 to 53.92, assuming the approximation and sampling design are appropriate. Increasing sample size usually narrows random uncertainty but does not eliminate bias.',
+ 'Ice-cream sales and heat-related illness rise together. Give a plausible confounder and a reason not to claim ice cream causes the illness.',
+ 'Hot weather can increase both sales and illness. An association alone does not separate this common cause from any direct causal effect.',
+ 'What can a large sample fail to correct?', ['All random variation necessarily','Any uncertainty whatsoever','Systematic selection bias','The ability to compute a mean'], 'C', 'A large sample from the wrong population can estimate the wrong quantity very precisely.'),
+]
+
+PACKS = {
+ 'math-deficiency-1': (MATH_SOURCE, ALGEBRA[:3]),
+ 'math-deficiency-2': (MATH_SOURCE, ALGEBRA[3:] + CALCULUS[:2]),
+ 'reasoning-1': (HEC, ALGEBRA[:3]), 'reasoning-2': (HEC, STATISTICS),
+ 'calculus': (MATH_SOURCE, CALCULUS), 'linear-algebra': (MATH_SOURCE, LINEAR),
+ 'statistics': (MATH_SOURCE, STATISTICS),
+ 'net-math': (MATH_SOURCE, ALGEBRA + CALCULUS + LINEAR),
+ 'ecat-math': (MATH_SOURCE, ALGEBRA + CALCULUS + LINEAR),
+ 'ecat-statistics': (MATH_SOURCE, STATISTICS),
+}

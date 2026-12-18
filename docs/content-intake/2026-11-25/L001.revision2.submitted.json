@@ -1,0 +1,788 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L001",
+  "unit_number": 1,
+  "title": "Unit 1: Acellular Life (Viruses, HIV, and AIDS)",
+  "outcome_ids": [
+    "O1",
+    "O2"
+  ],
+  "prerequisites": [
+    "Basic structure of DNA and RNA (sugar-phosphate backbone, nitrogenous bases, single- vs. double-strandedness).",
+    "Central dogma of molecular biology (DNA -> RNA -> Protein) and the role of ribosomes in translation.",
+    "Distinction between prokaryotic and eukaryotic cells, including plasma membrane composition.",
+    "Basic role of helper T lymphocytes (CD4+ T cells) in coordinating adaptive immunity."
+  ],
+  "objectives": [
+    "Classify viruses systematically by capsid morphology, presence or absence of a lipid envelope, genomic nucleic acid type and strandedness, host range, and representative diseases (O1).",
+    "Explain why viruses are acellular obligate intracellular parasites and predict which host machinery they must hijack to replicate (O1).",
+    "Identify the structural components and key enzymes of HIV and trace its retroviral replication cycle inside a CD4+ helper T cell (O2).",
+    "Distinguish verified modes of HIV transmission from non-transmission routes, explain CDC Stage 3 (AIDS) diagnostic criteria, compare HIV testing methods and window periods, and state the precise scope and limits of Undetectable = Untransmittable (U=U) (O2)."
+  ],
+  "notes_markdown": "# Unit 1: Acellular Life (Viruses, HIV, and AIDS)\n\n## 1. Why Viruses Are Acellular Obligate Intracellular Parasites (Outcome O1)\n\nViruses sit at the boundary between non-living chemical assemblies and living organisms. A complete, extracellular infectious virus particle is called a **virion**. Unlike bacteria, fungi, or human cells, a virion is **acellular**: it has no cytoplasm, no ribosomes, no metabolic enzymes for ATP synthesis, and cannot reproduce by binary fission or mitosis.\n\n**Why this matters mechanistically:** Because a virion lacks ribosomes and energy-generating pathways, it cannot translate mRNA into proteins or synthesize nucleotides independently. Outside a living host cell, a virus is metabolically inert and can even be crystallized (as Wendell Stanley demonstrated with Tobacco Mosaic Virus in 1935). Inside a permissive host cell, however, the viral genome hijacks host ribosomes, tRNAs, amino acids, nucleotides, and ATP to manufacture new virions. Therefore, every virus is an **obligate intracellular parasite**.\n\n### Core Structural Components of a Virion\n1. **Nucleic Acid Core (Genome):** A virus's **genetic material (genome)** consists of either **DNA** OR **RNA**—never a dual DNA+RNA genome. *(Precision note: While the hereditary genome is strictly one nucleic acid type, some virions package trace non-genomic accessory RNAs—for example, retroviruses like HIV package host tRNA molecules inside the capsid to serve as primers for reverse transcription.)* The genome may be single-stranded (ss) or double-stranded (ds), linear or circular, and either continuous or segmented (e.g., influenza virus has 8 ssRNA segments).\n2. **Capsid:** A protective protein coat built from repeating protein subunits called **capsomeres**. The capsid protects the genome from host nucleases and, in non-enveloped (naked) viruses, mediates attachment to host cell surface receptors. The nucleic acid plus capsid together form the **nucleocapsid**.\n3. **Envelope (Optional):** A phospholipid bilayer acquired by budding through a host membrane (plasma membrane, nuclear membrane, or endoplasmic reticulum/Golgi). Viral **glycoprotein spikes** (peplomers) embedded in this envelope recognize specific host receptors. *Why enveloped viruses are often more fragile:* Because their outer layer is a lipid bilayer, enveloped viruses (like HIV, Influenza, and SARS-CoV-2) are readily inactivated by detergents, soap, alcohol, and desiccation, which disrupt lipids. Non-enveloped (naked) viruses (like Poliovirus and Adenovirus) rely on a tough protein capsid and survive harsher environments, including stomach acid.\n\n---\n\n## 2. Classification of Viruses (Outcome O1)\n\nViruses are classified along four complementary axes: **morphology (capsid architecture and envelope)**, **genomic nucleic acid type and strandedness**, **host range**, and **diseases caused**.\n\n### A. Classification by Capsid Morphology & Envelope\n| Structural Type | Capsid Geometry | Envelope Status | Representative Examples |\n|---|---|---|---|\n| **Helical** | Rod-shaped or filamentous; capsomeres arranged in a spiral around the genome | Naked or Enveloped | Tobacco Mosaic Virus (TMV, naked); Influenza, Rabies, Ebola (enveloped) |\n| **Icosahedral (Polyhedral)** | Roughly spherical polyhedron with 20 triangular faces and 12 vertices | Naked or Enveloped | Poliovirus, Adenovirus (naked); Herpesviruses (enveloped) |\n| **Conical (Fullerene Cone Core)** | Cone-shaped capsid core (assembled from p24 hexamers and pentamers) inside a roughly spherical envelope | Enveloped | Human Immunodeficiency Virus (HIV) |\n| **Complex** | Combined or specialized symmetry (e.g., icosahedral head + contractile helical tail + base plate + tail fibers, or brick-shaped multi-layered cores) | Naked (typical tailed phages) or Complex outer membranes (poxviruses) | T4 Bacteriophage (naked); Poxviruses such as Variola / Smallpox |\n\n### B. Classification by Genomic Nucleic Acid Type & Strandedness\nKnowing whether a viral genome is DNA or RNA—and whether it is single-stranded or double-stranded—explains how it replicates and why certain viruses mutate faster:\n- **dsDNA viruses:** Double-stranded DNA genome (e.g., Herpesviruses, Adenoviruses, Poxviruses, T4 Bacteriophage; Hepatitis B virus has a partially dsDNA genome). DNA polymerases generally have proofreading activity, so dsDNA viruses mutate relatively slowly.\n- **ssDNA viruses:** Single-stranded DNA genome (e.g., Parvoviruses, bacteriophage M13).\n- **dsRNA viruses:** Double-stranded RNA genome (e.g., Reoviruses, Rotavirus—a major cause of infant gastroenteritis).\n- **ssRNA viruses:** Single-stranded RNA genome. Divided into:\n  - **Positive-sense (+ssRNA):** Viral genomic RNA can act directly as mRNA upon entering the host cytoplasm (e.g., Poliovirus, Hepatitis A, Hepatitis C, Dengue, SARS-CoV-2).\n  - **Negative-sense (-ssRNA):** Complementary to mRNA; the virion must carry its own **RNA-dependent RNA polymerase** to transcribe +mRNA first (e.g., Influenza, Measles, Mumps, Rabies).\n  - **Retroviruses (+ssRNA-RT):** Carry two identical copies of +ssRNA plus the enzyme **reverse transcriptase**, which synthesizes dsDNA from the RNA template (e.g., HIV).\n\n*Why RNA viruses mutate rapidly:* Viral RNA-dependent RNA polymerases and reverse transcriptase lack $3' \\to 5'$ exonuclease proofreading activity, producing high error rates per replication cycle. This explains why Influenza vaccines require periodic updates and why HIV rapidly evolves drug resistance under monotherapy.\n\n### C. Classification by Host Range & Representative Diseases\nHost specificity is determined primarily by the **lock-and-key interaction** between viral attachment proteins (capsid proteins or envelope spikes) and specific **host cell surface receptors**.\n\n| Host Group | Typical Entry Mechanism | Representative Viruses & Diseases |\n|---|---|---|\n| **Bacteriophages (Bacterial viruses)** | Tail fibers bind bacterial cell wall; genome is injected while the protein coat stays outside | T4 phage, Lambda phage (infect *E. coli*) |\n| **Plant Viruses** | Cannot penetrate rigid cellulose cell walls alone; enter via insect vectors (aphids) or mechanical wounds | Tobacco Mosaic Virus (TMV — mosaic leaf mottling), Potato Yellow Dwarf Virus |\n| **Animal / Human Viruses** | Receptor-mediated endocytosis or membrane fusion (enveloped viruses) | Poliovirus (poliomyelitis), Influenza (flu), Rabies virus (rabies), Hepatitis B & C (hepatitis), Measles virus (measles), HIV (AIDS) |\n\n---\n\n## 3. Worked Comparisons (Outcome O1)\n\n### Worked Comparison 1: Classifying Two Unknown Viral Isolates\n**Scenario:** A laboratory characterizes two viral isolates:\n- **Isolate X:** Rapidly loses infectivity after exposure to mild detergent or 70% ethanol, has a helical nucleocapsid inside a lipid outer layer, carries a segmented negative-sense ssRNA (-ssRNA) genome, and infects human respiratory epithelial cells.\n- **Isolate Y:** Retains full infectivity after exposure to detergent or ether, has an icosahedral head attached to a contractile helical tail with a base plate and tail fibers, carries a dsDNA genome, and lyses *Escherichia coli*.\n\n**Step-by-Step Analysis:**\n1. **Envelope check:** Isolate X is inactivated by lipid-disrupting agents (detergent/ethanol) -> **enveloped**. Isolate Y resists lipid solvents -> **non-enveloped (naked)**.\n2. **Capsid morphology:** Isolate X has a spiral nucleocapsid -> **helical**. Isolate Y combines an icosahedral head with a contractile helical tail -> **complex**.\n3. **Genome & replication requirement:** Isolate X has segmented **-ssRNA**, which cannot be translated directly by host ribosomes, so it must package viral RNA-dependent RNA polymerase. Isolate Y has **dsDNA** and injects it through the bacterial cell wall while leaving its protein capsid outside.\n4. **Conclusion:** Isolate X is an **enveloped, helical, segmented -ssRNA animal virus** (consistent with Influenza virus). Isolate Y is a **naked, complex, dsDNA bacteriophage** (consistent with T4 bacteriophage).\n\n### Worked Comparison 2: Why Antibiotics Fail Against Viruses\n**Question:** A patient with viral influenza asks for penicillin. Explain biologically why penicillin is ineffective.\n**Step-by-Step Reasoning:**\n1. **Target of penicillin:** Penicillin inhibits transpeptidase enzymes that cross-link **peptidoglycan** in bacterial cell walls.\n2. **Viral structure:** Viruses are acellular and possess **no peptidoglycan cell wall** (and no ribosomes, so ribosome-targeting antibiotics like tetracycline also fail).\n3. **Result:** Penicillin has no molecular target on the virus. Effective antiviral drugs must instead target virus-specific enzymes (such as HIV reverse transcriptase, integrase, or protease) without harming host cells.\n\n---\n\n## 4. HIV and AIDS: Structure, Replication, Transmission, Diagnosis, Testing, and U=U (Outcome O2)\n\n### A. Causative Agent: HIV (Human Immunodeficiency Virus)\n- **Classification:** Enveloped **retrovirus** (family *Retroviridae*, genus *Lentivirus*).\n- **Genome:** **Two identical copies** of single-stranded positive-sense RNA (+ssRNA) (diploid RNA genome), accompanied by packaged non-genomic host tRNA primers needed to initiate reverse transcription.\n- **Structural Features:**\n  - **Spherical lipid envelope** derived from the host cell plasma membrane, studded with glycoprotein spikes (**gp120** for receptor binding and **gp41** for membrane fusion).\n  - **Matrix protein (p17)** layer beneath the envelope and a **conical capsid core (p24)** surrounding the RNA genome and enzymes (note: the mature HIV capsid is cone-shaped, not icosahedral).\n  - **Three essential viral enzymes** packaged inside the capsid:\n    1. **Reverse transcriptase:** Synthesizes viral dsDNA from the viral +ssRNA template ($\\text{RNA} \\to \\text{cDNA} \\to \\text{dsDNA}$).\n    2. **Integrase:** Inserts the viral dsDNA into the host cell's chromosomal DNA, forming a **provirus**.\n    3. **Protease:** Cleaves large viral polyproteins into functional structural proteins and enzymes during maturation.\n\n### B. Target Cells & Retroviral Replication Cycle\nHIV primarily infects **helper T lymphocytes ($CD4^+$ T cells)**, as well as macrophages and dendritic cells that express the **CD4** surface receptor (along with co-receptors such as CCR5 or CXCR4).\n\n```mermaid\nflowchart TD\n  A[1. Attachment: HIV gp120 binds CD4 receptor + co-receptor on Helper T cell] --> B[2. Fusion & Entry: gp41 fuses viral envelope with host plasma membrane; conical capsid enters]\n  B --> C[3. Reverse Transcription: Reverse transcriptase converts viral ssRNA into dsDNA]\n  C --> D[4. Integration: Integrase inserts viral dsDNA into host chromosome -> Provirus]\n  D --> E[5. Transcription & Translation: Host RNA polymerase II & ribosomes make viral RNA and polyproteins]\n  E --> F[6. Assembly & Budding: Components assemble at plasma membrane and bud off with host lipid envelope]\n  F --> G[7. Maturation: Viral protease cleaves polyproteins into mature conical-core infectious HIV virions]\n```\n\n**Why HIV is difficult to eradicate:** Once integrated as a **provirus** inside host chromosomal DNA, HIV can remain transcriptionally latent inside long-lived memory $CD4^+$ T cells, invisible to the immune system and unaffected by drugs that only block active replication.\n\n### C. Modes of HIV Transmission\nHIV is transmitted through exchange of specific body fluids: **blood, semen, pre-seminal fluid, vaginal/rectal fluids, and breast milk**.\n\n| Verified Modes of Transmission | NOT Modes of Transmission (Common Myths) |\n|---|---|\n| Unprotected sexual contact with an infected partner who is not virally suppressed | Casual physical contact (shaking hands, hugging, sharing classrooms) |\n| Sharing contaminated needles, syringes, or unsterilized surgical/barber instruments | Sharing food, utensils, drinking water, or toilet seats |\n| Transfusion of unscreened HIV-contaminated blood or blood products | Mosquitoes or other insect bites (HIV does not replicate in mosquitoes) |\n| Vertical (mother-to-child) transmission during pregnancy, childbirth, or breastfeeding | Airborne droplets (coughing or sneezing) |\n\n### D. Clinical Stages and CDC Diagnostic Criteria for Stage 3 (AIDS)\n**Crucial distinction:** **HIV** is the *virus*; **AIDS** (*Acquired Immunodeficiency Syndrome*, or **Stage 3 HIV infection**) is the most advanced clinical stage.\n\n1. **Stage 1 — Acute HIV Infection (2–4 weeks post-exposure):** High viral load; flu-like symptoms (fever, sore throat, swollen lymph nodes, rash, fatigue) may occur, though some individuals have no noticeable symptoms.\n2. **Stage 2 — Clinical Latency (Chronic HIV Infection):** Can last several years without treatment. Viral replication continues at lower levels while $CD4^+$ T-cell counts gradually decline; untreated individuals can still transmit HIV.\n3. **Stage 3 — AIDS (CDC Diagnostic Criteria):** Under CDC criteria for adults and adolescents with confirmed HIV infection, Stage 3 (AIDS) is diagnosed when **EITHER**:\n   - The **$CD4^+$ T-lymphocyte count falls below $200\\text{ cells/mm}^3$** (or **$CD4^+$ percentage $< 14\\%$** of total lymphocytes), **even if the patient has no symptoms**, **OR**\n   - The person develops one or more **AIDS-defining opportunistic illnesses** (infections or malignancies that exploit severe immunodeficiency, such as *Pneumocystis jirovecii* pneumonia, esophageal candidiasis, extrapulmonary cryptococcosis, or Kaposi's sarcoma), **regardless of their $CD4^+$ T-cell count**.\n   - Common constitutional features of advanced untreated disease include persistent fever, drenching night sweats, chronic diarrhea, and unexplained weight loss, but these non-specific symptoms alone do not define AIDS without meeting CDC laboratory or AIDS-defining illness criteria. Once a Stage 3 classification is established under CDC surveillance criteria, it is not downgraded even if $CD4^+$ counts later rise with therapy.\n\n### E. HIV Testing Methods and the Window Period\nBecause HIV infection cannot be diagnosed reliably from symptoms alone, laboratory testing is essential. Every test has a **window period**—the time between potential exposure and when the test can reliably detect HIV. A negative result during the window period does not rule out recent infection and requires follow-up testing after the window period closes. Reactive screening tests require confirmatory testing.\n\n| Test Type | What It Detects | Approximate Window Period (CDC) | Primary Role |\n|---|---|---|---|\n| **Nucleic Acid Test (NAT)** | HIV RNA (viral load) directly in blood | ~10 to 33 days | Earliest detection after recent high-risk exposure; routine viral load monitoring on ART (not routine screening due to cost) |\n| **Antigen/Antibody (4th-Generation) Test** | Both HIV **p24 antigen** and **anti-HIV antibodies** | ~18 to 45 days (lab blood draw); ~18 to 90 days (rapid fingerstick) | Standard laboratory screening test |\n| **Antibody Test** | Anti-HIV antibodies in blood or oral fluid | ~23 to 90 days | Most rapid point-of-care and at-home self-tests |\n\n### F. Viral Suppression and Undetectable = Untransmittable (U=U): Precise Scope\nConsistent **antiretroviral therapy (ART)** suppresses HIV replication so strongly that blood viral load falls below standard assay detection limits (typically $<200\\text{ copies/mL}$, known as **viral suppression** or an **undetectable viral load**).\n- **What U=U establishes:** People living with HIV who take ART consistently as prescribed and **achieve and maintain an undetectable viral load** (sustained over time with regular monitoring, typically at least 6 months) have **effectively zero risk of transmitting HIV through sex** (vaginal, anal, or oral).\n- **Exact limits of U=U (do not overgeneralize):**\n  1. **Sexual HIV transmission only:** U=U applies definitively to preventing sexual transmission of HIV.\n  2. **Does NOT protect against other STIs or pregnancy:** Condoms remain necessary to prevent other sexually transmitted infections (such as syphilis, gonorrhea, or chlamydia) and unintended pregnancy.\n  3. **Non-sexual routes still carry caution:** Viral suppression substantially reduces transmission risk via **shared needles/syringes** and **breastfeeding**, but evidence is **not** sufficient to declare zero risk for needle sharing (sterile single-use equipment is still required) or for breastfeeding (perinatal transmission during pregnancy/delivery drops to $<1\\%$ on suppressive ART, while infant feeding decisions require qualified medical guidance).\n  4. **Adherence dependent:** Stopping ART allows viral load to rebound, restoring transmissibility. Specific ART regimens and clinical counseling require qualified medical supervision.\n\n---\n\n## 5. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Viruses have a dual DNA+RNA genome just like living cells.\"\n   - **Why it is wrong:** Every known virus uses either DNA or RNA as its **genome**, never both as dual genomic nucleic acids. (Even when a virion packages trace non-genomic accessory RNA—such as host tRNA primers inside HIV—its hereditary genome remains exclusively one nucleic acid type.)\n   - **Diagnostic check:** A pathogen with both a cellular DNA genome and cellular RNAs plus 70S ribosomes is a **bacterium** (e.g., *Mycoplasma* or *Chlamydia*), not a virus.\n2. **Misconception:** \"HIV has an icosahedral capsid like Poliovirus.\"\n   - **Why it is wrong:** Mature HIV has a **conical (cone-shaped) p24 capsid core** inside a spherical lipid envelope, not an icosahedral capsid.\n3. **Misconception:** \"AIDS requires BOTH a CD4+ count below 200 cells/mm³ AND visible opportunistic infections.\"\n   - **Why it is wrong:** Under CDC criteria, **either** a $CD4^+$ count $<200\\text{ cells/mm}^3$ (or $<14\\%$) **or** an AIDS-defining opportunistic illness suffices to diagnose Stage 3 (AIDS) in a person with confirmed HIV infection.\n4. **Misconception:** \"Reverse transcriptase converts viral RNA into mRNA (or turns proteins into DNA).\"\n   - **Why it is wrong:** Reverse transcriptase synthesizes **viral DNA** ($\\text{RNA} \\to \\text{cDNA} \\to \\text{dsDNA}$), not mRNA. Viral mRNA is later transcribed from the integrated proviral DNA by **host RNA polymerase II**. Protein-to-DNA reverse translation does not exist.\n5. **Misconception:** \"U=U means a person on ART with an undetectable viral load can safely share syringes or skip condoms for all STIs.\"\n   - **Why it is wrong:** U=U establishes effectively zero risk specifically for **sexual transmission of HIV**; it does not prevent other STIs, and zero risk is not established for needle sharing or breastfeeding.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before checking the worked solutions.\n\n1. **Exercise L001-E001 (Outcome O1):** A newly discovered human pathogen has no ribosomes, cannot grow on nutrient agar, is inactivated by 70% ethanol and detergent, and carries a segmented negative-sense ssRNA genome. (a) Classify this pathogen's cellular status, envelope status, and genomic nucleic acid type. (b) Explain why it must package its own polymerase inside the virion.\n2. **Exercise L001-E002 (Outcome O1):** Compare a T4 bacteriophage and Tobacco Mosaic Virus (TMV) across four criteria: host group, capsid symmetry, genomic nucleic acid type, and primary mode of entry into the host.\n3. **Exercise L001-E003 (Outcome O2):** Trace the exact functional roles of the three HIV enzymes (reverse transcriptase, integrase, and protease) in sequence, and predict what happens to the viral life cycle if integrase is blocked by a drug.\n4. **Exercise L001-E004 (Outcome O2):** A student claims that \"mosquitoes can spread HIV between people in the same hostel room, and a person living with HIV only meets AIDS criteria if they have both a CD4+ count under 200 cells/mm³ and active diarrhea or pneumonia.\" Identify the two biological errors in this statement and correct each using CDC criteria and biological reasoning.\n5. **Exercise L001-E005 (Outcome O2):** (a) Explain why a rapid antibody test taken 14 days after a potential HIV exposure cannot rule out infection, and name which test type has the shortest window period. (b) State the exact scope and two key limitations of Undetectable = Untransmittable (U=U).\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L001-E001 (4 Marks)\n- **(a) Classification:** Acellular virus (obligate intracellular parasite; no ribosomes, cannot grow on cell-free agar), **enveloped** (inactivated by lipid-disrupting ethanol/detergent), with a **segmented negative-sense (-ssRNA)** genome.\n- **(b) Polymerase requirement:** Host ribosomes translate only positive-sense mRNA. Because -ssRNA is complementary to mRNA, the virion must package its own **RNA-dependent RNA polymerase** to transcribe +mRNA immediately upon entry.\n- **Rubric:** 1 mark for acellular/obligate parasite; 1 mark for enveloped status justified by detergent/ethanol sensitivity; 1 mark for segmented -ssRNA genome; 1 mark for explaining why packaged viral RNA-dependent RNA polymerase is required.\n\n### Solution L001-E002 (4 Marks)\n- **Host group:** T4 infects bacteria (*E. coli*); TMV infects plants (tobacco and related species).\n- **Capsid symmetry:** T4 has **complex** symmetry (icosahedral head + contractile helical tail); TMV has **helical** (rod-shaped) symmetry.\n- **Genomic nucleic acid:** T4 has a **dsDNA** genome; TMV has an **ssRNA** (+ssRNA) genome.\n- **Mode of entry:** T4 injects its DNA through the bacterial cell wall while leaving its protein capsid outside; TMV enters plant cells through mechanical wounds or insect vectors because it cannot penetrate intact cellulose cell walls.\n- **Rubric:** 1 mark per accurately contrasted criterion (4 marks total).\n\n### Solution L001-E003 (4 Marks)\n- **Reverse transcriptase:** Synthesizes viral dsDNA from the viral +ssRNA genome ($\\text{RNA} \\to \\text{cDNA} \\to \\text{dsDNA}$).\n- **Integrase:** Inserts the viral dsDNA into the host cell's chromosomal DNA to form a provirus.\n- **Protease:** Cleaves newly synthesized viral polyproteins into mature, functional structural proteins (including the p24 conical capsid) and enzymes during maturation.\n- **Effect of blocking integrase:** Viral dsDNA is formed by reverse transcriptase, but it cannot integrate into the host chromosome; stable provirus formation and sustained transcription of new viral genomes/mRNAs are prevented.\n- **Rubric:** 1 mark each for reverse transcriptase, integrase, and protease; 1 mark for accurate prediction of integrase inhibition.\n\n### Solution L001-E004 (4 Marks)\n- **Error 1 (Mosquitoes):** Mosquitoes do **not** transmit HIV. HIV cannot bind to or replicate inside mosquito cells, and mosquitoes inject saliva (not previously ingested blood) when biting.\n- **Error 2 (AIDS criteria):** Under CDC criteria for confirmed HIV infection, Stage 3 (AIDS) does **not** require both criteria simultaneously. It is diagnosed when **either** the $CD4^+$ T-cell count is $<200\\text{ cells/mm}^3$ (or $<14\\%$) even without symptoms, **or** an AIDS-defining opportunistic illness (such as *Pneumocystis* pneumonia) occurs regardless of $CD4^+$ count. Non-specific diarrhea alone is not an AIDS-defining criterion.\n- **Rubric:** 2 marks for refuting mosquito transmission with biological mechanism; 2 marks for accurately stating CDC's either/or Stage 3 (AIDS) diagnostic criteria.\n\n### Solution L001-E005 (4 Marks)\n- **(a) Testing & window period:** Antibody tests have a window period of roughly **23–90 days** because the immune system needs time to produce detectable anti-HIV antibodies; at 14 days post-exposure, an antibody test can yield a false negative. A **Nucleic Acid Test (NAT)** has the shortest window period (~10–33 days) because it detects viral RNA directly.\n- **(b) U=U scope & limits:** Sustained viral suppression (undetectable viral load on consistent ART) means **effectively zero risk of sexual HIV transmission**. Two key limits: (1) it does **not** prevent other STIs or pregnancy; (2) zero risk is **not** established for sharing needles/syringes or for breastfeeding (and stopping ART causes viral rebound).\n- **Rubric:** 1 mark for explaining antibody window period at day 14; 1 mark for identifying NAT as shortest window; 1 mark for exact sexual-transmission scope of U=U; 1 mark for stating two accurate limitations.",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 1: Acellular Life\n\n- **Virion basics:** Acellular, obligate intracellular parasite; **genome is either DNA or RNA** (never a dual DNA+RNA genome; trace non-genomic accessory RNAs such as host tRNA primers may be packaged in retroviruses) + **capsid** (capsomeres) + optional **lipid envelope**.\n- **Naked vs. Enveloped:** Enveloped viruses (HIV, Influenza) are sensitive to soap, alcohol, and drying; naked viruses (Poliovirus, Adenovirus, T4 phage) resist lipid solvents.\n- **Capsid shapes:** Helical (TMV, Influenza), Icosahedral (Poliovirus, Adenovirus, Herpesvirus), **Conical core** (HIV p24 core inside spherical envelope), Complex (T4 bacteriophage, Poxvirus).\n- **RNA virus mutation rate:** High, because viral RNA-dependent RNA polymerases and reverse transcriptase lack proofreading.\n- **HIV structure:** Enveloped retrovirus; **2 identical copies of +ssRNA**; **conical p24 capsid**; **gp120** (binds CD4) & **gp41** (fusion); enzymes: **reverse transcriptase** (RNA -> dsDNA), **integrase** (provirus), **protease** (maturation).\n- **HIV target:** Primarily **$CD4^+$ helper T lymphocytes** (also macrophages, dendritic cells).\n- **Transmission:** Unprotected sex (when not virally suppressed), contaminated needles/instruments, unscreened blood, mother-to-child (pregnancy/birth/breastfeeding). **NOT** by casual touch, sharing food, air, or mosquitoes.\n- **CDC Stage 3 (AIDS) criteria:** Confirmed HIV infection + **EITHER** $CD4^+$ T cells $<200\\text{ cells/mm}^3$ (or $<14\\%$) **OR** an AIDS-defining opportunistic illness (regardless of $CD4^+$ count).\n- **HIV testing window periods (CDC):** NAT (~10–33 days, detects HIV RNA) < 4th-gen Ag/Ab (~18–45 days lab, detects p24 + antibodies) < Antibody test (~23–90 days).\n- **U=U scope:** Sustained undetectable viral load on ART = **effectively zero risk of sexual HIV transmission**. Does **not** prevent other STIs/pregnancy; zero risk **not** established for needle sharing or breastfeeding.",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Obligate Intracellular Parasite aur Viral Genome:**\nVirus ke paas apna cell, ribosomes, ya ATP banane ka system nahi hota. Is liye cell ke bahar virus bilkul be-jaan (metabolically inert) rehta hai aur sirf zinda host cell ke andar us ki machinery istemal kar ke reproduce karta hai. Har virus ka **genome** (genetic material) ya toh sirf DNA hota hai ya sirf RNA—dono aik saath genome ke tor par nahi hote (haan, kuch retroviruses mein host ke chhote tRNA primers primer ke tor par zaroor mojood ho sakte hain).\n\n**2. Reverse Transcription aur HIV:**\nAam cells mein DNA se RNA banta hai. HIV aik **retrovirus** hai jis ka capsid **conical (cone-shaped)** hota hai. Is ka **reverse transcriptase** enzyme viral RNA se **viral DNA** banata hai (mRNA nahi). Phir **integrase** is viral DNA ko insani helper T cell ($CD4^+$ cell) ke chromosome mein jor deta hai (provirus), aur baad mein host ka RNA polymerase II is provirus se viral mRNA banata hai.\n\n**3. HIV Testing, AIDS (CDC Criteria), aur U=U:**\n- **Window period:** Exposure ke fauran baad antibody test negative aa sakta hai kyunke antibodies banne mein waqt lagta hai; **NAT test** sab se jaldi (10–33 din) viral RNA pakarta hai.\n- **AIDS:** Confirmed HIV ke saath **ya toh** $CD4^+$ T cells $200\\text{ cells/mm}^3$ se kam hon (chahe symptoms na hon), **ya** koi AIDS-defining opportunistic illness ho jaye (chahe $CD4^+$ count kuch bhi ho).\n- **U=U (Undetectable = Untransmittable):** Agar HIV-positive shakhs rozana ART dawai le kar apna viral load musalsal undetectable rakhe, toh **jinsi rabte (sex)** ke zariye HIV phailne ka khatra taqreeban zero ho jata hai. Lekin yeh doosre STIs se nahi bachata, aur sui (needle) share karne ya breastfeeding ke liye zero-risk sabit nahi hai.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Acellular:** Ghair-khuliyati (bina cell ke)\n- **Obligate intracellular parasite:** Lazmi andaroon-e-khuliya tufaili (jo sirf zinda cell ke andar active ho)\n- **Capsid:** Protein ka ghilaf jo viral genome ki hifazat karta hai\n- **Window period:** Exposure aur test mein virus zahir hone ke darmiyan ka waqfa\n- **Opportunistic illness:** Mauqa-parast bimaari (jo kamzor immune system ka faida uthaye)",
+  "flashcards": [
+    {
+      "q": "Why can a virus never carry out independent metabolism or protein synthesis outside a host cell?",
+      "a": "Virions are acellular and lack ribosomes, cytoplasm, and ATP-generating metabolic enzymes, so they must hijack host cell machinery."
+    },
+    {
+      "q": "How should you accurately state the nucleic acid composition of a virus?",
+      "a": "A virus's genome consists of either DNA or RNA—never a dual DNA+RNA genome—although certain virions package trace non-genomic accessory RNAs (such as host tRNA primers in retroviruses)."
+    },
+    {
+      "q": "How do enveloped and non-enveloped (naked) viruses differ in sensitivity to soap and alcohol, and why?",
+      "a": "Enveloped viruses are readily inactivated because soap and alcohol disrupt their outer lipid bilayer; naked viruses have a tough protein capsid and resist lipid solvents."
+    },
+    {
+      "q": "What determines the host range and tissue specificity of a virus?",
+      "a": "Specific molecular binding between viral attachment proteins (capsid proteins or envelope glycoproteins like gp120) and complementary host cell surface receptors."
+    },
+    {
+      "q": "Why must a negative-sense (-ssRNA) virus package RNA-dependent RNA polymerase inside its virion, whereas a non-retroviral +ssRNA virus does not need it for initial translation?",
+      "a": "Host ribosomes can translate +ssRNA directly as mRNA, whereas -ssRNA is complementary to mRNA and must first be transcribed into +mRNA by a viral RNA-dependent RNA polymerase."
+    },
+    {
+      "q": "Why do RNA viruses such as HIV and Influenza mutate much faster than dsDNA viruses?",
+      "a": "Viral RNA-dependent RNA polymerases and reverse transcriptase lack 3' to 5' proofreading activity, resulting in high replication error rates."
+    },
+    {
+      "q": "Contrast the capsid geometry, envelope status, and genome of Tobacco Mosaic Virus (TMV), T4 bacteriophage, and HIV.",
+      "a": "TMV: naked, helical capsid, +ssRNA. T4 bacteriophage: naked, complex (icosahedral head + contractile helical tail), dsDNA. HIV: enveloped, conical p24 capsid core, two identical copies of +ssRNA."
+    },
+    {
+      "q": "What are the distinct roles of HIV envelope glycoproteins gp120 and gp41?",
+      "a": "gp120 binds the host CD4 receptor (and co-receptor), while gp41 mediates fusion of the viral envelope with the host plasma membrane."
+    },
+    {
+      "q": "What exact product does HIV reverse transcriptase synthesize, and which enzyme makes viral mRNA later?",
+      "a": "Reverse transcriptase synthesizes viral dsDNA from the viral RNA template; host RNA polymerase II later transcribes viral mRNA from the integrated proviral DNA."
+    },
+    {
+      "q": "What is a provirus, and why does provirus formation make HIV hard to cure?",
+      "a": "A provirus is viral dsDNA integrated into the host chromosome by integrase; it can remain latent inside long-lived memory CD4+ T cells, evading immunity and standard drugs."
+    },
+    {
+      "q": "Under CDC criteria, what defines Stage 3 HIV infection (AIDS) in adults and adolescents?",
+      "a": "Confirmed HIV infection plus EITHER a CD4+ T-cell count <200 cells/mm^3 (or <14%) OR diagnosis of one or more AIDS-defining opportunistic illnesses regardless of CD4+ count."
+    },
+    {
+      "q": "Order the three main HIV test types from shortest to longest window period and state what each detects.",
+      "a": "1. NAT (~10-33 days, detects HIV RNA); 2. 4th-generation Ag/Ab test (~18-45 days lab, detects p24 antigen + antibodies); 3. Antibody test (~23-90 days, detects anti-HIV antibodies)."
+    },
+    {
+      "q": "State the exact scope and key limitations of Undetectable = Untransmittable (U=U).",
+      "a": "Sustained viral suppression (undetectable viral load on consistent ART) means effectively zero risk of sexual HIV transmission. It does NOT prevent other STIs or pregnancy, and zero risk is NOT established for needle/syringe sharing or breastfeeding."
+    },
+    {
+      "q": "Why are antibiotics like penicillin completely ineffective against viral infections?",
+      "a": "Antibiotics target bacterial structures such as peptidoglycan cell walls or 70S ribosomes, which viruses do not possess."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L001-E001",
+      "outcome_ids": [
+        "O1"
+      ],
+      "prompt": "A newly discovered human pathogen has no ribosomes, cannot grow on nutrient agar, is inactivated by 70% ethanol and detergent, and carries a segmented negative-sense ssRNA genome. (a) Classify this pathogen's cellular status, envelope status, and genomic nucleic acid type. (b) Explain why it must package its own polymerase inside the virion.",
+      "solution_markdown": "(a) It is an acellular virus (obligate intracellular parasite), enveloped (sensitive to lipid solvents/detergents), with a segmented negative-sense (-ssRNA) genome. (b) Host ribosomes only translate positive-sense mRNA; because -ssRNA is complementary to mRNA, the virion must carry its own RNA-dependent RNA polymerase to synthesize +mRNA upon entry.",
+      "rubric": [
+        {
+          "criterion": "Identifies pathogen as an acellular virus / obligate intracellular parasite",
+          "marks": 1
+        },
+        {
+          "criterion": "Deduces enveloped status from ethanol/detergent sensitivity",
+          "marks": 1
+        },
+        {
+          "criterion": "Identifies segmented -ssRNA genome correctly",
+          "marks": 1
+        },
+        {
+          "criterion": "Explains necessity of packaged RNA-dependent RNA polymerase for +mRNA synthesis",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L001-E002",
+      "outcome_ids": [
+        "O1"
+      ],
+      "prompt": "Compare a T4 bacteriophage and Tobacco Mosaic Virus (TMV) across four criteria: host group, capsid symmetry, genomic nucleic acid type, and primary mode of entry into the host.",
+      "solution_markdown": "Host group: T4 infects bacteria (E. coli); TMV infects plants. Capsid symmetry: T4 is complex (icosahedral head + contractile helical tail); TMV is helical (rod-shaped). Genomic nucleic acid: T4 has dsDNA; TMV has ssRNA. Entry: T4 injects DNA through the bacterial cell wall leaving the capsid outside; TMV enters through mechanical wounds or insect vectors.",
+      "rubric": [
+        {
+          "criterion": "Correctly contrasts host groups (bacteria vs. plants)",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly contrasts capsid symmetry (complex vs. helical)",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly contrasts genomic nucleic acid types (dsDNA vs. ssRNA)",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly contrasts entry mechanisms (injection vs. wounds/vectors)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L001-E003",
+      "outcome_ids": [
+        "O2"
+      ],
+      "prompt": "Trace the exact functional roles of the three HIV enzymes (reverse transcriptase, integrase, and protease) in sequence, and predict what happens to the viral life cycle if integrase is blocked by a drug.",
+      "solution_markdown": "1. Reverse transcriptase synthesizes viral dsDNA from the viral +ssRNA genome. 2. Integrase inserts the viral dsDNA into the host chromosome to form a provirus. 3. Protease cleaves viral polyproteins into functional structural proteins (including the conical p24 capsid) and enzymes during maturation. Blocking integrase prevents provirus insertion into host DNA, halting stable viral transcription and new virion production.",
+      "rubric": [
+        {
+          "criterion": "Accurately states role of reverse transcriptase (RNA to dsDNA)",
+          "marks": 1
+        },
+        {
+          "criterion": "Accurately states role of integrase (provirus integration)",
+          "marks": 1
+        },
+        {
+          "criterion": "Accurately states role of protease (polyprotein cleavage/maturation)",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly predicts consequence of integrase inhibition",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L001-E004",
+      "outcome_ids": [
+        "O2"
+      ],
+      "prompt": "A student claims that 'mosquitoes can spread HIV between people in the same hostel room, and a person living with HIV only meets AIDS criteria if they have both a CD4+ count under 200 cells/mm^3 and active diarrhea or pneumonia.' Identify the two biological errors in this statement and correct each using CDC criteria and biological reasoning.",
+      "solution_markdown": "Error 1: Mosquitoes do not transmit HIV because the virus cannot replicate in mosquito cells and mosquitoes inject saliva rather than previously ingested blood. Error 2: Under CDC criteria for confirmed HIV infection, Stage 3 (AIDS) does not require both criteria together; it is diagnosed when EITHER the CD4+ T-cell count is <200 cells/mm^3 (or <14%) even without symptoms, OR an AIDS-defining opportunistic illness (such as Pneumocystis pneumonia) occurs regardless of CD4+ count. Non-specific diarrhea alone does not define AIDS.",
+      "rubric": [
+        {
+          "criterion": "Refutes mosquito transmission with biological mechanism",
+          "marks": 2
+        },
+        {
+          "criterion": "Correctly states CDC either/or Stage 3 (AIDS) diagnostic criteria",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L001-E005",
+      "outcome_ids": [
+        "O2"
+      ],
+      "prompt": "(a) Explain why a rapid antibody test taken 14 days after a potential HIV exposure cannot rule out infection, and name which test type has the shortest window period. (b) State the exact scope and two key limitations of Undetectable = Untransmittable (U=U).",
+      "solution_markdown": "(a) Rapid antibody tests have a window period of roughly 23-90 days because detectable anti-HIV antibodies take weeks to develop; a negative result at day 14 may be a false negative. A Nucleic Acid Test (NAT) has the shortest window period (~10-33 days) because it detects HIV RNA directly. (b) U=U establishes that maintaining an undetectable viral load on consistent ART reduces the risk of sexual HIV transmission to effectively zero. Limitations: it does not prevent other STIs or pregnancy, and zero risk is not established for sharing needles/syringes or for breastfeeding.",
+      "rubric": [
+        {
+          "criterion": "Explains antibody test window period (~23-90 days) and why day 14 is inconclusive",
+          "marks": 1
+        },
+        {
+          "criterion": "Identifies NAT as having the shortest window period (~10-33 days)",
+          "marks": 1
+        },
+        {
+          "criterion": "States exact sexual-transmission scope of U=U with sustained viral suppression",
+          "marks": 1
+        },
+        {
+          "criterion": "States two valid limitations (other STIs/pregnancy; non-sexual routes like needles/breastfeeding)",
+          "marks": 1
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L001-Q001",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "Which structural combination is universally present in all complete, infectious virions?",
+      "option_a": "A dual genome of both DNA and RNA enclosed within a phospholipid bilayer",
+      "option_b": "A nucleic acid genome (either DNA or RNA) surrounded by a protein capsid",
+      "option_c": "A peptidoglycan cell wall surrounding a circular DNA chromosome",
+      "option_d": "70S ribosomes and a single-stranded RNA genome inside a lipid envelope",
+      "correct_option": "B",
+      "explanation": "B is correct because every virion consists at minimum of a nucleic acid genome (either DNA or RNA) enclosed in a protective protein capsid. A is wrong because a virus's genome is exclusively either DNA or RNA—never a dual DNA+RNA genome (even if trace non-genomic accessory RNAs such as host tRNA primers are packaged)—and many viruses lack a lipid envelope. C is wrong because peptidoglycan cell walls belong to bacteria. D is wrong because viruses lack ribosomes entirely.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q002",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "A virus is classified as an obligate intracellular parasite primarily because it:",
+      "option_a": "Lacks ribosomes and ATP-generating machinery needed for independent replication",
+      "option_b": "Cannot survive outside a host cell for more than a few seconds",
+      "option_c": "Always destroys its host cell immediately by lysis upon entry",
+      "option_d": "Requires a bacterial cell wall to synthesize its lipid envelope",
+      "correct_option": "A",
+      "explanation": "A is correct because viruses lack ribosomes, tRNAs, and metabolic enzymes, forcing them to hijack a living host cell to replicate. B is wrong because many naked viruses (e.g., TMV, Poliovirus) remain stable outside hosts for long periods. C is wrong because some viruses establish latent or lysogenic infections without immediate lysis. D is wrong because viral envelopes come from host lipid membranes, not bacterial cell walls.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q003",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "When treated with a mild detergent, Virus P loses all infectivity, whereas Virus Q remains fully infectious. Which structural difference best explains this observation?",
+      "option_a": "Virus P has a DNA genome, whereas Virus Q has an RNA genome",
+      "option_b": "Virus P has a helical capsid, whereas Virus Q has a complex capsid",
+      "option_c": "Virus P possesses a lipid envelope, whereas Virus Q is a non-enveloped (naked) virus",
+      "option_d": "Virus P infects bacteria, whereas Virus Q infects plants",
+      "correct_option": "C",
+      "explanation": "C is correct because detergents solubilize phospholipid bilayers, stripping the lipid envelope and embedded attachment spikes from enveloped viruses (Virus P), while naked protein capsids (Virus Q) resist detergent. A, B, and D do not explain differential sensitivity to lipid-disrupting detergents.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q004",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "Which of the following correctly pairs a virus with its capsid morphology and genomic nucleic acid type?",
+      "option_a": "Tobacco Mosaic Virus — icosahedral capsid, dsDNA",
+      "option_b": "T4 Bacteriophage — helical capsid, ssRNA",
+      "option_c": "Poliovirus — complex capsid, dsRNA",
+      "option_d": "Tobacco Mosaic Virus — helical capsid, ssRNA",
+      "correct_option": "D",
+      "explanation": "D is correct: TMV is a classic rod-shaped (helical) naked virus with a single-stranded RNA genome. A is wrong because TMV is helical with ssRNA, not icosahedral with dsDNA. B is wrong because T4 bacteriophage has a complex capsid and dsDNA. C is wrong because Poliovirus has an icosahedral capsid and +ssRNA.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q005",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "A newly isolated virus contains a single-stranded RNA genome that is complementary to viral mRNA (-ssRNA). What must this virion carry inside its capsid to initiate infection?",
+      "option_a": "Host 80S ribosomes",
+      "option_b": "RNA-dependent RNA polymerase",
+      "option_c": "DNA ligase",
+      "option_d": "Restriction endonuclease",
+      "correct_option": "B",
+      "explanation": "B is correct because host cells lack an enzyme that synthesizes mRNA from an RNA template, and host ribosomes cannot translate negative-sense RNA directly; the virus must package its own RNA-dependent RNA polymerase. A is wrong because viruses do not package host ribosomes. C and D act on DNA rather than transcribing -ssRNA into +mRNA.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q006",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "What is the primary molecular basis for why Poliovirus infects human intestinal and motor neuron cells but cannot infect tobacco leaf cells?",
+      "option_a": "Tobacco cells lack ATP for viral assembly",
+      "option_b": "Plant cells do not use the universal genetic code",
+      "option_c": "Poliovirus capsid proteins bind only to specific human cell surface receptors absent on tobacco cells",
+      "option_d": "Poliovirus is a dsDNA virus that requires a mammalian nuclear membrane to replicate",
+      "correct_option": "C",
+      "explanation": "C is correct because viral host range and tissue tropism depend on specific recognition between viral attachment proteins and host cell surface receptors. A and B are biologically false (plants produce ATP and use the universal genetic code). D is wrong because Poliovirus is a +ssRNA virus that replicates in the cytoplasm.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q007",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "Which statement accurately describes the protein subunits that assemble to form a viral capsid?",
+      "option_a": "They are called capsomeres and are encoded by the viral genome",
+      "option_b": "They are called peplomers and are always encoded by host DNA",
+      "option_c": "They are called plasmids and carry antibiotic resistance genes",
+      "option_d": "They are called histones and wind viral RNA into nucleosomes",
+      "correct_option": "A",
+      "explanation": "A is correct: capsomeres are repeating protein subunits encoded by viral genes that self-assemble into the capsid. B is wrong because peplomers are envelope spikes, and viral proteins are encoded by viral genes (translated by host ribosomes). C is wrong because plasmids are extrachromosomal bacterial DNA. D is wrong because histones are eukaryotic nuclear proteins.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q008",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "Why do RNA viruses generally exhibit higher mutation rates than double-stranded DNA viruses?",
+      "option_a": "RNA viruses replicate inside the host nucleus where UV damage is highest",
+      "option_b": "RNA contains thymine, which spontaneously deaminates faster than uracil",
+      "option_c": "RNA viruses cannot infect eukaryotic cells with repair enzymes",
+      "option_d": "Viral RNA polymerases and reverse transcriptase generally lack proofreading activity",
+      "correct_option": "D",
+      "explanation": "D is correct because viral RNA-dependent RNA polymerases and reverse transcriptase lack 3' to 5' exonuclease proofreading, leaving base-pairing errors uncorrected. A is wrong because most RNA viruses replicate in the cytoplasm. B is wrong because RNA contains uracil, not thymine. C is wrong because many RNA viruses infect eukaryotes.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q009",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "A student examines an electron micrograph of a non-enveloped virus showing a polyhedral head, a collar, a contractile sheath, a base plate, and six tail fibers. This virus is best classified as:",
+      "option_a": "A helical plant virus",
+      "option_b": "An enveloped retrovirus",
+      "option_c": "A complex bacteriophage",
+      "option_d": "A naked icosahedral animal virus",
+      "correct_option": "C",
+      "explanation": "C is correct because the combination of an icosahedral head and a contractile helical tail with tail fibers is the hallmark of a complex bacteriophage (such as T4). A, B, and D lack this head-and-tail architecture.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q010",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "Which of the following human diseases is caused by a double-stranded RNA (dsRNA) virus?",
+      "option_a": "Rotavirus gastroenteritis",
+      "option_b": "AIDS",
+      "option_c": "Poliomyelitis",
+      "option_d": "Influenza",
+      "correct_option": "A",
+      "explanation": "A is correct: Rotavirus (family Reoviridae) has a segmented double-stranded RNA (dsRNA) genome. B is wrong because HIV is a +ssRNA retrovirus. C is wrong because Poliovirus is a +ssRNA virus. D is wrong because Influenza is a segmented -ssRNA virus.",
+      "difficulty": "Hard",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q011",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "How does a typical enveloped animal virus acquire its phospholipid bilayer envelope?",
+      "option_a": "By synthesizing phospholipids de novo using viral fatty acid synthase",
+      "option_b": "By absorbing free lipids from human blood plasma outside the cell",
+      "option_c": "By digesting a bacterial cell wall during co-infection",
+      "option_d": "By budding through a host cell membrane (such as the plasma membrane or ER/Golgi)",
+      "correct_option": "D",
+      "explanation": "D is correct because enveloped viruses wrap themselves in a portion of the host's lipid membrane (pre-inserted with viral glycoproteins) as they bud out of the cell. A is wrong because viruses lack lipid-synthesis enzymes. B and C are biologically inaccurate.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q012",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "If purified genomic RNA from a non-retroviral positive-sense (+ssRNA) virus such as Poliovirus is microinjected directly into the cytoplasm of a permissive host cell (bypassing the capsid), what is the expected outcome?",
+      "option_a": "No viral proteins are made because viral DNA must first integrate into the host nucleus",
+      "option_b": "Host ribosomes immediately translate the +ssRNA into viral proteins, initiating replication",
+      "option_c": "Host enzymes convert the viral RNA into peptidoglycan",
+      "option_d": "Replication fails because all +ssRNA viruses require reverse transcriptase to synthesize viral DNA before gene expression",
+      "correct_option": "B",
+      "explanation": "B is correct because non-retroviral +ssRNA (like Poliovirus RNA) functions directly as mRNA; once inside the cytoplasm, host ribosomes immediately translate it to produce viral proteins, including viral RNA-dependent RNA polymerase. A is wrong because Poliovirus replicates entirely in the cytoplasm without nuclear DNA integration. C is wrong because peptidoglycan is a bacterial cell-wall polymer. D is wrong because reverse transcriptase—which synthesizes viral DNA (not mRNA) from an RNA template—is required by retroviruses like HIV, whereas non-retroviral +ssRNA viruses like Poliovirus do not use reverse transcription.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q013",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Which description accurately characterizes the genome and mature capsid core of Human Immunodeficiency Virus (HIV)?",
+      "option_a": "One circular double-stranded DNA genome inside a naked icosahedral capsid",
+      "option_b": "Eight segments of negative-sense ssRNA inside a helical nucleocapsid",
+      "option_c": "Two identical copies of positive-sense ssRNA inside a conical p24 capsid core surrounded by a lipid envelope",
+      "option_d": "One linear double-stranded RNA genome inside a complex head-and-tail capsid",
+      "correct_option": "C",
+      "explanation": "C is correct: HIV is an enveloped retrovirus with a diploid genome (two identical copies of +ssRNA) enclosed within a conical p24 capsid core. A describes DNA viruses/prokaryotes rather than HIV. B describes Influenza virus. D mixes dsRNA genomes with tailed bacteriophage morphology.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L001-Q014",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Which HIV surface glycoprotein specifically recognizes and binds to the CD4 receptor on human helper T lymphocytes?",
+      "option_a": "gp120",
+      "option_b": "gp41",
+      "option_c": "Reverse transcriptase",
+      "option_d": "Capsid protein p24",
+      "correct_option": "A",
+      "explanation": "A is correct: gp120 is the outer envelope glycoprotein that binds CD4 (and a co-receptor such as CCR5/CXCR4). B is wrong because gp41 is the transmembrane glycoprotein that mediates membrane fusion after gp120 binding. C is an internal enzyme. D forms the internal conical capsid core.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q015",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "During the HIV replication cycle, what is the direct molecular product of the enzyme reverse transcriptase?",
+      "option_a": "Mature viral capsid proteins cleaved from a polyprotein",
+      "option_b": "Viral mRNA transcribed from the integrated provirus",
+      "option_c": "Host CD4 receptor proteins",
+      "option_d": "Double-stranded viral DNA synthesized from the viral RNA template",
+      "correct_option": "D",
+      "explanation": "D is correct: reverse transcriptase synthesizes complementary DNA (cDNA) from viral ssRNA and converts it into double-stranded viral DNA. A is performed by HIV protease. B is carried out by host RNA polymerase II after provirus integration. C is encoded by host genes.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q016",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "An experimental antiretroviral drug selectively inhibits HIV integrase. At which step will the HIV replication cycle be arrested?",
+      "option_a": "Attachment of gp120 to the CD4 receptor",
+      "option_b": "Conversion of viral RNA into double-stranded DNA",
+      "option_c": "Insertion of viral double-stranded DNA into the host cell's chromosomal DNA",
+      "option_d": "Budding of immature virions from the host plasma membrane",
+      "correct_option": "C",
+      "explanation": "C is correct because integrase catalyzes the insertion of viral dsDNA into the host chromosome to form a provirus. A is blocked by entry/attachment inhibitors. B is blocked by reverse transcriptase inhibitors. D occurs later in the cycle after transcription and translation.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L001-Q017",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "If HIV protease is completely inhibited in an infected CD4+ T cell, what is the immediate consequence?",
+      "option_a": "Viral RNA cannot be reverse-transcribed into DNA",
+      "option_b": "New virions bud from the cell but remain immature and non-infectious because viral polyproteins are not cleaved",
+      "option_c": "The host cell immediately regenerates its CD4 receptors",
+      "option_d": "The integrated provirus is excised from the host chromosome",
+      "correct_option": "B",
+      "explanation": "B is correct: HIV protease cleaves long viral polyprotein precursors into functional structural proteins and enzymes; without cleavage, budding particles fail to form mature conical cores and cannot infect new cells. A results from reverse transcriptase inhibition. C and D do not occur upon protease inhibition.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q018",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Which of the following is NOT a recognized mode of HIV transmission?",
+      "option_a": "Transfusion of unscreened HIV-contaminated blood",
+      "option_b": "Sharing contaminated intravenous needles or unsterilized surgical instruments",
+      "option_c": "Vertical transmission from an untreated HIV-positive mother to her infant during childbirth or breastfeeding",
+      "option_d": "Sharing drinking glasses, utensils, or a classroom desk with an HIV-positive person",
+      "correct_option": "D",
+      "explanation": "D is correct (i.e., NOT a mode of transmission) because HIV is not transmitted through saliva on utensils or casual surface contact. A, B, and C are all established, verified modes of HIV transmission.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L001-Q019",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Why does progressive destruction of CD4+ helper T lymphocytes by HIV cripple both cell-mediated and antibody-mediated (humoral) immunity?",
+      "option_a": "Helper T cells release cytokines required to activate both B cells and cytotoxic T cells",
+      "option_b": "Helper T cells are the cells that directly secrete all antibodies into blood plasma",
+      "option_c": "Helper T cells are responsible for producing red blood cells in the bone marrow",
+      "option_d": "Helper T cells form the physical skin barrier against pathogens",
+      "correct_option": "A",
+      "explanation": "A is correct because CD4+ helper T cells coordinate adaptive immunity by secreting cytokines (such as IL-2) needed to stimulate B-cell differentiation into plasma cells and to activate cytotoxic (CD8+) T cells. B is wrong because plasma cells (derived from B cells) secrete antibodies. C and D are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q020",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Under CDC diagnostic criteria for adults and adolescents with confirmed HIV infection, which condition establishes a Stage 3 (AIDS) diagnosis?",
+      "option_a": "Flu-like fever and sore throat occurring 3 weeks after initial HIV exposure",
+      "option_b": "A CD4+ T-cell count below 200 cells/mm^3 only if accompanied by chronic diarrhea and weight loss",
+      "option_c": "Either a CD4+ T-cell count below 200 cells/mm^3 (or <14%) OR an AIDS-defining opportunistic illness regardless of CD4+ count",
+      "option_d": "Any reactive HIV screening test, regardless of CD4+ count or clinical status",
+      "correct_option": "C",
+      "explanation": "C is correct: under CDC criteria for adults and adolescents with confirmed HIV infection, Stage 3 (AIDS) is diagnosed when EITHER the CD4+ T-cell count falls below 200 cells/mm^3 (or CD4+ percentage <14% of total lymphocytes)—even without overt symptoms—OR the person develops an AIDS-defining opportunistic illness (such as Pneumocystis jirovecii pneumonia or Kaposi's sarcoma) regardless of CD4+ count. A describes Stage 1 (acute HIV infection). B is wrong because both low CD4+ and symptoms are NOT required simultaneously, and non-specific diarrhea alone is not an AIDS-defining illness. D is wrong because confirmed HIV infection alone does not equate to AIDS.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L001-Q021",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "During the clinical latency (chronic) stage of untreated HIV infection, which statement is true?",
+      "option_a": "The virus is completely absent from the bloodstream and cannot be transmitted",
+      "option_b": "The person may have few or no symptoms, yet viral replication and gradual CD4+ T-cell decline continue and transmission remains possible",
+      "option_c": "Antibodies against HIV disappear permanently from the blood",
+      "option_d": "The person is immune to all opportunistic infections for life",
+      "correct_option": "B",
+      "explanation": "B is correct: during untreated clinical latency, HIV continues low-level replication, slowly depleting CD4+ T cells while the person remains capable of transmitting the virus. A is wrong because viral particles remain present in untreated individuals. C is wrong because anti-HIV antibodies persist. D is wrong because untreated infection eventually progresses to Stage 3 (AIDS).",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L001-Q022",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Why does standard combination antiretroviral therapy (ART) use multiple drugs targeting different steps of the HIV life cycle rather than a single drug?",
+      "option_a": "Because HIV has a high mutation rate due to error-prone reverse transcriptase, making resistance to a single drug likely",
+      "option_b": "Because HIV is a bacterium that forms endospores",
+      "option_c": "Because a single drug cannot cross the human digestive tract",
+      "option_d": "Because HIV replicates exclusively inside red blood cells",
+      "correct_option": "A",
+      "explanation": "A is correct: error-prone reverse transcription generates frequent mutations, so monotherapy quickly selects for drug-resistant HIV strains; combining drugs hitting multiple steps (e.g., reverse transcriptase + integrase) suppresses resistance. B, C, and D are factually incorrect.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L001-Q023",
+      "outcome_ids": [
+        "O1"
+      ],
+      "stem": "Which sequence correctly represents the flow of genetic information during the replication of a retrovirus like HIV inside a host cell?",
+      "option_a": "DNA -> RNA -> Protein",
+      "option_b": "Protein -> RNA -> DNA",
+      "option_c": "RNA -> DNA -> RNA -> Protein",
+      "option_d": "RNA -> Protein -> DNA",
+      "correct_option": "C",
+      "explanation": "C is correct: HIV's ssRNA is reverse-transcribed into dsDNA, which integrates as a provirus and is then transcribed by host RNA polymerase II into viral mRNA/genomic RNA, which is translated into viral proteins. A omits reverse transcription. B and D falsely show genetic information flowing from protein back to nucleic acid.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L001-Q024",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Which public health measure directly prevents blood-borne transmission of HIV in clinical and community settings?",
+      "option_a": "Vaccinating all newborns with the BCG vaccine",
+      "option_b": "Distributing mosquito nets in urban areas",
+      "option_c": "Isolating HIV-positive students from shared classrooms",
+      "option_d": "Using sterile single-use syringes and screening all donated blood before transfusion",
+      "correct_option": "D",
+      "explanation": "D is correct because sterile single-use needles and mandatory blood-bank screening directly block parenteral (blood-borne) HIV transmission. A is wrong because BCG targets tuberculosis, not HIV. B is wrong because mosquitoes do not transmit HIV. C is wrong because HIV is not transmitted by casual classroom contact.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L001-Q025",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "A person takes a rapid HIV antibody test 15 days after a suspected high-risk exposure and receives a negative result. Which interpretation is most accurate under CDC testing guidance?",
+      "option_a": "HIV infection is permanently ruled out because antibodies appear within 24 hours of exposure",
+      "option_b": "The result is inconclusive because 15 days falls inside the antibody test window period (~23-90 days); follow-up testing or an earlier NAT/4th-generation test is needed",
+      "option_c": "The person definitely has Stage 3 AIDS because antibodies disappear immediately after infection",
+      "option_d": "A rapid antibody test detects HIV RNA directly, so a negative result at day 15 is 100% definitive",
+      "correct_option": "B",
+      "explanation": "B is correct because antibody tests have an approximate window period of 23-90 days; at day 15, detectable antibodies have usually not yet developed, whereas a Nucleic Acid Test (NAT, ~10-33 days) or a laboratory 4th-generation antigen/antibody test (~18-45 days) detects infection earlier, and retesting after the window period is required to rule out infection. A is wrong because antibodies do not reach detectable levels within 24 hours. C is wrong because anti-HIV antibodies do not vanish at day 15 and AIDS does not develop in 15 days. D is wrong because NAT—not an antibody test—detects HIV RNA directly.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T3"
+      ]
+    },
+    {
+      "id": "L001-Q026",
+      "outcome_ids": [
+        "O2"
+      ],
+      "stem": "Which statement accurately captures the scope and limitations of Undetectable = Untransmittable (U=U) for a person living with HIV?",
+      "option_a": "Maintaining an undetectable viral load on consistent ART means effectively zero risk of sexual HIV transmission, but it does not prevent other STIs and zero risk is not established for needle sharing or breastfeeding",
+      "option_b": "Achieving an undetectable viral load once permanently cures HIV, allowing the person to stop ART without viral rebound",
+      "option_c": "An undetectable viral load eliminates transmission of all sexually transmitted infections, including syphilis and gonorrhea",
+      "option_d": "U=U applies only to mosquito bites and casual contact, not to sexual transmission",
+      "correct_option": "A",
+      "explanation": "A is correct: sustained viral suppression (undetectable viral load on ongoing ART) reduces the risk of sexual HIV transmission to effectively zero, while condoms remain necessary to prevent other STIs/pregnancy and sterile needles/clinical feeding guidance remain necessary because zero risk is not established for needle sharing or breastfeeding. B is wrong because latent proviruses persist and stopping ART causes viral rebound. C is wrong because ART targets HIV specifically, not bacterial STIs. D is wrong because casual contact and mosquitoes never transmit HIV anyway, whereas U=U specifically addresses sexual transmission.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 1: Acellular Life (Outcomes 1.1 and 1.2; exact PDF page number pending full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification",
+      "title": "OpenStax Biology 2e — Chapter 21: Viruses (Sections 21.1–21.3)",
+      "locator": "Sections 21.1 (Morphology & Classification) and 21.2 (Virus Infections and Hosts)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+      "title": "World Health Organization (WHO) — HIV and AIDS Fact Sheet",
+      "locator": "Transmission, Signs and Symptoms, Prevention, Viral Suppression, and Treatment sections",
+      "role": "clinical_guideline",
+      "checked_on": null
+    },
+    {
+      "id": "T3",
+      "url": "https://www.cdc.gov/hiv/about/index.html",
+      "title": "Centers for Disease Control and Prevention (CDC) — About HIV, HIV Testing, and Treatment as Prevention (U=U)",
+      "locator": "Stages of HIV (Stage 3/AIDS criteria), HIV Testing Window Periods, and Viral Suppression / U=U",
+      "role": "clinical_guideline",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locator for Unit 1 (Outcomes 1.1 and 1.2) inside S3 requires direct full-PDF inspection.",
+    "External teaching/clinical references T1, T2, and T3 were not live-browsed in this turn (checked_on is null); verify URLs and latest CDC/WHO numeric window-period and U=U wording during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor.",
+    "Clinical descriptions of CDC Stage 3 (AIDS) criteria, HIV testing window periods, and U=U scope require qualified medical/faculty review before publication."
+  ],
+  "publication_status": "review_required"
+}

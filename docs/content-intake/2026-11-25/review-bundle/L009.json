@@ -1,0 +1,796 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L009",
+  "unit_number": 9,
+  "title": "Unit 9: Support and Movement",
+  "outcome_ids": [
+    "O35",
+    "O36",
+    "O37",
+    "O38",
+    "O39",
+    "O40",
+    "O41"
+  ],
+  "prerequisites": [
+    "Structure of globular and fibrous proteins (especially collagen, actin, and myosin) from Unit 3.",
+    "Role of smooth endoplasmic reticulum in Ca2+ storage and mitochondria in aerobic ATP production (Units 2 and 4).",
+    "Action potential propagation and chemical synaptic transmission (acetylcholine exocytosis and acetylcholinesterase) from Unit 5."
+  ],
+  "objectives": [
+    "Describe the cellular and extracellular-matrix composition of cartilage, bone, and muscle tissues (O35).",
+    "Explain the histological organization, vascularity, cell types (chondrocytes, osteoblasts, osteocytes, osteoclasts), and physiological functions of cartilage and bone (O36).",
+    "Compare smooth, cardiac, and skeletal muscle tissues across striations, cell shape, nuclei, control, myogenicity, intercalated discs, and fatigue resistance (O37).",
+    "Explain the hierarchical ultrastructure of skeletal muscle from epimysium and T-tubule/SR triads down to sarcomere bands (A-band, I-band, H-zone, Z-line, M-line) and contractile/regulatory proteins (O38).",
+    "Trace excitation-contraction coupling, the sliding filament cross-bridge cycle, ATP's dual role in detachment and cocking (explaining rigor mortis), and muscle relaxation (O39).",
+    "Classify human joints structurally (fibrous, cartilaginous, synovial) and functionally (synarthroses, amphiarthroses, diarthroses), including the six synovial subtypes (O40).",
+    "Define arthritis and distinguish the underlying biological mechanisms of osteoarthritis, rheumatoid arthritis, and gouty arthritis (O41)."
+  ],
+  "notes_markdown": "# Unit 9: Support and Movement\n\n## 1. Cartilage, Bone, and Muscle Overview (Outcome O35)\n\nHuman posture, organ protection, and locomotion depend on three integrated musculoskeletal tissues:\n- **Cartilage:** A resilient, semi-rigid, flexible connective tissue built from living cells (**chondrocytes**) embedded in a rubbery collagen- and proteoglycan-rich matrix. It cushions joints, shapes flexible structures (ears, nose, trachea), and forms the embryonic skeletal template.\n- **Bone (Osseous Tissue):** A rigid, mineralized, metabolically dynamic connective tissue composed of bone cells embedded in an organic collagen framework hardened by inorganic calcium-phosphate crystals (**hydroxyapatite**). Bones serve as rigid levers against which muscles pull.\n- **Muscle Tissue:** Excitable, contractile tissue composed of elongated cells (**muscle fibers**) packed with overlapping **actin** and **myosin** myofilaments that convert chemical energy (ATP) into mechanical pulling force. *Key biomechanical rule:* Muscles can **generate pulling tension** when contracting; they can never push—which is why limb movements rely on **antagonistic pairs** (e.g., biceps flexing and triceps extending the elbow).\n\n---\n\n## 2. Characteristics and Functions of Cartilage and Bone (Outcome O36)\n\n### A. Cartilage: Structure, Subtypes, and Why It Heals Slowly\nCartilage consists of matrix-secreting **chondroblasts** that mature into **chondrocytes** housed inside small fluid-filled cavities called **lacunae** within a firm, gel-like ground substance rich in **chondroitin sulfate** and protein fibers. Most cartilage is surrounded by a fibrous sheath called the **perichondrium**.\n\n**Crucial physiological properties:** Mature cartilage is **avascular** (contains **no blood vessels**) and **aneural** (contains **no nerves**). Chondrocytes receive oxygen and nutrients solely by slow **diffusion** through the dense matrix from perichondrial vessels or synovial fluid. *Consequence:* Torn cartilage (such as a knee meniscus) repairs extremely slowly or fails to regenerate completely.\n\n| Cartilage Subtype | Matrix Fiber Composition | Key Locations | Primary Function |\n|---|---|---|---|\n| **Hyaline Cartilage** *(most abundant)* | Fine, uniform type II collagen fibrils (glassy appearance) | **Articular ends of long bones**, nose tip, **tracheal and bronchial rings**, costal cartilages (ribs to sternum), fetal skeleton | Reduces joint friction, keeps airways patent, provides smooth template for endochondral ossification |\n| **Elastic Cartilage** | Dense branching network of **elastic fibers** + collagen | External ear (**pinna**), **epiglottis**, auditory (Eustachian) tube | Maintains shape while permitting repeated flexible bending |\n| **Fibrocartilage** | Thick, densely packed bundles of **type I collagen** *(lacks perichondrium)* | **Outer annulus fibrosus of intervertebral discs**, **pubic symphysis**, **knee menisci** | Absorbs heavy compressive shock and resists high tensile tearing |\n\n### B. Bone: Dual-Phase Matrix, Cells, Architecture, and Functions\nBone combines **tensile flexibility** with **compressive rigidity** through a two-phase extracellular matrix:\n- **Organic Matrix (~30–35%, Osteoid):** Predominantly **type I collagen fibers** plus proteoglycans; prevents bone from shattering like chalk. *(Removing minerals with dilute acid leaves a rubbery, bendable bone.)*\n- **Inorganic Mineral Matrix (~65–70%):** Predominantly crystalline **hydroxyapatite** ($\\text{Ca}_{10}(\\text{PO}_4)_6(\\text{OH})_2$); resists compression and weight bearing. *(Burning away organic collagen leaves a brittle, crumbly bone.)*\n\n**Living Bone Cells & Dynamic Remodeling:** Unlike avascular cartilage, bone is **richly vascularized and innervated**, allowing rapid fracture repair and continuous lifelong remodeling:\n1. **Osteoblasts** (*bone builders*): Secrete organic osteoid and initiate calcium-phosphate mineralization.\n2. **Osteocytes** (*bone maintainers*): Mature osteoblasts trapped inside **lacunae**; extend fine cytoplasmic processes through microscopic channels called **canaliculi** to exchange nutrients/wastes and sense mechanical stress.\n3. **Osteoclasts** (*bone resorbers*): Large, **multinucleated** cells derived from the monocyte/macrophage lineage that secrete acid ($\\text{H}^+$) and proteolytic enzymes to dissolve old or damaged bone and release $\\text{Ca}^{2+}$ into blood.\n\n**Compact vs. Spongy Bone Architecture:**\n- **Compact (Cortical) Bone:** Dense outer shaft (**diaphysis**) of long bones, built from tightly packed cylindrical weight-bearing columns called **osteons (Haversian systems)**. Each osteon contains concentric rings of calcified matrix (**lamellae**) surrounding a central **Haversian canal** (housing blood vessels and nerves). Transverse **Volkmann's (perforating) canals** link adjacent Haversian canals with the outer **periosteum**.\n- **Spongy (Cancellous) Bone:** Found in expanded bone ends (**epiphyses**) and flat bones; composed of lightweight honeycomb struts called **trabeculae** (lacking true osteons) aligned along mechanical stress lines. Spaces between trabeculae house **red bone marrow**.\n\n**Five Core Functions of Bone:** (1) Rigid structural support; (2) Protection of vital organs (cranium, vertebral canal, thoracic rib cage); (3) Mechanical lever system for skeletal muscle movement; (4) Mineral homeostasis reservoir (stores ~99% of body $\\text{Ca}^{2+}$ and ~85% of $\\text{PO}_4^{3-}$); (5) **Hematopoiesis** (blood-cell production in **red marrow**) and triglyceride energy storage (**yellow marrow** in adult long-bone medullary cavities).\n\n---\n\n## 3. Comparison of Smooth, Cardiac, and Skeletal Muscles (Outcome O37)\n\n| Characteristic | Skeletal Muscle | Cardiac Muscle | Smooth (Visceral) Muscle |\n|---|---|---|---|---|\n| **Primary Location** | Attached to skeleton via **tendons** | Walls of the **heart (myocardium)** only | Walls of hollow internal organs (GI tract, blood vessels, uterus, bronchi, bladder, iris) |\n| **Cell Shape** | Long, cylindrical, **unbranched** fibers | Short, cylindrical, **branched** fibers | **Spindle-shaped (fusiform)**, unbranched cells |\n| **Nuclei** | **Multinucleated**; nuclei pushed to **periphery** just beneath sarcolemma | Usually **1 (occasionally 2) central** nucleus | **Single central** nucleus |\n| **Striations (Sarcomeres)** | **Present** (prominent light/dark bands) | **Present** (regular sarcomeres) | **Absent** (actin/myosin anchored to dense bodies; no sarcomeres) |\n| **Intercalated Discs** | Absent | **Present** (desmosomes for strength + **gap junctions** for rapid electrical coupling) | Absent (visceral single-unit smooth muscle has gap junctions, not intercalated discs) |\n| **Nervous Control** | **Voluntary** (somatic nervous system; requires neural AP) | **Involuntary** (**myogenic** via SA node; modulated by autonomic nervous system) | **Involuntary** (autonomic nerves, hormones, local stretch) |\n| **Contraction Speed & Fatigue** | **Fast**, powerful; fatigues relatively rapidly | **Intermediate**, rhythmic; **highly fatigue-resistant** (abundant mitochondria + myoglobin) | **Slow**, sustained, energy-efficient; **highly fatigue-resistant** |\n\n---\n\n## 4. Ultrastructure of Skeletal Muscle (Outcome O38)\n\n### A. Macroscopic-to-Microscopic Packaging Hierarchy\n1. **Whole Muscle:** Wrapped in dense outer connective tissue (**epimysium**), which merges into **tendons** (joining **muscle to bone**).\n2. **Fascicles:** Bundles of muscle fibers wrapped in **perimysium**.\n3. **Muscle Fiber (Muscle Cell / Myocyte):** Wrapped in delicate **endomysium**. Specialized terminology:\n   - **Sarcolemma:** Excitable plasma membrane.\n   - **Sarcoplasm:** Cytoplasm packed with glycogen granules and oxygen-binding **myoglobin**.\n   - **Transverse (T) Tubules:** Deep tubular invaginations of the sarcolemma conducting action potentials rapidly into the cell interior.\n   - **Sarcoplasmic Reticulum (SR):** Modified smooth ER enveloping each myofibril; stores and releases **$\\text{Ca}^{2+}$**. One T-tubule flanked by two expanded SR **terminal cisternae** forms a **triad**.\n4. **Myofibrils:** Cylindrical contractile rods filling ~80% of fiber volume, partitioned end-to-end into repeating functional units called **sarcomeres**.\n\n### B. The Sarcomere: Functional Unit of Contraction\nA **sarcomere** extends from one **Z-line (Z-disc)** to the next **Z-line** (~$2.0\\text{–}2.6\\text{ }\\mu\\text{m}$ at rest):\n- **Thick Filaments (Myosin):** Bundled myosin II molecules anchored at the central **M-line**. Each myosin globular head contains two vital sites: an **actin-binding site** and an **ATP-binding / ATPase catalytic site**.\n- **Thin Filaments (Actin + Regulatory Proteins):** Anchored to the **Z-lines** and extending inward toward the M-line. Composed of:\n  1. **F-actin:** Two twisted helical strands of globular **G-actin** beads, each bearing a myosin-binding site.\n  2. **Tropomyosin:** Long rod-shaped protein winding along the actin groove; **physically blocks myosin-binding sites on actin** in a relaxed muscle.\n  3. **Troponin:** Three-subunit globular regulatory complex attached to tropomyosin (**TnC** binds $\\text{Ca}^{2+}$, **TnI** inhibits actin-myosin interaction, **TnT** anchors to tropomyosin).\n- *(Elastic structural note: Giant elastic **titin** filaments tether thick myosin filaments to Z-lines, keeping thick filaments centered and supplying passive recoil.)*\n\n### C. Sarcomere Banding Pattern — What Changes During Contraction?\n| Sarcomere Region | Filament Composition | Behavior During Contraction |\n|---|---|---|\n| **A-band (Dark / Anisotropic)** | Full length of **thick (myosin)** filaments (including overlapping ends of thin filaments) | **LENGTH REMAINS CONSTANT** |\n| **I-band (Light / Isotropic)** | **Thin (actin) filaments ONLY** (bisected by Z-line) | **SHORTENS** |\n| **H-zone (Hensen's zone)** | Central lighter strip of A-band with **thick (myosin) filaments ONLY** (bisected by M-line) | **NARROWS / DISAPPEARS** at full contraction |\n| **Zone of Overlap** | Region where thick and thin filaments interdigitate | **WIDENS** |\n| **Sarcomere (Z-line to Z-line)** | Entire functional contractile unit | **SHORTENS** (Z-lines move closer to M-line) |\n\n*Fundamental rule of the sliding filament model:* **Neither actin filaments nor myosin filaments shorten individually**—thin filaments slide past thick filaments toward the M-line!\n\n---\n\n## 5. Mechanism of Skeletal Muscle Contraction (Outcome O39)\n\nSkeletal muscle contraction follows the **Sliding Filament Theory** (H. E. Huxley & J. Hanson; A. F. Huxley & R. Niedergerke, 1954), coupled to neural excitation:\n\n```mermaid\nflowchart TD\n  A[\"1. Neuromuscular Junction: Motor neuron AP triggers Ca2+ influx -> Acetylcholine exocytosis\"] --> B[\"2. Excitation: ACh binds sarcolemma receptors -> Sarcolemmal AP dives down T-tubules\"]\n  B --> C[\"3. Ca2+ Release: T-tubule voltage sensors open SR terminal cisternae -> Ca2+ floods sarcoplasm\"]\n  C --> D[\"4. Unblocking Actin: Ca2+ binds Troponin TnC -> Tropomyosin shifts -> Exposes Myosin-binding sites on Actin\"]\n  D --> E[\"5. Cross-Bridge & Power Stroke: Energized Myosin-ADP-Pi binds Actin -> Pi & ADP release -> Myosin pivots, pulling Thin Filaments toward M-line\"]\n  E --> F[\"6. Detachment & Cocking: NEW ATP binds Myosin to DETACH from Actin -> ATP hydrolysis to ADP + Pi re-cocks Myosin head\"]\n  F --> G[\"7. Relaxation: ACh degraded by AChE -> SERCA pump actively pumps Ca2+ back into SR using ATP -> Tropomyosin re-covers Actin\"]\n```\n\n### Key Mechanistic Details\n1. **Exact Dual Role of ATP in the Cross-Bridge Cycle:**\n   - **Binding of a NEW ATP molecule** (prior to hydrolysis) breaks the actomyosin cross-bridge (**detachment**).\n   - **Hydrolysis of ATP ($\\text{ATP} \\to \\text{ADP} + \\text{P}_i$)** by myosin ATPase supplies the energy to **cock (re-energize)** the myosin head into its high-energy angle *before* the next power stroke.\n   - **Biological Proof — Rigor Mortis:** Hours after death, cellular ATP synthesis stops. Because **no fresh ATP is available to detach myosin heads from actin** (and $\\text{Ca}^{2+}$ leaks from SR), myosin remains locked tightly onto actin, stiffening skeletal muscles until autolytic enzymes digest the proteins (timing varies with conditions).\n2. **Relaxation Also Requires ATP:** Returning $\\text{Ca}^{2+}$ against its steep concentration gradient back into the sarcoplasmic reticulum requires active transport via the **SR $\\text{Ca}^{2+}$-ATPase pump (SERCA)**.\n3. **ATP Supply and Fatigue:** Stored ATP, phosphocreatine, glycolysis and oxidative phosphorylation contribute together, with proportions changing with intensity and duration. They are not a strict sequence of switches. Fatigue has multiple mechanisms; lactate is not simply the cause of muscle acidosis or fatigue.\n4. **Electrical Excitation versus Force:** A muscle-fiber action potential is all-or-none. Force is not fixed: it depends on stimulation frequency, starting length and physiological state. Whole-muscle force also depends on motor-unit recruitment. Active muscle can shorten (concentric), maintain length (isometric), or lengthen under load (eccentric).\n\n---\n\n## 6. Classification of Joints (Outcome O40)\n\nA **joint (articulation)** is the anatomical junction where two or more bones meet. Joints are classified simultaneously by **structural binding tissue** and **functional mobility** (illustrating a common trade-off: **higher stability = lower mobility**, and vice versa).\n\n| Structural Class | Functional Class | Tissue Uniting Bones & Cavity | Representative Human Examples |\n|---|---|---|---|\n| **Fibrous Joints** | **Synarthroses** *(immovable; syndesmoses slightly movable)* | Dense fibrous collagen connective tissue; **no joint cavity** | **Sutures** between cranial skull bones; **gomphoses** (teeth anchored in jaw sockets); distal tibiofibular syndesmosis |\n| **Cartilaginous Joints** | **Amphiarthroses** *(slightly movable; synchondroses immovable)* | Hyaline cartilage (**synchondrosis**) or fibrocartilage (**symphysis**); **no synovial cavity** | **Outer annulus fibrosus of intervertebral discs** (fibrocartilage symphysis); **pubic symphysis**; epiphyseal growth plates and 1st sternocostal joint (hyaline synchondroses) |\n| **Synovial Joints** | **Diarthroses** *(freely movable)* | Fluid-filled **joint cavity** enclosed by a fibrous **articular capsule** lined by **synovial membrane** secreting **synovial fluid**; smooth **hyaline articular cartilage** on bone ends; reinforced by **ligaments** (bone-to-bone) | Limb joints (shoulder, hip, elbow, knee, wrist, thumb, neck pivot, carpals) |\n\n### The Six Subtypes of Synovial Joints\n1. **Ball-and-Socket (Multiaxial — widest motion):** Spherical head fits into cup-like socket $\\implies$ flexion, extension, abduction, adduction, rotation, circumduction (**shoulder** and **hip**).\n2. **Hinge (Uniaxial):** Convex cylinder fits into concave trough $\\implies$ flexion and extension in one plane (**elbow**, **knee** [modified hinge], **interphalangeal** finger joints).\n3. **Pivot (Uniaxial rotation):** Rounded bone rotates inside a ring/ligament (**atlanto-axial joint** between C1 atlas and C2 axis for turning head \"no\"; **proximal radioulnar joint** for forearm pronation/supination).\n4. **Saddle (Biaxial):** Two reciprocally concave-convex surfaces $\\implies$ flexion/extension, abduction/adduction, circumduction (**first carpometacarpal joint at the base of the thumb**, permitting opposable grasping).\n5. **Condyloid / Ellipsoid (Biaxial):** Oval condyle fits into elliptical depression (**wrist / radiocarpal joint**, **knuckles / metacarpophalangeal joints**).\n6. **Plane / Gliding (Non-axial):** Flat surfaces slide past one another (**intercarpal** wrist bones and **intertarsal** ankle bones).\n\n---\n\n## 7. Arthritis: Definition and Major Pathological Types (Outcome O41)\n\n**Definition:** **Arthritis** (*arthro* = joint, *-itis* = inflammation) is a broad clinical term encompassing **inflammation and/or degeneration of one or more joints**, characteristically producing joint pain (*arthralgia*), stiffness, swelling, and diminished mobility. *(Educational scope note: Specific clinical diagnosis and pharmacological management require qualified medical evaluation.)*\n\n| Major Type | Primary Underlying Biological Mechanism | Typical Joint Pattern & Hallmark Features |\n|---|---|---|\n| **Osteoarthritis (OA)** *(most common)* | **Degenerative whole-joint** breakdown of smooth **hyaline articular cartilage** faster than chondrocytes can repair it, accompanied by bone-on-bone friction and bony spurs (**osteophytes**) | Commonly affects weight-bearing and heavily used joints (**knees, hips, lower spine, finger joints**); pain worsens with activity and eases with rest; brief morning stiffness; strongly linked to aging, joint injury, and excess mechanical load. |\n| **Rheumatoid Arthritis (RA)** | Chronic systemic **autoimmune inflammatory disease** in which immune cells mistakenly attack the **synovial membrane (synovitis)**, triggering invasive inflammatory tissue (**pannus**) that erodes articular cartilage and adjacent bone | Classically **symmetrical** involvement of small joints (**hands, wrists, feet**); warm swollen joints, **prolonged morning stiffness (>30–60 min)**, systemic fatigue; progressive joint deformity if untreated. |\n| **Gouty Arthritis (Gout)** | **Metabolic crystal-induced inflammation** triggered by elevated blood uric acid (**hyperuricemia**, from purine metabolism/reduced renal excretion) depositing sharp, needle-like **monosodium urate crystals** inside joint spaces | Sudden, severely painful, red, hot swelling—classically affecting a single joint first, most often the **first metatarsophalangeal joint (base of the big toe)**. |\n\n---\n\n## 8. Worked Examples\n\n### Worked Example 1: Quantitative Sarcomere Banding During Contraction\n**Problem:** A relaxed human skeletal muscle sarcomere measures **$2.60\\text{ }\\mu\\text{m}$** from Z-line to Z-line. Each thick myosin filament (A-band) measures **$1.60\\text{ }\\mu\\text{m}$**, and each thin actin filament extends **$1.00\\text{ }\\mu\\text{m}$** inward from its Z-line.\n(a) Calculate the resting lengths of the **A-band**, **I-band** (combined across a Z-line / two half-I-bands), **H-zone**, and **zone of overlap** on each side.\n(b) During active contraction, the sarcomere shortens by $0.50\\text{ }\\mu\\text{m}$ to **$2.10\\text{ }\\mu\\text{m}$**. Recalculate all four lengths and verify conservation of filament lengths.\n\n**Step-by-Step Solution:**\n1. **Resting state ($L_0 = 2.60\\text{ }\\mu\\text{m}$, half-sarcomere $= 1.30\\text{ }\\mu\\text{m}$):**\n   - **A-band** $= \\mathbf{1.60\\text{ }\\mu\\text{m}}$ (full thick-filament length).\n   - **I-band** (thin filaments only, outside A-band) $= L_0 - A = 2.60 - 1.60 = \\mathbf{1.00\\text{ }\\mu\\text{m}}$ ($0.50\\text{ }\\mu\\text{m}$ per half-I-band on each side of the Z-line).\n   - **H-zone** (central gap between opposing thin-filament tips) $= L_0 - 2(\\text{thin filament}) = 2.60 - 2(1.00) = \\mathbf{0.60\\text{ }\\mu\\text{m}}$.\n   - **Overlap on each side:** $\\text{Thin filament} - \\text{half-I-band} = 1.00 - 0.50 = \\mathbf{0.50\\text{ }\\mu\\text{m}}$.\n   - *Check:* $2(0.50) + 2(0.50) + 0.60 = 2.60\\text{ }\\mu\\text{m}$ and $2(0.50) + 0.60 = 1.60\\text{ }\\mu\\text{m}$ (A-band). Exact!\n2. **Contracted state ($L_1 = 2.10\\text{ }\\mu\\text{m}$, half-sarcomere $= 1.05\\text{ }\\mu\\text{m}$):**\n   - **A-band** $= \\mathbf{1.60\\text{ }\\mu\\text{m}}$ (**unchanged!** Thick filaments do NOT shorten).\n   - **I-band** $= L_1 - A = 2.10 - 1.60 = \\mathbf{0.50\\text{ }\\mu\\text{m}}$ ($0.25\\text{ }\\mu\\text{m}$ per half-I-band — shortened by $0.50\\text{ }\\mu\\text{m}$).\n   - **H-zone** $= L_1 - 2(1.00) = 2.10 - 2.00 = \\mathbf{0.10\\text{ }\\mu\\text{m}}$ (narrowed by $0.50\\text{ }\\mu\\text{m}$).\n   - **Overlap on each side:** $1.00 - 0.25 = \\mathbf{0.75\\text{ }\\mu\\text{m}}$ (widened by $0.25\\text{ }\\mu\\text{m}$ on each side).\n   - *Independent verification:* Total sarcomere $= 2(0.25) + 2(0.75) + 0.10 = 0.50 + 1.50 + 0.10 = 2.10\\text{ }\\mu\\text{m}$; thick filament $= 2(0.75) + 0.10 = 1.60\\text{ }\\mu\\text{m}$; each thin filament $= 0.25 + 0.75 = 1.00\\text{ }\\mu\\text{m}$. Neither myofilament shortened!\n\n### Worked Example 2: Diagnostic Integration — Cartilage Healing, Rigor Mortis, and Arthritis Differentiation\n**Problem:** Apply musculoskeletal biology to three distinct scenarios:\n1. **Scenario 1:** A football player fractures his tibia (bone) and tears his medial knee meniscus (fibrocartilage) in the same accident. Six weeks later, the tibia shows strong bony callus repair while the inner meniscus tear shows minimal healing. Explain why.\n2. **Scenario 2:** Six hours after death, skeletal muscles become rigidly locked (*rigor mortis*). A student claims this happens because dead muscles keep burning ATP to perform power strokes. Correct this error.\n3. **Scenario 3:** Contrast the target tissue/trigger in two arthritis presentations: **Case P** (symmetrical swollen finger joints with prolonged morning stiffness and synovial pannus) versus **Case Q** (acute red swollen big toe with elevated blood uric acid).\n\n**Step-by-Step Solution:**\n1. **Scenario 1 (Bone vs. Cartilage healing):** Bone is **richly vascularized** (Haversian/Volkmann's canals and periosteal vessels deliver oxygen, nutrients, and osteoblast precursors directly to the fracture), whereas the **inner meniscus has little direct blood supply** and depends largely on diffusion; the peripheral meniscus is vascularized, severely restricting cellular repair.\n2. **Scenario 2 (Rigor mortis correction):** After death, ATP becomes depleted as production fails. Rigor mortis occurs precisely because **binding of a NEW ATP molecule is mandatory to detach myosin heads from actin**; without ATP (and with $\\text{Ca}^{2+}$ leaking out of the SR), cross-bridges lock permanently in the attached state until tissue breakdown begins.\n3. **Scenario 3 (Arthritis differentiation):** **Case P** is **rheumatoid arthritis** (autoimmune attack targeting the **synovial membrane**, forming destructive pannus). **Case Q** is **gouty arthritis** (metabolic deposition of **monosodium urate crystals** from hyperuricemia inside the joint cavity).\n\n---\n\n## 9. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"During muscle contraction, the actin and myosin myofilaments physically shrink in length, making the A-band shorter.\"\n   - **Why it is wrong:** Individual actin and myosin filaments stay **100% constant in length**, so the **A-band never shortens**. Only the **I-band**, **H-zone**, and overall **sarcomere (Z-to-Z)** shorten as thin filaments slide over thick filaments.\n2. **Misconception:** \"ATP is needed only to contract a muscle, whereas muscle relaxation is purely passive and requires zero ATP.\"\n   - **Why it is wrong:** Relaxation critically depends on ATP at **two steps**: (1) binding a **new ATP** to detach myosin heads from actin, and (2) ATP hydrolysis by **SERCA pumps** to pump $\\text{Ca}^{2+}$ back into the sarcoplasmic reticulum.\n3. **Misconception:** \"Bone is a dead, mineral rock once growth finishes.\"\n   - **Why it is wrong:** Adult bone is highly vascularized, metabolically active living tissue continuously remodeled by **osteoblasts** (formation), **osteocytes** (maintenance), and **osteoclasts** (resorption).\n4. **Misconception:** \"Tendons connect bone to bone, and ligaments connect muscle to bone.\"\n   - **Why it is wrong:** Reversed! **Tendons** attach **muscle to bone**; **ligaments** connect **bone to bone** across joints.\n5. **Misconception:** \"Ca2+ binds directly to myosin or tropomyosin to trigger contraction.\"\n   - **Why it is wrong:** $\\text{Ca}^{2+}$ binds specifically to **troponin (TnC)** on the thin filament; troponin then shifts **tropomyosin** away to uncover myosin-binding sites on actin.\n6. **Misconception:** \"All arthritis is simply old-age cartilage wear-and-tear.\"\n   - **Why it is wrong:** Only **osteoarthritis** is primarily degenerative articular cartilage wear; **rheumatoid arthritis** is autoimmune synovial inflammation (affecting any adult age), and **gout** is metabolic uric-acid crystal inflammation.\n\n### Precision notes\n- Articular cartilage is avascular; adult meniscal vascularity is regional, with better supply at the outer margin. Healing also depends on tear pattern and other factors.\n- Spongy bone spaces can contain red or yellow marrow depending on age and site.\n- Osteoarthritis affects cartilage, bone and other joint tissues; it is not merely passive wear. RA patterns are typical, not diagnostic rules. Hyperuricemia alone does not establish gout.\n- The median atlanto-axial joint is pivot; lateral atlanto-axial joints are plane joints.\n- In these sarcomere calculations, I-band width means the sum of two half-I regions per sarcomere, equivalent to a full I-band across a Z-disc when adjacent sarcomeres have equal lengths. Formulas assume symmetric geometry and fixed filament lengths.\n",
+  "practice_markdown": "## L009-E001\n(a) Contrast cartilage and bone across four structural/physiological criteria: vascularity, dominant matrix chemistry, resident cell types, and fracture/tear healing capacity. (b) Explain the experimental outcome if a clean chicken femur is (i) soaked in dilute hydrochloric acid for 48 hours versus (ii) heated intensely in a furnace.\n\n### Solution\n(a) Cartilage is avascular/aneural with uncalcified chondroitin-sulfate + collagen/elastic matrix, chondroblasts/chondrocytes in lacunae, and slow/poor healing. Bone is richly vascularized (Haversian/Volkmann's canals) with approximately one-third organic and two-thirds mineral components by dry matrix mass, mainly collagen and hydroxyapatite (Ca10(PO4)6(OH)2), osteoblasts/osteocytes (in lacunae + canaliculi)/multinucleated osteoclasts, and strong rapid fracture healing. (b) (i) Dilute HCl dissolves inorganic hydroxyapatite, leaving flexible organic collagen -> bone becomes rubbery and bendable. (ii) Furnace heating burns away organic collagen, leaving inorganic mineral crystals -> bone becomes extremely brittle and crumbly. These are general tissue comparisons: the peripheral meniscus is vascularized, cartilage may calcify, and bone healing varies with blood supply, injury and patient factors.\n\n### Marking\n- Accurately contrasts vascularity, matrix chemistry, cell types, and healing speed between cartilage and bone (4 marks)\n- Correctly predicts soft/rubbery outcome in HCl (mineral loss) and brittle/crumbly outcome in furnace (collagen loss) (2 marks)\n\n## L009-E002\nCompare skeletal, cardiac, and smooth muscle tissues across five traits: cell shape/branching, nuclear number and position, striations, voluntary vs. involuntary control, and the specific role of intercalated discs in cardiac tissue.\n\n### Solution\nSkeletal: long cylindrical unbranched, multinucleated peripheral nuclei, striated, voluntary (somatic). Cardiac: short cylindrical branched, 1 (occasionally 2) central nucleus, striated, involuntary (myogenic); intercalated discs unite cells via desmosomes (mechanical anchoring against pumping tension) and gap junctions (rapid electrical coupling for synchronized contraction). Smooth: spindle-shaped unbranched, single central nucleus, non-striated, involuntary.\n\n### Marking\n- Accurately compares all three muscle types across shape, nuclei, striations, and control (3 marks)\n- Explains both desmosomes (mechanical strength) and gap junctions (electrical coupling) in cardiac intercalated discs (2 marks)\n\n## L009-E003\nA resting skeletal muscle sarcomere measures 2.50 um from Z-line to Z-line, with thick myosin filaments of length 1.50 um and thin actin filaments extending 1.00 um from each Z-line. (a) Calculate the resting A-band, I-band, and H-zone widths. (b) If the sarcomere contracts to 2.10 um, calculate the new A-band, I-band, H-zone, and single-side overlap widths. Assume identical adjacent sarcomeres and symmetric fixed-length filaments; I-band width denotes the sum of the two half-I regions.\n\n### Solution\n(a) Resting (L0 = 2.50 um): A-band = 1.50 um; I-band = 2.50 - 1.50 = 1.00 um (0.50 um per half-I-band); H-zone = 2.50 - 2(1.00) = 0.50 um. (b) Contracted (L1 = 2.10 um): A-band = 1.50 um (constant); I-band = 2.10 - 1.50 = 0.60 um (0.30 um per half-I-band); H-zone = 2.10 - 2.00 = 0.10 um; single-side overlap = 1.00 - 0.30 = 0.70 um. Verification: 2(0.30) + 2(0.70) + 0.10 = 2.10 um and 2(0.70) + 0.10 = 1.50 um.\n\n### Marking\n- Computes exact resting A-band (1.50 um), I-band (1.00 um), and H-zone (0.50 um) (2 marks)\n- Recognizes A-band stays constant at 1.50 um and computes exact contracted I-band (0.60 um), H-zone (0.10 um), and single-side overlap (0.70 um) (3 marks)\n\n## L009-E004\nTrace the exact molecular sequence from arrival of an action potential at a skeletal muscle T-tubule through one complete cross-bridge cycle and back to relaxation, highlighting the two distinct steps where ATP is essential.\n\n### Solution\n1. Action potential descends T-tubules and triggers Ca2+ release from adjacent SR terminal cisternae. 2. Sarcoplasmic Ca2+ binds troponin (TnC), shifting tropomyosin to expose myosin-binding sites on actin. 3. Energized myosin-ADP-Pi heads bind actin and perform the power stroke (releasing Pi and ADP), pulling thin filaments inward toward the M-line. 4. ATP Role 1: Binding of a NEW ATP molecule detaches myosin from actin, and ATP hydrolysis (to ADP + Pi) re-cocks the myosin head. 5. Relaxation / ATP Role 2: Once motor impulses cease and AChE breaks down ACh, SERCA Ca2+-ATPase pumps use ATP to actively return Ca2+ into the SR, allowing tropomyosin to re-cover actin binding sites.\n\n### Marking\n- Traces T-tubule -> SR Ca2+ release -> troponin/tropomyosin unblocking (2 marks)\n- Describes cross-bridge formation and power stroke pulling thin filaments inward (1 marks)\n- Identifies ATP binding (detachment) + hydrolysis (re-cocking) and ATP-dependent SERCA Ca2+ reuptake for relaxation (2 marks)\n\n## L009-E005\n(a) Classify the following four human joints by both structural and functional class (and synovial subtype where applicable): skull sutures, intervertebral discs, shoulder joint, and median atlanto-axial (C1-C2) neck joint. (b) Define arthritis and contrast the core biological mechanisms of osteoarthritis, rheumatoid arthritis, and gouty arthritis.\n\n### Solution\n(a) Skull sutures: fibrous / synarthrosis (immovable). Intervertebral discs: cartilaginous (symphysis) / amphiarthrosis (slightly movable). Shoulder joint: synovial (ball-and-socket, multiaxial) / diarthrosis (freely movable). Median atlanto-axial joint: synovial (pivot, uniaxial rotation) / diarthrosis (freely movable). (b) Arthritis is inflammation and/or degeneration of one or more joints causing pain, stiffness, and swelling. Osteoarthritis = degenerative whole-joint loss of hyaline articular cartilage with osteophytes; Rheumatoid arthritis = autoimmune inflammation of the synovial membrane forming destructive pannus (typically symmetrical); Gout = metabolic hyperuricemia causing needle-like monosodium urate crystal deposition inside joints. OA involves the whole joint rather than passive wear alone; elevated serum urate does not by itself diagnose gout.\n\n### Marking\n- Correctly classifies all four joints structurally, functionally, and by synovial subtype (2 marks)\n- Provides clear definition of arthritis (1 marks)\n- Accurately distinguishes biological mechanisms of OA, RA, and gout (1 mark each) (3 marks)",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 9: Support and Movement\n\n- **Cartilage (O35–O36):** **Avascular** & **aneural** (slow healing); **chondroblasts/chondrocytes** in lacunae.\n  - **Hyaline:** Articular bone ends, trachea, nose, ribs, fetal skeleton.\n  - **Elastic:** Pinna (ear), epiglottis.\n  - **Fibrocartilage:** Intervertebral discs, pubic symphysis, knee menisci (shock absorber, no perichondrium).\n- **Bone (O35–O36):** **Vascularized**, dynamic living tissue. ~30–35% organic **collagen osteoid** (flexibility) + ~65–70% inorganic **hydroxyapatite** (rigidity).\n  - Cells: **Osteoblasts** (build), **Osteocytes** (maintain in lacunae + **canaliculi**), **Osteoclasts** (multinucleated bone resorbers).\n  - **Compact bone:** **Osteons (Haversian systems)** + lamellae + Haversian & Volkmann's canals. **Spongy bone:** **Trabeculae** + **red marrow** (hematopoiesis).\n- **Three Muscle Types (O37):**\n  - **Skeletal:** Striated, cylindrical unbranched, **multinucleated peripheral**, **voluntary**.\n  - **Cardiac:** Striated, **branched**, **1–2 central nuclei**, **intercalated discs** (desmosomes + gap junctions), **involuntary & myogenic**, fatigue-resistant.\n  - **Smooth:** **Non-striated**, **spindle-shaped**, **1 central nucleus**, **involuntary**, slow sustained.\n- **Sarcomere & Sliding Filament (O38–O39):**\n  - **Sarcomere** = Z-line to Z-line. **Thick** = myosin (M-line). **Thin** = actin + **tropomyosin** (blocks sites at rest) + **troponin** (binds **$\\text{Ca}^{2+}$**).\n  - **During contraction:** **A-band = CONSTANT**; **I-band = SHORTENS**; **H-zone = NARROWS/DISAPPEARS**; **Sarcomere = SHORTENS**; individual filament lengths **NEVER change**.\n  - **Coupling:** NMJ (ACh) $\\to$ T-tubules $\\to$ **SR releases $\\text{Ca}^{2+}$** $\\to$ binds **troponin** $\\to$ moves **tropomyosin** $\\to$ power stroke.\n  - **ATP roles:** (1) **ATP BINDING** detaches myosin from actin (lack of ATP $\\implies$ **rigor mortis**); (2) **ATP HYDROLYSIS** re-cocks myosin head; (3) **SERCA pump** uses ATP to pump $\\text{Ca}^{2+}$ back into SR for relaxation.\n  - **Tendon** = muscle-to-bone; **Ligament** = bone-to-bone.\n- **Joints (O40):**\n  - **Fibrous (Synarthroses — immovable):** Skull sutures, tooth gomphoses.\n  - **Cartilaginous (Amphiarthroses — slightly movable):** Intervertebral discs, pubic symphysis.\n  - **Synovial (Diarthroses — freely movable; joint cavity + synovial fluid):** Ball-and-socket (shoulder/hip), Hinge (elbow/knee), Pivot (C1–C2 atlas-axis), Saddle (thumb base), Condyloid (wrist/knuckles), Plane (carpals/tarsals).\n- **Arthritis (O41):** Joint inflammation/degeneration. **Osteoarthritis** = articular cartilage wear-and-tear; **Rheumatoid arthritis** = autoimmune synovial attack (pannus, symmetrical); **Gout** = monosodium urate crystal deposition (hyperuricemia, big toe).\n\n### Qualifications\nContraction means active tension, not necessarily shortening. Fiber action potentials are all-or-none; force varies. ATP systems overlap and fatigue is multifactorial. The outer meniscus has a blood supply. OA affects the whole joint. Only the median atlanto-axial joint is a pivot joint.\n",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Cartilage vs. Bone aur Healing ka Farq:**\n**Cartilage** mein khoon ki ragen (blood vessels) nahi hotin (**avascular**), is liye cells ko khurak sirf slow diffusion se milti hai aur chot (jaise knee meniscus tear) bohat aahista ya mushkil se theek hoti hai. Is ke baraks **haddi (bone)** mein Haversian aur Volkmann's canals ke zariye khoon ki bharpoor supply hoti hai aur **osteoblasts** (haddi banane wale) aur **osteoclasts** (purani haddi todne wale) zinda cells haddi ko jor dete hain.\n\n**2. Sliding Filament Model mein Sab se Badi Ghalti (A-band & ATP):**\n- Contraction ke dauran **actin aur myosin filaments khud chhote NAHI hote**—sirf thin filaments thick filaments ke upar slide kar ke andar (M-line ki taraf) sarakte hain. Is liye **A-band ki lambai hamesha CONSTANT rehti hai**, jabke **I-band**, **H-zone**, aur **sarcomere** chhote ho jaate hain.\n- **Rigor mortis ka raaz:** Myosin head ko actin se **alag (detach)** karne ke liye naye **ATP ka bind hona** zaroori hai. Maut ke baad jab ATP khatam ho jata hai, toh myosin heads actin par chipke reh jaate hain aur jism ke patthe sakht ho jaate hain.\n\n**3. Arthritis ki Teen Badi Qismein:**\n- **Osteoarthritis (OA):** Umar ya istemal se joron ki chikni **hyaline articular cartilage** ka ghis jana.\n- **Rheumatoid Arthritis (RA):** **Autoimmune** bimaari jis mein jism ka apna immune system **synovial membrane** par hamla karta hai (aksar dono haathon ke joron mein barabar).\n- **Gout:** Khoon mein **uric acid** barhne se jor (aksar paon ke angoothe) mein **monosodium urate crystals** jama ho jana.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Avascular:** Jis tissue mein khoon ki ragen (blood vessels) mojood na hon\n- **Sarcomere:** Skeletal muscle ke myofibril ki bunyadi sukadne wali ikai (Z-line se Z-line tak)\n- **Intercalated discs:** Dil ke patthon (cardiac muscle) ke cells ko aapas mein jorne wale khaas jor\n- **Synovial joint:** Harkat-pazeer jor jis mein chiknahat ke liye synovial fluid bhara hota hai\n- **Arthritis:** Aik ya zyada joron ki sozish ya ghisao (inflammation/degeneration)\n\nContraction ka matlab tension banana hai; muscle har dafa chhota nahi hota. Meniscus ke bahari hisse mein blood supply hoti hai. OA sirf ghisai nahi, poore joint ki disease hai.\n",
+  "flashcards": [
+    {
+      "q": "Why does damaged articular cartilage or a torn knee meniscus heal much more slowly than a fractured bone?",
+      "a": "Mature cartilage is avascular (relying solely on slow diffusion for nutrients and repair), whereas bone is richly vascularized through Haversian and Volkmann's canals and contains active osteogenic cells. The outer meniscus is vascularized; the inner region has limited supply."
+    },
+    {
+      "q": "Match the three cartilage subtypes (hyaline, elastic, fibrocartilage) to one classic human location and main property each.",
+      "a": "Hyaline: articular ends of long bones & tracheal rings (smooth low-friction support); Elastic: ear pinna & epiglottis (flexible recoil); Fibrocartilage: intervertebral discs & knee menisci (heavy compressive shock absorption)."
+    },
+    {
+      "q": "Distinguish the exact roles of osteoblasts, osteocytes, and osteoclasts in living bone tissue.",
+      "a": "Osteoblasts secrete organic osteoid and build new bone; osteocytes are mature cells in lacunae (linked by canaliculi) that maintain bone matrix; multinucleated osteoclasts dissolve/resorb bone matrix for remodeling and Ca2+ homeostasis."
+    },
+    {
+      "q": "What happens to a bone if you remove its inorganic hydroxyapatite (with acid) versus its organic collagen (with heat)?",
+      "a": "Removing minerals leaves collagen -> soft, rubbery, bendable bone. Removing collagen leaves minerals -> hard, chalky, brittle bone that shatters easily."
+    },
+    {
+      "q": "Compare skeletal, cardiac, and smooth muscle on striations, branching, nuclear arrangement, and voluntary control.",
+      "a": "Skeletal: striated, unbranched, multinucleated peripheral, voluntary. Cardiac: striated, branched, 1-2 central nuclei, involuntary/myogenic. Smooth: non-striated, spindle-shaped unbranched, 1 central nucleus, involuntary."
+    },
+    {
+      "q": "What two specialized junctions sit inside cardiac intercalated discs, and what does each accomplish?",
+      "a": "Desmosomes anchor adjacent cardiac cells mechanically against strong pumping forces; gap junctions allow rapid ion/action-potential flow so heart chambers contract as a coordinated unit."
+    },
+    {
+      "q": "What is a skeletal muscle 'triad', and why is its geometry critical for contraction?",
+      "a": "One transverse (T) tubule flanked by two sarcoplasmic reticulum (SR) terminal cisternae; it conducts sarcolemmal action potentials deep inside the fiber to trigger rapid, simultaneous Ca2+ release from the SR."
+    },
+    {
+      "q": "State what happens to the A-band, I-band, H-zone, sarcomere length, and individual actin/myosin filament lengths during skeletal muscle contraction.",
+      "a": "A-band: CONSTANT. Individual actin and myosin lengths: CONSTANT. I-band: SHORTENS. H-zone: NARROWS/DISAPPEARS. Sarcomere (Z-to-Z): SHORTENS."
+    },
+    {
+      "q": "What are the exact molecular roles of Ca2+, troponin, and tropomyosin in initiating cross-bridge cycling?",
+      "a": "At rest, tropomyosin physically blocks myosin-binding sites on actin. SR-released Ca2+ binds troponin (TnC), causing a conformational shift that pulls tropomyosin away and uncovers actin's binding sites."
+    },
+    {
+      "q": "Explain the two distinct molecular roles of ATP in the myosin cross-bridge cycle, and how this explains rigor mortis.",
+      "a": "1. Binding of a NEW ATP detaches the myosin head from actin; 2. Hydrolysis of ATP (to ADP + Pi) re-cocks the myosin head for the next power stroke. After death, ATP depletion prevents myosin detachment, locking muscles stiff (rigor mortis)."
+    },
+    {
+      "q": "Why does skeletal muscle RELAXATION also require ATP?",
+      "a": "ATP is required both to detach myosin heads from actin and to fuel SERCA Ca2+-ATPase pumps that actively transport Ca2+ against its concentration gradient back into the sarcoplasmic reticulum."
+    },
+    {
+      "q": "Distinguish tendons from ligaments.",
+      "a": "Tendons are dense connective tissue bands connecting skeletal MUSCLE to BONE; ligaments connect BONE to BONE to stabilize joints."
+    },
+    {
+      "q": "List the three major structural and functional joint classes with two examples of each.",
+      "a": "1. Fibrous / Synarthroses (immovable): skull sutures, tooth gomphoses. 2. Cartilaginous / Amphiarthroses (slightly movable): intervertebral discs, pubic symphysis. 3. Synovial / Diarthroses (freely movable): shoulder, knee, elbow, hip."
+    },
+    {
+      "q": "Match these four synovial joint subtypes to their classic human locations: ball-and-socket, hinge, pivot, and saddle.",
+      "a": "Ball-and-socket: shoulder & hip; Hinge: elbow & knee; Pivot: atlanto-axial (C1-C2) & proximal radioulnar; Saddle: first carpometacarpal joint (base of thumb)."
+    },
+    {
+      "q": "Define arthritis and contrast the core biological causes of osteoarthritis (OA), rheumatoid arthritis (RA), and gout.",
+      "a": "Arthritis is joint inflammation and/or degeneration causing pain, stiffness, and swelling. OA = wear-and-tear degeneration of hyaline articular cartilage; RA = autoimmune attack on the synovial membrane (pannus); Gout = monosodium urate crystal deposition from hyperuricemia. OA involves changes throughout the joint, not passive wear alone."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L009-E001",
+      "outcome_ids": [
+        "O35",
+        "O36"
+      ],
+      "prompt": "(a) Contrast cartilage and bone across four structural/physiological criteria: vascularity, dominant matrix chemistry, resident cell types, and fracture/tear healing capacity. (b) Explain the experimental outcome if a clean chicken femur is (i) soaked in dilute hydrochloric acid for 48 hours versus (ii) heated intensely in a furnace.",
+      "solution_markdown": "(a) Cartilage is avascular/aneural with uncalcified chondroitin-sulfate + collagen/elastic matrix, chondroblasts/chondrocytes in lacunae, and slow/poor healing. Bone is richly vascularized (Haversian/Volkmann's canals) with approximately one-third organic and two-thirds mineral components by dry matrix mass, mainly collagen and hydroxyapatite (Ca10(PO4)6(OH)2), osteoblasts/osteocytes (in lacunae + canaliculi)/multinucleated osteoclasts, and strong rapid fracture healing. (b) (i) Dilute HCl dissolves inorganic hydroxyapatite, leaving flexible organic collagen -> bone becomes rubbery and bendable. (ii) Furnace heating burns away organic collagen, leaving inorganic mineral crystals -> bone becomes extremely brittle and crumbly. These are general tissue comparisons: the peripheral meniscus is vascularized, cartilage may calcify, and bone healing varies with blood supply, injury and patient factors.",
+      "rubric": [
+        {
+          "criterion": "Accurately contrasts vascularity, matrix chemistry, cell types, and healing speed between cartilage and bone",
+          "marks": 4
+        },
+        {
+          "criterion": "Correctly predicts soft/rubbery outcome in HCl (mineral loss) and brittle/crumbly outcome in furnace (collagen loss)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L009-E002",
+      "outcome_ids": [
+        "O37"
+      ],
+      "prompt": "Compare skeletal, cardiac, and smooth muscle tissues across five traits: cell shape/branching, nuclear number and position, striations, voluntary vs. involuntary control, and the specific role of intercalated discs in cardiac tissue.",
+      "solution_markdown": "Skeletal: long cylindrical unbranched, multinucleated peripheral nuclei, striated, voluntary (somatic). Cardiac: short cylindrical branched, 1 (occasionally 2) central nucleus, striated, involuntary (myogenic); intercalated discs unite cells via desmosomes (mechanical anchoring against pumping tension) and gap junctions (rapid electrical coupling for synchronized contraction). Smooth: spindle-shaped unbranched, single central nucleus, non-striated, involuntary.",
+      "rubric": [
+        {
+          "criterion": "Accurately compares all three muscle types across shape, nuclei, striations, and control",
+          "marks": 3
+        },
+        {
+          "criterion": "Explains both desmosomes (mechanical strength) and gap junctions (electrical coupling) in cardiac intercalated discs",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L009-E003",
+      "outcome_ids": [
+        "O38",
+        "O39"
+      ],
+      "prompt": "A resting skeletal muscle sarcomere measures 2.50 um from Z-line to Z-line, with thick myosin filaments of length 1.50 um and thin actin filaments extending 1.00 um from each Z-line. (a) Calculate the resting A-band, I-band, and H-zone widths. (b) If the sarcomere contracts to 2.10 um, calculate the new A-band, I-band, H-zone, and single-side overlap widths. Assume identical adjacent sarcomeres and symmetric fixed-length filaments; I-band width denotes the sum of the two half-I regions.",
+      "solution_markdown": "(a) Resting (L0 = 2.50 um): A-band = 1.50 um; I-band = 2.50 - 1.50 = 1.00 um (0.50 um per half-I-band); H-zone = 2.50 - 2(1.00) = 0.50 um. (b) Contracted (L1 = 2.10 um): A-band = 1.50 um (constant); I-band = 2.10 - 1.50 = 0.60 um (0.30 um per half-I-band); H-zone = 2.10 - 2.00 = 0.10 um; single-side overlap = 1.00 - 0.30 = 0.70 um. Verification: 2(0.30) + 2(0.70) + 0.10 = 2.10 um and 2(0.70) + 0.10 = 1.50 um.",
+      "rubric": [
+        {
+          "criterion": "Computes exact resting A-band (1.50 um), I-band (1.00 um), and H-zone (0.50 um)",
+          "marks": 2
+        },
+        {
+          "criterion": "Recognizes A-band stays constant at 1.50 um and computes exact contracted I-band (0.60 um), H-zone (0.10 um), and single-side overlap (0.70 um)",
+          "marks": 3
+        }
+      ]
+    },
+    {
+      "id": "L009-E004",
+      "outcome_ids": [
+        "O39"
+      ],
+      "prompt": "Trace the exact molecular sequence from arrival of an action potential at a skeletal muscle T-tubule through one complete cross-bridge cycle and back to relaxation, highlighting the two distinct steps where ATP is essential.",
+      "solution_markdown": "1. Action potential descends T-tubules and triggers Ca2+ release from adjacent SR terminal cisternae. 2. Sarcoplasmic Ca2+ binds troponin (TnC), shifting tropomyosin to expose myosin-binding sites on actin. 3. Energized myosin-ADP-Pi heads bind actin and perform the power stroke (releasing Pi and ADP), pulling thin filaments inward toward the M-line. 4. ATP Role 1: Binding of a NEW ATP molecule detaches myosin from actin, and ATP hydrolysis (to ADP + Pi) re-cocks the myosin head. 5. Relaxation / ATP Role 2: Once motor impulses cease and AChE breaks down ACh, SERCA Ca2+-ATPase pumps use ATP to actively return Ca2+ into the SR, allowing tropomyosin to re-cover actin binding sites.",
+      "rubric": [
+        {
+          "criterion": "Traces T-tubule -> SR Ca2+ release -> troponin/tropomyosin unblocking",
+          "marks": 2
+        },
+        {
+          "criterion": "Describes cross-bridge formation and power stroke pulling thin filaments inward",
+          "marks": 1
+        },
+        {
+          "criterion": "Identifies ATP binding (detachment) + hydrolysis (re-cocking) and ATP-dependent SERCA Ca2+ reuptake for relaxation",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L009-E005",
+      "outcome_ids": [
+        "O40",
+        "O41"
+      ],
+      "prompt": "(a) Classify the following four human joints by both structural and functional class (and synovial subtype where applicable): skull sutures, intervertebral discs, shoulder joint, and median atlanto-axial (C1-C2) neck joint. (b) Define arthritis and contrast the core biological mechanisms of osteoarthritis, rheumatoid arthritis, and gouty arthritis.",
+      "solution_markdown": "(a) Skull sutures: fibrous / synarthrosis (immovable). Intervertebral discs: cartilaginous (symphysis) / amphiarthrosis (slightly movable). Shoulder joint: synovial (ball-and-socket, multiaxial) / diarthrosis (freely movable). Median atlanto-axial joint: synovial (pivot, uniaxial rotation) / diarthrosis (freely movable). (b) Arthritis is inflammation and/or degeneration of one or more joints causing pain, stiffness, and swelling. Osteoarthritis = degenerative whole-joint loss of hyaline articular cartilage with osteophytes; Rheumatoid arthritis = autoimmune inflammation of the synovial membrane forming destructive pannus (typically symmetrical); Gout = metabolic hyperuricemia causing needle-like monosodium urate crystal deposition inside joints. OA involves the whole joint rather than passive wear alone; elevated serum urate does not by itself diagnose gout.",
+      "rubric": [
+        {
+          "criterion": "Correctly classifies all four joints structurally, functionally, and by synovial subtype",
+          "marks": 2
+        },
+        {
+          "criterion": "Provides clear definition of arthritis",
+          "marks": 1
+        },
+        {
+          "criterion": "Accurately distinguishes biological mechanisms of OA, RA, and gout (1 mark each)",
+          "marks": 3
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L009-Q001",
+      "outcome_ids": [
+        "O35",
+        "O36"
+      ],
+      "stem": "Why does an inner-region adult meniscal tear or articular-cartilage injury often heal less readily than a well-perfused bone fracture?",
+      "option_a": "Cartilage contains twice as many multinucleated osteoclasts as bone",
+      "option_b": "Articular cartilage and the inner meniscus have little or no direct blood supply, whereas bone is vascularized",
+      "option_c": "Cartilage is composed strictly of inorganic calcium phosphate crystals with no living cells",
+      "option_d": "Bone lacks collagen fibers so fractures glue together by simple crystallization",
+      "correct_option": "B",
+      "explanation": "The keyed answer describes limited vascular access in these regions. The outer meniscus has a blood supply; healing is not identical across all meniscal tears.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "ED1"
+      ]
+    },
+    {
+      "id": "L009-Q002",
+      "outcome_ids": [
+        "O35",
+        "O36"
+      ],
+      "stem": "Which type of cartilage forms the smooth low-friction articular surfaces covering the ends of long bones and the C-shaped supporting rings of the human trachea?",
+      "option_a": "Fibrocartilage",
+      "option_b": "Elastic cartilage",
+      "option_c": "Calcified compact osteoid",
+      "option_d": "Hyaline cartilage",
+      "correct_option": "D",
+      "explanation": "D is correct: hyaline cartilage is the most abundant cartilage type, featuring fine type II collagen fibrils that provide glassy, low-friction articular surfaces and airway support in the trachea/bronchi. A forms high-compression shock absorbers (intervertebral discs, menisci). B forms flexible structures (ear pinna, epiglottis). C refers to bone matrix, not cartilage.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q003",
+      "outcome_ids": [
+        "O36"
+      ],
+      "stem": "Which bone cells are large, multinucleated, macrophage-lineage cells specialized for resorbing (dissolving) old bone matrix and releasing Ca2+ into the bloodstream?",
+      "option_a": "Osteoclasts",
+      "option_b": "Osteoblasts",
+      "option_c": "Chondrocytes",
+      "option_d": "Myoblasts",
+      "correct_option": "A",
+      "explanation": "A is correct: osteoclasts are multinucleated bone-resorbing cells that secrete H+ ions and proteolytic enzymes to break down mineralized bone matrix during remodeling and calcium homeostasis. B are bone-forming cells. C are mature cartilage cells. D are embryonic skeletal muscle precursor cells.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q004",
+      "outcome_ids": [
+        "O36"
+      ],
+      "stem": "If a fresh mammalian long bone is submerged in dilute hydrochloric acid (HCl) for 48 hours to dissolve its inorganic hydroxyapatite crystals while leaving organic type I collagen intact, what physical change is observed?",
+      "option_a": "The bone shatters into dry white dust at the slightest touch",
+      "option_b": "The bone doubles in hardness and compressive strength",
+      "option_c": "The bone retains its shape but becomes soft, flexible, and rubbery enough to bend without snapping",
+      "option_d": "The bone dissolves completely into clear liquid because bone contains zero organic proteins",
+      "correct_option": "C",
+      "explanation": "C is correct: inorganic hydroxyapatite provides compressive rigidity while organic collagen osteoid (~30-35%) provides tensile flexibility; dissolving only the mineral phase leaves a bendable rubbery collagen framework. A describes heating/burning away organic collagen. B and D contradict bone's dual-phase composition.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q005",
+      "outcome_ids": [
+        "O36"
+      ],
+      "stem": "Inside compact (cortical) bone, mature osteocytes sit in concentric lacunae within an osteon (Haversian system). Through which microscopic channels do osteocytes communicate and exchange nutrients with the central Haversian canal?",
+      "option_a": "Transverse (T) tubules",
+      "option_b": "Canaliculi",
+      "option_c": "Synaptic clefts",
+      "option_d": "Intercalated discs",
+      "correct_option": "B",
+      "explanation": "B is correct: canaliculi are tiny radial micro-channels piercing calcified lamellae, allowing osteocyte cytoplasmic processes to connect via gap junctions and ferry nutrients/wastes from the blood vessels in the Haversian canal. A belongs to muscle fibers. C belongs to synapses. D belongs to cardiac muscle.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q006",
+      "outcome_ids": [
+        "O36"
+      ],
+      "stem": "Which tissue characterizes the outer annulus fibrosus of intervertebral discs and the menisci of the knee?",
+      "option_a": "Elastic cartilage",
+      "option_b": "Compact Haversian bone",
+      "option_c": "Smooth visceral muscle",
+      "option_d": "Fibrocartilage",
+      "correct_option": "D",
+      "explanation": "D is correct: fibrocartilage is packed with thick bundles of type I collagen (lacking a perichondrium) specifically adapted to resist heavy compression and shearing forces in intervertebral discs, pubic symphysis, and knee menisci. A, B, and C do not form intervertebral discs or menisci.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q007",
+      "outcome_ids": [
+        "O35",
+        "O36"
+      ],
+      "stem": "How does spongy (cancellous) bone differ histologically and functionally from compact (cortical) bone?",
+      "option_a": "Spongy bone is organized as an open network of stress-aligned trabeculae (without true osteons) housing blood-forming red bone marrow, whereas compact bone consists of dense cylindrical osteons providing outer shaft strength",
+      "option_b": "Spongy bone contains chondrocytes instead of osteocytes and has no blood supply",
+      "option_c": "Compact bone contains all adult red bone marrow, whereas spongy bone contains only solid hydroxyapatite with zero spaces",
+      "option_d": "Spongy bone is found exclusively in the outer ear pinna and trachea",
+      "correct_option": "A",
+      "explanation": "A is correct: spongy bone uses lightweight trabeculae aligned along stress vectors with marrow-filled cavities (red marrow for hematopoiesis), whereas compact bone packs osteons (Haversian systems) tightly into the rigid outer cortex. B confuses spongy bone with cartilage. C reverses marrow location. D confuses spongy bone with elastic/hyaline cartilage.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q008",
+      "outcome_ids": [
+        "O37"
+      ],
+      "stem": "Under light microscopy, a tissue sample reveals striated, BRANCHED cylindrical fibers with single central nuclei and prominent dark transverse lines (intercalated discs) linking adjacent cells. Which tissue is this?",
+      "option_a": "Skeletal muscle",
+      "option_b": "Smooth (visceral) muscle",
+      "option_c": "Cardiac muscle",
+      "option_d": "Hyaline cartilage",
+      "correct_option": "C",
+      "explanation": "C is correct: branching striated fibers with central nuclei and intercalated discs are uniquely diagnostic of cardiac muscle (myocardium). A is unbranched with multiple peripheral nuclei and no intercalated discs. B is non-striated and spindle-shaped. D is connective tissue with chondrocytes in lacunae.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q009",
+      "outcome_ids": [
+        "O37"
+      ],
+      "stem": "Why do intercalated discs enable the human heart chambers to contract as a synchronized, mechanically sturdy functional unit?",
+      "option_a": "They secrete acetylcholine directly into the left ventricle to trigger skeletal reflexes",
+      "option_b": "They combine desmosomes (mechanically anchoring adjacent cardiac cells against pumping force) with gap junctions (allowing rapid electrical impulse propagation from cell to cell)",
+      "option_c": "They insulate neighboring cardiac cells electrically so each fiber contracts independently",
+      "option_d": "They convert actin filaments into rigid hydroxyapatite struts",
+      "correct_option": "B",
+      "explanation": "B is correct: intercalated discs unite cardiac myocytes both mechanically (desmosomes/fasciae adherentes) and electrically (gap junctions), producing a functional syncytium. A, C (opposite of gap junctions), and D are biologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q010",
+      "outcome_ids": [
+        "O37"
+      ],
+      "stem": "Which combination accurately characterizes human SMOOTH (visceral) muscle cells found in the walls of the intestine and arterioles?",
+      "option_a": "Striated, multinucleated, voluntary, fast-fatiguing",
+      "option_b": "Striated, branched, involuntary, linked by intercalated discs",
+      "option_c": "Non-striated, cylindrical, multinucleated, voluntary",
+      "option_d": "Non-striated, spindle-shaped (fusiform), single central nucleus, involuntary, slow sustained contractions",
+      "correct_option": "D",
+      "explanation": "D is correct: smooth muscle lacks organized sarcomeres (non-striated), has spindle-shaped uninucleate cells with a central nucleus, is involuntary, and maintains slow, energy-efficient, fatigue-resistant tone/peristalsis. A describes skeletal muscle. B describes cardiac muscle. C mixes traits inaccurately.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q011",
+      "outcome_ids": [
+        "O37"
+      ],
+      "stem": "What does it mean that cardiac muscle is 'myogenic', in contrast to skeletal muscle?",
+      "option_a": "Cardiac muscle generates its own rhythmic action potentials spontaneously (via SA-node pacemaker cells) without requiring an external motor-nerve command for every beat, whereas skeletal muscle requires somatic motor-neuron stimulation",
+      "option_b": "Cardiac muscle lacks both actin and myosin proteins",
+      "option_c": "Cardiac muscle is controlled strictly by conscious voluntary commands from the frontal lobe",
+      "option_d": "Cardiac muscle cannot respond to adrenaline or autonomic nerve modulation",
+      "correct_option": "A",
+      "explanation": "A is correct: 'myogenic' means originating within muscle tissue itself—the heart's intrinsic pacemaker (SA node) initiates beats autonomously, while autonomic nerves/hormones only modulate rate and force; denervated skeletal muscle is paralyzed. B, C, and D are physiologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q012",
+      "outcome_ids": [
+        "O38"
+      ],
+      "stem": "In the ultrastructure of a skeletal muscle myofibril, a single functional contractile unit (sarcomere) is bounded at both ends by:",
+      "option_a": "Two adjacent M-lines",
+      "option_b": "Two adjacent H-zones",
+      "option_c": "Two adjacent Z-lines (Z-discs)",
+      "option_d": "Two adjacent intercalated discs",
+      "correct_option": "C",
+      "explanation": "C is correct: one sarcomere spans from one Z-line (which anchors the thin actin filaments) to the next Z-line, with the M-line marking the center. A, B, and D do not define sarcomere boundaries.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q013",
+      "outcome_ids": [
+        "O38"
+      ],
+      "stem": "Which protein combination makes up the THIN myofilament of a skeletal muscle sarcomere?",
+      "option_a": "Myosin II, collagen, and elastin",
+      "option_b": "Actin (F-actin), tropomyosin, and the troponin complex",
+      "option_c": "Myosin II, troponin, and hydroxyapatite",
+      "option_d": "Keratin, hemoglobin, and myoglobin",
+      "correct_option": "B",
+      "explanation": "B is correct: thin filaments consist of a double-helical F-actin backbone regulated by filamentous tropomyosin (which blocks myosin-binding sites at rest) and the Ca2+-sensitive troponin complex. A and C incorrectly put myosin (thick filament) or connective/mineral components into thin filaments. D lists unrelated proteins.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q014",
+      "outcome_ids": [
+        "O38"
+      ],
+      "stem": "In the idealized sliding-filament model during sarcomere shortening, which band retains its length?",
+      "option_a": "The A-band (equal to the length of the thick myosin filaments)",
+      "option_b": "The I-band (thin filaments only)",
+      "option_c": "The H-zone (thick filaments only)",
+      "option_d": "The Z-line-to-Z-line sarcomere distance",
+      "correct_option": "A",
+      "explanation": "A is correct: because thick myosin filaments do not shrink during sliding filament contraction, the A-band stays strictly constant in width. B (I-band), C (H-zone), and D (sarcomere length) all shorten as thin filaments slide inward toward the M-line.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q015",
+      "outcome_ids": [
+        "O38",
+        "O39"
+      ],
+      "stem": "A resting skeletal sarcomere is 2.40 um long, with an A-band (thick filament) of 1.60 um and thin actin filaments extending 1.00 um from each Z-line. When this sarcomere contracts to a length of 2.00 um, what are the new widths of the A-band, I-band, and H-zone respectively?",
+      "option_a": "A-band = 1.20 um; I-band = 0.80 um; H-zone = 0.40 um",
+      "option_b": "A-band = 1.60 um; I-band = 0.80 um; H-zone = 0.40 um",
+      "option_c": "A-band = 1.40 um; I-band = 0.60 um; H-zone = 0.20 um",
+      "option_d": "A-band = 1.60 um; I-band = 0.40 um; H-zone = 0.00 um (H-zone disappears)",
+      "correct_option": "D",
+      "explanation": "D is correct: thick filament length (A-band) stays constant at 1.60 um. New I-band = L - A = 2.00 - 1.60 = 0.40 um (0.20 um per half-I-band). New H-zone = L - 2(thin filament) = 2.00 - 2(1.00) = 0.00 um (opposing thin filament tips meet at the M-line, obliterating the H-zone). A and C wrongly shorten the A-band. B gives the resting I-band and H-zone without subtracting the 0.40 um contraction.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q016",
+      "outcome_ids": [
+        "O39"
+      ],
+      "stem": "In excitation-contraction coupling of skeletal muscle, which exact protein binds Ca2+ ions released from the sarcoplasmic reticulum to initiate cross-bridge formation?",
+      "option_a": "Myosin globular head",
+      "option_b": "Acetylcholinesterase",
+      "option_c": "Troponin (specifically the TnC subunit) on the thin filament, shifting tropomyosin off actin's binding sites",
+      "option_d": "Collagen in the endomysium",
+      "correct_option": "C",
+      "explanation": "C is correct: sarcoplasmic Ca2+ binds troponin (TnC), triggering a conformational change that moves tropomyosin aside to uncover myosin-binding sites on F-actin. A binds actin and ATP (not regulatory Ca2+ in vertebrate skeletal muscle). B breaks down ACh at the NMJ. D is extracellular connective tissue.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q017",
+      "outcome_ids": [
+        "O39"
+      ],
+      "stem": "In the skeletal muscle cross-bridge cycle, what is the EXACT direct effect of a NEW ATP molecule binding to a myosin head that is currently attached to actin after a power stroke?",
+      "option_a": "It weakens myosin's affinity for actin, causing the myosin head to DETACH from the actin filament",
+      "option_b": "It directly forces the myosin head to pull the Z-lines closer during the power stroke",
+      "option_c": "It pumps acetylcholine back into the motor neuron terminal",
+      "option_d": "It permanently fuses actin and myosin together, causing rigor mortis",
+      "correct_option": "A",
+      "explanation": "A is correct: binding of a fresh ATP molecule (prior to hydrolysis) breaks the tight actomyosin rigor bond so the myosin head detaches; subsequent ATP hydrolysis to ADP + Pi then re-cocks the myosin head for the next cycle. B is driven by Pi/ADP release, not ATP binding. C is false. D describes the ABSENCE of ATP, not the presence of ATP.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q018",
+      "outcome_ids": [
+        "O39"
+      ],
+      "stem": "Rigor mortis (temporary muscular stiffness appearing hours after death) provides direct physiological confirmation of which cross-bridge principle?",
+      "option_a": "Dead muscles rapidly synthesize excess creatine phosphate for 48 hours",
+      "option_b": "Muscle relaxation is completely passive and never requires ATP",
+      "option_c": "Myosin filaments shorten irreversibly when body temperature cools",
+      "option_d": "ATP is mandatory to detach myosin cross-bridges from actin and to pump Ca2+ back into the sarcoplasmic reticulum; without ATP, cross-bridges stay locked",
+      "correct_option": "D",
+      "explanation": "D is correct: after death, cellular ATP is exhausted and SR membranes leak Ca2+; with zero fresh ATP to detach myosin heads from actin or drive SERCA Ca2+ reuptake, actomyosin cross-bridges lock rigidly until autolytic enzymes degrade the filaments. A, B, and C contradict rigor mortis biochemistry.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q019",
+      "outcome_ids": [
+        "O39"
+      ],
+      "stem": "Which sequence accurately traces excitation-contraction coupling in a skeletal muscle fiber from motor-nerve arrival to active filament sliding?",
+      "option_a": "SR releases Ca2+ -> ACh released at NMJ -> T-tubule AP -> myosin binds troponin",
+      "option_b": "ACh released at NMJ -> sarcolemmal AP travels down T-tubules -> SR releases Ca2+ -> Ca2+ binds troponin -> tropomyosin shifts -> myosin cross-bridges pull actin inward",
+      "option_c": "ACh enters sarcoplasm -> ACh binds tropomyosin directly -> SR absorbs Ca2+ -> thick filaments shrink",
+      "option_d": "T-tubule pumps Ca2+ out of the cell -> ACh hydrolyzes ATP -> Z-lines move farther apart",
+      "correct_option": "B",
+      "explanation": "B is correct: motor-neuron AP triggers ACh exocytosis at the NMJ -> sarcolemmal AP dives down T-tubules -> SR terminal cisternae release Ca2+ -> Ca2+ binds troponin -> tropomyosin uncovers actin -> myosin heads pull thin filaments toward the M-line. A scrambles the order and misassigns myosin binding. C and D contain multiple physiological errors.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q020",
+      "outcome_ids": [
+        "O39"
+      ],
+      "stem": "If a toxin selectively inhibits the sarcoplasmic reticulum Ca2+-ATPase pump (SERCA) while leaving neuromuscular transmission and myosin ATPase intact, what will happen immediately after a skeletal muscle fiber contracts?",
+      "option_a": "The muscle fiber will be completely unable to initiate contraction in response to ACh",
+      "option_b": "The fiber will instantly turn into smooth muscle",
+      "option_c": "The muscle fiber will fail to relax normally because Ca2+ remains elevated in the sarcoplasm, keeping actin binding sites continuously exposed",
+      "option_d": "The A-band will permanently double in length",
+      "correct_option": "C",
+      "explanation": "C is correct: SERCA actively pumps sarcoplasmic Ca2+ back into the SR so Ca2+ unbinds troponin and tropomyosin re-blocks actin; blocking SERCA leaves cytosolic Ca2+ high, preventing normal relaxation (prolonged contracture). A is wrong because contraction starts via SR Ca2+ release channels, not SERCA. B and D are impossible.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q021",
+      "outcome_ids": [
+        "O40"
+      ],
+      "stem": "Which pairing correctly matches a structural joint class, its functional mobility class, and an accurate human anatomical example?",
+      "option_a": "Fibrous joint — synarthrosis (immovable) — cranial sutures of the adult skull",
+      "option_b": "Synovial joint — synarthrosis (immovable) — human shoulder joint",
+      "option_c": "Cartilaginous joint — diarthrosis (freely movable) — elbow joint",
+      "option_d": "Fibrous joint — diarthrosis (freely movable) — intervertebral discs",
+      "correct_option": "A",
+      "explanation": "A is correct: adult cranial sutures unite skull bones with dense fibrous connective tissue and no joint cavity, forming immovable synarthroses. B wrongly calls the freely movable synovial shoulder immovable. C wrongly calls the synovial elbow cartilaginous. D wrongly classifies cartilaginous amphiarthrotic intervertebral discs as fibrous diarthroses.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q022",
+      "outcome_ids": [
+        "O40"
+      ],
+      "stem": "Turning your head horizontally from left to right (as when shaking your head 'no') depends primarily on rotation at the median atlanto-axial joint between the C1 (atlas) and C2 (axis) vertebrae. Which synovial joint subtype is this?",
+      "option_a": "Ball-and-socket joint",
+      "option_b": "Saddle joint",
+      "option_c": "Hinge joint",
+      "option_d": "Pivot joint",
+      "correct_option": "D",
+      "explanation": "D is correct: the dens (odontoid process) of C2 fits into a ring formed by C1 and the transverse ligament, permitting uniaxial rotation as a classic pivot joint. A is shoulder/hip. B is the base of the thumb (1st carpometacarpal). C is elbow/knee.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q023",
+      "outcome_ids": [
+        "O40"
+      ],
+      "stem": "Which structural feature is UNIQUE to synovial (diarthrotic) joints and absent from both fibrous and cartilaginous joints?",
+      "option_a": "Presence of bone tissue on both sides of the articulation",
+      "option_b": "A fluid-filled joint cavity enclosed by an articular capsule lined with a synovial membrane secreting lubricating synovial fluid",
+      "option_c": "Involvement of collagen fibers anywhere near the joint",
+      "option_d": "Attachment of skeletal muscles to nearby bones via ligaments",
+      "correct_option": "B",
+      "explanation": "B is correct: only synovial joints possess a true joint cavity filled with lubricating, chondrocyte-nourishing synovial fluid secreted by a synovial membrane inside an articular capsule. A and C occur in fibrous and cartilaginous joints too. D is wrong because tendons (not ligaments) attach muscles to bones.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L009-Q024",
+      "outcome_ids": [
+        "O41"
+      ],
+      "stem": "Which definition accurately describes ARTHRITIS in human biology and medicine?",
+      "option_a": "Congenital absence of skeletal muscle sarcomeres across all voluntary limbs",
+      "option_b": "A benign benign fracture of the mid-shaft diaphysis of the femur",
+      "option_c": "Inflammation and/or degeneration of one or more joints, classically causing joint pain, stiffness, swelling, and restricted movement",
+      "option_d": "Autoimmune destruction of myelinated oligodendrocytes in the cerebral cortex",
+      "correct_option": "C",
+      "explanation": "C is correct: arthritis encompasses inflammatory and degenerative joint disorders (including OA, RA, and gout) characterized by pain, stiffness, swelling, and reduced range of motion. A describes a myopathy. B describes a bone fracture (not a joint disorder). D describes CNS demyelination (multiple sclerosis).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L009-Q025",
+      "outcome_ids": [
+        "O41"
+      ],
+      "stem": "How does RHEUMATOID ARTHRITIS (RA) differ fundamentally in its primary biological cause from OSTEOARTHRITIS (OA)?",
+      "option_a": "RA is caused by uric acid crystals in the big toe, whereas OA is caused by bacterial infection of skull sutures",
+      "option_b": "RA is a systemic autoimmune inflammatory disease, whereas OA involves degenerative changes across cartilage, bone and other joint tissues",
+      "option_c": "OA is an autoimmune attack on red bone marrow, whereas RA is purely age-related wearing of intervertebral discs",
+      "option_d": "Both OA and RA are caused exclusively by dietary calcium deficiency in childhood",
+      "correct_option": "B",
+      "explanation": "The keyed answer distinguishes the principal mechanisms. OA is not simply passive wear and tear, and RA symmetry is a common pattern rather than an absolute requirement.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2",
+        "ED2"
+      ]
+    },
+    {
+      "id": "L009-Q026",
+      "outcome_ids": [
+        "O41"
+      ],
+      "stem": "A patient experiences sudden, intensely painful redness and swelling at the base of the big toe (first metatarsophalangeal joint), and joint fluid microscopy reveals needle-shaped monosodium urate crystals alongside elevated blood uric acid. Which type of arthritis is this?",
+      "option_a": "Osteoarthritis",
+      "option_b": "Rheumatoid arthritis",
+      "option_c": "Gouty arthritis (gout)",
+      "option_d": "Fibrous synarthrosis",
+      "correct_option": "C",
+      "explanation": "C is correct: gouty arthritis is a metabolic crystal-induced arthritis driven by hyperuricemia and deposition of needle-like monosodium urate crystals inside synovial joints (classically the big toe). A is degenerative cartilage loss without urate crystals. B is autoimmune synovitis. D is a normal immovable joint class, not a disease.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 9.1; PDF page 6 (printed page 4), Biology outcome 9.2; PDF page 6 (printed page 4), Biology outcome 9.3; PDF page 6 (printed page 4), Biology outcome 9.4; PDF page 7 (printed page 5), Biology outcome 9.5; PDF page 7 (printed page 5), Biology outcome 9.6; PDF page 7 (printed page 5), Biology outcome 9.7",
+      "role": "syllabus",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapters 6 (Bone & Cartilage), 9 (Joints), and 10 (Muscle Tissue)",
+      "locator": "Sections 6.3 (Bone Structure & Cells), 9.1–9.4 (Joint Classification & Synovial Subtypes), and 10.2–10.7 (Skeletal Muscle Ultrastructure, Sliding Filament Contraction, Cardiac & Smooth Muscle)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.niams.nih.gov/health-topics/arthritis",
+      "title": "National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS / NIH) — Arthritis Overview (OA, RA, and Gout)",
+      "locator": "Arthritis, Osteoarthritis, Rheumatoid Arthritis, and Gout Health Topics",
+      "role": "clinical_guideline",
+      "checked_on": null
+    },
+    {
+      "id": "ED1",
+      "url": "https://www.orthoinfo.org/bodypart/kneelower-leg/meniscus-tears/",
+      "title": "AAOS: Meniscus Tears",
+      "locator": "Regional blood supply (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED2",
+      "url": "https://health.nih.gov/health-topics-a-z/arthritis/osteoarthritis",
+      "title": "NIH: Osteoarthritis",
+      "locator": "Whole-joint disease (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED3",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension",
+      "title": "OpenStax: Control of Muscle Tension",
+      "locator": "Frequency and muscle force (search indexed)",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Official Unit 9 page locator not reverified; mapping checked against existing manifest.",
+    "Supplemental AAOS, NIH and OpenStax evidence retrieved through search; submitted T1/T2 remain unverified as full chapter references.",
+    "Academic and medical review pending for all remaining mechanisms, arthritis cases, distractors and condensed-summary consistency.",
+    "Roman Urdu requires qualified language review."
+  ],
+  "publication_status": "review_required"
+}

@@ -1,0 +1,1095 @@
+### 1. Source Verification, Continuity Gap, and Batch 9 Scope Note
+
+**Subject being authored:** Semester 1 — **Basic Anatomy** (`LOCAL-UHS-006`, section `anatomy`), Batch 9 (`LOCAL-UHS-006__Q000196` to `LOCAL-UHS-006__Q000220`).
+
+**Continuity and Deduplication Disclosure (Missing Batch 8):**
+
+* **Visible prior batches in this thread:** Batches 1–7 (`LOCAL-UHS-006__Q000001` through `LOCAL-UHS-006__Q000170`, 170 draft items).
+* **Unseen IDs (`LOCAL-UHS-006__Q000171`–`Q000195`):** Batch 8 does not appear in the visible conversation history. Per editorial controls, this response honors your requested starting ID (`LOCAL-UHS-006__Q000196`) without renumbering IDs, does **not** count the 25 unseen Batch 8 items as completed drafts (`subject_authored_drafts_total: 195`, representing 170 visible items from Batches 1–7 plus 25 items in Batch 9), and marks `global_deduplication_verified: false`. Supply the Batch 8 JSON or fingerprint ledger before asserting global uniqueness or continuity across `Q000171`–`Q000195`.
+
+**What was verified vs. remains inaccessible:**
+
+* **Official UHS and PNMC PDFs (`S1`, `S2`, `S3`):** Direct full-PDF browsing of `compasscurriculumv113062025.pdf`, `UHSNewsletter,November2025.pdf`, and the PNMC 4-Year Generic BSN PDF remains unavailable; `official_exam_blueprint_verified` stays `false`, and `official_outcome_code` / `official_outcome_locator` remain `null`.
+* **Authoritative Anatomy Sources Verified via Web Search (`2026-12-02`):**
+* *NCBI StatPearls — Anatomy, Thorax, Mediastinum (`NBK539819`)* and *Mediastinum Superior and Great Vessels (`NBK519576`)* confirmed superior, anterior, middle, and posterior mediastinum boundaries, contents, and the left recurrent laryngeal nerve loop beneath the aortic arch adjacent to the ligamentum arteriosum.
+* *NCBI StatPearls — Abdominal Wall (`NBK551649`)*, *Rectus Sheath (`NBK537153`)*, *Inguinal Canal (`NBK470204`)*, *Inguinal Ligament (`NBK542321`)*, and *Open Inguinal Hernia Repair (`NBK459309`)* confirmed abdominal wall layers (Camper/Scarpa fasciae, three flat muscles, transversalis fascia, peritoneum), rectus sheath rearrangement at the arcuate line, inguinal canal walls/rings/contents, and indirect versus direct hernia anatomical relations to the inferior epigastric vessels.
+* *NCBI StatPearls — Anatomy, Skin, Dermatomes (`NBK535401`)*, *Spinal Anesthesia (`NBK537299`)*, *Neuroanatomy, Spinal Nerves (`NBK542218`)*, and *OpenStax Anatomy and Physiology 2e (`16.4`)* confirmed dermatomal organization and key landmarks including T4 (nipple), T10 (umbilicus), C8 (5th finger), and L3/lower-limb mapping.
+* *OpenStax Anatomy and Physiology 2e (`7.2 The Skull`, `13.4 PNS`)* and *NCBI StatPearls — Anatomy, Head and Neck, Skull (`NBK499834`)* confirmed cranial base foramina including superior orbital fissure, foramen rotundum, foramen ovale, foramen spinosum, internal acoustic meatus, and stylomastoid foramen.
+* *OpenStax Anatomy and Physiology 2e (`4.1`–`4.2`)* and *NCBI StatPearls — Histology, Blood Vascular System (`NBK553217`)* and *Histology, Vascular (`NBK554407`)* confirmed epithelial classification and blood vessel wall histology (arteries, arterioles lacking external elastic lamina, capillaries, and veins). Cartilage and peripheral-nerve microscopy sub-details not directly retrieved in full snippet text retain `source_unverified` where appropriate, and all 25 items remain `review_required`.
+
+
+
+---
+
+### 2. Editorial Review Batch 9 JSON (`LOCAL-UHS-006` — Basic Anatomy)
+
+```json
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 9,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000170",
+    "next_id": "LOCAL-UHS-006__Q000221"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; exact page locators, outcome codes, and exam weights for Basic Anatomy remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S17",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Thorax, Mediastinum",
+      "locator": "Mediastinum Subdivisions and Contents",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports superior, anterior, middle, and posterior mediastinum borders and primary organ/vessel/nerve contents."
+    },
+    {
+      "source_id": "S18",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK519576/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Thorax, Mediastinum Superior and Great Vessels",
+      "locator": "Superior Mediastinum Nerves and Great Vessels",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports superior mediastinal great vessels, thoracic duct course, and left recurrent laryngeal nerve looping beneath the aortic arch adjacent to the ligamentum arteriosum."
+    },
+    {
+      "source_id": "S19",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Abdominal Wall",
+      "locator": "Abdominal Wall Layers and Anterolateral Muscles",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports superficial-to-deep abdominal wall layers (Camper/Scarpa fasciae, flat muscles, transversalis fascia, parietal peritoneum), muscle fiber orientations, linea alba, and arcuate line."
+    },
+    {
+      "source_id": "S20",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis, Rectus Sheath",
+      "locator": "Rectus Sheath Above and Below the Arcuate Line",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports anterior and posterior rectus sheath aponeurotic arrangement superior and inferior to the arcuate line."
+    },
+    {
+      "source_id": "S21",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470204/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Inguinal Region (Inguinal Canal)",
+      "locator": "Inguinal Canal Walls, Rings, and Contents",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports inguinal canal walls, deep and superficial inguinal rings, inguinal ligament floor, and male/female canal contents."
+    },
+    {
+      "source_id": "S22",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459309/",
+      "title": "StatPearls (NCBI Bookshelf) - Open Inguinal Hernia Repair",
+      "locator": "Anatomy and Physiology - Direct vs Indirect Inguinal Hernias",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports anatomical relationship of indirect (lateral) versus direct (medial) inguinal hernias to the inferior epigastric vessels and deep inguinal ring."
+    },
+    {
+      "source_id": "S23",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Skin, Dermatomes",
+      "locator": "Dermatome Map and Landmarks",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports cutaneous dermatome definitions and trunk/limb reference landmarks."
+    },
+    {
+      "source_id": "S24",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 7.2 The Skull",
+      "locator": "Section 7.2 The Skull - Cranial Base Foramina",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports stylomastoid foramen, internal acoustic meatus, foramen rotundum, foramen ovale, and foramen spinosum."
+    },
+    {
+      "source_id": "S25",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Head and Neck, Skull",
+      "locator": "Cranial Base Foramina",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports cranial nerve exits including superior orbital fissure, foramen rotundum, foramen ovale, internal auditory meatus, and stylomastoid foramen."
+    },
+    {
+      "source_id": "S26",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK553217/",
+      "title": "StatPearls (NCBI Bookshelf) - Histology, Blood Vascular System",
+      "locator": "Vessel Wall Structure and Arterioles",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports microscopic differences among large arteries, muscular arteries, arterioles, capillaries, and veins."
+    },
+    {
+      "source_id": "S27",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review",
+      "title": "OpenStax Anatomy and Physiology 2e - Chapter 4 Tissues",
+      "locator": "Sections 4.1 to 4.2 Epithelial and Tissue Histology",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Supports epithelial classification and microscopy differentials; specific cartilage and peripheral nerve slide details require direct chapter verification."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000196",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical plane dividing the superior mediastinum from the inferior mediastinum and name the three inferior subdivisions.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In gross thoracic anatomy, an imaginary horizontal boundary called the transverse thoracic plane divides the central mediastinum into superior and inferior compartments. Which anterior and posterior skeletal landmarks define this plane, and what are the three subdivisions of the inferior mediastinum?",
+      "options": [
+        "Jugular notch to T1 vertebral body; right, central, and left mediastinum",
+        "Sternal angle (manubriosternal joint) to the T4–T5 intervertebral disc; anterior, middle, and posterior mediastinum",
+        "Xiphisternal joint to T10 vertebral body; upper, pericardial, and diaphragmatic mediastinum",
+        "Clavicular midpoint to T8 vertebral body; pleural, cardiac, and esophageal mediastinum"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The jugular notch to T1 marks the superior thoracic aperture (thoracic inlet) at the top of the superior mediastinum, not the plane separating superior from inferior mediastinum, and the mediastinum is not divided into right/central/left compartments.",
+        "The transverse thoracic plane extends horizontally from the sternal angle anteriorly to the intervertebral disc between T4 and T5 posteriorly, dividing the mediastinum into the superior mediastinum above and the anterior, middle, and posterior mediastina below.",
+        "The xiphisternal joint lies near T9 at the inferior thoracic floor rather than dividing superior from inferior mediastinum.",
+        "The clavicles sit at the thoracic inlet, and the pleural cavities lie lateral to—not inside—the mediastinum."
+      ],
+      "foundation_to_review": "Transverse thoracic plane = sternal angle anteriorly to T4–T5 disc posteriorly (also level of tracheal carina and beginning/end of aortic arch), dividing the mediastinum into superior and inferior (anterior, middle, posterior) compartments.",
+      "common_misconception": "Confusing the superior thoracic aperture (T1/jugular notch) with the transverse thoracic plane (sternal angle/T4–T5) or including the lateral lungs inside the mediastinum.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/",
+      "source_locator": "Mediastinum Subdivisions and Contents",
+      "source_ids": ["S1", "S17"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "mediastinum_subdivisions|transverse_thoracic_plane_sternal_angle_t4_t5|thoracic_inlet_plane_confusion|thoracic_compartments",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000197",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the major visceral, vascular, and neural structures residing within the superior mediastinum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A thoracic anatomy cross-section taken at the level of the T3 vertebral body (above the transverse thoracic plane) slices through the superior mediastinum. Which set of structures is normally present within the superior mediastinum?",
+      "options": [
+        "Right and left ventricles, pericardial cavity, and inferior vena cava",
+        "Descending thoracic aorta below T6, celiac trunk, and lumbar sympathetic ganglia",
+        "Pulmonary veins entering the left atrium, coronary sinus, and central tendon of the diaphragm",
+        "Aortic arch and its three major branches, brachiocephalic veins, superior part of the thymus, trachea, upper esophagus, and thoracic duct"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The heart chambers, pericardial sac, and terminal inferior vena cava reside inferior to the transverse thoracic plane inside the middle mediastinum.",
+        "The descending thoracic aorta below T4–T5 lies in the posterior mediastinum, and the celiac trunk and lumbar ganglia lie inferior to the diaphragm in the abdomen.",
+        "The pulmonary veins and coronary sinus lie in the middle mediastinum within the pericardial sac, and the diaphragm forms the inferior floor of the thorax.",
+        "Between the thoracic inlet (T1) and the transverse thoracic plane (T4–T5), the superior mediastinum houses the thymus, great veins (brachiocephalic veins and upper SVC), aortic arch with its three branches, trachea, upper esophagus, thoracic duct, and vagus/phrenic nerves."
+      ],
+      "foundation_to_review": "Superior mediastinum (anterior to posterior): thymus → great veins (brachiocephalic/upper SVC) → aortic arch and branches → trachea → esophagus + thoracic duct, flanked by phrenic and vagus nerves.",
+      "common_misconception": "Placing the heart itself in the superior mediastinum or placing the aortic arch inside the middle mediastinum.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/",
+      "source_locator": "Mediastinum Subdivisions and Contents",
+      "source_ids": ["S1", "S17", "S18"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "superior_mediastinum|aortic_arch_brachiocephalic_thymus_trachea_esophagus|heart_in_superior_mediastinum_error|t3_thoracic_cross_section",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000198",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the anatomical boundaries and contents of the anterior mediastinum with those of the middle mediastinum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student compares the anterior mediastinum and middle mediastinum on a sagittal thoracic diagram below the sternal angle. Which distinction accurately separates these two inferior compartments?",
+      "options": [
+        "The anterior mediastinum is a narrow space between the sternum and anterior pericardium containing fat, parasternal lymph nodes, internal thoracic vessel branches, and inferior thymic tissue (no major nerves), whereas the middle mediastinum houses the pericardium, heart, great-vessel roots, and phrenic nerves",
+        "The anterior mediastinum houses the entire heart and ascending aorta, whereas the middle mediastinum contains only the esophagus and descending thoracic aorta",
+        "The anterior mediastinum lies posterior to the heart against the thoracic vertebrae, whereas the middle mediastinum lies inside the right pleural cavity",
+        "Both anterior and middle mediastina lie superior to the sternal angle and contain exclusively adipose tissue"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The pericardial sac defines the middle mediastinum: everything directly anterior to the pericardium behind the sternal body forms the thin anterior mediastinum (fat, sternopericardial ligaments, parasternal lymph nodes, internal thoracic branches, and lower thymic remnant), while the middle mediastinum contains the heart, pericardium, roots of the great vessels, and accompanying phrenic nerves/pericardiacophrenic vessels.",
+        "This shifts every inferior compartment forward by one space: the heart sits in the middle mediastinum (not anterior), and the distal esophagus and descending aorta sit in the posterior mediastinum (not middle).",
+        "The space posterior to the heart against the spine is the posterior mediastinum, and the pleural cavities are lateral to all mediastinal subdivisions.",
+        "Both anterior and middle mediastina belong to the inferior mediastinum below the sternal angle, and the middle mediastinum contains the vital heart and great-vessel roots."
+      ],
+      "foundation_to_review": "Inferior mediastinum uses the pericardial sac as its anchor: Anterior = sternum to pericardium (fat, nodes, lower thymus, internal thoracic branches); Middle = pericardium, heart, great-vessel roots, phrenic nerves.",
+      "common_misconception": "Placing the heart in the anterior mediastinum because the right ventricle sits close behind the anterior chest wall.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/",
+      "source_locator": "Mediastinum Subdivisions and Contents",
+      "source_ids": ["S1", "S17"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "anterior_vs_middle_mediastinum|sternum_to_pericardium_vs_heart_pericardial_sac|heart_in_anterior_mediastinum_myth|sagittal_thorax_comparison",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000199",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical boundaries and major longitudinal conduits traversing the posterior mediastinum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Posterior to the pericardial sac and anterior to thoracic vertebral bodies T5 through T12 lies the posterior mediastinum. Which group consists EXCLUSIVELY of structures coursing through the posterior mediastinum?",
+      "options": [
+        "Ascending aorta, pulmonary trunk, and phrenic nerves",
+        "Thymus gland, brachiocephalic trunk, and superior vena cava",
+        "Descending thoracic aorta, distal esophagus, azygos and hemiazygos veins, and thoracic duct",
+        "Trachea, coronary arteries, and sternopericardial ligaments"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The ascending aorta, pulmonary trunk, and phrenic nerves reside in the middle mediastinum (and upper phrenic in the superior mediastinum), anterior to the posterior mediastinum.",
+        "The thymus, brachiocephalic trunk, and superior vena cava belong to the superior (and anterior/middle) mediastinum rather than posterior to the heart.",
+        "Bounded anteriorly by the pericardium and posteriorly by T5–T12, the posterior mediastinum forms the longitudinal conduit for the descending thoracic aorta, lower esophagus (with vagal esophageal plexus), azygos/hemiazygos venous system, thoracic duct, and thoracic sympathetic/splanchnic nerves.",
+        "The trachea ends at the carina (~T4–T5) before entering the posterior mediastinum, coronary arteries sit on the heart in the middle mediastinum, and sternopericardial ligaments sit in the anterior mediastinum."
+      ],
+      "foundation_to_review": "Posterior mediastinum (posterior pericardium to T5–T12): descending thoracic aorta, esophagus (and vagal plexus), azygos/hemiazygos veins, thoracic duct, and sympathetic trunks/splanchnic nerves.",
+      "common_misconception": "Assuming the trachea descends through the posterior mediastinum alongside the esophagus all the way to the diaphragm.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK539819/",
+      "source_locator": "Mediastinum Subdivisions and Contents",
+      "source_ids": ["S1", "S17"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "posterior_mediastinum|descending_aorta_esophagus_azygos_thoracic_duct|trachea_in_posterior_mediastinum_error|t5_t12_conduits",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000200",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the asymmetric thoracic course of the left versus right recurrent laryngeal nerve in the superior mediastinum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "An expanding mass or aortic arch aneurysm inside the superior mediastinum can compress an adjacent motor nerve and cause hoarseness even though the larynx lies far superiorly in the neck. Which anatomical asymmetry explains why the left recurrent laryngeal nerve—unlike the right—is vulnerable inside the thorax?",
+      "options": [
+        "The left phrenic nerve innervates the left vocal fold after looping beneath the inferior vena cava",
+        "The left recurrent laryngeal nerve branches from the left vagus nerve inside the thorax and loops inferior to the aortic arch adjacent to the ligamentum arteriosum, whereas the right recurrent laryngeal nerve loops higher around the right subclavian artery at the root of the neck",
+        "The right recurrent laryngeal nerve descends all the way to the aortic hiatus at T12, whereas the left recurrent laryngeal nerve stays entirely superior to the hyoid bone",
+        "The left hypoglossal nerve loops beneath the pulmonary trunk inside the middle mediastinum before ascending to the larynx"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The phrenic nerve provides motor supply to the diaphragm (not the vocal folds) and does not loop under the inferior vena cava.",
+        "Because of embryonic aortic-arch remodeling, the left recurrent laryngeal nerve descends with the left vagus nerve into the superior mediastinum and hooks directly underneath the aortic arch beside the ligamentum arteriosum before ascending in the tracheoesophageal groove; the right recurrent laryngeal nerve hooks much higher around the right subclavian artery and never enters the deep superior mediastinum.",
+        "This inverts both sides and exaggerates the descent: neither recurrent laryngeal nerve descends to the T12 diaphragm.",
+        "The hypoglossal nerve (CN XII) supplies tongue muscles within the head and upper neck and never enters the thoracic cavity."
+      ],
+      "foundation_to_review": "Asymmetric recurrent laryngeal nerve loops: Right loops under right subclavian artery (root of neck); Left loops under aortic arch beside ligamentum arteriosum (superior mediastinum), exposing the left nerve to thoracic pathology.",
+      "common_misconception": "Assuming both right and left recurrent laryngeal nerves follow symmetrical paths at the same anatomical level.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK519576/",
+      "source_locator": "Superior Mediastinum Nerves and Great Vessels",
+      "source_ids": ["S1", "S18"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "superior_mediastinum_nerves|left_recurrent_laryngeal_loops_aortic_arch_vs_right_subclavian|symmetric_recurrent_laryngeal_myth|aortic_arch_hoarseness_anatomy",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000201",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the structural tissue layers of the anterolateral abdominal wall from superficial skin inward to the peritoneal cavity.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which sequence accurately orders the structural layers of the lower anterolateral abdominal wall from superficial (external) to deep (internal)?",
+      "options": [
+        "Skin → superficial fatty layer (Camper fascia) → deep membranous subcutaneous layer (Scarpa fascia) → abdominal wall muscles/aponeuroses → transversalis fascia → extraperitoneal fat → parietal peritoneum",
+        "Skin → parietal peritoneum → transversalis fascia → external oblique → Camper fascia → Scarpa fascia",
+        "Skin → Scarpa fascia → abdominal wall muscles → Camper fascia → visceral peritoneum → transversalis fascia",
+        "Skin → transversalis fascia → Camper fascia → internal oblique → external oblique → parietal pleura"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "From outside in, the lower anterolateral abdominal wall consists of skin, two-layered subcutaneous fascia (superficial fatty Camper fascia over deeper membranous Scarpa fascia), the three flat muscle/aponeurosis layers, the continuous internal transversalis fascia, extraperitoneal adipose tissue, and the serous parietal peritoneum.",
+        "This places the innermost parietal peritoneum and transversalis fascia immediately beneath the skin, inverting deep and superficial layers.",
+        "Camper fatty fascia lies superficial to Scarpa membranous fascia (both superficial to the muscles), and parietal—not visceral—peritoneum lines the abdominal wall.",
+        "Transversalis fascia lies deep to all three abdominal muscles (not beneath the skin), external oblique is superficial to internal oblique, and pleura lines the thorax rather than the abdomen."
+      ],
+      "foundation_to_review": "Lower anterolateral abdominal wall (superficial to deep): skin → Camper (fatty) fascia → Scarpa (membranous) fascia → external oblique → internal oblique → transversus abdominis → transversalis fascia → extraperitoneal fat → parietal peritoneum.",
+      "common_misconception": "Reversing Camper (superficial fatty) and Scarpa (deep membranous) subcutaneous fasciae, or placing transversalis fascia between muscles instead of deep to transversus abdominis.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+      "source_locator": "Abdominal Wall Layers and Anterolateral Muscles",
+      "source_ids": ["S1", "S19"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "abdominal_wall_layers|skin_camper_scarpa_muscles_transversalis_peritoneum|camper_scarpa_order_reversal|anterolateral_wall_sequence",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000202",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the crisscross fiber orientations of the three flat anterolateral abdominal muscles and their midline aponeurotic convergence.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three overlapping sheets of flat skeletal muscle strengthen the anterolateral abdominal wall like plywood before converging anteriorly at a tough midline fibrous band. Which pairing accurately matches each muscle from superficial to deep with its fiber direction and names that midline fibrous band?",
+      "options": [
+        "External oblique (horizontal), internal oblique (inferomedial), transversus abdominis (vertical); midline ligamentum teres",
+        "Internal oblique (inferomedial), external oblique (superomedial), transversus abdominis (diagonal); midline falciform ligament",
+        "External oblique (inferomedial, like hands in pockets), internal oblique (superomedial, perpendicular to external oblique), transversus abdominis (horizontal); midline linea alba",
+        "Transversus abdominis (superficial vertical), external oblique (middle horizontal), internal oblique (deep inferomedial); midline linea aspera"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This scrambles all three fiber orientations, and the ligamentum teres is the obliterated umbilical vein at the free margin of the falciform ligament rather than the anterior midline raphe.",
+        "This swaps external and internal oblique layering and directions, and the falciform ligament attaches the liver internally rather than uniting the abdominal aponeuroses at the midline.",
+        "Layered superficial to deep, the external oblique fibers slant inferomedially ('hands in pockets'), the internal oblique fibers run perpendicular in a superomedial slant, and the deepest transversus abdominis fibers wrap horizontally to compress viscera; anteriorly, all aponeuroses interlace at the midline avascular linea alba running from xiphoid process to pubic symphysis.",
+        "Transversus abdominis is the deepest (not superficial) layer, and the linea aspera is a posterior bony ridge on the shaft of the femur."
+      ],
+      "foundation_to_review": "Anterolateral flat abdominal muscles (superficial to deep): external oblique (inferomedial) → internal oblique (superomedial, orthogonal) → transversus abdominis (horizontal), fusing medially at the linea alba.",
+      "common_misconception": "Confusing external and internal oblique fiber directions or mixing up linea alba (abdominal midline) with linea aspera (femur).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK551649/",
+      "source_locator": "Abdominal Wall Layers and Anterolateral Muscles",
+      "source_ids": ["S1", "S19"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "abdominal_wall_muscles|obliques_transversus_crisscross_fibers_linea_alba|oblique_direction_swap_linea_aspera_error|anterolateral_myology",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000203",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the aponeurotic architecture of the anterior and posterior rectus sheath superior versus inferior to the arcuate line.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Roughly one-third of the distance from the umbilicus to the pubic crest, the posterior wall of the rectus sheath ends abruptly at a curved landmark called the arcuate line. How does the aponeurotic wrapping of the rectus abdominis muscle change inferior to the arcuate line?",
+      "options": [
+        "All three flat-muscle aponeuroses shift posterior to the rectus abdominis, leaving the anterior muscle directly beneath the skin",
+        "The external oblique aponeurosis terminates completely at the umbilicus so the lower abdomen contains no anterior rectus sheath",
+        "The rectus abdominis muscle splits into three separate lateral muscles that pass around the posterior transversalis fascia",
+        "All three flat-muscle aponeuroses (external oblique, internal oblique, and transversus abdominis) pass exclusively anterior to the rectus abdominis, leaving only transversalis fascia (and extraperitoneal fat/peritoneum) posterior to it"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This is completely inverted: inferior to the arcuate line, the aponeuroses reinforce the ANTERIOR wall rather than shifting behind the rectus abdominis.",
+        "The external oblique aponeurosis continues all the way down to the pubic bone and inguinal ligament as part of the anterior rectus sheath.",
+        "The paired vertical rectus abdominis muscles continue undivided down to the pubic crest and symphysis inside the anterior sheath.",
+        "Above the arcuate line, the internal oblique aponeurosis splits to enclose rectus abdominis anteriorly and posteriorly (with external oblique anterior and transversus abdominis posterior); below the arcuate line, all three aponeuroses pass solely anterior to rectus abdominis, leaving only transversalis fascia separating the posterior muscle surface from extraperitoneal fat and peritoneum."
+      ],
+      "foundation_to_review": "Rectus sheath transition at arcuate line: above = strong anterior and posterior aponeurotic walls; below = all three aponeuroses move anterior to rectus abdominis, leaving only transversalis fascia posteriorly (where inferior epigastric vessels enter the sheath).",
+      "common_misconception": "Assuming the posterior rectus sheath extends all the way down to the pubic symphysis or thinking all aponeuroses shift posteriorly below the arcuate line.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537153/",
+      "source_locator": "Rectus Sheath Above and Below the Arcuate Line",
+      "source_ids": ["S1", "S19", "S20"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "rectus_sheath_arcuate_line|all_three_aponeuroses_anterior_only_transversalis_posterior|uniform_posterior_rectus_sheath_myth|lower_abdominal_wall_anatomy",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000204",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical origin of the inguinal ligament and assign the four structural boundaries (walls) of the inguinal canal.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The inguinal canal is a 4 to 6 cm oblique tunnel through the lower anterior abdominal wall just superior to the inguinal ligament. Which description accurately identifies the origin of the inguinal ligament and the four main boundaries of the inguinal canal?",
+      "options": [
+        "Inguinal ligament arises from the transversalis fascia; anterior wall is peritoneum, posterior wall is skin, roof is pubic bone, and floor is rectus abdominis",
+        "Inguinal ligament is the rolled inferior edge of the external oblique aponeurosis (ASIS to pubic tubercle) forming the canal floor; anterior wall is external oblique aponeurosis, posterior wall is transversalis fascia (plus medial conjoint tendon), and roof is arching internal oblique and transversus abdominis fibers",
+        "Inguinal ligament is an extension of the femoral shaft; anterior wall is transversus abdominis, posterior wall is external oblique aponeurosis, and floor is parietal peritoneum",
+        "Inguinal ligament connects the sacrum to the umbilicus; all four walls of the inguinal canal are formed exclusively by solid hyaline cartilage"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The inguinal ligament derives from the external oblique aponeurosis (not transversalis fascia), and placing peritoneum anteriorly and skin posteriorly completely inverts the abdominal wall.",
+        "Running from the anterior superior iliac spine (ASIS) to the pubic tubercle, the thickened, infolded lower margin of the external oblique aponeurosis forms the inguinal ligament (canal floor, reinforced medially by the lacunar ligament); the canal's anterior wall is external oblique aponeurosis (with lateral internal oblique), its posterior wall is transversalis fascia reinforced medially by the conjoint tendon, and its roof is formed by arching internal oblique and transversus abdominis fibers.",
+        "This reverses anterior and posterior walls and incorrectly links the inguinal ligament to the femur.",
+        "The inguinal ligament spans ASIS to pubic tubercle anteriorly, and the inguinal canal is a musculoaponeurotic passage containing no hyaline cartilage."
+      ],
+      "foundation_to_review": "Inguinal canal boundaries (MALT mnemonic): Roof = arching Muscles (internal oblique & transversus abdominis); Anterior = external oblique Aponeurosis; Floor = inguinal Ligament (folded external oblique edge, ASIS to pubic tubercle); Posterior = Transversalis fascia + medial conjoint tendon.",
+      "common_misconception": "Assuming the inguinal ligament is a separate skeletal bone-to-bone ligament unrelated to the external oblique muscle, or reversing anterior and posterior canal walls.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK470204/",
+      "source_locator": "Inguinal Canal Walls, Rings, and Contents",
+      "source_ids": ["S1", "S19", "S21"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "inguinal_canal_walls|external_oblique_inguinal_ligament_floor_transversalis_posterior|canal_wall_inversion|groin_tunnel_boundaries",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000205",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the deep and superficial inguinal rings, male versus female canal contents, and the vascular landmark separating indirect from direct inguinal hernias.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "A student reviews the two openings, sex-specific contents, and hernia pathways of the inguinal canal. Which statement is anatomically accurate?",
+      "options": [
+        "The deep ring lies in the transversalis fascia lateral to the inferior epigastric vessels and the superficial ring lies in the external oblique aponeurosis superior to the pubic tubercle; the canal transmits the spermatic cord (males) or round ligament of the uterus (females) plus the ilioinguinal nerve; indirect hernias enter the deep ring lateral to the inferior epigastric vessels whereas direct hernias protrude medially through the posterior wall",
+        "The deep ring lies in the external oblique aponeurosis medial to the inferior epigastric vessels; in females the canal transmits the entire ovary into the labia majora; direct hernias emerge lateral to the inferior epigastric vessels",
+        "Both deep and superficial rings sit directly aligned back-to-back through the rectus abdominis; the canal carries only the femoral artery and femoral nerve",
+        "The superficial ring lies in the transversalis fascia lateral to the ASIS; indirect hernias pass inferior to the inguinal ligament inside the femoral canal"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The deep inguinal ring is a lateral opening in the transversalis fascia just lateral to the inferior epigastric vessels, while the superficial ring is a medial triangular slit in the external oblique aponeurosis just above the pubic tubercle; the canal transmits the spermatic cord (males) or round ligament of the uterus (females) accompanied by the ilioinguinal nerve, and the inferior epigastric vessels divide lateral indirect hernias (entering the deep ring) from medial direct hernias (bulging directly through weakened transversalis fascia).",
+        "This swaps the fascial layers of the deep and superficial rings, reverses lateral/medial hernia anatomy, and wrongly places the pelvic ovary inside the inguinal canal.",
+        "The two rings are intentionally offset obliquely so intra-abdominal pressure compresses the canal walls closed, and the femoral vessels pass inferior (deep) to the inguinal ligament in the femoral triangle rather than inside the inguinal canal.",
+        "Hernias emerging inferior to the inguinal ligament through the femoral ring are femoral hernias, not indirect inguinal hernias, and the superficial ring sits medially above the pubic tubercle."
+      ],
+      "foundation_to_review": "Inguinal rings & hernias: Deep ring (transversalis fascia, lateral to inferior epigastric vessels) → oblique canal (spermatic cord or round ligament + ilioinguinal nerve) → Superficial ring (external oblique aponeurosis, above pubic tubercle). Indirect = lateral to inferior epigastric vessels; Direct = medial.",
+      "common_misconception": "Reversing which inguinal hernia lies lateral versus medial to the inferior epigastric vessels, or thinking femoral vessels travel through the inguinal canal.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK459309/",
+      "source_locator": "Anatomy and Physiology - Direct vs Indirect Inguinal Hernias",
+      "source_ids": ["S1", "S21", "S22"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "inguinal_rings_hernias|deep_superficial_rings_round_ligament_inferior_epigastric_landmark|direct_indirect_epigastric_reversal|inguinal_canal_contents",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000206",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Define a cutaneous dermatome, recognize the typical C1 cutaneous exception, and explain why adjacent dermatomal overlap alters single-root sensory findings.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "When learning neurological sensory mapping in Basic Anatomy, which statement accurately defines a dermatome and explains why injury to a single thoracic spinal dorsal root rarely produces complete anesthesia of its skin band?",
+      "options": [
+        "A dermatome is the group of skeletal muscles controlled by one cranial nerve; muscles receive backup innervation from the autonomic chain",
+        "A dermatome is a sharply bounded strip of skin supplied by a single spinal nerve with zero overlap from neighboring roots, so every spinal nerve from C1 to Co1 causes total numbness when injured",
+        "A dermatome is the area of skin primarily supplied with cutaneous sensation by a single spinal nerve root (excluding C1, which typically lacks a cutaneous dermatome); adjacent dermatomes overlap significantly, so severing one root usually causes diminished sensation rather than complete numbness",
+        "A dermatome is the deep visceral pain zone of an internal organ supplied exclusively by the ventral motor root of a spinal nerve"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The group of skeletal muscles innervated by a single spinal nerve root is a myotome (not a dermatome), and dermatomes map cutaneous sensation via spinal nerves rather than cranial motor nerves.",
+        "Two errors appear here: adjacent dermatomes overlap substantially (typically requiring loss of multiple consecutive roots for total anesthesia), and C1 typically lacks a cutaneous dermatome.",
+        "Each dermatome maps the cutaneous sensory territory of one spinal nerve dorsal root (with C1 usually lacking a skin distribution); because adjacent thoracic and limb dermatomes overlap across neighboring spinal levels, damage to a single root generally produces hypoesthesia or paresthesia rather than total anesthesia.",
+        "Dermatomes represent somatic cutaneous sensation relayed via dorsal (sensory) spinal roots, not visceral signals or ventral motor roots."
+      ],
+      "foundation_to_review": "Dermatome = cutaneous sensory territory of one spinal nerve root (C2–Co1; C1 usually lacks a dermatome). Adjacent dermatomes overlap, buffering complete sensory loss after single-root injury; contrast with myotome (muscle group).",
+      "common_misconception": "Treating textbook dermatome boundary lines as non-overlapping sharp walls or confusing dermatomes (sensory skin) with myotomes (motor muscles).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+      "source_locator": "Dermatome Map and Landmarks",
+      "source_ids": ["S1", "S23"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "dermatome_principles|single_spinal_root_skin_c1_exception_adjacent_overlap|sharp_nonoverlapping_dermatome_myth|sensory_mapping_basics",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000207",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the standard thoracic and upper lumbar anterior trunk dermatomal surface landmarks.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Nursing students memorize anchor dermatomes along the anterior trunk to localize spinal sensory levels quickly during neurological screening. Which pairing accurately matches the standard anterior trunk surface landmarks to their corresponding spinal nerve levels?",
+      "options": [
+        "T1: nipple line; T4: umbilicus; T8: inguinal ligament",
+        "T2: umbilicus; T6: pubic symphysis; T12: clavicle",
+        "C4: umbilicus; T6: nipple line; L4: xiphoid process",
+        "T4: nipple line; T6–T7: xiphoid process region; T10: umbilicus; L1: inguinal region"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "T1 supplies the medial forearm/upper chest transition rather than the nipple line, and T4 aligns with the nipples rather than the umbilicus.",
+        "This completely scrambles vertical spinal levels across the torso.",
+        "C4 caps the superior shoulder/clavicle region rather than the umbilicus, and L4 lies down on the medial lower leg rather than the xiphoid process.",
+        "Classic trunk sensory anchors descend segmentally along the torso: T4 corresponds to the nipple line, T6–T7 to the xiphoid process region, T10 to the umbilicus, and T12/L1 to the suprapubic/inguinal band."
+      ],
+      "foundation_to_review": "Key anterior trunk dermatomes: C4 (shoulder cap/supraclavicular) → T4 (nipple line) → T6/T7 (xiphoid) → T10 (umbilicus) → L1 (inguinal band).",
+      "common_misconception": "Misaligning T4 and T10 (for example, placing T6 at the nipples or T8/T12 at the umbilicus).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+      "source_locator": "Dermatome Map and Landmarks",
+      "source_ids": ["S1", "S23"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "trunk_dermatomes|t4_nipple_t6_xiphoid_t10_umbilicus_l1_inguinal|t4_t10_landmark_scramble|anterior_torso_sensory_levels",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000208",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Map the sequential cervical and first thoracic dermatomes (C5 through T1) across the upper limb and digits.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In standard anatomical position with palms facing anteriorly, upper-limb dermatomes wrap sequentially from the lateral (preaxial) border around the hand to the medial (postaxial) border. Which triad accurately matches the three hand/digit anchor dermatomes?",
+      "options": [
+        "C5: thumb; C6: little finger; T1: middle finger",
+        "C6: thumb (and lateral forearm); C7: middle finger; C8: little finger (and medial hand)",
+        "C4: middle finger; C7: thumb; T2: lateral forearm",
+        "C8: thumb; C7: lateral upper arm; C5: little finger"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "C5 supplies the lateral upper arm (over the deltoid/regimental badge region) rather than the thumb, and T1 supplies the medial forearm rather than the middle finger.",
+        "Tracing the upper limb clockwise in anatomical position: C5 covers the lateral upper arm, C6 covers the lateral forearm and thumb, C7 covers the central palm and middle finger, C8 covers the medial hand and little finger, and T1 covers the medial forearm.",
+        "C4 sits over the shoulder/clavicle rather than the hand, and T2 supplies the axilla and upper medial arm rather than the lateral forearm.",
+        "This completely reverses the lateral-to-medial progression of C6, C7, and C8 across the digits."
+      ],
+      "foundation_to_review": "Upper-limb dermatome loop (anatomical position): C5 (lateral shoulder/arm) → C6 (thumb/lateral forearm) → C7 (middle finger) → C8 (little finger/medial hand) → T1 (medial forearm).",
+      "common_misconception": "Reversing thumb (C6) and little finger (C8) or placing C5 all the way down onto the thumb.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+      "source_locator": "Dermatome Map and Landmarks",
+      "source_ids": ["S1", "S23"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "upper_limb_dermatomes|c6_thumb_c7_middle_finger_c8_little_finger|c6_c8_digit_reversal|brachial_sensory_landmarks",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000209",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Map key lumbar and sacral dermatomes (L4, L5, S1, and S2–S4) across the lower leg, foot, and perineum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During a review of lumbosacral sensory landmarks, a nursing student maps the lower leg, foot, and perineal region. Which pairing accurately matches the standard clinical dermatome territories?",
+      "options": [
+        "L4: medial lower leg and medial malleolus; L5: lateral lower leg and dorsum of the foot; S1: lateral foot and sole/heel; S2–S4: perineal (saddle) region",
+        "L1: lateral foot and little toe; L4: posterior perineum; S1: anterior inguinal crease",
+        "L5: anterior thigh and inguinal ligament; S1: medial knee; S4: dorsum of the great toe",
+        "T12: sole of the heel; L4: lateral fifth toe; S1: umbilicus"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Because the lower limb rotates medially during embryonic development, lumbar dermatomes spiral down the anterior/medial limb to the foot (L4 over the medial shin/medial malleolus, L5 over the lateral leg and dorsum of foot), while sacral dermatomes occupy the lateral/plantar foot (S1) and ascend posteriorly to the perineal/perianal saddle area (S2–S4).",
+        "L1 sits superiorly at the inguinal band rather than the foot, and S1 sits distally at the lateral foot rather than the groin.",
+        "The anterior thigh is served mainly by L2–L3 (not L5), the medial knee by L3 (not S1), and S4 serves the perianal skin rather than the toe.",
+        "T12 sits at the lower anterior abdominal wall and S1 serves the foot—not the umbilicus (T10)."
+      ],
+      "foundation_to_review": "Lower-limb & perineal dermatomes: L1 (inguinal) → L2–L3 (anterior thigh/medial knee) → L4 (medial leg/medial malleolus) → L5 (lateral leg/dorsum of foot) → S1 (lateral foot/sole/heel) → S2–S4 (perineum/saddle area).",
+      "common_misconception": "Swapping L4 (medial leg) and S1 (lateral foot/sole) or assuming sacral roots S2–S4 supply the anterior thigh.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK535401/",
+      "source_locator": "Dermatome Map and Landmarks",
+      "source_ids": ["S1", "S23"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "lower_limb_dermatomes|l4_medial_leg_l5_dorsum_foot_s1_lateral_sole_s2_s4_perineum|l4_s1_medial_lateral_swap|lumbosacral_sensory_map",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000210",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain why peripheral nerve cutaneous sensory fields in the limbs differ anatomically from single spinal-root dermatomes.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "A patient with compression of a single spinal nerve root (C8) shows a different sensory deficit pattern across the forearm and hand than a patient with an isolated peripheral ulnar nerve injury at the elbow. Which anatomical feature of the limb nervous system accounts for this difference?",
+      "options": [
+        "Peripheral nerves in the limbs carry only motor fibers, whereas spinal roots carry only sensory fibers",
+        "Limb peripheral nerves branch directly from the thoracic spinal cord without forming anterior rami",
+        "Limb nerve plexuses (such as the brachial plexus) sort and recombine axons from multiple spinal nerve roots into each named peripheral nerve, so a single peripheral nerve supplies a distinct cutaneous field differing from any single spinal-root dermatome",
+        "Every named peripheral nerve in the upper limb carries axons from strictly one spinal cord segment with no fiber mixing"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Major limb peripheral nerves (median, ulnar, radial) are mixed nerves carrying both sensory and motor fibers, and spinal nerve roots divide into dorsal sensory and ventral motor roots.",
+        "Upper-limb peripheral nerves arise from the anterior rami of C5–T1 via the brachial plexus (not directly from thoracic cord segments without anterior rami).",
+        "Because anterior rami interweave inside the brachial and lumbosacral plexuses, each named peripheral nerve combines sensory fibers from multiple spinal levels (for instance, median nerve carries C6–C8, ulnar carries C8–T1), and each spinal root contributes to multiple peripheral nerves; consequently, peripheral nerve cutaneous maps differ sharply from dermatomal maps (whereas un-plexed thoracic intercostal nerves T2–T12 match dermatomes closely).",
+        "Multi-segment fiber mixing inside limb plexuses is precisely why peripheral nerve territories and single-root dermatomes do not coincide."
+      ],
+      "foundation_to_review": "Plexus sorting rule: in the thorax (T2–T12, no plexus), one intercostal nerve closely matches one dermatome; in the limbs (brachial/lumbosacral plexuses), each peripheral nerve mixes fibers from multiple spinal roots, separating peripheral nerve maps from dermatomal maps.",
+      "common_misconception": "Assuming a named limb peripheral nerve (such as the radial or ulnar nerve) corresponds 1-to-1 with a single spinal-root dermatome.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK542218/",
+      "source_locator": "Spinal Nerves and Dermatomes",
+      "source_ids": ["S1", "S23"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "dermatome_vs_peripheral_nerve|plexus_fiber_recombination_root_vs_nerve_map|one_to_one_root_nerve_myth|neurological_localization_basis",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000211",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match the three divisions of the trigeminal nerve (CN V1, V2, V3) to their exact exit openings in the sphenoid bone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The trigeminal nerve (CN V) divides inside the middle cranial fossa into three major divisions—ophthalmic (V1), maxillary (V2), and mandibular (V3)—each exiting through a separate opening in the sphenoid bone. Which pairing correctly aligns all three divisions with their cranial exits?",
+      "options": [
+        "V1: optic canal; V2: stylomastoid foramen; V3: jugular foramen",
+        "V1: foramen rotundum; V2: foramen ovale; V3: superior orbital fissure",
+        "V1: cribriform plate; V2: foramen spinosum; V3: hypoglossal canal",
+        "V1: superior orbital fissure; V2: foramen rotundum; V3: foramen ovale"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The optic canal transmits CN II, the stylomastoid foramen transmits CN VII, and the jugular foramen transmits CN IX, X, and XI—none transmit trigeminal divisions.",
+        "This shifts all three trigeminal openings out of their anterior-to-posterior order along the sphenoid bone.",
+        "The cribriform plate transmits CN I, foramen spinosum transmits the middle meningeal artery, and the hypoglossal canal transmits CN XII.",
+        "Moving anterior to posterior across the sphenoid bone in the middle cranial fossa, V1 (ophthalmic) exits via the superior orbital fissure, V2 (maxillary) exits via the foramen rotundum, and V3 (mandibular) exits via the foramen ovale."
+      ],
+      "foundation_to_review": "Trigeminal (CN V) sphenoid exits (anterior to posterior, SRO): V1 ophthalmic → Superior orbital fissure; V2 maxillary → foramen Rotundum; V3 mandibular → foramen Ovale.",
+      "common_misconception": "Reversing foramen rotundum (V2) and foramen ovale (V3) or routing V1 through the optic canal.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_locator": "Section 7.2 The Skull - Cranial Base Foramina",
+      "source_ids": ["S1", "S24", "S25"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_foramina_cn5|v1_sof_v2_rotundum_v3_ovale_sphenoid|rotundum_ovale_swap_v1_optic_canal_error|trigeminal_exits",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000212",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the cranial nerves traversing the superior orbital fissure from the optic nerve traversing the optic canal.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Two adjacent openings at the posterior apex of the bony orbit transmit cranial nerves to the eye and surrounding structures: the round optic canal and the adjacent slit-like superior orbital fissure. Which set of cranial nerves passes through the superior orbital fissure rather than the optic canal?",
+      "options": [
+        "Oculomotor (CN III), trochlear (CN IV), ophthalmic division of trigeminal (CN V1), and abducens (CN VI)",
+        "Optic (CN II) and olfactory (CN I) nerves exclusively",
+        "Facial (CN VII), vestibulocochlear (CN VIII), and glossopharyngeal (CN IX)",
+        "Optic (CN II), oculomotor (CN III), and mandibular division of trigeminal (CN V3)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "All three cranial nerves controlling extraocular eye muscles—CN III, CN IV, and CN VI—along with sensory CN V1 (and the superior ophthalmic vein) enter the orbit through the superior orbital fissure, whereas CN II (optic nerve) and the ophthalmic artery pass separately through the optic canal.",
+        "CN II travels through the optic canal (not the superior orbital fissure), and CN I traverses the ethmoid cribriform plate into the nasal cavity rather than entering the orbit.",
+        "CN VII and VIII enter the internal acoustic meatus of the temporal bone, and CN IX exits through the jugular foramen.",
+        "CN II uses the separate optic canal, and CN V3 exits inferiorly through the foramen ovale to the jaw without entering the orbit."
+      ],
+      "foundation_to_review": "Posterior orbital exits: Optic canal = CN II + ophthalmic artery; Superior orbital fissure = CN III, IV, V1, VI + superior ophthalmic vein.",
+      "common_misconception": "Assuming the optic nerve (CN II) passes through the superior orbital fissure alongside the eye-movement nerves, or placing CN III/IV/VI inside the optic canal.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+      "source_locator": "Cranial Base Foramina",
+      "source_ids": ["S1", "S24", "S25"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_foramina_orbit|superior_orbital_fissure_cn3_4_v1_6_vs_optic_canal_cn2|cn2_in_superior_orbital_fissure_error|orbital_apex_nerves",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000213",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the cranial nerves entering the internal acoustic meatus with the single cranial nerve exiting the stylomastoid foramen of the temporal bone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Two openings in the temporal bone are closely linked to facial expression, hearing, and balance: the internal acoustic meatus on the posterior cranial surface and the stylomastoid foramen on the inferior skull base. Which pairing accurately traces the cranial nerves through these two openings?",
+      "options": [
+        "Only CN VIII enters the internal acoustic meatus; both CN VII and CN VIII exit the stylomastoid foramen to reach the ear pinna",
+        "Both CN VII (facial) and CN VIII (vestibulocochlear) enter the internal acoustic meatus; CN VIII terminates inside the inner ear while CN VII courses through the facial canal and exits the skull via the stylomastoid foramen",
+        "CN IX and CN X enter the internal acoustic meatus; CN XII exits the stylomastoid foramen to supply the tongue",
+        "CN V enters the internal acoustic meatus; CN VII exits directly through the external acoustic meatus alongside the eardrum"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Both CN VII and CN VIII enter the internal acoustic meatus together, and CN VIII remains strictly inside the petrous temporal bone serving the cochlea and vestibular apparatus without ever exiting the stylomastoid foramen.",
+        "Inside the posterior cranial fossa, CN VII (facial) and CN VIII (vestibulocochlear) enter the petrous temporal bone together via the internal acoustic meatus; CN VIII stays within the inner ear, whereas the main motor trunk of CN VII travels through the temporal facial canal and exits onto the lateral face via the stylomastoid foramen (between the styloid and mastoid processes).",
+        "CN IX and X exit via the jugular foramen, and CN XII exits via the hypoglossal canal in the occipital bone.",
+        "CN V does not enter the internal acoustic meatus, and the external acoustic meatus is the ear canal conducting sound waves to the tympanic membrane rather than the skull exit of CN VII."
+      ],
+      "foundation_to_review": "Temporal bone cranial nerve passages: Internal acoustic meatus = CN VII + CN VIII (CN VIII ends in inner ear); Stylomastoid foramen = CN VII motor exit between styloid and mastoid processes.",
+      "common_misconception": "Assuming CN VIII exits through the stylomastoid foramen alongside CN VII, or confusing the internal acoustic meatus with the external ear canal.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_locator": "Section 7.2 The Skull - Cranial Base Foramina",
+      "source_ids": ["S1", "S24", "S25"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cranial_foramina_temporal|internal_acoustic_meatus_cn7_8_stylomastoid_cn7_only|cn8_exits_stylomastoid_error|petrous_temporal_nerves",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000214",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the occipital-bone location and transmitted nerve of the hypoglossal canal and contrast it with the adjacent foramen magnum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In the posterior cranial fossa, a paired bony tunnel runs superior to the anterolateral margins of the occipital condyles just beside the large foramen magnum. What is this tunnel called, and which cranial nerve exits through it?",
+      "options": [
+        "Jugular foramen; exits the vagus nerve (CN X) to supply intrinsic tongue muscles",
+        "Foramen lacerum; exits the trigeminal nerve (CN V) to supply the pharynx",
+        "Hypoglossal canal; exits the hypoglossal nerve (CN XII) to provide somatic motor innervation to tongue muscles",
+        "Carotid canal; exits the glossopharyngeal nerve (CN IX) to supply the submandibular gland"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The jugular foramen sits laterally between the temporal and occipital bones transmitting CN IX, X, XI and the internal jugular vein; moreover, CN X does not provide primary somatic motor innervation to intrinsic tongue muscles.",
+        "In life, foramen lacerum is largely filled by fibrocartilage beneath the internal carotid artery rather than serving as the main exit for CN V.",
+        "Piercing the occipital bone immediately superior to each occipital condyle, the hypoglossal canal transmits the hypoglossal nerve (CN XII), which delivers somatic motor control to intrinsic and most extrinsic tongue muscles; nearby, the foramen magnum transmits the brainstem-spinal cord junction, vertebral arteries, and spinal roots of CN XI.",
+        "The carotid canal passes through the temporal bone transmitting the internal carotid artery, not CN IX."
+      ],
+      "foundation_to_review": "Occipital bone openings: Foramen magnum (medulla/spinal cord, vertebral arteries, spinal CN XI roots) and paired Hypoglossal canals (just superior to occipital condyles → CN XII hypoglossal nerve).",
+      "common_misconception": "Routing the hypoglossal nerve (CN XII) through the foramen magnum or jugular foramen instead of its own dedicated hypoglossal canal.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK499834/",
+      "source_locator": "Cranial Base Foramina",
+      "source_ids": ["S1", "S24", "S25"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_foramina_occipital|hypoglossal_canal_cn12_vs_foramen_magnum|cn12_through_foramen_magnum_or_jugular_error|posterior_fossa_exits",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000215",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical position and primary arterial content of the foramen spinosum in the middle cranial fossa.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Not every prominent opening in the cranial base transmits a major cranial nerve trunk. Immediately posterolateral to the foramen ovale in the greater wing of the sphenoid bone sits a small circular opening called the foramen spinosum. Which clinically critical vessel enters the middle cranial fossa through this opening?",
+      "options": [
+        "Internal carotid artery supplying the anterior cerebral hemisphere",
+        "Vertebral artery ascending from the cervical transverse foramina",
+        "Internal jugular vein draining the transverse and sigmoid dural sinuses",
+        "Middle meningeal artery (branch of the maxillary artery) supplying the cranial dura mater and adjacent calvarial bone"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The internal carotid artery enters the skull through the carotid canal of the petrous temporal bone rather than through the tiny foramen spinosum.",
+        "The vertebral arteries enter the posterior cranial fossa through the foramen magnum.",
+        "The internal jugular vein exits the posterior cranial fossa through the jugular foramen.",
+        "The small foramen spinosum lies immediately posterolateral to foramen ovale in the greater wing of the sphenoid and transmits the middle meningeal artery (plus a small meningeal branch of CN V3), which ascends along the inner lateral skull wall near the pterion to supply the dura mater."
+      ],
+      "foundation_to_review": "Sphenoid middle-fossa trio (anterior-medial to posterolateral): foramen rotundum (CN V2) → foramen ovale (CN V3) → foramen spinosum (middle meningeal artery).",
+      "common_misconception": "Assuming foramen spinosum transmits one of the major cranial nerve trunks or confusing it with the carotid canal.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-2-the-skull",
+      "source_locator": "Section 7.2 The Skull - Cranial Base Foramina",
+      "source_ids": ["S1", "S24", "S25"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cranial_foramina_spinosum|foramen_spinosum_middle_meningeal_artery_posterolateral_ovale|foramen_spinosum_cranial_nerve_myth|middle_cranial_fossa_vessels",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000216",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish keratinized from nonkeratinized stratified squamous epithelium using light-microscopy apical nuclear cues.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Under routine light microscopy, a student examines two unlabeled slides of multi-layered epithelium whose apical cells are flattened and scale-like: one comes from the esophagus and the other from palmar skin. Which microscopic feature reliably distinguishes the palmar skin slide from the esophageal slide?",
+      "options": [
+        "Palmar skin displays a thick superficial stratum corneum of dead, anucleate keratin-filled squames, whereas the esophagus retains intact flattened nuclei all the way to its moist apical surface",
+        "Palmar skin contains abundant mucus-secreting goblet cells and apical cilia, whereas the esophagus has a single flat cell layer",
+        "The esophagus shows thick concentric bony lamellae above the basal lamina, whereas palmar skin has no basement membrane",
+        "Palmar skin has round cuboidal cells at its free surface, whereas the esophagus has dead keratin flakes lining its lumen"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Both tissues are stratified squamous epithelia (named for their flattened apical layer, even though basal stem cells are cuboidal/columnar); keratinized epidermis (dry skin) accumulates a thick acellular-looking top layer of dead, nucleus-free keratin flakes resisting water loss and friction, whereas moist nonkeratinized stratified squamous epithelium (esophagus, oral cavity, vagina) retains visible flattened nuclei inside living cells right up to the luminal edge.",
+        "Goblet cells and cilia characterize pseudostratified respiratory epithelium rather than palmar skin, and the esophagus is multi-layered (stratified) rather than single-layered.",
+        "Neither epithelium contains bony lamellae, and every epithelial sheet rests upon a basement membrane.",
+        "This reverses surface cell shapes and keratinization: dry skin—not the moist human esophagus—is covered by dead keratin flakes."
+      ],
+      "foundation_to_review": "Stratified squamous microscopy differential: keratinized (skin epidermis) = dead anucleate keratin squames on top; nonkeratinized (esophagus, oral cavity, vagina) = living nucleated flattened cells right to the free surface.",
+      "common_misconception": "Misclassifying stratified squamous epithelium as cuboidal by looking at the round basal cells instead of the flattened apical cells, or failing to check for surface nuclei.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review",
+      "source_locator": "Sections 4.1 to 4.2 Epithelial and Tissue Histology",
+      "source_ids": ["S1", "S27"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "microscopy_epithelium|keratinized_anucleate_squames_vs_nonkeratinized_nucleated_surface|basal_cell_classification_error|skin_vs_esophagus_slide",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000217",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate transitional epithelium (urothelium) from stratified squamous epithelium under light microscopy.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student examines a stained section of an empty, relaxed ureter and initially mistakes its multi-layered lining for nonkeratinized stratified squamous epithelium. Which hallmark apical cell feature confirms that the slide shows transitional epithelium (urothelium) instead?",
+      "options": [
+        "Long motile cilia waving over scattered unicellular mucus-producing goblet cells",
+        "Flattened dead flakes of keratin peeling into the lumen without nuclei",
+        "Large, plump, dome-shaped (umbrella) apical cells—frequently binucleate—that bulge into the relaxed lumen and flatten smoothly as the urinary tract distends",
+        "A single row of tall columnar absorptive cells topped by a dense brush border of microvilli"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Motile cilia and goblet cells identify pseudostratified ciliated columnar respiratory epithelium rather than urinary transitional epithelium.",
+        "Dead anucleate keratin flakes identify keratinized stratified squamous skin epidermis.",
+        "Unique to the urinary drainage tract (renal calyces, pelvis, ureters, bladder, proximal urethra), relaxed urothelium displays scalloped, rounded dome-shaped ('umbrella') surface cells—often containing two nuclei—with specialized apical membrane plaques that protect against hypertonic urine and flatten during distension.",
+        "A single layer of tall columnar cells with a brush border identifies simple columnar intestinal epithelium rather than multi-layered urothelium."
+      ],
+      "foundation_to_review": "Transitional epithelium (urothelium) microscopy cue: multi-layered urinary lining topped by bulging, scalloped dome/umbrella cells (often binucleate) when relaxed, which thin and flatten when stretched.",
+      "common_misconception": "Confusing stretched transitional epithelium with stratified squamous epithelium or overlooking the classic dome-shaped apical umbrella cells in relaxed slides.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review",
+      "source_locator": "Sections 4.1 to 4.2 Epithelial and Tissue Histology",
+      "source_ids": ["S1", "S27"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "microscopy_urothelium|transitional_dome_umbrella_binucleate_cells_vs_stratified_squamous|stretched_urothelium_squamous_confusion|ureter_histology_slide",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000218",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate elastic arteries, muscular arteries, and arterioles on histological cross-section.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During a cardiovascular microscopy practical, a student compares three arterial cross-sections: the aorta, the radial artery, and a small resistance arteriole. Which set of histological criteria accurately differentiates these three vessels?",
+      "options": [
+        "Aorta has 1–2 smooth muscle layers with no elastic fibers; radial artery lacks a tunica media; arteriole contains dozens of wavy elastic lamellae",
+        "Aorta (elastic artery) has abundant concentric fenestrated elastic lamellae throughout its tunica media; radial artery (muscular artery) has a thick smooth-muscle tunica media bounded by distinct internal and external elastic laminae; arteriole has only 1–2 layers of smooth muscle and lacks an external elastic lamina",
+        "All three vessels have identical single-cell endothelial walls without smooth muscle, differing only in luminal diameter",
+        "Aorta has internal semilunar flap valves along its tunica intima; radial artery has a thicker tunica externa than tunica media like the IVC; arteriole contains skeletal muscle"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This inverts the aorta and arteriole completely: the aorta is packed with elastic sheets to dampen systolic pulse waves, whereas an arteriole has only 1–2 smooth muscle layers.",
+        "Arterial wall histology matches hemodynamic function: conducting elastic arteries (aorta, pulmonary trunk) contain dense wavy elastic lamellae throughout the tunica media for passive recoil; distributing muscular arteries (radial, femoral) feature a predominantly smooth-muscle tunica media framed by sharp internal and external elastic laminae for regional flow distribution; resistance arterioles narrow to 1–2 smooth muscle cell layers with no external elastic lamina.",
+        "A single endothelial layer over a basement membrane describes capillaries rather than arteries or arterioles.",
+        "Semilunar valves sit only at the ventricular outflow roots (not spaced along the aortic lumen), a disproportionately thick tunica externa characterizes large veins like the IVC, and vascular walls contain smooth rather than skeletal muscle."
+      ],
+      "foundation_to_review": "Arterial histology spectrum: Elastic artery (aorta → abundant wavy elastic lamellae in tunica media) → Muscular artery (thick smooth muscle tunica media + distinct internal/external elastic laminae) → Arteriole (1–2 smooth muscle layers, no external elastic lamina).",
+      "common_misconception": "Assuming elastic arteries contain no smooth muscle at all or failing to distinguish muscular arteries from arterioles by elastic laminae and muscle-layer thickness.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK553217/",
+      "source_locator": "Vessel Wall Structure and Arterioles",
+      "source_ids": ["S1", "S26"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "microscopy_arteries|elastic_lamellae_vs_muscular_media_vs_arteriole_one_two_layers|artery_subtype_inversion|vascular_histology_differential",
+      "quality_flags": ["official_outcome_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000219",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish hyaline cartilage, elastic cartilage, and fibrocartilage on stained histological slides.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Under light microscopy, all three cartilage subtypes show chondrocytes housed in lacunae, yet their surrounding extracellular matrices stain very differently. Which triad accurately differentiates hyaline cartilage, elastic cartilage, and fibrocartilage on histology slides?",
+      "options": [
+        "Hyaline: thick red parallel collagen bundles lacking perichondrium; elastic: smooth glassy homogeneous matrix; fibrocartilage: dark web of branching elastin fibers",
+        "Hyaline: concentric calcified Haversian canals; elastic: multinucleated striations; fibrocartilage: liquid plasma matrix",
+        "Hyaline: branching dark elastic webs; elastic: concentric lamellae with canaliculi; fibrocartilage: abundant adipocytes",
+        "Hyaline: smooth homogeneous glassy matrix with isogenous chondrocyte clusters; elastic: dense dark-staining branching elastic fibers throughout the matrix; fibrocartilage: rows of chondrocytes wedged between thick eosinophilic collagen bundles with no perichondrium"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This rotates all three matrix descriptions across the wrong cartilage subtypes.",
+        "Haversian canals characterize compact bone, multinucleated striations characterize skeletal muscle, and liquid plasma characterizes blood.",
+        "Branching elastic webs identify elastic cartilage (not hyaline), canaliculi identify bone, and adipocytes identify adipose tissue.",
+        "Microscopy differentiates cartilage via matrix texture and covering: hyaline cartilage (trachea, articular surfaces) has a smooth, glassy, basophilic matrix whose fine type II collagen fibrils are invisible on routine H&E; elastic cartilage (auricle, epiglottis) displays dense dark branching elastin fibers around lacunae; fibrocartilage (intervertebral discs, pubic symphysis) displays unmistakable thick pink collagen bundles separating rows of chondrocytes and lacks a perichondrium."
+      ],
+      "foundation_to_review": "Cartilage slide cues: Hyaline = smooth glassy homogeneous matrix; Elastic = dark branching elastic fiber meshwork; Fibrocartilage = thick visible collagen bundles + rows of chondrocytes + no perichondrium.",
+      "common_misconception": "Assuming hyaline cartilage contains zero collagen simply because its fine type II collagen fibrils blend invisibly into the glassy ground substance on H&E.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review",
+      "source_locator": null,
+      "source_ids": ["S1", "S27"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "microscopy_cartilage|hyaline_glassy_vs_elastic_branching_vs_fibrocartilage_collagen_no_perichondrium|hyaline_no_collagen_myth|three_cartilage_slides",
+      "quality_flags": ["official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000220",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate peripheral nerve bundles from dense regular connective tissue (tendon) and smooth muscle bundles under routine light microscopy.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Beginner histology students frequently confuse routine H&E slides of peripheral nerve, dense regular tendon, and smooth muscle because all three show elongated wavy pink fibers in longitudinal view. Which microscopic comparison reliably distinguishes a peripheral nerve cross-section from tendon and smooth muscle?",
+      "options": [
+        "Peripheral nerve shows tightly packed dead keratin layers; tendon shows intercalated discs; smooth muscle shows bony trabeculae",
+        "Peripheral nerve consists solely of tightly packed parallel collagen with zero nuclei; smooth muscle shows peripheral multinucleated striations; tendon shows myelinated axon rings",
+        "Peripheral nerve shows perineurium-wrapped fascicles containing circular myelinated axons (clear extracted myelin halos around central dot-like axons with Schwann nuclei), whereas tendon shows dense wavy acellular-appearing collagen with dark flattened fibroblast nuclei and smooth muscle shows cellular spindle sheets with central cigar-shaped nuclei",
+        "Peripheral nerve, tendon, and smooth muscle have identical nuclear shapes and fiber patterns and cannot be distinguished under standard light microscopy"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Dead keratin layers belong to skin epidermis, intercalated discs belong to cardiac muscle, and trabeculae belong to spongy bone.",
+        "This swaps myelinated axons onto tendon (which has none), misattributes skeletal muscle traits to smooth muscle, and wrongly describes peripheral nerves as purely acellular collagen.",
+        "In transverse H&E sections, a peripheral nerve is readily identified by nested connective tissue sheaths (epineurium, perineurium, endoneurium) enclosing circular myelinated nerve fibers whose lipid-rich myelin dissolves during routine processing to leave pale halos around central axons; by contrast, dense regular tendon displays thick eosinophilic collagen bundles with sparse flattened fibroblast nuclei, and smooth muscle displays densely cellular eosinophilic sheets with blunt central cigar-shaped nuclei.",
+        "Routine H&E cross-sectional architecture cleanly distinguishes peripheral nerve fascicles (axons + myelin rings + perineurium) from tendon collagen and cellular smooth muscle."
+      ],
+      "foundation_to_review": "Classic H&E wavy-pink microscopy triad: Peripheral nerve (fascicles wrapped by epineurium/perineurium/endoneurium + myelinated axon halo rings), Tendon (dense regular collagen + sparse flat fibroblast nuclei), Smooth muscle (cellular sheets + central cigar-shaped nuclei, no striations).",
+      "common_misconception": "Confusing wavy longitudinal peripheral nerve bundles with dense regular tendon or smooth muscle without checking cross-sectional myelin rings, perineurium, and nuclear morphology.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-chapter-review",
+      "source_locator": null,
+      "source_ids": ["S1", "S27"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "microscopy_nerve_tendon_smooth_muscle|myelin_halos_perineurium_vs_fibroblast_collagen_vs_cigar_nuclei|wavy_pink_tissue_confusion|histology_triad_differential",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 195,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000221",
+    "remaining_outcomes": [
+      "Reconcile missing Batch 8 (LOCAL-UHS-006__Q000171 through LOCAL-UHS-006__Q000195) or regenerate if not saved externally",
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Regional neurovascular depth pass: brachial plexus cords/terminal branches, lumbosacral plexus (femoral/obturator/sciatic), and autonomic sympathetic vs parasympathetic gross ganglia",
+      "Regional topographical anatomy depth pass: triangles of the neck, axilla boundaries and contents, cubital fossa, femoral triangle, and popliteal fossa",
+      "Histology depth pass: GI tract regional microscopy (esophagus vs stomach vs duodenum/Brunner glands vs ileum/Peyer patches vs colon), respiratory wall histology progression, and skin/epidermal layers"
+    ],
+    "blocked_items": [
+      "LOCAL-UHS-006__Q000171 to LOCAL-UHS-006__Q000195 (Batch 8 unseen in conversation history; ledger required before claiming completion or global deduplication across this range)"
+    ]
+  }
+}
+
+```
+
+---
+
+### 3. Progress and Checkpoint Report
+
+| Field | Value |
+| --- | --- |
+| **Current Subject** | `LOCAL-UHS-006` — Basic Anatomy (Semester 1) |
+| **Batch Authored** | Batch 9 (`actual_item_count`: 25) |
+| **IDs Produced This Batch** | `LOCAL-UHS-006__Q000196` through `LOCAL-UHS-006__Q000220` |
+| **Last Visible Completed ID Before Batch 9** | `LOCAL-UHS-006__Q000170` (Batch 8 `Q000171`–`Q000195` missing from visible history) |
+| **Visible Cumulative Drafts (`LOCAL-UHS-006`)** | 195 (`Q000001`–`Q000170` + `Q000196`–`Q000220`, all `review_required`) |
+| **Independently Approved Total** | 0 |
+| **Next Unused ID** | `LOCAL-UHS-006__Q000221` |
+| **Batch 9 Answer Key Distribution** | A: 6, B: 6, C: 7, D: 6 |
+| **Batch 9 Difficulty / Cognitive Mix** | Easy: 5, Medium: 12, Hard: 8 | Recall: 5, Application: 12, Reasoning: 8 |
+| **Deduplication Status** | 195/195 unique conceptual fingerprints verified across visible Batches 1–7 and 9; global deduplication across missing Batch 8 (`Q000171`–`Q000195`) and external ledgers remains unverified (`global_deduplication_verified: false`) |
+
+**Lesson Mapping Audit (Batch 9):**
+
+* `Tracing circulation and respiratory anatomy`: 6 items (`Q000196`–`Q000200`, `Q000218` — mediastinum subdivisions, left recurrent laryngeal loop, and arterial microscopy).
+* `Tissues, organs and protective membranes`: 3 items (`Q000216`–`Q000217`, `Q000219` — keratinized vs. nonkeratinized squamous, transitional epithelium, and cartilage microscopy).
+* **Unresolved mappings (`lesson_title: null`, flagged `missing_lesson_mapping`):** 16 items (`Q000201`–`Q000215`, `Q000220` — abdominal wall/rectus sheath/inguinal canal, dermatomes, cranial nerve foramina, and peripheral nerve/tendon/smooth-muscle microscopy). Dedicated lessons for regional body-wall anatomy, neuroanatomy/dermatomes, cranial osteology, and specialized microscopy remain absent in the `LOCAL-UHS-006` app catalog.
+
+**Source Gaps Remaining:**
+
+* Direct full-PDF verification of `compasscurriculumv113062025.pdf`, `UHSNewsletter,November2025.pdf`, and the PNMC 4-Year Generic BSN PDF is still required for official outcome codes, page locators, and written-exam blueprint rules (`official_exam_blueprint_verified: false`).
+* Specific chapter locators for cartilage and peripheral-nerve microscopy (`Q000219`, `Q000220`) remain flagged `source_unverified` pending direct page verification.
+
+**Next Planned Outcomes (Batch 10 — `LOCAL-UHS-006__Q000221` onwards, or backfill of missing Batch 8 `Q000171`–`Q000195`):**
+
+* Regional neurovascular spaces and plexuses (anterior/posterior neck triangles, axilla, cubital fossa, femoral triangle, popliteal fossa, brachial and lumbosacral plexuses) plus GI-tract and skin microscopy differentials — or backfill Batch 8 (`Q000171`–`Q000195`) if it was not saved externally.

@@ -1,0 +1,767 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L006",
+  "unit_number": 6,
+  "title": "Unit 6: Enzymes",
+  "outcome_ids": [
+    "O25",
+    "O26",
+    "O27",
+    "O28"
+  ],
+  "prerequisites": [
+    "Amino acid R-group chemistry (acidic, basic, polar, nonpolar, cysteine sulfhydryl groups) and the four levels of protein organization (Unit 3).",
+    "Protein denaturation mechanics (disruption of non-covalent 2 degree/3 degree/4 degree bonds without breaking primary peptide bonds) (Unit 3).",
+    "Basic reaction energetics: activation energy, free-energy change, and chemical equilibrium.",
+    "Cellular localization of key metabolic pathways (cytosol, mitochondrial matrix, cristae, digestive tract compartments)."
+  ],
+  "objectives": [
+    "Describe the distinguishing characteristics of enzymes, including protein vs. ribozyme nature, catalytic lowering of activation energy without altering thermodynamics, specificity, zymogens, and holoenzyme/apoenzyme/cofactor architecture (O25).",
+    "Explain the mechanism of enzyme action through active-site organization, enzyme-substrate complex formation, lock-and-key versus induced-fit models, and transition-state stabilization (O26).",
+    "Analyze and compute the effects of temperature (including Q10 validity limits and reversible cooling vs. irreversible denaturation), pH, substrate concentration (Michaelis-Menten kinetics, Vmax, Km), and enzyme concentration on reaction rate (O27).",
+    "Distinguish irreversible, reversible competitive, reversible non-competitive, and physiological feedback (allosteric) enzyme inhibition by binding site, kinetic signature (Km and Vmax effects), and biological examples (O28)."
+  ],
+  "notes_markdown": "# Unit 6: Enzymes\n\n## 1. Distinguishing Characteristics of Enzymes (Outcome O25)\n\nAn **enzyme** is a biological catalyst that dramatically accelerates a specific chemical reaction (often by $10^6$ to $10^{12}$ times or more) under mild physiological temperatures and pressures, without being permanently consumed or chemically altered at the end of the catalytic cycle.\n\n### Core Properties of Enzymes\n1. **Chemical Nature (Globular Proteins + Ribozyme Exception):** The vast majority of enzymes are **globular proteins** whose catalytic activity depends strictly on their folded **tertiary ($3^\\circ$) or quaternary ($4^\\circ$) 3D conformation**. *Crucial exception:* Some RNA molecules called **ribozymes** also act as biological catalysts (for example, ribosomal RNA catalyzing peptide-bond formation inside ribosomes, and spliceosomal RNA catalyzing intron splicing).\n2. **Lowering Activation Energy ($E_a$) Without Changing Equilibrium:** Every chemical reaction requires an initial energy input—the **activation energy ($E_a$)**—to twist reactant bonds into an unstable high-energy **transition state**. Enzymes provide an alternative reaction pathway with a **lower $E_a$**. Crucially:\n   - Enzymes do **NOT** change the overall free-energy difference ($\\Delta G$) between reactants and products.\n   - Enzymes do **NOT** shift the final **equilibrium constant ($K_{\\text{eq}}$)** or force an energetically unfavorable ($\\Delta G > 0$) reaction to become spontaneous; they accelerate both forward and reverse rates proportionally so equilibrium is reached far faster.\n3. **High Catalytic Efficiency & Reusability:** Because an enzyme emerges unchanged after releasing product, a tiny concentration of enzyme can process thousands to millions of substrate molecules per second (high **turnover number, $k_{\\text{cat}}$**).\n4. **High Specificity:** Enzymes exhibit strict **substrate specificity** (recognizing specific functional groups), **reaction specificity** (catalyzing one type of bond transformation), and **stereospecificity** (distinguishing optical/geometric isomers—for example, human $\\alpha$-amylase hydrolyzes $\\alpha(1 \\to 4)$ bonds in starch but cannot touch $\\beta(1 \\to 4)$ bonds in cellulose).\n5. **Sensitivity to Environment:** Because catalytic geometry depends on weak non-covalent interactions in globular proteins, enzymes are highly sensitive to temperature, pH, and chemical inhibitors.\n6. **Inactive Precursors (Zymogens / Proenzymes):** Digestive proteases such as **pepsinogen** (stomach) and **trypsinogen** (pancreas) are synthesized and stored as catalytically inactive **zymogens** so they do not digest the cells that produce them (**preventing autolysis**). They become active only at their target site via limited proteolytic cleavage (e.g., $\\text{HCl}$ converts pepsinogen $\\to$ pepsin; intestinal enterokinase converts trypsinogen $\\to$ trypsin).\n\n### Holoenzyme, Apoenzyme, and Cofactors\nSome enzymes (e.g., pepsin, lysozyme) are **simple enzymes** requiring only their polypeptide chain. Many others are **conjugated enzymes** requiring a non-protein helper called a **cofactor**:\n\n$$\\text{Holoenzyme (catalytically active)} = \\text{Apoenzyme (inactive protein part)} + \\text{Cofactor (non-protein part)}$$\n\n| Cofactor Subtype | Chemical Nature | Binding Strength to Apoenzyme | Representative Examples |\n|---|---|---|---|\n| **Inorganic Activator (Metal Ion)** | Inorganic metal cations | Reversible or tight coordination | $\\text{Mg}^{2+}$ (hexokinase, DNA polymerase), $\\text{Zn}^{2+}$ (carbonic anhydrase), $\\text{Fe}^{2+}/\\text{Fe}^{3+}$ (cytochromes, catalase) |\n| **Coenzyme** | Organic molecule (frequently derived from B-vitamins) | **Loosely / transiently bound**; often acts as a diffusible carrier of electrons, hydrogens, or chemical groups | $\\text{NAD}^+$ (niacin/$\\text{B}_3$), $\\text{FAD}$ (riboflavin/$\\text{B}_2$, when dissociable), Coenzyme A (pantothenic acid/$\\text{B}_5$) |\n| **Prosthetic Group** | Organic molecule (or tightly bound metal-organic complex) | **Tightly or covalently bound** permanently to the apoenzyme | **Heme** group in catalase and peroxidase; covalently bound **FAD** in succinate dehydrogenase; **biotin** in carboxylases |\n\n---\n\n## 2. Mechanism of Enzyme Action (Outcome O26)\n\n### A. The Active Site & Catalytic Cycle\nAn enzyme's **active site** is a small, highly specific 3D cleft or pocket occupying only a tiny fraction of the enzyme's total volume. Amino acid residues that form the active site are often **far apart in the linear primary ($1^\\circ$) sequence**, brought into exact spatial proximity only by tertiary ($3^\\circ$) folding. Functionally, the active site consists of:\n- **Binding site:** Holds the substrate in the exact geometric orientation via weak non-covalent interactions (H-bonds, ionic attractions, hydrophobic interactions).\n- **Catalytic site:** Contains reactive amino acid side chains (and cofactors) that directly make or break substrate covalent bonds.\n\nThe fundamental catalytic cycle proceeds via a transient **enzyme-substrate complex ($ES$)**:\n$$E + S \\underset{k_{-1}}{\\overset{k_1}{\\rightleftharpoons}} ES \\xrightarrow{k_{\\text{cat}}} E + P$$\n\n### B. Lock-and-Key Model vs. Induced-Fit Model\n| Feature | Lock-and-Key Model (Emil Fischer, 1894) | Induced-Fit Model (Daniel Koshland, 1958) |\n|---|---|---|\n| **Active-site rigidity** | Rigid, pre-formed cavity strictly complementary to the unmodified substrate | **Flexible** active site that is only partially complementary before binding |\n| **Conformational change** | None—substrate fits like a rigid metal key into a rigid lock | Substrate binding induces a **conformational shift** that molds the active site tightly around the **transition state** |\n| **Mechanistic strength** | Explains basic substrate specificity well | Explains **catalysis** accurately: conformational shift aligns catalytic residues, excludes interfering water, and strains substrate bonds toward the transition state |\n| **Limitation** | If an enzyme bound the *ground-state* substrate rigidly and too tightly, the substrate would be trapped in a stable energy well, actually *raising* $E_a$ | Current biochemically accepted model for nearly all enzymes (e.g., hexokinase closing around glucose + ATP) |\n\n### C. Why Enzymes Lower Activation Energy ($E_a$)\nEnzymes lower $E_a$ through four concrete physical mechanisms inside the active site:\n1. **Proximity and orientation:** Bringing two reacting substrates together in the exact collision angle eliminates random search.\n2. **Transition-state stabilization & bond strain:** The active site binds the distorted **transition state ($ES^\\ddagger$)** more tightly than the resting ground-state substrate, pulling bonds toward breaking/forming.\n3. **Acid-base catalysis:** Active-site R-groups (e.g., histidine, aspartate, glutamate) donate or accept protons precisely when needed.\n4. **Transient covalent catalysis & microenvironment:** Forming a brief unstable covalent intermediate (e.g., serine proteases) or excluding water to strengthen electrostatic interactions.\n\n```mermaid\nflowchart LR\n  E[Free Enzyme E + Substrate S] --> B[Initial Binding: Weak non-covalent fit]\n  B --> IF[Induced Fit: Active site closes around Transition State ES* -> Lower Ea]\n  IF --> EP[Catalysis: Bonds rearranged -> Enzyme-Product Complex EP]\n  EP --> R[Product P released; Enzyme E returns to original conformation]\n```\n\n---\n\n## 3. Factors Affecting Rate of Enzyme Reactions (Outcome O27)\n\n### A. Temperature\n1. **Sub-optimal range (kinetic acceleration):** Increasing temperature raises average molecular kinetic energy, increasing both collision frequency and the fraction of molecules possessing energy $\\ge E_a$. Within this sub-optimal range, reaction rate roughly doubles for every $10^\\circ\\text{C}$ rise, described by the **temperature coefficient ($Q_{10}$)**:\n   $$Q_{10} = \\left(\\frac{v_2}{v_1}\\right)^{\\frac{10}{T_2 - T_1}} \\quad \\Longleftrightarrow \\quad v_2 = v_1 \\cdot Q_{10}^{\\frac{T_2 - T_1}{10}}$$\n   *Validity condition:* This equation holds **ONLY below the enzyme's optimum temperature** where protein structure remains intact.\n2. **Optimum temperature ($T_{\\text{opt}}$):** Temperature at which kinetic acceleration and structural stability peak—typically **$\\approx 37^\\circ\\text{C}$** for human enzymes, whereas enzymes of thermophilic bacteria (e.g., ***Taq* DNA polymerase** from *Thermus aquaticus*) remain stable with $T_{\\text{opt}} \\approx 72\\text{–}75^\\circ\\text{C}$ due to dense internal ionic salt bridges and hydrophobic core packing.\n3. **Above $T_{\\text{opt}}$ (Thermal Denaturation):** Excessive thermal vibration snaps weak hydrogen bonds and disrupts hydrophobic packing, permanently unfolding the 3D active site (**denaturation**) so rate plummets steeply to zero.\n4. **Low temperature ($0^\\circ\\text{C}$ — Reversible Inactivation, NOT Denaturation):** At freezing/near-freezing temperatures, reaction rate drops near zero solely because molecules lack kinetic energy to collide and cross $E_a$. The enzyme's 3D structure remains intact, so warming back to $T_{\\text{opt}}$ **restores full activity**.\n\n### B. pH (Hydrogen Ion Concentration)\n- Every enzyme operates maximally at a characteristic **optimum pH** where ionizable side chains in the active site (and on the substrate) carry the exact charges required for binding and catalysis.\n- **Small pH shifts** alter active-site protonation states, reducing rate **reversibly**. **Extreme pH shifts** disrupt structural ionic salt bridges and hydrogen bonds throughout the protein, causing **irreversible denaturation**.\n- **Classic physiological pH optima:**\n  - **Pepsin** (stomach): $\\text{pH} \\approx 1.5\\text{–}2.0$\n  - **Salivary amylase** (mouth): $\\text{pH} \\approx 6.8$\n  - **Catalase / Cellular enzymes**: $\\text{pH} \\approx 7.0\\text{–}7.4$\n  - **Trypsin & Pancreatic lipase** (duodenum/small intestine): $\\text{pH} \\approx 7.8\\text{–}8.5$\n  - **Arginase** (liver urea cycle): $\\text{pH} \\approx 9.7$\n\n### C. Substrate Concentration ($[S]$) & Michaelis-Menten Kinetics\nAt constant enzyme concentration $[E]_T$, temperature, and pH, initial velocity ($v_0$) follows a **rectangular hyperbola**:\n\n$$v_0 = \\frac{V_{\\max}[S]}{K_m + [S]}$$\n\n- **Symbols & units:** $v_0$ = initial reaction rate (e.g., $\\mu\\text{mol/min}$); $V_{\\max}$ = maximum asymptotic rate at substrate saturation ($\\mu\\text{mol/min}$); $[S]$ = substrate concentration (e.g., $\\text{mM}$); $K_m$ = **Michaelis constant** (concentration units, $\\text{mM}$).\n- **Assumptions & validity:** Single-substrate, non-allosteric (hyperbolic) enzyme measured at initial velocity (when $[P] \\approx 0$ so reverse reaction is negligible) under steady-state $[ES]$ conditions.\n- **Two Kinetic Regimes:**\n  1. **Low $[S]$ ($[S] \\ll K_m$):** Abundant free active sites; $v_0$ increases nearly **linearly** with $[S]$ (**first-order kinetics**).\n  2. **High $[S]$ ($[S] \\gg K_m$):** Virtually all active sites are occupied simultaneously (**enzyme saturation**); $v_0$ plateaus at **$V_{\\max}$** (**zero-order kinetics**). Adding more substrate cannot raise the rate further—only adding more **enzyme** can raise $V_{\\max}$.\n- **Meaning of $K_m$:** Setting $[S] = K_m$ yields $v_0 = \\frac{V_{\\max} K_m}{2 K_m} = \\mathbf{\\frac{1}{2} V_{\\max}}$. Thus, **$K_m$ is the exact substrate concentration that produces half-maximal velocity**. Under standard rapid-equilibrium assumptions, a **lower $K_m$ indicates higher apparent substrate affinity** (the enzyme reaches half-speed at a smaller substrate concentration).\n\n### D. Enzyme Concentration ($[E]$)\nWhen **substrate is in saturating excess** (and temperature/pH are constant), initial velocity $v_0$ is **directly proportional (linear)** to total enzyme concentration: $V_{\\max} = k_{\\text{cat}}[E]_T$. Doubling $[E]_T$ doubles the number of active sites working simultaneously, doubling $v_0$ and $V_{\\max}$ (while leaving $K_m$ unchanged). If substrate is scarce/limiting, increasing $[E]_T$ eventually plateaus once all substrate molecules are bound.\n\n---\n\n## 4. Enzyme Inhibitors and Modes of Inhibition (Outcome O28)\n\nAn **enzyme inhibitor** is a molecule or ion that binds to an enzyme and reduces or abolishes its catalytic rate.\n\n### A. Irreversible Inhibition\nIrreversible inhibitors bind permanently—typically by forming strong **covalent bonds** (or virtually indissociable complexes) with critical active-site residues—permanently destroying that enzyme molecule's function. Adding excess substrate cannot reverse it; the cell must synthesize brand-new enzyme molecules.\n- **Organophosphates / Nerve agents & pesticides (e.g., DFP, sarin, malathion):** Covalently phosphorylate the active-site **serine** hydroxyl of **acetylcholinesterase**, causing persistent acetylcholine buildup at neuromuscular junctions and synapses.\n- **Cyanide ($\\text{CN}^-$):** Binds tightly to the ferric iron ($\\text{Fe}^{3+}$) in the heme of mitochondrial **cytochrome c oxidase (Complex IV)**, arresting aerobic respiration.\n- **Heavy metal ions ($\\text{Hg}^{2+}$, $\\text{Pb}^{2+}$, $\\text{Ag}^+$):** Bind tightly to sulfhydryl ($-\\text{SH}$) groups of cysteine residues, distorting active-site structure.\n- **Clinical irreversible inhibitors:** **Penicillin** covalently modifies bacterial cell-wall transpeptidase; **aspirin** covalently acetylates cyclooxygenase (COX).\n\n### B. Reversible Inhibition (Non-Covalent Binding)\nReversible inhibitors attach via weak non-covalent bonds and can dissociate, restoring activity if the inhibitor is removed.\n\n| Feature | Competitive Inhibition | Pure Non-Competitive Inhibition | Feedback (End-Product) Inhibition |\n|---|---|---|---|\n| **Structural resemblance to substrate** | **High** (structural analog of substrate) | **None** | Usually **none** (final pathway product) |\n| **Binding site** | **Same active site** as substrate | Distinct **allosteric site** (binds free $E$ or $ES$ equally in pure form) | Regulatory **allosteric site** on an early committed-step enzyme |\n| **Effect on $V_{\\max}$** | **Unchanged** | **Decreased** ($V_{\\max}^{\\text{app}} < V_{\\max}$) | Decreases active flux / alters sigmoidal curve |\n| **Effect on apparent $K_m$** | **Increased** ($K_m^{\\text{app}} > K_m$; lower apparent affinity) | **Unchanged** (pure form; substrate still binds normally) | Typically increases $K_{0.5}$ (shifts enzyme toward inactive T-state) |\n| **Overcome by excess substrate $[S]$?** | **Yes** (high $[S]$ outcompetes inhibitor) | **No** (inhibitor does not compete at active site) | Governed by product/substrate balance |\n| **Classic Examples** | **Malonate** inhibiting **succinate dehydrogenase** (competes with succinate); **sulfonamides** mimicking PABA in bacteria; **ethanol** competing with methanol at alcohol dehydrogenase | Certain allosteric drugs and reversible metal/non-competitive modulators binding outside the active site | **ATP / citrate** inhibiting **phosphofructokinase (PFK)** in glycolysis; **isoleucine** inhibiting **threonine deaminase** |\n\n*(Precision note on terminology: In advanced biochemistry, **mixed inhibition** alters both $K_m$ and $V_{\\max}$, and **uncompetitive inhibition** binds only to $ES$ to lower both $K_m$ and $V_{\\max}$ proportionally. Standard MDCAT questions test the pure **competitive** vs. pure **non-competitive** kinetic distinction summarized above.)*\n\n---\n\n## 5. Worked Examples\n\n### Worked Example 1: Quantitative Michaelis-Menten Kinetics & Inhibitor Diagnosis\n**Problem:** A single-substrate enzyme follows Michaelis-Menten kinetics with $V_{\\max} = 120\\text{ }\\mu\\text{mol/min}$ and $K_m = 4.0\\text{ mM}$ in the absence of inhibitors.\n(a) Compute initial velocity $v_0$ at $[S] = 4.0\\text{ mM}$ and at $[S] = 12.0\\text{ mM}$.\n(b) Two reversible inhibitors are tested separately:\n- With **Inhibitor X**: $V_{\\max}^{\\text{app}} = 120\\text{ }\\mu\\text{mol/min}$ and $K_m^{\\text{app}} = 12.0\\text{ mM}$.\n- With **Inhibitor Y**: $V_{\\max}^{\\text{app}} = 60\\text{ }\\mu\\text{mol/min}$ and $K_m^{\\text{app}} = 4.0\\text{ mM}$.\nIdentify each inhibitor type, calculate $v_0$ for both at $[S] = 12.0\\text{ mM}$, and check the extreme-substrate edge case at $[S] = 1,000\\text{ mM}$.\n\n**Step-by-Step Solution:**\n1. **Uninhibited rates ($v_0 = \\frac{V_{\\max}[S]}{K_m + [S]}$):**\n   - At $[S] = 4.0\\text{ mM}$: $v_0 = \\frac{120 \\times 4.0}{4.0 + 4.0} = \\frac{480}{8.0} = \\mathbf{60.0\\text{ }\\mu\\text{mol/min}}$. *(Independent check: $[S] = K_m \\implies v_0 = V_{\\max}/2 = 60.0$. Exact!)*\n   - At $[S] = 12.0\\text{ mM}$: $v_0 = \\frac{120 \\times 12.0}{4.0 + 12.0} = \\frac{1440}{16.0} = \\mathbf{90.0\\text{ }\\mu\\text{mol/min}}$. *(Independent check: $[S] = 3K_m \\implies v_0 = \\frac{3}{4}V_{\\max} = 90.0$. Exact!)*\n2. **Inhibitor X diagnosis & rate:**\n   - $V_{\\max}$ is **unchanged** ($120\\text{ }\\mu\\text{mol/min}$), while $K_m$ **tripled** ($4.0 \\to 12.0\\text{ mM}$) $\\implies$ **Reversible competitive inhibitor**.\n   - At $[S] = 12.0\\text{ mM}$: $v_0 = \\frac{120 \\times 12.0}{12.0 + 12.0} = \\frac{1440}{24.0} = \\mathbf{60.0\\text{ }\\mu\\text{mol/min}}$.\n   - Edge case ($[S] = 1,000\\text{ mM}$): $v_0 = \\frac{120 \\times 1000}{12.0 + 1000} = \\frac{120,000}{1012} \\approx \\mathbf{118.6\\text{ }\\mu\\text{mol/min}}$ (nearly restores full $V_{\\max} = 120$, confirming competition is overcome by excess substrate).\n3. **Inhibitor Y diagnosis & rate:**\n   - $V_{\\max}$ **halved** ($120 \\to 60\\text{ }\\mu\\text{mol/min}$), while $K_m$ stayed **unchanged** ($4.0\\text{ mM}$) $\\implies$ **Pure reversible non-competitive inhibitor**.\n   - At $[S] = 12.0\\text{ mM}$: $v_0 = \\frac{60 \\times 12.0}{4.0 + 12.0} = \\frac{720}{16.0} = \\mathbf{45.0\\text{ }\\mu\\text{mol/min}}$.\n   - Edge case ($[S] = 1,000\\text{ mM}$): $v_0 = \\frac{60 \\times 1000}{4.0 + 1000} = \\frac{60,000}{1004} \\approx \\mathbf{59.8\\text{ }\\mu\\text{mol/min}}$ (remains capped at $60$, confirming excess substrate CANNOT overcome non-competitive inhibition).\n\n### Worked Example 2: Temperature ($Q_{10}$ Validity Boundary) & Cooling vs. Boiling Reversibility\n**Problem:** A human metabolic enzyme has $T_{\\text{opt}} = 37^\\circ\\text{C}$ and $Q_{10} = 2.0$ across its sub-optimal range ($17^\\circ\\text{C}$ to $37^\\circ\\text{C}$). Its measured rate at $17^\\circ\\text{C}$ is **$15\\text{ }\\mu\\text{mol/min}$**.\n(a) Calculate its expected rate at $37^\\circ\\text{C}$.\n(b) A student extrapolates the $Q_{10}$ formula to $67^\\circ\\text{C}$ and predicts $480\\text{ }\\mu\\text{mol/min}$. Diagnose the conceptual error.\n(c) Tube 1 is held at $0^\\circ\\text{C}$ for 15 minutes; Tube 2 is held at $70^\\circ\\text{C}$ for 15 minutes. Both tubes are then returned to $37^\\circ\\text{C}$ with fresh substrate. Predict each tube's reaction rate.\n\n**Step-by-Step Solution:**\n1. **Rate at $37^\\circ\\text{C}$:**\n   - Temperature rise $\\Delta T = 37^\\circ\\text{C} - 17^\\circ\\text{C} = 20^\\circ\\text{C}$ ($2$ ten-degree intervals).\n   - $v(37^\\circ\\text{C}) = 15 \\times 2^{(20/10)} = 15 \\times 2^2 = 15 \\times 4 = \\mathbf{60\\text{ }\\mu\\text{mol/min}}$.\n   - *Stepwise check:* $17^\\circ\\text{C} \\to 15$; $27^\\circ\\text{C} \\to 30$; $37^\\circ\\text{C} \\to 60$. Exact!\n2. **Diagnosing the $67^\\circ\\text{C}$ error:** Although $60 \\times 2^3 = 480$ is arithmetically correct from the formula, the $Q_{10}$ rule is **invalid above $T_{\\text{opt}}$**. For a human enzyme, heating to $67^\\circ\\text{C}$ violently disrupts non-covalent tertiary/secondary bonds, causing **thermal denaturation** so the actual rate collapses to $\\approx 0\\text{ }\\mu\\text{mol/min}$.\n3. **Tube 1 ($0^\\circ\\text{C} \\to 37^\\circ\\text{C}$) vs. Tube 2 ($70^\\circ\\text{C} \\to 37^\\circ\\text{C}$):**\n   - **Tube 1:** Low temperature slows kinetic motion without unfolding the enzyme (**reversible inactivation**); returning to $37^\\circ\\text{C}$ restores full rate (**$\\approx 60\\text{ }\\mu\\text{mol/min}$**).\n   - **Tube 2:** $70^\\circ\\text{C}$ permanently unfolds the globular active site (**irreversible denaturation**); cooling back to $37^\\circ\\text{C}$ gives **$\\approx 0\\text{ }\\mu\\text{mol/min}$**.\n\n---\n\n## 6. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Enzymes make endergonic ($\\Delta G > 0$) reactions spontaneous or increase the final yield of product at equilibrium.\"\n   - **Why it is wrong:** Enzymes lower **activation energy ($E_a$)** only; they do not change $\\Delta G$ or the equilibrium position ($K_{\\text{eq}}$). They simply help a reaction reach its natural equilibrium much faster.\n2. **Misconception:** \"Cold temperatures ($0^\\circ\\text{C}$) denature enzymes just like high temperatures ($80^\\circ\\text{C}$).\"\n   - **Why it is wrong:** Cold temperatures cause **reversible inactivation** by lowering kinetic energy and collision frequency while leaving 3D active-site folding intact. High heat breaks H-bonds/hydrophobic interactions and causes **denaturation**.\n3. **Misconception:** \"A higher $K_m$ means the enzyme binds its substrate more tightly.\"\n   - **Why it is wrong:** It is the exact opposite! $K_m$ is the substrate concentration needed to hit half-maximal speed. A **lower $K_m$** means the enzyme reaches $\\frac{1}{2}V_{\\max}$ at very low substrate concentration $\\implies$ **higher apparent affinity**.\n4. **Misconception:** \"All enzymes are 100% protein.\"\n   - **Why it is wrong:** Two exceptions exist: (1) **ribozymes** are catalytic RNA molecules (non-protein), and (2) **holoenzymes** require non-protein cofactors (metal ions, coenzymes, or prosthetic groups) alongside their protein apoenzyme.\n5. **Misconception:** \"Non-competitive inhibitors can be overcome if you add enough extra substrate.\"\n   - **Why it is wrong:** Only **competitive inhibitors** (which vie for the exact same active site) can be outcompeted by excess substrate. Non-competitive inhibitors bind an allosteric site, so excess substrate cannot restore $V_{\\max}$.\n6. **Misconception:** \"All active-site amino acids sit next to each other in the primary sequence.\"\n   - **Why it is wrong:** Active-site residues are typically scattered along distant parts of the linear polypeptide and are brought together only by 3D **tertiary folding**.",
+  "practice_markdown": "## Independent Practice Exercises\n\nAttempt all five exercises before checking the worked solutions.\n\n1. **Exercise L006-E001 (Outcome O25):** (a) Define apoenzyme, cofactor, and holoenzyme, and clearly distinguish a **coenzyme** from a **prosthetic group** with one example of each. (b) Explain why adding an enzyme to a reversible reaction $A \\rightleftharpoons B$ changes the time required to reach equilibrium without changing the final $[B]/[A]$ ratio at equilibrium.\n2. **Exercise L006-E002 (Outcome O26):** Compare Emil Fischer's **lock-and-key model** with Daniel Koshland's **induced-fit model** of enzyme catalysis. Explain why an enzyme whose active site bound the unmodified ground-state substrate rigidly and maximally tightly would actually be a *poor* catalyst.\n3. **Exercise L006-E003 (Outcome O27):** (a) A hyperbolic enzyme has $V_{\\max} = 200\\text{ }\\mu\\text{mol/min}$ and $K_m = 5.0\\text{ mM}$. Calculate its initial velocity $v_0$ at $[S] = 5.0\\text{ mM}$ and at $[S] = 20.0\\text{ mM}$. (b) A second enzyme ($T_{\\text{opt}} = 37^\\circ\\text{C}$) has $Q_{10} = 2.0$ and an initial rate of $10\\text{ }\\mu\\text{mol/min}$ at $15^\\circ\\text{C}$. Calculate its rate at $35^\\circ\\text{C}$, and contrast its activity after recovery to $35^\\circ\\text{C}$ if briefly chilled to $0^\\circ\\text{C}$ versus briefly boiled at $75^\\circ\\text{C}$.\n4. **Exercise L006-E004 (Outcome O27):** (a) Explain at the molecular level why **salivary amylase** ($\\text{pH}_{\\text{opt}} \\approx 6.8$) becomes inactive upon reaching the stomach ($\\text{pH} \\approx 2$), whereas **pepsin** functions optimally there and loses activity in the alkaline duodenum ($\\text{pH} \\approx 8$). (b) Sketch/describe the effect of doubling total enzyme concentration $[E]_T$ on $v_0$ when substrate is in saturating excess versus when substrate is severely limiting.\n5. **Exercise L006-E005 (Outcome O28):** An uninhibited enzyme displays $V_{\\max} = 80\\text{ }\\mu\\text{mol/min}$ and $K_m = 2.0\\text{ mM}$.\n   - Adding **Compound A** gives $V_{\\max}^{\\text{app}} = 80\\text{ }\\mu\\text{mol/min}$ and $K_m^{\\text{app}} = 8.0\\text{ mM}$.\n   - Adding **Compound B** gives $V_{\\max}^{\\text{app}} = 40\\text{ }\\mu\\text{mol/min}$ and $K_m^{\\text{app}} = 2.0\\text{ mM}$.\n   (a) Identify the mode of inhibition for Compounds A and B and calculate $v_0$ for uninhibited enzyme, Compound A, and Compound B at $[S] = 8.0\\text{ mM}$. (b) Contrast these reversible modes with **irreversible covalent inhibition** (giving one example) and **feedback inhibition**.\n\n---\n\n## Worked Solutions & Practice Rubrics\n*(Note: Rubrics below are original practice rubrics for self-assessment, not official PMDC marking schemes.)*\n\n### Solution L006-E001 (5 Marks)\n- **(a) Cofactor definitions:** **Apoenzyme** = inactive protein portion alone; **cofactor** = required non-protein component; **holoenzyme** = complete catalytically active complex (apoenzyme + cofactor). A **coenzyme** is an organic cofactor that binds **loosely/transiently** (e.g., $\\text{NAD}^+$, Coenzyme A), whereas a **prosthetic group** is an organic/organometallic cofactor bound **tightly or covalently** permanently (e.g., heme in catalase, covalent FAD in succinate dehydrogenase).\n- **(b) Kinetics vs. Thermodynamics:** An enzyme lowers the **activation energy ($E_a$)** barrier for both the forward ($A \\to B$) and reverse ($B \\to A$) reactions equally, accelerating approach to equilibrium without altering $\\Delta G$ or the equilibrium constant $K_{\\text{eq}} = [B]_{\\text{eq}}/[A]_{\\text{eq}}$.\n- **Rubric:** 1 mark for apoenzyme/cofactor/holoenzyme; 2 marks for distinguishing coenzyme vs. prosthetic group with accurate examples; 2 marks for lowering $E_a$ without altering $\\Delta G$ or $K_{\\text{eq}}$.\n\n### Solution L006-E002 (4 Marks)\n- **Lock-and-Key (Fischer):** Assumes a rigid, pre-shaped active site perfectly complementary to the substrate; explains specificity but not dynamic catalysis.\n- **Induced-Fit (Koshland):** Active site is flexible; initial substrate binding induces a conformational change that aligns catalytic residues and molds the pocket tightly around the **transition state**.\n- **Why ultra-tight ground-state binding impairs catalysis:** If an enzyme stabilized the unmodified ground-state substrate ($ES$) too tightly, it would drop $ES$ into a deep energy trough, actually *increasing* the energy barrier ($E_a$) required to reach the transition state ($ES^\\ddagger$). True catalysis preferentially stabilizes the transition state.\n- **Rubric:** 1 mark for Lock-and-Key; 1 mark for Induced-Fit conformational shift; 2 marks for explaining transition-state vs. ground-state stabilization.\n\n### Solution L006-E003 (6 Marks)\n- **(a) Michaelis-Menten calculations:**\n  - At $[S] = 5.0\\text{ mM}$ ($= K_m$): $v_0 = \\frac{200 \\times 5.0}{5.0 + 5.0} = \\mathbf{100\\text{ }\\mu\\text{mol/min}}$.\n  - At $[S] = 20.0\\text{ mM}$: $v_0 = \\frac{200 \\times 20.0}{5.0 + 20.0} = \\frac{4000}{25.0} = \\mathbf{160\\text{ }\\mu\\text{mol/min}}$. *(Check: $[S]=4K_m \\implies v_0 = \\frac{4}{5}V_{\\max} = 160$.)*\n- **(b) $Q_{10}$ & recovery:**\n  - $\\Delta T = 35 - 15 = 20^\\circ\\text{C}$ ($2$ intervals) $\\implies v(35^\\circ\\text{C}) = 10 \\times 2^2 = \\mathbf{40\\text{ }\\mu\\text{mol/min}}$.\n  - Chilled to $0^\\circ\\text{C}$ then warmed to $35^\\circ\\text{C}$: **reversible inactivation** (structure intact) $\\implies$ recovers to **$40\\text{ }\\mu\\text{mol/min}$**.\n  - Heated to $75^\\circ\\text{C}$ then cooled to $35^\\circ\\text{C}$: **irreversible thermal denaturation** $\\implies$ rate remains **$\\approx 0\\text{ }\\mu\\text{mol/min}$**.\n- **Rubric:** 2 marks for both $v_0$ values (100 and 160); 2 marks for $Q_{10}$ rate (40); 2 marks for reversible cooling vs. irreversible thermal denaturation.\n\n### Solution L006-E004 (5 Marks)\n- **(a) pH mechanism:** Shifting salivary amylase from pH 6.8 to stomach pH 2 heavily protonates acidic R-groups ($-\\text{COO}^- \\to -\\text{COOH}$), disrupting active-site charge complementarity and ionic salt bridges, denaturing it. Pepsin is structurally adapted to pH 1.5–2 (using protonated/unprotonated catalytic aspartate residues); entering the duodenum at pH 8 deprotonates critical groups and unfolds pepsin.\n- **(b) Doubling $[E]_T$:** Under **saturating excess $[S]$**, doubling $[E]_T$ **doubles $v_0$ and $V_{\\max}$** linearly (twice as many active sites working simultaneously). Under **severely limiting $[S]$**, doubling $[E]_T$ produces little or no sustained rate increase once all available substrate is already bound/exhausted.\n- **Rubric:** 3 marks for active-site R-group ionization/denaturation explaining both amylase in stomach and pepsin in duodenum; 2 marks for contrasting saturating vs. limiting substrate regimes when doubling $[E]_T$.\n\n### Solution L006-E005 (6 Marks)\n- **(a) Inhibitor identification & rates at $[S] = 8.0\\text{ mM}$:**\n  - **Compound A:** $V_{\\max}$ unchanged ($80$), $K_m$ quadrupled ($2.0 \\to 8.0\\text{ mM}$) $\\implies$ **reversible competitive inhibitor**.\n  - **Compound B:** $V_{\\max}$ halved ($80 \\to 40$), $K_m$ unchanged ($2.0\\text{ mM}$) $\\implies$ **pure reversible non-competitive inhibitor**.\n  - Uninhibited $v_0 = \\frac{80 \\times 8.0}{2.0 + 8.0} = \\frac{640}{10.0} = \\mathbf{64.0\\text{ }\\mu\\text{mol/min}}$.\n  - With Compound A: $v_0 = \\frac{80 \\times 8.0}{8.0 + 8.0} = \\frac{640}{16.0} = \\mathbf{40.0\\text{ }\\mu\\text{mol/min}}$.\n  - With Compound B: $v_0 = \\frac{40 \\times 8.0}{2.0 + 8.0} = \\frac{320}{10.0} = \\mathbf{32.0\\text{ }\\mu\\text{mol/min}}$.\n- **(b) Irreversible vs. Feedback:** Irreversible inhibitors form permanent covalent bonds (e.g., organophosphates/DFP phosphorylating acetylcholinesterase serine, or heavy metals binding $-\\text{SH}$), requiring new enzyme synthesis to recover. Feedback inhibition is a physiological reversible allosteric control where a pathway's final product (e.g., ATP/citrate on PFK, isoleucine on threonine deaminase) inhibits an early committed enzyme to prevent overproduction.\n- **Rubric:** 2 marks for identifying A (competitive) and B (pure non-competitive); 2 marks for all three accurate rates (64, 40, 32); 2 marks for distinguishing irreversible covalent inhibition and physiological feedback inhibition with valid examples.",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 6: Enzymes\n\n- **Core nature:** Mostly globular proteins ($3^\\circ/4^\\circ$); exception = **ribozymes** (catalytic RNA, e.g., rRNA peptidyl transferase). Lower **$E_a$** only; NEVER change $\\Delta G$ or $K_{\\text{eq}}$.\n- **Holoenzyme = Apoenzyme (inactive protein) + Cofactor:**\n  - *Inorganic activators:* $\\text{Mg}^{2+}$, $\\text{Zn}^{2+}$, $\\text{Fe}^{2+}$.\n  - *Coenzymes:* Organic, **loosely bound** ($\\text{NAD}^+$, CoA).\n  - *Prosthetic groups:* Organic/organometallic, **tightly/covalently bound** (heme in catalase, covalent FAD).\n- **Zymogens:** Inactive precursors (pepsinogen, trypsinogen) preventing autolysis.\n- **Mechanism:** Active site (binding site + catalytic site formed by distant $1^\\circ$ residues folded together). **Induced-fit (Koshland)** > **Lock-and-Key (Fischer)**: flexible active site preferentially stabilizes the **transition state ($ES^\\ddagger$)**.\n- **Temperature:** $Q_{10} \\approx 2$ (rate roughly doubles per $+10^\\circ\\text{C}$, valid ONLY below $T_{\\text{opt}}$). Human $T_{\\text{opt}} \\approx 37^\\circ\\text{C}$; *Taq* polymerase $\\approx 72^\\circ\\text{C}$. **$0^\\circ\\text{C}$ = reversible inactivation** (NOT denaturation); **$>T_{\\text{opt}}$ = irreversible thermal denaturation**.\n- **pH Optima:** Pepsin (~1.5–2.0), salivary amylase (~6.8), trypsin (~7.8–8.5), arginase (~9.7). Alters R-group ionization; extremes denature.\n- **Concentration & Michaelis-Menten:** $v_0 = \\frac{V_{\\max}[S]}{K_m + [S]}$. **$K_m$** = $[S]$ at $\\frac{1}{2}V_{\\max}$ (**lower $K_m$ = higher affinity**). High $[S]$ hits **saturation ($V_{\\max}$)**. With excess $[S]$, rate is directly proportional to **$[E]_T$**.\n- **Inhibition Summary:**\n  - **Competitive (reversible):** Active site, substrate analog $\\implies$ **$K_m \\uparrow$, $V_{\\max}$ unchanged**; **overcome by excess $[S]$** (e.g., malonate on succinate dehydrogenase; sulfa drugs).\n  - **Pure Non-Competitive (reversible):** Allosteric site $\\implies$ **$V_{\\max} \\downarrow$, $K_m$ unchanged**; **NOT overcome by excess $[S]$**.\n  - **Irreversible:** Covalent/permanent (organophosphates/DFP on AChE, cyanide on Complex IV, $\\text{Hg}^{2+}/\\text{Pb}^{2+}$ on $-\\text{SH}$, penicillin, aspirin).\n  - **Feedback inhibition:** Reversible allosteric control by pathway end-product (ATP/citrate on PFK; isoleucine on threonine deaminase).",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Enzymes sirf Activation Energy ($E_a$) kam karte hain:**\nAam ghalti yeh hai ke students samajhte hain enzyme reaction ki total energy ($\\Delta G$) ya final product ki miqdar ($K_{\\text{eq}}$) badha deta hai. Haqeeqat yeh hai ke enzyme sirf **activation energy ($E_a$)** ka pahad chhota karta hai taake reaction tez ho jaye—equilibrium wahi rehta hai, bas jaldi hasil ho jata hai.\n\n**2. $0^\\circ\\text{C}$ par Inactivation vs. $70^\\circ\\text{C}$ par Denaturation:**\nThand ($0^\\circ\\text{C}$) enzyme ko **denature nahi karti**—bas molecules ki harkat (kinetic energy) itni kam ho jati hai ke reaction ruk jata hai; garm karne par enzyme dobara kaam shuru kar deta hai (**reversible**). Is ke baraks, zyada garmi ($70^\\circ\\text{C}$) enzyme ke hydrogen bonds tor kar us ki 3D shakal kharab kar deti hai (**irreversible denaturation**).\n\n**3. $K_m$ aur Competitive vs. Non-Competitive Inhibition yaad rakhne ka Trick:**\n- **Kam $K_m$ = Zyada Affinity:** Jis enzyme ka $K_m$ chhota ho, usay aadhi raftaar ($\\frac{1}{2}V_{\\max}$) tak pohanchne ke liye bohat kam substrate chahiye—yani us ki substrate se girift (affinity) mazboot hai.\n- **Competitive Inhibitor:** Active site ke liye substrate se muqabla karta hai. Zyada substrate daal dein toh muqabla jeet kar purani **$V_{\\max}$ wapas mil jati hai**, magar **$K_m$ barh jata hai** (jaise malonate aur succinate).\n- **Pure Non-Competitive Inhibitor:** Side (allosteric) site par lag kar enzyme ko nakaam kar deta hai. Chahe jitna substrate daalein, **$V_{\\max}$ kam hi rehti hai**, jabke **$K_m$ nahi badalta**.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Activation energy ($E_a$):** Reaction shuru karne ke liye darkar kam-az-kam tawanai\n- **Active site:** Enzyme par woh khaas 3D jagah jahan substrate jurta hai\n- **Holoenzyme:** Mukammal active enzyme (protein apoenzyme + non-protein cofactor)\n- **Zymogen (Proenzyme):** Enzyme ki ghair-fa'al (inactive) ibtidai shakal jo cell ko khud-kushi (autolysis) se bachaye\n- **Competitive inhibition:** Active site par jur'ne ke liye substrate aur inhibitor ka muqabla",
+  "flashcards": [
+    {
+      "q": "Do enzymes alter the free-energy change (Delta G) or equilibrium constant (K_eq) of a reaction? Explain.",
+      "a": "No. Enzymes only lower the activation energy (Ea) by stabilizing the transition state, accelerating forward and reverse rates equally so equilibrium is reached faster without shifting the final product-to-reactant ratio."
+    },
+    {
+      "q": "What are ribozymes, and what generalization about enzymes do they disprove?",
+      "a": "Ribozymes are catalytic RNA molecules (such as rRNA peptidyl transferase in ribosomes); they disprove the oversimplified claim that 100% of biological enzymes are proteins."
+    },
+    {
+      "q": "Distinguish apoenzyme, cofactor, coenzyme, prosthetic group, and holoenzyme.",
+      "a": "Holoenzyme (active) = apoenzyme (inactive protein) + cofactor (non-protein). Coenzymes are loosely/transiently bound organic cofactors (e.g., NAD+, CoA), whereas prosthetic groups are tightly or covalently bound organic/organometallic cofactors (e.g., heme in catalase)."
+    },
+    {
+      "q": "Why are digestive proteases like pepsinogen and trypsinogen secreted as inactive zymogens?",
+      "a": "To prevent self-digestion (autolysis) of the secretory cells that synthesize and store them; they are activated by cleavage only in the stomach or intestinal lumen."
+    },
+    {
+      "q": "Contrast the lock-and-key model (Fischer) with the induced-fit model (Koshland).",
+      "a": "Lock-and-key assumes a rigid active site strictly matching the resting substrate; induced-fit shows a flexible active site that undergoes a conformational change upon binding to align catalytic groups and preferentially stabilize the transition state."
+    },
+    {
+      "q": "Why would an enzyme that binds its unmodified ground-state substrate with maximal tightness be a poor catalyst?",
+      "a": "Ultra-tight ground-state binding traps the ES complex in a deep energy well, increasing the activation energy needed to reach the transition state. Effective enzymes bind the transition state most tightly."
+    },
+    {
+      "q": "Why does chilling a human enzyme to 0 degrees C differ fundamentally from heating it to 75 degrees C?",
+      "a": "At 0 degrees C, low kinetic energy causes reversible inactivation with 3D structure intact (warming restores full activity); at 75 degrees C, excess thermal energy disrupts non-covalent bonds causing irreversible denaturation."
+    },
+    {
+      "q": "State the Q10 equation for enzyme temperature dependence and its critical validity limit.",
+      "a": "v2 = v1 * Q10^((T2 - T1)/10). It is valid ONLY in the sub-optimal temperature range below T_opt; above T_opt, thermal denaturation invalidates the exponential rise."
+    },
+    {
+      "q": "How do pH shifts away from an enzyme's optimum reduce reaction rate?",
+      "a": "Small shifts alter the protonation/ionization states of critical active-site R-groups (reversible); extreme shifts disrupt structural ionic salt bridges and H-bonds, denaturing the enzyme."
+    },
+    {
+      "q": "Define the Michaelis constant (Km) and explain what a lower Km indicates about an enzyme.",
+      "a": "Km is the substrate concentration [S] at which initial velocity v0 equals exactly half of Vmax. Under rapid-equilibrium assumptions, a lower Km indicates higher apparent affinity for the substrate."
+    },
+    {
+      "q": "Why does increasing substrate concentration [S] eventually stop increasing reaction rate at fixed enzyme concentration?",
+      "a": "All enzyme active sites become occupied simultaneously (substrate saturation), so the enzyme operates at Vmax and enzyme concentration [E] becomes the limiting factor."
+    },
+    {
+      "q": "Compare the effects of a reversible competitive inhibitor versus a pure reversible non-competitive inhibitor on Km, Vmax, and recovery with excess substrate.",
+      "a": "Competitive: binds active site, increases apparent Km, leaves Vmax unchanged, CAN be overcome by excess [S]. Pure non-competitive: binds allosteric site, decreases Vmax, leaves Km unchanged, CANNOT be overcome by excess [S]."
+    },
+    {
+      "q": "Give a classic example of reversible competitive inhibition and explain why it works.",
+      "a": "Malonate inhibits succinate dehydrogenase because malonate closely mimics the structure of succinate and competes for the enzyme's active site (another example: sulfonamides competing with PABA in bacteria)."
+    },
+    {
+      "q": "How do organophosphates (e.g., DFP) and heavy metals (e.g., Hg2+, Pb2+) act as irreversible enzyme inhibitors?",
+      "a": "Organophosphates covalently phosphorylate the active-site serine of acetylcholinesterase; heavy metals bind tightly to cysteine sulfhydryl (-SH) groups, permanently disrupting active-site structure."
+    },
+    {
+      "q": "What is feedback (end-product) inhibition, and why is it physiologically valuable?",
+      "a": "The final product of a metabolic pathway reversibly binds an allosteric site on an early committed-step enzyme (e.g., ATP/citrate inhibiting PFK, or isoleucine inhibiting threonine deaminase), shutting down surplus production to conserve cellular energy and raw materials."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L006-E001",
+      "outcome_ids": [
+        "O25"
+      ],
+      "prompt": "(a) Define apoenzyme, cofactor, and holoenzyme, and clearly distinguish a coenzyme from a prosthetic group with one example of each. (b) Explain why adding an enzyme to a reversible reaction A <-> B changes the time required to reach equilibrium without changing the final [B]/[A] ratio at equilibrium.",
+      "solution_markdown": "(a) Apoenzyme = inactive protein component alone; cofactor = required non-protein helper; holoenzyme = active enzyme (apoenzyme + cofactor). Coenzymes are organic cofactors that bind loosely/transiently (e.g., NAD+, Coenzyme A), whereas prosthetic groups are organic/organometallic cofactors bound tightly or covalently (e.g., heme in catalase, covalently bound FAD in succinate dehydrogenase). (b) Enzymes lower the activation energy (Ea) barrier for both forward and reverse reactions proportionally without altering Delta G or K_eq, so equilibrium is reached faster at the exact same final [B]/[A] ratio.",
+      "rubric": [
+        {
+          "criterion": "Correctly defines apoenzyme, cofactor, and holoenzyme",
+          "marks": 1
+        },
+        {
+          "criterion": "Distinguishes coenzyme (loose/transient) from prosthetic group (tight/covalent) with one accurate example each",
+          "marks": 2
+        },
+        {
+          "criterion": "Explains lowering Ea for forward and reverse steps equally without altering Delta G or K_eq",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L006-E002",
+      "outcome_ids": [
+        "O26"
+      ],
+      "prompt": "Compare Emil Fischer's lock-and-key model with Daniel Koshland's induced-fit model of enzyme catalysis. Explain why an enzyme whose active site bound the unmodified ground-state substrate rigidly and maximally tightly would actually be a poor catalyst.",
+      "solution_markdown": "Lock-and-key proposes a rigid active site strictly complementary to the resting substrate (explaining specificity but not dynamic catalysis). Induced-fit proposes a flexible active site that undergoes a conformational shift upon substrate binding, aligning catalytic residues and clamping tightly around the transition state. If an enzyme bound the ground-state substrate maximally tightly, the ES complex would drop into a deep thermodynamic well, raising the Ea barrier needed to reach the transition state rather than lowering it.",
+      "rubric": [
+        {
+          "criterion": "Accurately characterizes lock-and-key model (rigid complementary pocket)",
+          "marks": 1
+        },
+        {
+          "criterion": "Accurately characterizes induced-fit model (flexible conformational change on binding)",
+          "marks": 1
+        },
+        {
+          "criterion": "Explains why maximal ground-state binding traps ES and raises Ea, whereas catalysis stabilizes the transition state",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L006-E003",
+      "outcome_ids": [
+        "O27"
+      ],
+      "prompt": "(a) A hyperbolic enzyme has Vmax = 200 umol/min and Km = 5.0 mM. Calculate its initial velocity v0 at [S] = 5.0 mM and at [S] = 20.0 mM. (b) A second enzyme (T_opt = 37 degrees C) has Q10 = 2.0 and an initial rate of 10 umol/min at 15 degrees C. Calculate its rate at 35 degrees C, and contrast its activity after recovery to 35 degrees C if briefly chilled to 0 degrees C versus briefly heated to 75 degrees C.",
+      "solution_markdown": "(a) Using v0 = (Vmax * [S]) / (Km + [S]): at [S] = 5.0 mM, v0 = (200 x 5.0)/(5.0 + 5.0) = 100 umol/min (= Vmax/2); at [S] = 20.0 mM, v0 = (200 x 20.0)/(5.0 + 20.0) = 4000/25 = 160 umol/min. (b) Delta T = 35 - 15 = 20 degrees C (2 intervals) -> v(35 degrees C) = 10 x 2^2 = 40 umol/min. After chilling to 0 degrees C (reversible inactivation, structure intact), warming to 35 degrees C restores 40 umol/min. After heating to 75 degrees C (irreversible thermal denaturation), cooling to 35 degrees C leaves activity near 0 umol/min.",
+      "rubric": [
+        {
+          "criterion": "Computes v0 = 100 umol/min at 5.0 mM and 160 umol/min at 20.0 mM",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes Q10-predicted rate = 40 umol/min at 35 degrees C",
+          "marks": 2
+        },
+        {
+          "criterion": "Contrasts reversible cooling inactivation (restores 40 umol/min) vs. irreversible thermal denaturation at 75 degrees C (~0 umol/min)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L006-E004",
+      "outcome_ids": [
+        "O27"
+      ],
+      "prompt": "(a) Explain at the molecular level why salivary amylase (optimum pH ~6.8) becomes inactive upon reaching the stomach (pH ~2), whereas pepsin functions optimally there and loses activity in the alkaline duodenum (pH ~8). (b) Describe the effect of doubling total enzyme concentration [E] on v0 when substrate is in saturating excess versus when substrate is severely limiting.",
+      "solution_markdown": "(a) Extreme pH changes alter the protonation state of ionizable R-groups in the active site and throughout the protein. At stomach pH 2, salivary amylase's acidic residues protonate, disrupting active-site binding and ionic salt bridges so it denatures. Pepsin is evolved for pH 1.5-2 (requiring specific protonation of active-site aspartate residues); in the duodenum (pH 8), deprotonation disrupts its active site and denatures it. (b) Under saturating excess [S], doubling [E] doubles v0 and Vmax linearly (twice as many active sites working). Under severely limiting [S], doubling [E] yields negligible sustained rate increase because substrate molecules are already fully bound/limiting.",
+      "rubric": [
+        {
+          "criterion": "Explains pH effect via active-site R-group ionization and structural ionic bond disruption (denaturation) for both amylase and pepsin",
+          "marks": 3
+        },
+        {
+          "criterion": "Correctly contrasts linear doubling of v0 under saturating [S] vs. plateau/no sustained gain under limiting [S]",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L006-E005",
+      "outcome_ids": [
+        "O28"
+      ],
+      "prompt": "An uninhibited enzyme displays Vmax = 80 umol/min and Km = 2.0 mM. Adding Compound A yields Vmax(app) = 80 umol/min and Km(app) = 8.0 mM. Adding Compound B yields Vmax(app) = 40 umol/min and Km(app) = 2.0 mM. (a) Identify the mode of inhibition for Compounds A and B and calculate v0 for uninhibited enzyme, Compound A, and Compound B at [S] = 8.0 mM. (b) Contrast these reversible modes with irreversible covalent inhibition (one example) and feedback inhibition.",
+      "solution_markdown": "(a) Compound A keeps Vmax unchanged (80) while raising Km (2.0 -> 8.0 mM) -> reversible competitive inhibitor. Compound B halves Vmax (80 -> 40) while keeping Km constant (2.0 mM) -> pure reversible non-competitive inhibitor. At [S] = 8.0 mM: Uninhibited v0 = (80 x 8)/(2 + 8) = 64.0 umol/min; Compound A v0 = (80 x 8)/(8 + 8) = 40.0 umol/min; Compound B v0 = (40 x 8)/(2 + 8) = 32.0 umol/min. (b) Irreversible inhibitors bind covalently/permanently (e.g., organophosphates/DFP phosphorylating active-site serine of acetylcholinesterase), requiring new enzyme synthesis. Feedback inhibition is reversible physiological allosteric regulation by a pathway's final product (e.g., ATP/citrate inhibiting PFK) to prevent overproduction.",
+      "rubric": [
+        {
+          "criterion": "Correctly classifies Compound A (competitive) and Compound B (pure non-competitive)",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes all three rates accurately at [S] = 8.0 mM (64.0, 40.0, 32.0 umol/min)",
+          "marks": 2
+        },
+        {
+          "criterion": "Accurately distinguishes irreversible covalent inhibition and physiological feedback inhibition with valid examples",
+          "marks": 2
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L006-Q001",
+      "outcome_ids": [
+        "O25"
+      ],
+      "stem": "When an enzyme is added to a reversible biochemical reaction (A <-> B) at constant temperature and pH, which parameter is directly altered?",
+      "option_a": "The overall free-energy change (Delta G) becomes more negative",
+      "option_b": "The equilibrium constant (K_eq) shifts strongly in favor of product B",
+      "option_c": "The activation energy (Ea) is lowered, allowing the reaction to reach the same equilibrium much faster",
+      "option_d": "The enzyme is stoichiometrically consumed as a reactant to form product B",
+      "correct_option": "C",
+      "explanation": "C is correct: enzymes catalyze reactions solely by providing an alternative pathway with a lower activation energy (Ea), speeding up both forward and reverse steps proportionally so equilibrium is reached faster. A and B are wrong because catalysts never alter thermodynamic Delta G or K_eq. D is wrong because enzymes emerge chemically unchanged and reusable.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q002",
+      "outcome_ids": [
+        "O25"
+      ],
+      "stem": "Although the vast majority of biological enzymes are globular proteins, which class of non-protein molecules also catalyzes specific cellular reactions (such as peptide-bond formation inside ribosomes)?",
+      "option_a": "Ribozymes (catalytic RNA molecules)",
+      "option_b": "Triglycerides",
+      "option_c": "Cellulose microfibrils",
+      "option_d": "Saturated fatty acids",
+      "correct_option": "A",
+      "explanation": "A is correct: ribozymes (e.g., 23S/28S rRNA acting as peptidyl transferase inside ribosomes, and spliceosomal snRNA) are RNA molecules with enzymatic activity. B, C, and D are lipids and structural polysaccharides with no catalytic activity.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q003",
+      "outcome_ids": [
+        "O25"
+      ],
+      "stem": "Which statement accurately distinguishes a COENZYME from a PROSTHETIC GROUP within a catalytically active holoenzyme?",
+      "option_a": "A coenzyme is always an inorganic metal ion like Mg2+, whereas a prosthetic group is always a polypeptide",
+      "option_b": "A coenzyme is the inactive protein portion (apoenzyme), whereas a prosthetic group is the substrate",
+      "option_c": "Neither coenzymes nor prosthetic groups are required for holoenzyme activity",
+      "option_d": "A coenzyme is an organic cofactor that binds loosely and transiently (e.g., NAD+), whereas a prosthetic group is an organic/organometallic cofactor bound tightly or covalently (e.g., heme in catalase)",
+      "correct_option": "D",
+      "explanation": "D is correct: both coenzymes and prosthetic groups are organic non-protein cofactors, distinguished by binding tightness—coenzymes associate transiently and often shuttle groups/electrons between enzymes (e.g., NAD+, CoA), whereas prosthetic groups remain tightly or covalently bound (e.g., heme). A confuses coenzymes with metal activators. B confuses coenzyme with apoenzyme. C is false because an apoenzyme is inactive without its cofactor.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q004",
+      "outcome_ids": [
+        "O25"
+      ],
+      "stem": "Why do gastric chief cells and pancreatic acinar cells synthesize and store proteases as inactive zymogens (pepsinogen and trypsinogen) rather than directly in their active forms?",
+      "option_a": "Because active proteases cannot fold inside the rough endoplasmic reticulum",
+      "option_b": "To prevent premature self-digestion (autolysis) of the cellular proteins inside the producing cells and ducts",
+      "option_c": "Because zymogens have a lower activation energy than active enzymes",
+      "option_d": "Because proteases can only be translated from prokaryotic 70S ribosomes",
+      "correct_option": "B",
+      "explanation": "B is correct: storing powerful protein-digesting enzymes as inactive proenzymes (zymogens) protects the producing cells and pancreatic ducts from autolysis until the zymogens reach the digestive lumen and undergo activating cleavage. A, C, and D are biologically inaccurate.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q005",
+      "outcome_ids": [
+        "O25"
+      ],
+      "stem": "In a globular enzyme of 300 amino acids, residues #42, #118, and #265 form the catalytic triad inside the active site. What does this reveal about enzyme structure?",
+      "option_a": "Primary peptide sequence is irrelevant to enzyme catalysis",
+      "option_b": "Amino acids far apart in the linear primary sequence are brought into exact 3D proximity by tertiary folding to construct the active site",
+      "option_c": "Only the first three amino acids at the N-terminus ever participate in catalysis",
+      "option_d": "The enzyme must be denatured to bring residues #42, #118, and #265 together",
+      "correct_option": "B",
+      "explanation": "B is correct: although catalytic residues are widely separated along the unfolded polypeptide chain, specific 3D tertiary folding brings them side by side inside the active-site pocket. A is wrong because primary sequence dictates tertiary folding. C contradicts the data. D is wrong because denaturation pulls these residues apart and destroys activity.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q006",
+      "outcome_ids": [
+        "O25"
+      ],
+      "stem": "A purified cellular enzyme loses all catalytic activity after dialysis removes small soluble molecules (<1 kDa) from the solution, yet regains full activity when Mg2+ ions are added back. What was the inactive dialyzed protein alone, and what role does Mg2+ serve?",
+      "option_a": "Holoenzyme; competitive inhibitor",
+      "option_b": "Zymogen; substrate",
+      "option_c": "Ribozyme; prosthetic group",
+      "option_d": "Apoenzyme; inorganic cofactor (activator)",
+      "correct_option": "D",
+      "explanation": "D is correct: once its required non-protein helper is removed by dialysis, the catalytically inactive protein portion is the apoenzyme, and Mg2+ is an inorganic metal-ion cofactor (activator) needed to reconstitute the active holoenzyme. A, B, and C misapply the biochemical terms.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q007",
+      "outcome_ids": [
+        "O26"
+      ],
+      "stem": "How does Daniel Koshland's induced-fit model improve upon Emil Fischer's earlier lock-and-key model of enzyme action?",
+      "option_a": "Induced-fit shows that the active site is flexible and undergoes a conformational change upon substrate binding to optimize alignment and stabilize the transition state",
+      "option_b": "Induced-fit proposes that enzymes lack active sites and bind substrates randomly anywhere on their surface",
+      "option_c": "Induced-fit states that the enzyme permanently breaks its own peptide bonds to release product",
+      "option_d": "Induced-fit applies only to inorganic catalysts like platinum, not to biological enzymes",
+      "correct_option": "A",
+      "explanation": "A is correct: whereas lock-and-key treats the active site as a rigid mold matching the resting substrate, induced-fit recognizes conformational flexibility—binding shifts active-site geometry around the transition state to lower Ea effectively. B, C, and D are false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q008",
+      "outcome_ids": [
+        "O26"
+      ],
+      "stem": "Which mechanism is NOT used by enzyme active sites to lower the activation energy (Ea) of a catalyzed reaction?",
+      "option_a": "Bringing substrates into close proximity and exact reactive orientation",
+      "option_b": "Straining substrate bonds toward the geometry of the transition state",
+      "option_c": "Heating the entire cytoplasm to 100 degrees C to increase random molecular collisions",
+      "option_d": "Providing localized proton donors/acceptors (acid-base catalysis) and an optimal microenvironment",
+      "correct_option": "C",
+      "explanation": "C is correct (i.e., NOT an enzymatic mechanism): enzymes specifically allow rapid reactions at mild body temperature without boiling the cell (which would denature proteins). A, B, and D are genuine molecular mechanisms by which enzymes lower Ea.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q009",
+      "outcome_ids": [
+        "O26"
+      ],
+      "stem": "Inside an enzyme's active site, what are the distinct roles of the binding site and the catalytic site?",
+      "option_a": "The binding site recognizes and holds the substrate in correct orientation via non-covalent interactions, while the catalytic site transforms substrate bonds into products",
+      "option_b": "The binding site is always located on the exterior of the cell wall, while the catalytic site is inside the nucleus",
+      "option_c": "The binding site covalently destroys the enzyme, while the catalytic site synthesizes new amino acids",
+      "option_d": "The binding site binds only non-competitive inhibitors, while the catalytic site binds only water",
+      "correct_option": "A",
+      "explanation": "A is correct: the active site comprises binding residues (providing recognition and positioning via non-covalent bonds) and catalytic residues (directly participating in bond cleavage/formation). B, C, and D are biologically inaccurate.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q010",
+      "outcome_ids": [
+        "O26"
+      ],
+      "stem": "In the reaction sequence E + S <-> ES -> E + P, why does the enzyme release product P readily after catalysis?",
+      "option_a": "Product P permanently denatures the active site so it falls open",
+      "option_b": "The enzyme is digested into free amino acids immediately after forming P",
+      "option_c": "Product P has a different shape and charge distribution than the transition state and substrate, reducing its affinity for the active site so E returns to its original state",
+      "option_d": "ATP hydrolysis is mandatory for every single enzyme to release any product",
+      "correct_option": "C",
+      "explanation": "C is correct: once chemical bonds rearrange into product P, P no longer fits the active site favorably, so it dissociates and leaves the unchanged enzyme free for the next cycle. A and B falsely claim enzyme destruction. D is wrong because most enzymes (e.g., amylase, catalase) require no ATP for product release.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q011",
+      "outcome_ids": [
+        "O26"
+      ],
+      "stem": "A synthetic 'designer enzyme' is engineered so that its active site is rigidly and maximally complementary to the UNMODIFIED ground-state substrate rather than to the transition state. What will happen to its catalytic efficiency?",
+      "option_a": "Catalytic rate will increase a million-fold because tighter substrate binding always speeds up product formation",
+      "option_b": "Catalytic rate will be poor because overly tight ground-state binding traps ES in a deep energy well, actually increasing the activation energy barrier to reach the transition state",
+      "option_c": "The enzyme will spontaneously reverse the sign of Delta G from positive to negative",
+      "option_d": "The enzyme will convert into a ribozyme",
+      "correct_option": "B",
+      "explanation": "B is correct: lowering Ea requires stabilizing the transition state (ES*) MORE than the ground state (ES); stabilizing ground-state ES maximally drops the starting energy floor and widens the energy climb to ES*, inhibiting catalysis. A states a classic misconception. C violates thermodynamics. D is nonsensical.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q012",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "Two identical samples of human salivary amylase (T_opt = 37 degrees C) are treated differently for 10 minutes: Sample 1 is kept at 0 degrees C, while Sample 2 is kept at 80 degrees C. Both are then brought back to 37 degrees C and mixed with starch. What is the expected outcome?",
+      "option_a": "Both samples remain permanently inactive because both extreme cold and extreme heat denature proteins",
+      "option_b": "Both samples regain 100% activity immediately upon returning to 37 degrees C",
+      "option_c": "Sample 1 remains permanently dead while Sample 2 doubles its activity",
+      "option_d": "Sample 1 regains full catalytic activity (cold caused only reversible inactivation), whereas Sample 2 remains inactive due to irreversible thermal denaturation",
+      "correct_option": "D",
+      "explanation": "D is correct: 0 degrees C merely reduces molecular kinetic energy without disrupting the enzyme's 3D fold (reversible inactivation), whereas 80 degrees C breaks weak non-covalent bonds and permanently unfolds the active site (denaturation). A, B, and C mispredict cold vs. heat reversibility.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q013",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "Within its sub-optimal temperature range (10 degrees C to 35 degrees C), an enzyme obeys Q10 = 2.0. If its initial reaction rate at 10 degrees C is 12 umol/min, what is its expected rate at 30 degrees C?",
+      "option_a": "24 umol/min",
+      "option_b": "36 umol/min",
+      "option_c": "48 umol/min",
+      "option_d": "96 umol/min",
+      "correct_option": "C",
+      "explanation": "C is correct: Delta T = 30 - 10 = 20 degrees C (two 10-degree intervals). Using v2 = v1 * Q10^((T2 - T1)/10) = 12 x 2^2 = 12 x 4 = 48 umol/min (check: 10 deg -> 12; 20 deg -> 24; 30 deg -> 48). A uses only one 10-degree interval. B multiplies linearly by 3 instead of exponentially. D uses three intervals (40 degrees C).",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q014",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "Pepsin works maximally around pH 2.0 in the stomach, whereas trypsin works maximally around pH 8.0 in the small intestine. Why does moving pepsin into a pH 8.0 environment abolish its catalytic activity?",
+      "option_a": "The large pH shift alters the ionization (protonation) of active-site and structural R-groups, disrupting charge interactions and unfolding the active site",
+      "option_b": "Alkaline solutions hydrolyze all covalent peptide bonds in pepsin instantly",
+      "option_c": "Trypsin acts as a competitive inhibitor of pepsin by donating protons",
+      "option_d": "Pepsin requires solid hydrochloric acid crystals to bind proteins",
+      "correct_option": "A",
+      "explanation": "A is correct: enzyme active sites and tertiary salt bridges depend on precise protonation states of acidic and basic side chains; raising pH from 2 to 8 deprotonates critical groups and denatures pepsin. B is false (mild pH 8 does not hydrolyze peptide bonds). C and D are inaccurate.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q015",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "In a fixed-enzyme assay, initial reaction rate v0 rises rapidly as substrate concentration [S] increases from 0 to 10 mM, but adding more substrate from 50 mM to 100 mM produces virtually no further increase in v0. What explains this plateau?",
+      "option_a": "Excess substrate chemically denatures all enzyme molecules above 50 mM",
+      "option_b": "All enzyme active sites are saturated with substrate (operating at Vmax), so enzyme concentration [E] has become the limiting factor",
+      "option_c": "The reaction has reached equilibrium before catalysis even begins",
+      "option_d": "Substrate molecules begin converting into non-competitive inhibitors above 50 mM",
+      "correct_option": "B",
+      "explanation": "B is correct: at saturating [S], virtually every enzyme molecule is continuously occupied in an ES complex turning over at Vmax; further substrate cannot accelerate the reaction unless more enzyme is added. A, C, and D misinterpret the Michaelis-Menten saturation plateau.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q016",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "Two liver isoenzymes catalyze the phosphorylation of glucose: Hexokinase has Km = 0.05 mM, whereas Glucokinase has Km = 10.0 mM (both following rapid-equilibrium hyperbolic kinetics). Which conclusion is most accurate?",
+      "option_a": "Glucokinase has 200 times higher affinity for glucose than Hexokinase",
+      "option_b": "Both enzymes reach half-maximal velocity at the exact same glucose concentration",
+      "option_c": "Hexokinase cannot function unless blood glucose exceeds 10.0 mM",
+      "option_d": "Hexokinase has a much higher apparent affinity for glucose than Glucokinase because it reaches half-maximal velocity (0.5 Vmax) at a far lower glucose concentration",
+      "correct_option": "D",
+      "explanation": "D is correct: Km equals the [S] required to achieve 0.5 Vmax; a lower Km (0.05 mM vs. 10.0 mM) signifies tighter apparent substrate binding (higher affinity), letting Hexokinase work efficiently at low glucose while Glucokinase responds to high post-meal glucose spikes. A reverses Km and affinity. B and C contradict the Km definition.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q017",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "A hyperbolic enzyme has Vmax = 100 umol/min and Km = 2.0 mM. What is its initial velocity (v0) when substrate concentration [S] = 6.0 mM?",
+      "option_a": "25 umol/min",
+      "option_b": "50 umol/min",
+      "option_c": "75 umol/min",
+      "option_d": "100 umol/min",
+      "correct_option": "C",
+      "explanation": "C is correct: v0 = (Vmax * [S]) / (Km + [S]) = (100 x 6.0) / (2.0 + 6.0) = 600 / 8.0 = 75 umol/min (check: [S] = 3 Km -> v0 = 3/4 Vmax = 75). A corresponds to [S] = Km/3. B corresponds to [S] = Km (2.0 mM). D is the theoretical asymptote Vmax as [S] -> infinity.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q018",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "Under conditions of constant optimal temperature, constant optimal pH, and SATURATING EXCESS substrate, what happens to Vmax and Km if you double the total enzyme concentration [E]?",
+      "option_a": "Vmax doubles linearly while Km remains unchanged",
+      "option_b": "Both Vmax and Km double",
+      "option_c": "Vmax remains unchanged while Km drops by half",
+      "option_d": "Both Vmax and Km remain completely unchanged",
+      "correct_option": "A",
+      "explanation": "A is correct: since Vmax = k_cat * [E]_T, doubling [E]_T doubles the number of active sites turning over substrate (doubling Vmax), whereas Km is an intrinsic affinity property of the enzyme-substrate pair and is independent of enzyme concentration. B, C, and D misstate how [E]_T affects Vmax and Km.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q019",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "Which kinetic signature characterizes a reversible COMPETITIVE enzyme inhibitor?",
+      "option_a": "Vmax decreases while apparent Km remains unchanged; inhibition cannot be reversed by excess substrate",
+      "option_b": "Both Vmax and apparent Km decrease proportionally",
+      "option_c": "Vmax increases while apparent Km drops to zero",
+      "option_d": "Apparent Km increases while Vmax remains unchanged; inhibition can be overcome by adding a large excess of substrate",
+      "correct_option": "D",
+      "explanation": "D is correct: a competitive inhibitor vies with substrate for the active site, so more substrate is needed to hit half-maximal speed (apparent Km increases), yet sufficiently high [S] outcompetes the inhibitor so true Vmax is still reached. A describes pure non-competitive inhibition. B describes uncompetitive inhibition. C is kinetically impossible.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q020",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "Malonate closely resembles the structure of succinate and slows down the Krebs-cycle enzyme succinate dehydrogenase, but adding high concentrations of succinate restores the reaction rate toward Vmax. Malonate is acting as a:",
+      "option_a": "Irreversible covalent inhibitor",
+      "option_b": "Reversible competitive inhibitor",
+      "option_c": "Pure non-competitive allosteric inhibitor",
+      "option_d": "Prosthetic group activator",
+      "correct_option": "B",
+      "explanation": "B is correct: structural similarity to the natural substrate (succinate) combined with full reversal of inhibition by excess substrate are the textbook criteria for reversible competitive inhibition. A and C cannot be overcome by adding excess substrate. D increases rather than inhibits activity.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q021",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "Why can adding a huge excess of substrate NOT restore Vmax in the presence of a pure reversible NON-COMPETITIVE inhibitor?",
+      "option_a": "Because the non-competitive inhibitor binds to a separate allosteric site rather than competing with substrate for the active site, reducing the pool of catalytically functional enzyme",
+      "option_b": "Because non-competitive inhibitors chemically destroy all free substrate molecules in solution",
+      "option_c": "Because non-competitive inhibitors only work at 0 degrees C",
+      "option_d": "Because non-competitive inhibitors permanently convert the enzyme into cellulose",
+      "correct_option": "A",
+      "explanation": "A is correct: binding outside the active site means high [S] cannot displace the inhibitor from its allosteric pocket, leaving a fraction of enzyme-inhibitor complexes catalytically impaired and capping apparent Vmax below normal. B, C, and D are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q022",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "Organophosphate nerve agents and certain insecticides (such as DFP and malathion) form a stable covalent bond with the active-site serine hydroxyl group of acetylcholinesterase. How is this inhibition classified?",
+      "option_a": "Reversible competitive inhibition",
+      "option_b": "Physiological feedback inhibition",
+      "option_c": "Irreversible covalent inhibition",
+      "option_d": "Allosteric coenzyme activation",
+      "correct_option": "C",
+      "explanation": "C is correct: covalent phosphorylation of the essential active-site serine permanently inactivates each affected acetylcholinesterase molecule (irreversible inhibition). A and B are reversible non-covalent mechanisms. D describes activation, not inhibition.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q023",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "How do toxic heavy metal ions such as Hg2+ (mercury) and Pb2+ (lead) typically inhibit cellular enzymes irreversibly?",
+      "option_a": "By mimicking glucose and competing reversibly at hexokinase",
+      "option_b": "By acting as vitamin-derived coenzymes that speed up catalysis",
+      "option_c": "By lowering cellular temperature to 0 degrees C",
+      "option_d": "By binding tightly to cysteine sulfhydryl (-SH) groups, disrupting essential active-site and tertiary structure",
+      "correct_option": "D",
+      "explanation": "D is correct: heavy metal cations (Hg2+, Pb2+, Ag+) react avidly with thiol/sulfhydryl (-SH) side chains of cysteine residues (forming mercaptides), distorting enzyme geometry and causing irreversible inactivation. A, B, and C are chemically inaccurate.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q024",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "In bacteria, when intracellular levels of the amino acid isoleucine become abundant, isoleucine binds to an allosteric site on threonine deaminase (the first committed enzyme of its synthesis pathway) and slows the pathway down. What is this regulatory mechanism called?",
+      "option_a": "Irreversible denaturation",
+      "option_b": "Feedback (end-product) allosteric inhibition",
+      "option_c": "Zymogen autolysis",
+      "option_d": "Lock-and-key saturation",
+      "correct_option": "B",
+      "explanation": "B is correct: feedback (end-product) inhibition is a reversible physiological allosteric mechanism whereby an accumulated pathway end-product inhibits an early committed-step enzyme, preventing wasteful overproduction. A is permanent damage. C describes protease precursor cleavage. D is not a regulatory inhibition mode.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L006-Q025",
+      "outcome_ids": [
+        "O28"
+      ],
+      "stem": "An uninhibited enzyme exhibits Vmax = 90 umol/min and Km = 3.0 mM. After adding reversible Inhibitor Z, kinetic measurements show Vmax(app) = 45 umol/min and Km(app) = 3.0 mM. Inhibitor Z is best classified as:",
+      "option_a": "A reversible competitive inhibitor",
+      "option_b": "An allosteric activator",
+      "option_c": "A pure reversible non-competitive inhibitor",
+      "option_d": "A coenzyme precursor",
+      "correct_option": "C",
+      "explanation": "C is correct: halving apparent Vmax (90 -> 45 umol/min) while leaving Km completely unchanged (3.0 mM) is the diagnostic kinetic signature of pure reversible non-competitive inhibition. A would increase Km while keeping Vmax = 90. B and D would increase rather than decrease Vmax.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L006-Q026",
+      "outcome_ids": [
+        "O27"
+      ],
+      "stem": "Human DNA polymerase denatures rapidly above 45 degrees C, whereas Taq DNA polymerase (from the hot-spring bacterium Thermus aquaticus) remains catalytically active at 72 degrees C during PCR. What structural adaptation primarily enables Taq polymerase to resist thermal denaturation?",
+      "option_a": "Taq polymerase is made entirely of cellulose instead of amino acids",
+      "option_b": "Taq polymerase contains extra stabilizing non-covalent interactions (such as dense internal ionic salt bridges and tightly packed hydrophobic cores) that preserve its 3D fold at high temperatures",
+      "option_c": "Taq polymerase operates without forming an enzyme-substrate complex",
+      "option_d": "Taq polymerase has no tertiary structure and functions as an unfolded primary chain",
+      "correct_option": "B",
+      "explanation": "B is correct: thermophilic enzymes maintain native tertiary structure at elevated temperatures through reinforced electrostatic salt bridges, extensive hydrogen-bonding networks, and compact hydrophobic cores. A, C, and D are biochemically false.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 6: Enzymes — Outcomes 6.1 to 6.4 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes",
+      "title": "OpenStax Biology 2e — Chapter 6, Section 6.5: Enzymes",
+      "locator": "Section 6.5 (Activation Energy, Active Site, Induced Fit, Temperature/pH, Cofactors, Competitive/Non-Competitive/Allosteric/Feedback Inhibition)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK21154/",
+      "title": "Berg JM, Tymoczko JL, Stryer L — Biochemistry (NCBI Bookshelf)",
+      "locator": "Chapter 8 (Enzymes: Basic Concepts and Kinetics — Michaelis-Menten, Km, Vmax, Competitive/Non-Competitive/Irreversible Inhibition, Zymogens)",
+      "role": "teaching_reference",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": false,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 6 (Outcomes 6.1–6.4) inside S3 require direct full-PDF inspection.",
+    "External teaching references T1 and T2 were not live-browsed in this turn (checked_on is null); verify URLs and section numbering during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor."
+  ],
+  "publication_status": "review_required"
+}

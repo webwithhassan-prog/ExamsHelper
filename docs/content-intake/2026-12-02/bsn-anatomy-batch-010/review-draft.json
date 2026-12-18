@@ -1,0 +1,1633 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 10,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000220",
+    "next_id": "LOCAL-UHS-006__Q000246"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "unverified"
+    },
+    {
+      "source_id": "S28",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK554398/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Head and Neck, Neck Triangle",
+      "locator": "Structure and Function - Anterior and Posterior Triangles",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S29",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK545296/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Head and Neck, Submental Triangle",
+      "locator": "Introduction - Submental Triangle Boundaries and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S30",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK547723/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Axilla",
+      "locator": "Walls of the Axilla and Brachial Plexus",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S31",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK557873/",
+      "title": "StatPearls (NCBI Bookshelf) - Axillary Lymphadenectomy",
+      "locator": "Five Groups of Axillary Lymph Nodes",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S32",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK537324/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Arm Quadrangular Space",
+      "locator": "Structure and Function - Quadrangular Space Borders and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S33",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK551674/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Cubital Fossa",
+      "locator": "Structure and Function - Borders, Floor, Roof, and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S34",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK541140/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Femoral Triangle",
+      "locator": "Structure and Function - Femoral Triangle Borders and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S35",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK556046/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis: Adductor Canal",
+      "locator": "Structure and Function - Adductor Canal Borders and Contents",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S36",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532891/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Bony Pelvis and Lower Limb: Popliteal Region",
+      "locator": "Structure, Muscles, Vessels, and Nerves",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S37",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Shoulder and Upper Limb, Nerves",
+      "locator": "Brachial Plexus Sections, Cords, Collateral and Terminal Branches",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S38",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK482225/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Bony Pelvis and Lower Limb: Thigh Nerves",
+      "locator": "Femoral, Obturator, and Sciatic Nerve Compartments",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S39",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK539725/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Bony Pelvis and Lower Limb: Leg Anterior Compartment",
+      "locator": "Introduction - Anterior Compartment Muscles and Deep Fibular Nerve",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S40",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 23.4 The Stomach",
+      "locator": "Section 23.4 Gastric Gland Cell Types",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S41",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Abdomen and Pelvis, Small Intestine",
+      "locator": "Structure and Function - Small Intestinal Epithelial Cells and Peyer Patches",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S42",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/",
+      "title": "StatPearls (NCBI Bookshelf) - Physiology, Small Bowel",
+      "locator": "Four Layers, Brunner Glands, and Myenteric Plexus",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S43",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 23.5 The Small and Large Intestines",
+      "locator": "Section 23.5 Histology of Small and Large Intestines",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher section accessed; not exhaustive claim verification or academic approval.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S44",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+      "title": "StatPearls (NCBI Bookshelf) - Anatomy, Skin (Integument), Epidermis",
+      "locator": "Structure and Function - Layers and Cells of the Epidermis",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    },
+    {
+      "source_id": "S45",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK535346/",
+      "title": "StatPearls (NCBI Bookshelf) - Histology, Dermis",
+      "locator": "Papillary vs Reticular Dermis and Dermal Papillae",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator claim preserved in originals; independent claim verification pending.",
+      "submitted_verification_status": "verified"
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000221",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical muscle and skeletal landmarks defining the anterior and posterior triangles of the neck.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The obliquely running sternocleidomastoid (SCM) muscle divides each lateral half of the neck into an anterior triangle and a posterior triangle. Which pairing accurately lists the three primary boundaries of each major neck triangle?",
+      "options": [
+        "Anterior triangle: posterior SCM, trapezius, and clavicle; posterior triangle: anterior SCM, mandible, and anterior neck midline",
+        "Anterior triangle: anterior SCM border, inferior border of mandible, and anterior neck midline; posterior triangle: posterior SCM border, anterior border of trapezius, and middle third of clavicle",
+        "Anterior triangle: platysma, deltoid, and sternum; posterior triangle: scalene muscles, spine of scapula, and first rib",
+        "Anterior triangle: hyoid bone, clavicle, and carotid artery; posterior triangle: mylohyoid, digastric, and occipital bone"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This completely swaps the boundaries of the anterior and posterior neck triangles across the sternocleidomastoid muscle.",
+        "Deep to the platysma, the anterior triangle is framed by the anterior border of the SCM laterally, the inferior mandibular border superiorly, and the anterior midline medially; the posterior triangle is framed by the posterior border of the SCM anteriorly, the anterior border of trapezius posteriorly, and the middle third of the clavicle inferiorly.",
+        "Platysma is a thin superficial subcutaneous sheet covering the triangles rather than a border, and the deltoid and scapular spine belong to the shoulder region.",
+        "The hyoid bone and digastric muscles subdivide internal subtriangles inside the anterior triangle rather than forming the outer frame of the two main triangles."
+      ],
+      "foundation_to_review": "SCM diagonally bisects the side of the neck: Anterior triangle = anterior SCM + inferior mandible + midline; Posterior triangle = posterior SCM + anterior trapezius + middle third of clavicle.",
+      "common_misconception": "Reversing anterior and posterior SCM borders or treating the clavicle as the inferior border of the anterior triangle.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK554398/",
+      "source_locator": "Structure and Function - Anterior and Posterior Triangles",
+      "source_ids": [
+        "S1",
+        "S28"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "neck_triangles|scm_divides_anterior_and_posterior_triangle_borders|anterior_posterior_triangle_swap|lateral_neck_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000222",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate the four subtriangles of the anterior neck, highlighting the unpaired submental triangle and the submandibular triangle.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The anterior triangle of the neck is subdivided by the digastric and omohyoid muscles into four subtriangles (submental, submandibular, carotid, and muscular). Which statement accurately distinguishes the submental and submandibular triangles?",
+      "options": [
+        "The submental triangle is the sole unpaired midline subtriangle (bounded by both anterior digastric bellies and the hyoid body over a mylohyoid floor, housing submental lymph nodes), whereas the paired submandibular triangle houses most of the submandibular salivary gland",
+        "The submental triangle is paired laterally behind the ear housing the parotid gland, whereas the submandibular triangle is unpaired at the suprasternal notch",
+        "Both submental and submandibular triangles lie inferior to the hyoid bone and contain the thyroid lobes and trachea",
+        "The submandibular triangle contains only the brachial plexus trunks, whereas the submental triangle houses the internal jugular vein"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Right beneath the chin, the right and left anterior bellies of digastric and the body of the hyoid enclose the single unpaired submental triangle (floor = mylohyoid; contents = submental lymph nodes draining lower lip, mouth floor, and tongue tip), while each lateral submandibular (digastric) triangle lies beneath the mandible and is filled largely by the submandibular gland and lymph nodes.",
+        "The parotid gland sits posteriorly near the mandibular ramus outside the submental triangle, and the submandibular triangles are paired bilaterally beneath each side of the jaw.",
+        "The thyroid gland, trachea, and infrahyoid strap muscles occupy the inferior muscular triangles below the hyoid bone, whereas the submental and submandibular triangles sit superior to the hyoid.",
+        "Brachial plexus trunks traverse the posterior triangle, and the internal jugular vein courses vertically through the carotid triangle inside the carotid sheath."
+      ],
+      "foundation_to_review": "Anterior neck subtriangles: suprahyoid = unpaired submental (submental nodes, mylohyoid floor) + paired submandibular (submandibular gland); infrahyoid = carotid (carotid sheath) + muscular (strap muscles, thyroid/trachea).",
+      "common_misconception": "Assuming all four anterior neck subtriangles are paired or placing the thyroid gland inside the suprahyoid submental/submandibular region.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK545296/",
+      "source_locator": "Introduction - Submental Triangle Boundaries and Contents",
+      "source_ids": [
+        "S1",
+        "S28",
+        "S29"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "anterior_neck_subtriangles|unpaired_submental_mylohyoid_vs_paired_submandibular_gland|suprahyoid_infrahyoid_confusion|neck_lymph_regions",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000223",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the superficial cranial nerve coursing obliquely across the posterior triangle of the neck and explain its motor distribution.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During an anatomical review of posterior cervical lymph nodes, an instructor emphasizes one cranial nerve that travels remarkably superficially within the roof/fascia of the posterior triangle of the neck, placing it at high risk during superficial neck procedures. Which nerve is this, and which two neck-border muscles does it innervate?",
+      "options": [
+        "Hypoglossal nerve (CN XII); innervates mylohyoid and anterior digastric",
+        "Vagus nerve (CN X); innervates scalenus anterior and platysma",
+        "Glossopharyngeal nerve (CN IX); innervates infrahyoid strap muscles and omohyoid",
+        "Spinal accessory nerve (CN XI); innervates sternocleidomastoid and trapezius"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The hypoglossal nerve (CN XII) courses anteriorly in the submandibular/carotid region to innervate tongue muscles and does not cross the posterior triangle.",
+        "The vagus nerve (CN X) remains deeply protected inside the carotid sheath within the anterior neck rather than running superficially across the posterior triangle.",
+        "The glossopharyngeal nerve (CN IX) supplies the posterior tongue and stylopharyngeus high near the pharynx, while infrahyoid strap muscles are supplied mainly by the ansa cervicalis.",
+        "After supplying the sternocleidomastoid, the spinal accessory nerve (CN XI) emerges along its posterior border and runs obliquely downward and backward just beneath the investing fascia across the posterior triangle to enter and innervate the trapezius—so injury impairs shoulder shrugging and arm abduction above 90 degrees."
+      ],
+      "foundation_to_review": "Posterior triangle key contents: spinal accessory nerve (CN XI, superficial → SCM and trapezius), cervical plexus cutaneous branches, brachial plexus trunks (between anterior and middle scalenes), subclavian artery (3rd part), external jugular vein, and posterior/supraclavicular lymph nodes.",
+      "common_misconception": "Assuming the vagus nerve or phrenic nerve runs superficially across the roof of the posterior triangle instead of CN XI.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK554398/",
+      "source_locator": "Structure and Function - Anterior and Posterior Triangles",
+      "source_ids": [
+        "S1",
+        "S28"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "posterior_neck_triangle|spinal_accessory_cn11_superficial_scm_trapezius|vagus_in_posterior_triangle_error|biopsy_nerve_vulnerability",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000224",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Assign the major skeletal muscles and bony structures accurately to the four walls of the pyramidal axilla.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The axilla is a four-sided pyramidal neurovascular passageway linking the neck and thorax to the upper limb. Which pairing accurately assigns the primary anatomical structures forming the anterior, posterior, medial, and lateral walls of the axilla?",
+      "options": [
+        "Anterior: latissimus dorsi; posterior: pectoralis major; medial: humerus; lateral: upper ribs",
+        "Anterior: deltoid; posterior: serratus anterior; medial: clavicle; lateral: subscapularis",
+        "Anterior: pectoralis major and pectoralis minor; posterior: subscapularis, teres major, and latissimus dorsi; medial: upper ribs (1–4) and serratus anterior; lateral: intertubercular sulcus of humerus, coracobrachialis, and short head of biceps",
+        "Anterior: rectus abdominis; posterior: trapezius; medial: sternum; lateral: ulna"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This completely swaps anterior with posterior walls and medial with lateral walls.",
+        "The deltoid caps the superior-lateral shoulder outside the anterior axillary fold, and serratus anterior hugs the medial rib cage rather than forming the posterior wall.",
+        "Each axillary wall is cleanly defined by shoulder-girdle anatomy: anterior wall (pectoralis major and minor), posterior wall (subscapularis, teres major, and latissimus dorsi), medial thoracic wall (ribs 1–4 and serratus anterior), lateral narrow wall (intertubercular groove of the humerus with coracobrachialis and short head of biceps), and superior apex (clavicle, scapula, first rib).",
+        "Rectus abdominis, sternum, and ulna lie far outside the boundaries of the axilla."
+      ],
+      "foundation_to_review": "Axilla pyramidal walls: Anterior = pectoralis major/minor; Posterior = subscapularis, teres major, latissimus dorsi; Medial = ribs 1–4 + serratus anterior; Lateral = humeral bicipital groove/coracobrachialis; Apex (cervicoaxillary canal) = clavicle, scapula, 1st rib.",
+      "common_misconception": "Confusing the medial wall (serratus anterior over upper ribs) with the posterior wall (subscapularis/latissimus dorsi/teres major).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK547723/",
+      "source_locator": "Walls of the Axilla and Brachial Plexus",
+      "source_ids": [
+        "S1",
+        "S30"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "axilla_walls|anterior_pectorals_posterior_subscapularis_latissimus_medial_serratus|axilla_wall_inversion|pyramidal_axillary_space",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000225",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the regional inflow and central-to-apical convergence of the five anatomical groups of axillary lymph nodes.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Axillary lymph nodes embedded in axillary fat are organized into five named anatomical groups. Which group receives initial lymph mainly from the lateral mammary gland and supraumbilical anterior chest wall, and which terminal axillary group receives efferent lymph from all other axillary groups before forming the subclavian lymphatic trunk?",
+      "options": [
+        "Anterior (pectoral) nodes receive breast/anterior chest-wall lymph; apical nodes serve as the terminal converging group at the axillary apex",
+        "Lateral (humeral) nodes receive medial breast lymph exclusively; posterior (subscapular) nodes form the final thoracic duct",
+        "Central nodes lie on the posterior shoulder blade; lateral (humeral) nodes drain directly into the inferior vena cava",
+        "Apical nodes lie strictly superficial in the forearm skin; anterior (pectoral) nodes receive all efferent flow from the apical nodes"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Three peripheral axillary groups collect regional lymph—anterior (pectoral) from breast and supraumbilical anterolateral chest wall, posterior (subscapular) from posterior thoracic wall/scapula, and lateral (humeral) from the free upper limb—then converge into central nodes and finally into apical (terminal) nodes at the axillary apex, whose efferents form the subclavian lymphatic trunk.",
+        "Lateral (humeral) nodes primarily drain the upper limb rather than the medial breast, and the thoracic duct originates inferiorly at the abdominal cisterna chyli rather than from posterior axillary nodes.",
+        "Central nodes sit deep inside the base of the axilla (not on the posterior scapula), and lymphatic vessels never empty straight into the inferior vena cava.",
+        "This reverses the anatomical location and flow direction: apical nodes sit deepest at the superior axillary apex and receive lymph FROM pectoral, subscapular, humeral, and central nodes."
+      ],
+      "foundation_to_review": "Axillary lymph node hierarchy: peripheral inflow (Anterior/pectoral = breast/chest; Posterior/subscapular = back; Lateral/humeral = upper limb) → Central nodes → Apical nodes → subclavian lymphatic trunk.",
+      "common_misconception": "Assuming all five axillary lymph node groups drain independently into the bloodstream rather than converging sequentially through central to apical nodes.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK557873/",
+      "source_locator": "Five Groups of Axillary Lymph Nodes",
+      "source_ids": [
+        "S1",
+        "S31"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "axillary_lymph_nodes|pectoral_inflow_converging_central_to_apical_subclavian_trunk|parallel_independent_axillary_nodes_myth|regional_lymphatic_hierarchy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000226",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the four anatomical boundaries and exact neurovascular contents of the quadrangular space of the posterior shoulder.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In the posterior wall of the axilla, a four-sided intermuscular opening—the quadrangular space—transmits a key neurovascular bundle from the anterior axilla to the posterior shoulder. Which pairing accurately lists its four borders and its two primary transmitted structures?",
+      "options": [
+        "Borders: pectoralis major, clavicle, coracobrachialis, and sternum; contents: median nerve and brachial artery",
+        "Borders: supraspinatus, infraspinatus, acromion, and ulna; contents: ulnar nerve and radial artery",
+        "Borders: teres minor (superior), teres major (inferior), long head of triceps brachii (medial), and surgical neck of humerus (lateral); contents: axillary nerve and posterior humeral circumflex artery",
+        "Borders: latissimus dorsi, serratus anterior, first rib, and scapular spine; contents: long thoracic nerve and internal thoracic artery"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Pectoralis major and sternum form the anterior chest wall rather than the posterior shoulder quadrangular space, and the median nerve/brachial artery descend anteriorly into the arm.",
+        "The ulna and radial artery sit distally in the forearm, far from the posterior shoulder space.",
+        "Framed superiorly by teres minor, inferiorly by teres major, medially by the long head of triceps brachii, and laterally by the humeral surgical neck, the quadrangular space transmits the axillary nerve (innervating deltoid and teres minor) and the posterior humeral circumflex artery.",
+        "The long thoracic nerve courses along the medial axillary wall over serratus anterior, and the internal thoracic artery descends inside the anterior chest wall."
+      ],
+      "foundation_to_review": "Quadrangular space = teres minor (sup) + teres major (inf) + long head of triceps (med) + humeral surgical neck (lat) → transmits axillary nerve + posterior humeral circumflex artery.",
+      "common_misconception": "Confusing the quadrangular space (axillary nerve + posterior humeral circumflex artery) with the triangular interval below teres major (radial nerve + profunda brachii artery).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK537324/",
+      "source_locator": "Structure and Function - Quadrangular Space Borders and Contents",
+      "source_ids": [
+        "S1",
+        "S32"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "quadrangular_space|teres_minor_major_triceps_surgical_neck_axillary_nerve_phca|quadrangular_vs_triangular_space_confusion|posterior_axilla_exit",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000227",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the triangular borders, muscular floor, and lateral-to-medial deep contents of the cubital fossa.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Deep to the bicipital aponeurosis and superficial roof veins, the triangular cubital fossa anterior to the elbow conducts major structures from arm to forearm. Bounded superiorly by the interepicondylar line, laterally by brachioradialis, and medially by pronator teres (over a floor of brachialis and supinator), which sequence accurately lists its deep contents from LATERAL to MEDIAL?",
+      "options": [
+        "Ulnar nerve → brachial artery → triceps tendon → axillary nerve",
+        "Radial nerve → biceps brachii tendon → brachial artery → median nerve",
+        "Median nerve → brachial artery → biceps brachii tendon → radial nerve",
+        "Median cubital vein → ulnar nerve → radial artery → pronator teres"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The ulnar nerve passes posteriorly behind the medial epicondyle (outside the anterior cubital fossa), the triceps tendon sits posteriorly on the olecranon, and the axillary nerve terminates at the shoulder.",
+        "From lateral to medial inside the cubital fossa, the four deep contents follow the sequence Radial nerve (close to brachioradialis) → Biceps brachii tendon (attaching to radial tuberosity) → Brachial artery (bifurcating near the apex into radial and ulnar arteries) → Median nerve (most medial); the median cubital vein sits superficially in the roof outside the deep floor.",
+        "This reverses the order from medial to lateral rather than lateral to medial.",
+        "The median cubital vein resides in the superficial fascia of the roof (not the deep contents), the ulnar nerve is posterior to the medial epicondyle, and pronator teres forms the medial border rather than an internal content."
+      ],
+      "foundation_to_review": "Cubital fossa borders: interepicondylar line (sup), brachioradialis (lat), pronator teres (med); floor = brachialis + supinator. Deep contents lateral → medial (RTBM): Radial nerve, biceps Tendon, Brachial artery, Median nerve (ulnar nerve is excluded!).",
+      "common_misconception": "Placing the ulnar nerve inside the anterior cubital fossa or reversing the lateral-to-medial order of the biceps tendon, brachial artery, and median nerve.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK551674/",
+      "source_locator": "Structure and Function - Borders, Floor, Roof, and Contents",
+      "source_ids": [
+        "S1",
+        "S33"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cubital_fossa_deep|lateral_to_medial_radial_biceps_tendon_brachial_artery_median_nerve|ulnar_nerve_in_cubital_fossa_myth|anterior_elbow_contents",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000228",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the boundaries, lateral-to-medial contents, and femoral sheath compartmentalization of the femoral triangle.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In the upper anterior thigh, the femoral triangle is framed superiorly by the inguinal ligament, laterally by sartorius, and medially by adductor longus. Which statement accurately orders its primary contents from LATERAL to MEDIAL and identifies which structure lies OUTSIDE the fascial femoral sheath?",
+      "options": [
+        "Femoral vein → femoral artery → femoral nerve → femoral canal; femoral artery lies outside the femoral sheath",
+        "Sciatic nerve → femoral vein → femoral artery → obturator nerve; femoral vein lies outside the femoral sheath",
+        "Femoral canal → femoral vein → femoral artery → femoral nerve; all four lie equally inside the femoral sheath",
+        "Femoral nerve → femoral artery → femoral vein → femoral canal/lymphatics (NAVEL); the femoral nerve lies OUTSIDE the femoral sheath"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This scrambles the lateral-to-medial order and incorrectly excludes the femoral artery—which actually sits in the lateral compartment of the femoral sheath.",
+        "The sciatic nerve courses posteriorly through the buttock/posterior thigh and the obturator nerve enters the medial thigh via the obturator canal, outside the femoral triangle.",
+        "This reverses the lateral-to-medial sequence (listing medial to lateral instead) and erroneously places the femoral nerve inside the femoral sheath.",
+        "Moving lateral to medial across the femoral triangle yields Femoral Nerve → Femoral Artery → Femoral Vein → Empty space/Lymphatics (femoral canal); the fascial femoral sheath encloses the artery, vein, and femoral canal (three compartments), leaving the femoral nerve safely lateral and OUTSIDE the sheath."
+      ],
+      "foundation_to_review": "Femoral triangle borders: inguinal ligament (sup), sartorius (lat), adductor longus (med); floor = iliopsoas + pectineus + adductor longus. Contents lateral → medial = NAVEL (Nerve [outside sheath], Artery, Vein, Empty space/Lymphatics [inside femoral sheath]).",
+      "common_misconception": "Assuming the femoral nerve runs inside the femoral sheath alongside the femoral artery and vein, or reversing the artery-vein order relative to the midline.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK541140/",
+      "source_locator": "Structure and Function - Femoral Triangle Borders and Contents",
+      "source_ids": [
+        "S1",
+        "S34"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "femoral_triangle|navel_lateral_to_medial_femoral_nerve_outside_sheath|femoral_nerve_inside_sheath_error|proximal_thigh_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000229",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace neurovascular continuity from the femoral triangle through the adductor (Hunter) canal and adductor hiatus into the popliteal fossa.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "At the inferior apex of the femoral triangle, the major vessels of the anterior thigh enter the subsartorial adductor (Hunter) canal deep to the sartorius muscle. Which structures travel through the adductor canal, and what happens to the femoral artery as it exits distally through the adductor hiatus of the adductor magnus muscle?",
+      "options": [
+        "Sciatic nerve and external iliac vein traverse the canal; the femoral artery terminates blindly inside vastus medialis",
+        "Femoral artery, femoral vein, saphenous nerve, and nerve to vastus medialis traverse the canal; upon passing through the adductor hiatus into the posterior knee, the femoral artery continues as the popliteal artery (while the saphenous nerve exits superficially without passing through the hiatus)",
+        "Obturator nerve and great saphenous vein traverse the canal; upon exiting the adductor hiatus, the artery becomes the anterior tibial artery immediately above the patella",
+        "Femoral nerve trunk and profunda femoris artery traverse the entire canal; upon exiting the adductor hiatus, the vessel enters the anterior abdominal wall"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The sciatic nerve runs posteriorly outside the anteromedial adductor canal, the external iliac vein lies superior to the inguinal ligament, and the femoral artery continues into the leg rather than ending in vastus medialis.",
+        "Bounded by vastus medialis, adductor longus/magnus, and the vastoadductor membrane under sartorius, the adductor canal transmits the femoral artery, femoral vein, saphenous nerve, and nerve to vastus medialis; the femoral vessels pass through the tendinous adductor hiatus to enter the posterior popliteal fossa as the popliteal artery and vein, while the cutaneous saphenous nerve diverges distally between sartorius and gracilis.",
+        "The great saphenous vein runs subcutaneously outside the deep adductor canal, and the anterior tibial artery branches below the knee from the popliteal artery rather than directly at the thigh hiatus.",
+        "The main femoral nerve divides high in the femoral triangle (only its saphenous and vastus medialis branches enter the canal), and the profunda femoris supplies deep thigh muscles rather than becoming the popliteal artery."
+      ],
+      "foundation_to_review": "Adductor (subsartorial/Hunter) canal links femoral triangle apex to adductor hiatus in adductor magnus: contains femoral artery/vein (becoming popliteal vessels past the hiatus) + saphenous nerve (exits medially, does NOT cross hiatus) + nerve to vastus medialis.",
+      "common_misconception": "Assuming the main femoral nerve trunk or the great saphenous vein passes through the adductor hiatus into the posterior knee.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK556046/",
+      "source_locator": "Structure and Function - Adductor Canal Borders and Contents",
+      "source_ids": [
+        "S1",
+        "S35"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "adductor_canal|femoral_vessels_become_popliteal_at_adductor_hiatus_saphenous_diverges|saphenous_vein_or_main_femoral_nerve_in_canal_error|thigh_to_knee_conduit",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000230",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the four muscular boundaries and deep-to-superficial neurovascular stacking of the diamond-shaped popliteal fossa.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Posterior to the knee joint lies the diamond-shaped popliteal fossa. Which pairing accurately identifies its four muscular borders and orders its central neurovascular bundle from DEEPEST (closest to the posterior knee capsule/femur) to MOST SUPERFICIAL?",
+      "options": [
+        "Borders: semimembranosus/semitendinosus (superomedial), biceps femoris (superolateral), medial and lateral gastrocnemius heads (inferomedial/inferolateral); deep to superficial: popliteal artery → popliteal vein → tibial nerve",
+        "Borders: quadriceps femoris (superior) and tibialis anterior (inferior); deep to superficial: tibial nerve → popliteal vein → popliteal artery",
+        "Borders: sartorius (superolateral) and adductor longus (inferomedial); deep to superficial: great saphenous vein → femoral nerve → popliteal artery",
+        "Borders: gluteus maximus (superior) and soleus (inferior); deep to superficial: common fibular nerve → popliteal artery → popliteal vein"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The popliteal diamond is bounded superomedially by semimembranosus and semitendinosus, superolaterally by biceps femoris, and inferiorly by the medial and lateral heads of gastrocnemius (plus plantaris); from deepest against the femur/joint capsule outward toward the skin, its main structures stack as Popliteal Artery (deepest, explaining why popliteal pulse palpation requires deep pressure with a slightly flexed knee) → Popliteal Vein (middle) → Tibial Nerve (most superficial).",
+        "Quadriceps femoris and tibialis anterior sit on the anterior aspect of the thigh and leg, and the deep-to-superficial order is inverted.",
+        "Sartorius and adductor longus frame the anterior femoral triangle rather than the posterior popliteal fossa.",
+        "Gluteus maximus lies proximally at the buttock, and the common fibular nerve tracks laterally along the biceps femoris tendon rather than sitting deepest against the bone."
+      ],
+      "foundation_to_review": "Popliteal fossa diamond: superomedial = semimembranosus/semitendinosus; superolateral = biceps femoris; inferior = gastrocnemius heads. Deep → superficial: Popliteal Artery → Popliteal Vein → Tibial Nerve (plus lateral common fibular nerve).",
+      "common_misconception": "Assuming the popliteal artery lies superficially right beneath the skin behind the knee instead of deepest against the posterior femur and knee capsule.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK532891/",
+      "source_locator": "Structure, Muscles, Vessels, and Nerves",
+      "source_ids": [
+        "S1",
+        "S36"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "popliteal_fossa|hamstring_gastrocnemius_borders_deep_artery_vein_superficial_tibial_nerve|superficial_popliteal_artery_myth|posterior_knee_stacking",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L01"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000231",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the five sequential structural levels of the brachial plexus and the anatomical landmark used to name its three cords.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The brachial plexus reorganizes the ventral rami of spinal nerves C5 through T1 to innervate the upper limb. Which sequence correctly orders its five anatomical levels from proximal to distal, and which vessel serves as the reference landmark for naming its lateral, medial, and posterior cords?",
+      "options": [
+        "Roots → cords → trunks → divisions → branches; named relative to the cephalic vein",
+        "Trunks → roots → divisions → branches → cords; named relative to the brachial vein",
+        "Roots → trunks → divisions → cords → terminal branches; cords are named by their spatial position relative to the axillary artery",
+        "Divisions → roots → cords → trunks → branches; cords are named relative to the subclavian vein"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Trunks form immediately from roots in the neck before splitting into divisions and recombining into cords inside the axilla, and cords are named relative to the axillary artery rather than the superficial cephalic vein.",
+        "Roots (ventral rami C5–T1) are the most proximal components preceding trunks, and terminal branches are the most distal components.",
+        "From proximal (interscalene space in neck) to distal (axilla), the brachial plexus follows five ordered stages—5 Roots (C5–T1) → 3 Trunks (superior, middle, inferior) → 6 Divisions (3 anterior, 3 posterior) → 3 Cords (lateral, medial, posterior, named for their exact position around the second part of the axillary artery) → 5 Terminal Branches.",
+        "This scrambles the anatomical progression and uses the wrong reference vessel."
+      ],
+      "foundation_to_review": "Brachial plexus (C5–T1 ventral rami): Roots → Trunks (Sup C5–C6, Mid C7, Inf C8–T1) → Divisions (Ant/Post) → Cords (Lateral, Medial, Posterior around the axillary artery) → Terminal Branches.",
+      "common_misconception": "Confusing brachial plexus 'roots' (which are ventral rami of spinal nerves) with dorsal/ventral spinal cord rootlets, or reversing trunks and cords.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/",
+      "source_locator": "Brachial Plexus Sections, Cords, Collateral and Terminal Branches",
+      "source_ids": [
+        "S1",
+        "S30",
+        "S37"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "brachial_plexus_structure|roots_trunks_divisions_cords_branches_axillary_artery_landmark|trunks_cords_order_swap|c5_t1_organization",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending",
+        "concept_overlap_review_required"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02",
+      "related_prior_question_ids": [
+        "LOCAL-UHS-006__Q000181"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000232",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate anterior versus posterior divisions of the brachial plexus with their cords, five terminal branches, and upper-limb flexor versus extensor compartments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In the brachial plexus, each trunk splits into an anterior division and a posterior division that predominantly organize upper-limb functional compartments. Which grouping correctly pairs the divisions, cords, five terminal nerves, and primary upper-limb actions?",
+      "options": [
+        "Anterior divisions form the posterior cord (radial and axillary nerves → elbow flexion); posterior divisions form the lateral and medial cords (median and ulnar nerves → wrist extension)",
+        "Lateral cord gives rise solely to the ulnar nerve; medial cord gives rise solely to the radial nerve; posterior cord gives rise to the musculocutaneous nerve",
+        "All five terminal branches arise equally from the posterior cord and innervate both flexor and extensor compartments symmetrically",
+        "Anterior divisions form the lateral and medial cords (giving musculocutaneous, median, and ulnar nerves → primarily anterior flexor compartments), whereas all three posterior divisions merge into the posterior cord (giving axillary and radial nerves → deltoid and posterior extensor compartments)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This inverts anterior and posterior division derivatives completely: the posterior cord arises from posterior divisions (extensors), not anterior divisions (flexors).",
+        "This misassigns all three terminal cords: the musculocutaneous nerve arises from the lateral cord, the ulnar nerve from the medial cord, and the radial nerve from the posterior cord.",
+        "The posterior cord produces only two of the five terminal branches (axillary and radial), while the lateral and medial cords produce musculocutaneous, median (via both lateral and medial roots), and ulnar nerves.",
+        "Brachial plexus divisions reflect embryonic flexor-extensor sorting: anterior divisions supply the lateral and medial cords (forming the M-shaped terminal musculocutaneous, median, and ulnar nerves for anterior arm, anterior forearm, and intrinsic hand flexors), while all three posterior divisions unite into the posterior cord (forming the axillary and radial nerves for deltoid/teres minor and posterior arm/forearm extensors)."
+      ],
+      "foundation_to_review": "Brachial plexus sorting: Anterior divisions → Lateral + Medial cords → Musculocutaneous, Median (lateral + medial roots), Ulnar (flexors). Posterior divisions → Posterior cord → Axillary + Radial (extensors + deltoid).",
+      "common_misconception": "Assuming the radial nerve comes from the lateral cord (because the radius is lateral) or forgetting that the median nerve receives roots from BOTH lateral and medial cords.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/",
+      "source_locator": "Brachial Plexus Sections, Cords, Collateral and Terminal Branches",
+      "source_ids": [
+        "S1",
+        "S37"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "brachial_plexus_divisions|anterior_cords_flexors_mm_u_vs_posterior_cord_extensors_axillary_radial|radial_from_lateral_cord_myth|terminal_branch_sorting",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000233",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the spinal root origin, medial axillary wall course, target muscle, and functional consequence of injury to the long thoracic nerve.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During an axillary lymph node dissection along the medial wall of the axilla, a superficial motor nerve descending vertically over the outer surface of the rib cage is carefully preserved. Which brachial plexus collateral nerve runs in this exact position, what are its spinal root origins, and what classic scapular finding follows its injury?",
+      "options": [
+        "Long thoracic nerve (from C5, C6, and C7 roots); innervates serratus anterior; injury causes medial border winging of the scapula and impaired arm abduction above 90 degrees",
+        "Thoracodorsal nerve (from C8 and T1 roots); innervates pectoralis minor; injury prevents elbow pronation",
+        "Suprascapular nerve (from T1 root only); innervates subscapularis; injury causes wrist drop",
+        "Medial pectoral nerve (from C3–C5 roots); innervates trapezius; injury prevents diaphragmatic contraction"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Arising directly from the ventral rami of C5, C6, and C7, the long thoracic nerve runs superficially along the medial axillary wall on the exterior of the serratus anterior muscle; paralysis of serratus anterior removes its scapular protraction/rib-hugging stabilization, causing the medial scapular border to protrude posteriorly ('winged scapula') especially when pushing against a wall.",
+        "The thoracodorsal nerve (C6–C8, from the posterior cord) runs along the posterior axillary wall to supply latissimus dorsi rather than pectoralis minor, and neither controls forearm pronation.",
+        "The suprascapular nerve (C5–C6, upper trunk) runs posteriorly through the suprascapular notch to supply supraspinatus and infraspinatus, and wrist drop results from radial nerve injury.",
+        "The phrenic nerve (C3–C5) supplies the diaphragm and CN XI supplies trapezius, whereas the medial pectoral nerve (C8–T1) supplies pectoralis minor and sternocostal pectoralis major."
+      ],
+      "foundation_to_review": "Long thoracic nerve = C5, C6, C7 roots → descends superficially on medial axillary wall → innervates serratus anterior (scapular protraction & upward rotation) → injury produces winged scapula.",
+      "common_misconception": "Confusing the long thoracic nerve on the medial axillary wall (serratus anterior) with the thoracodorsal nerve on the posterior axillary wall (latissimus dorsi).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/",
+      "source_locator": "Brachial Plexus Sections, Cords, Collateral and Terminal Branches",
+      "source_ids": [
+        "S1",
+        "S30",
+        "S37"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "brachial_plexus_collateral|long_thoracic_c5_c6_c7_serratus_anterior_winged_scapula|long_thoracic_vs_thoracodorsal_confusion|medial_axillary_wall_nerve",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000234",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the proximal shoulder/elbow myotomal domain of the upper trunk (C5–C6) with the distal intrinsic-hand domain of the lower trunk (C8–T1).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Brachial plexus injuries produce very different upper-limb motor deficits depending on whether traction stretches the superior (upper) trunk versus the inferior (lower) trunk. Which anatomical comparison accurately contrasts upper-trunk (C5–C6) versus lower-trunk (C8–T1) innervation?",
+      "options": [
+        "Upper trunk (C5–C6) innervates strictly intrinsic hand muscles, whereas lower trunk (C8–T1) innervates strictly shoulder abductors and lateral rotators",
+        "Upper trunk (C5–C6, injured in Erb-Duchenne palsy) predominantly supplies proximal shoulder abductors/lateral rotators and elbow flexors/supinators, whereas lower trunk (C8–T1) predominantly supplies distal forearm flexors and intrinsic muscles of the hand",
+        "Both upper and lower trunks carry identical fibers from C7 only, producing indistinguishable muscle weakness regardless of injury level",
+        "Lower trunk (C8–T1) innervates the diaphragm via the phrenic nerve, whereas upper trunk (C5–C6) supplies lower-limb quadriceps"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This inverts the proximal-to-distal myotomal rule of the upper limb: upper cervical roots control proximal shoulder/elbow movers, while lower roots (C8–T1) control fine distal hand muscles.",
+        "Upper-limb myotomes progress proximally to distally along C5–T1: stretching the superior trunk (C5–C6, as when head and shoulder are forcibly separated) weakens supraspinatus, infraspinatus, deltoid, biceps brachii, and brachialis (producing an adducted, medially rotated arm with extended, pronated forearm), whereas stretching the inferior trunk (C8–T1, as in upward hyperabduction traction) impairs intrinsic hand muscles supplied via ulnar and median nerves.",
+        "C7 alone forms the middle trunk; upper (C5–C6) and lower (C8–T1) trunks innervate distinct proximal versus distal muscle groups.",
+        "The phrenic nerve arises higher from C3–C5 (not C8–T1), and the quadriceps belong to the lumbar plexus (L2–L4)."
+      ],
+      "foundation_to_review": "Brachial plexus proximal-to-distal gradient: Upper trunk (C5–C6) = proximal shoulder/elbow movers (Erb-Duchenne palsy); Lower trunk (C8–T1) = distal intrinsic hand muscles (Klumpke palsy).",
+      "common_misconception": "Reversing proximal upper-trunk (C5–C6) and distal lower-trunk (C8–T1) muscle territories.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK526056/",
+      "source_locator": "Brachial Plexus Sections, Cords, Collateral and Terminal Branches",
+      "source_ids": [
+        "S1",
+        "S37"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "brachial_plexus_trunks|upper_trunk_c5_c6_proximal_shoulder_vs_lower_trunk_c8_t1_hand|proximal_distal_trunk_inversion|erb_vs_lower_trunk_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000235",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the pelvic exits and thigh muscular compartments of the two largest lumbar plexus branches (femoral nerve and obturator nerve).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Although both the femoral nerve and the obturator nerve originate from the same lumbar plexus spinal nerve roots (L2, L3, and L4), they exit the pelvis along separate routes to serve different thigh compartments. Which pairing accurately contrasts them?",
+      "options": [
+        "Femoral nerve exits through the greater sciatic foramen to supply hamstrings; obturator nerve passes under the inguinal ligament to supply quadriceps",
+        "Both femoral and obturator nerves exit through the obturator canal together to supply the calf plantarflexors",
+        "Femoral nerve (posterior divisions of L2–L4) passes deep to the inguinal ligament to innervate anterior thigh hip flexors and knee extensors (quadriceps), whereas obturator nerve (anterior divisions of L2–L4) exits through the obturator canal to innervate medial thigh adductors",
+        "Femoral nerve supplies strictly posterior gluteal abductors, whereas obturator nerve supplies anterior leg dorsiflexors"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The sciatic nerve—not the femoral nerve—exits the greater sciatic foramen to supply hamstrings, and the obturator nerve passes through the obturator canal rather than beneath the inguinal ligament.",
+        "The femoral nerve passes superiorly under the inguinal ligament into the femoral triangle, and neither nerve supplies the posterior calf plantarflexors (tibial nerve).",
+        "Forming within the psoas major from L2–L4 ventral rami, the femoral nerve (posterior divisions) emerges laterally between psoas and iliacus to pass under the inguinal ligament into the anterior thigh (iliacus, sartorius, quadriceps femoris), whereas the obturator nerve (anterior divisions) emerges medially from psoas to traverse the obturator canal into the medial adductor compartment (adductor longus/brevis/magnus, gracilis).",
+        "Gluteal abductors are supplied by the superior gluteal nerve (sacral plexus), and anterior leg dorsiflexors are supplied by the deep fibular nerve."
+      ],
+      "foundation_to_review": "Lumbar plexus major nerves (both L2–L4): Femoral nerve = posterior divisions → under inguinal ligament → anterior thigh (quadriceps/iliacus/sartorius); Obturator nerve = anterior divisions → obturator canal → medial thigh (adductors).",
+      "common_misconception": "Assuming the femoral and obturator nerves come from different spinal levels or confusing which exits under the inguinal ligament versus through the obturator canal.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK482225/",
+      "source_locator": "Femoral, Obturator, and Sciatic Nerve Compartments",
+      "source_ids": [
+        "S1",
+        "S34",
+        "S38"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lumbar_plexus|femoral_inguinal_anterior_quadriceps_vs_obturator_canal_medial_adductors|femoral_obturator_exit_compartment_swap|l2_l4_thigh_nerves",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending",
+        "concept_overlap_review_required"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02",
+      "related_prior_question_ids": [
+        "LOCAL-UHS-006__Q000182"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the sacral plexus root origin, pelvic exit landmark, thigh compartment, and two terminal divisions of the sciatic nerve.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The sciatic nerve is the largest peripheral nerve in the human body and the principal trunk of the sacral plexus. Which anatomical description accurately traces its root origins, pelvic exit, thigh compartment, and division into terminal components?",
+      "options": [
+        "Arises from L1–L2, exits through the obturator foramen, innervates the medial thigh adductors, and divides into femoral and saphenous nerves",
+        "Arises from T12–L3, exits beneath the inguinal ligament, innervates the anterior quadriceps, and divides into superior and inferior gluteal nerves",
+        "Arises strictly from S2–S4, remains inside the perineal floor to innervate the external anal sphincter, and never enters the thigh",
+        "Arises from L4–S3, exits the pelvis through the greater sciatic foramen (typically inferior to piriformis), innervates the posterior thigh hamstrings, and divides at a variable level, commonly near the upper popliteal fossa into the tibial and common fibular (peroneal) nerves"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "L1–L2 form upper lumbar branches (ilioinguinal/genitofemoral), the obturator foramen transmits the obturator nerve, and femoral/saphenous nerves belong to the anterior thigh.",
+        "The femoral nerve passes beneath the inguinal ligament to supply quadriceps, while the superior and inferior gluteal nerves are separate sacral plexus branches to gluteal muscles.",
+        "S2–S4 forming a perineal nerve supplying external anal and urethral sphincters describes the pudendal nerve, not the sciatic nerve.",
+        "The sciatic nerve usually exits below piriformis and supplies the posterior thigh. Tibial and common fibular components may separate at different levels, including higher in the pelvis or thigh."
+      ],
+      "foundation_to_review": "Sciatic nerve: L4-S3, usually below piriformis, posterior thigh supply, tibial/common fibular division at a variable level.",
+      "common_misconception": "Thinking the sciatic nerve innervates the gluteus maximus directly (that is the inferior gluteal nerve) or confusing the sciatic nerve with the pudendal nerve.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK482225/",
+      "source_locator": "Femoral, Obturator, and Sciatic Nerve Compartments",
+      "source_ids": [
+        "S1",
+        "S36",
+        "S38"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sacral_plexus_sciatic|l4_s3_greater_sciatic_foramen_piriformis_tibial_common_fibular|gluteus_maximus_or_pudendal_confusion|sciatic_course",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending",
+        "concept_overlap_review_required"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02",
+      "related_prior_question_ids": [
+        "LOCAL-UHS-006__Q000182"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000237",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Connect the superficial course of the common fibular (peroneal) nerve around the fibular neck to anterior leg dorsiflexor function and foot drop.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "A tightly applied below-knee cast or direct blow over the upper lateral leg just below the knee compresses a superficial nerve wrapping around the neck of the fibula. Which nerve is compressed here, and which primary ankle movement is lost if its deep branch fails?",
+      "options": [
+        "Common fibular (peroneal) nerve; failure of its deep fibular branch paralyzes the anterior leg compartment (tibialis anterior, extensor hallucis/digitorum longus), impairing ankle dorsiflexion and producing foot drop",
+        "Tibial nerve; failure paralyzes anterior quadriceps knee extension and causes loss of patellar tendon reflex",
+        "Saphenous nerve; failure paralyzes calf gastrocnemius plantarflexion and prevents standing on tiptoes",
+        "Obturator nerve; failure paralyzes gluteus medius hip abduction and causes pelvic tilt"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "After departing the lateral popliteal fossa along biceps femoris, the common fibular (peroneal) nerve winds subcutaneously around the lateral neck of the fibula before splitting into superficial fibular (lateral compartment evertors) and deep fibular (anterior compartment dorsiflexors: tibialis anterior, EHL, EDL) branches; compression here weakens dorsiflexion and eversion, causing characteristic foot drop.",
+        "The tibial nerve descends deeply down the midline posterior calf (plantarflexors) rather than wrapping around the superficial lateral fibular neck, and knee extension/patellar reflex depend on the femoral nerve.",
+        "The saphenous nerve is a purely cutaneous sensory branch along the medial leg/foot with zero motor fibers to the gastrocnemius.",
+        "The obturator nerve innervates medial thigh adductors rather than hip abductors (superior gluteal nerve) and never reaches the fibular neck."
+      ],
+      "foundation_to_review": "Common fibular (peroneal) nerve wraps superficially around the neck of the fibula → splits into superficial fibular (lateral evertors) + deep fibular (anterior dorsiflexors: tibialis anterior, EHL, EDL) → injury causes foot drop.",
+      "common_misconception": "Assuming the tibial nerve runs around the lateral fibular neck or attributing foot drop (loss of dorsiflexion) to gastrocnemius/plantarflexor paralysis.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK539725/",
+      "source_locator": "Introduction - Anterior Compartment Muscles and Deep Fibular Nerve",
+      "source_ids": [
+        "S1",
+        "S36",
+        "S39"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "lower_limb_nerve_injury|common_fibular_neck_deep_fibular_anterior_dorsiflexors_foot_drop|tibial_vs_fibular_foot_drop_error|fibular_neck_compression",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L02"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000238",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the mucosal epithelial organization and principal secretory cell populations of gastric glands in the stomach body and fundus.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Under light microscopy, the mucosa of the gastric fundus and body displays simple columnar surface mucous epithelium dipping into gastric pits that open into deep tubular gastric glands. Which pairing accurately matches the two dominant exocrine gland cells inside these gastric glands with their secretions?",
+      "options": [
+        "Chief cells secrete hydrochloric acid and intrinsic factor; parietal cells secrete alkaline bile salts",
+        "Parietal cells secrete hydrochloric acid (HCl) and intrinsic factor; chief cells secrete pepsinogen (and gastric lipase)",
+        "Goblet cells line the gastric surface abundantly; Paneth cells secrete insulin into gastric pits",
+        "Enterocytes with tall villi secrete salivary amylase; M cells secrete hydrochloric acid"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This swaps the primary secretions of chief cells and parietal cells, and hepatocytes in the liver—not stomach cells—secrete bile salts.",
+        "Inside the gastric glands of the fundus and body, large eosinophilic parietal cells (concentrated mainly in the middle gland region) secrete HCl and vitamin B12-binding intrinsic factor, while basophilic chief cells (deeper in the glands) secrete the inactive protease precursor pepsinogen (alongside mucous neck cells and hormone-secreting enteroendocrine cells).",
+        "Normal gastric mucosa does NOT contain intestinal goblet cells or Paneth cells (which belong to the small intestine), and pancreatic beta cells secrete insulin.",
+        "Tall villi with absorptive enterocytes and M cells characterize the small intestine rather than the stomach, and salivary glands secrete salivary amylase."
+      ],
+      "foundation_to_review": "Gastric fundus/body microscopy: simple columnar surface mucous cells (no goblet cells, no villi) → gastric pits → gastric glands housing parietal cells (HCl + intrinsic factor), chief cells (pepsinogen), mucous neck cells, and enteroendocrine cells.",
+      "common_misconception": "Swapping parietal cell and chief cell secretions or assuming normal stomach mucosa contains goblet cells like the intestines.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-4-the-stomach",
+      "source_locator": "Section 23.4 Gastric Gland Cell Types",
+      "source_ids": [
+        "S1",
+        "S40"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gi_microscopy_stomach|gastric_pits_parietal_hcl_intrinsic_factor_chief_pepsinogen|parietal_chief_secretion_swap|stomach_body_slide",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish histological slides of the duodenum, jejunum, and ileum using diagnostic submucosal and lymphoid hallmarks.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "All three segments of the small intestine possess mucosal villi and crypts of Lieberkühn. During a histology exam, which microscopic differential reliably identifies unlabeled slides of the duodenum, jejunum, and ileum?",
+      "options": [
+        "Duodenum: abundant Peyer patches; jejunum: dense submucosal Brunner glands; ileum: complete absence of intestinal villi",
+        "Duodenum: stratified squamous epithelium; jejunum: gastric parietal glands; ileum: dense submucosal Brunner glands",
+        "Duodenum: mucous-secreting Brunner glands in the submucosa; jejunum: prominent plicae circulares and tall villi with no Brunner glands and less prominent aggregated lymphoid tissue; ileum: large aggregated lymphoid nodules (Peyer patches) in the lamina propria/submucosa",
+        "Duodenum, jejunum, and ileum have identical submucosa and lymphoid architecture and can only be separated by gross length"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This shifts the diagnostic features to the wrong segments: Brunner glands identify the duodenum (not jejunum), Peyer patches identify the ileum (not duodenum), and the ileum still retains villi.",
+        "Stratified squamous epithelium identifies the esophagus (not duodenum) and gastric glands belong to the stomach.",
+        "Brunner glands characterize duodenal submucosa. Jejunum lacks Brunner glands; prominent aggregated lymphoid tissue favors ileum. Use several features together and account for section orientation.",
+        "Submucosal Brunner glands (duodenum) and prominent aggregated Peyer patches (ileum) make the three small-bowel segments classic textbook microscopy differentials."
+      ],
+      "foundation_to_review": "Duodenum: submucosal Brunner glands. Jejunum: prominent folds and villi, no Brunner glands. Ileum: prominent Peyer patches; lymphoid tissue is not exclusive to ileum.",
+      "common_misconception": "Swapping duodenal Brunner glands and ileal Peyer patches or thinking the ileum lacks villi.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/",
+      "source_locator": "Four Layers, Brunner Glands, and Myenteric Plexus",
+      "source_ids": [
+        "S1",
+        "S41",
+        "S42"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gi_microscopy_small_intestine|duodenum_brunner_glands_jejunum_tall_villi_ileum_peyer_patches|brunner_peyer_segment_swap|small_bowel_histology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000240",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the microscopic locations and specialized functions of small-intestinal enterocytes, Paneth cells, and M (microfold) cells.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Small-intestinal crypt stem cells produce lineages with different lifespans. Which pairing matches Paneth and microfold M cells with their locations and functions?",
+      "options": [
+        "Paneth cells line the tips of tall villi to absorb glucose via microvilli; M cells lie at the base of gastric pits secreting pepsinogen",
+        "Paneth cells form smooth muscle layers of the muscularis externa; M cells synthesize bile pigments inside the submucosa",
+        "Both Paneth cells and M cells are keratinized squamous cells restricted to the oral mucosa",
+        "Paneth cells reside at the base of crypts of Lieberkühn secreting antimicrobial lysozyme and defensins, whereas M (microfold) cells overlie Peyer patches sampling and transporting luminal antigens to underlying immune cells"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Absorptive enterocytes (not Paneth cells) cover the villi with brush-border microvilli for nutrient uptake, and chief cells in stomach glands secrete pepsinogen.",
+        "Paneth and M cells are specialized mucosal epithelial cells—neither smooth muscle nor hepatic bile-producing cells.",
+        "Both cell types belong to the simple columnar/follicle-associated epithelium of the small intestine rather than keratinized oral mucosa.",
+        "Deep at the base of small-intestinal crypts (protecting neighboring crypt stem cells), granule-rich Paneth cells secrete antimicrobial peptides (defensins and lysozyme); over the domes of Peyer patches, specialized M (microfold) cells take up luminal microbes and antigens and transfer them across to underlying mucosal lymphoid tissue to initiate IgA immune responses."
+      ],
+      "foundation_to_review": "Small-intestine specialized mucosal cells: Enterocytes (microvilli brush border → digestion/absorption), Goblet cells (mucus), Paneth cells (crypt bases → antimicrobial lysozyme/defensins), M cells (over Peyer patches → antigen sampling), Crypt stem cells (rapid 3–5 day renewal).",
+      "common_misconception": "Confusing antimicrobial Paneth cells at the crypt base with mucus-secreting goblet cells or antigen-sampling M cells.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK459366/",
+      "source_locator": "Structure and Function - Small Intestinal Epithelial Cells and Peyer Patches",
+      "source_ids": [
+        "S1",
+        "S41",
+        "S43"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gi_microscopy_specialized_cells|paneth_crypt_antimicrobial_vs_m_cells_peyer_antigen_sampling|paneth_goblet_enterocyte_confusion|intestinal_crypt_biology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000241",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish histological slides of the large intestine (colon) from the small intestine by mucosal surface architecture and goblet-cell density.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student examines an unlabeled GI histology slide showing a relatively flat luminal surface with NO finger-like mucosal projections, deeply packed straight tubular glands (crypts), and an unusually high proportion of pale-staining mucus-filled goblet cells. Which GI organ is shown, and why is its mucosa built this way?",
+      "options": [
+        "Large intestine (colon); lacks villi and plicae circulares while concentrating goblet cells in straight crypts to lubricate dehydrating feces and protect the wall as water is absorbed",
+        "Duodenum; eliminates villi to make room for muscular taeniae inside the lumen",
+        "Esophagus; uses deep straight goblet-cell crypts to absorb 8 liters of dietary water daily",
+        "Stomach fundus; packs goblet cells densely to secrete pepsinogen and neutralize alkaline feces"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Because most enzymatic digestion and nutrient absorption finish in the small intestine, the colon dispenses with plicae circulares and finger-like villi; instead, its smooth-topped mucosa contains straight tubular intestinal crypts packed densely with pale goblet cells (secreting lubricating, protective mucus for solidifying feces) and absorptive colonocytes (reabsorbing residual water and electrolytes).",
+        "The duodenum always displays tall mucosal villi plus submucosal Brunner glands, and taeniae coli are outer longitudinal smooth muscle bands of the colon, not luminal features of the duodenum.",
+        "The esophagus is lined by protective nonkeratinized stratified squamous epithelium without intestinal crypts or absorptive goblet-cell sheets.",
+        "The normal stomach lacks intestinal goblet cells and secretes acidic HCl/pepsinogen from gastric glands rather than processing feces."
+      ],
+      "foundation_to_review": "Colon microscopy differential vs. small intestine: NO villi, NO plicae circulares, smooth luminal profile, deep straight crypts heavily enriched with pale goblet cells for fecal lubrication.",
+      "common_misconception": "Expecting to see villi in the colon or mistaking deep colonic crypts for spaces between small-intestinal villi.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/23-5-the-small-and-large-intestines",
+      "source_locator": "Section 23.5 Histology of Small and Large Intestines",
+      "source_ids": [
+        "S1",
+        "S43"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gi_microscopy_colon|no_villi_straight_crypts_dense_goblet_cells_colon|villi_in_colon_slide_error|small_vs_large_intestine_microscopy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000242",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Locate the submucosal (Meissner) and myenteric (Auerbach) enteric nerve plexuses within the four-layer GI wall.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The intrinsic enteric nervous system coordinates GI motility and secretion through two major ganglionated nerve plexuses embedded inside the alimentary wall. Where is the myenteric (Auerbach) plexus located on histology sections, and what is its primary role compared with the submucosal (Meissner) plexus?",
+      "options": [
+        "Myenteric plexus lies on the apical luminal epithelium controlling nutrient absorption; submucosal plexus lies outside the serosa",
+        "Myenteric plexus lies between the inner circular and outer longitudinal smooth muscle layers of the muscularis externa controlling GI motility/peristalsis, whereas the submucosal plexus lies in the submucosa regulating mucosal secretion and local blood flow",
+        "Submucosal plexus lies between the two smooth muscle layers driving segmentation; myenteric plexus lies inside the mucosa secreting mucus",
+        "Both plexuses sit exclusively inside the hepatic portal vein wall outside the GI tract"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Enteric neurons reside within the deeper connective-tissue and muscle layers of the GI wall, never on the exposed luminal epithelium or outside the outer serosa.",
+        "Sandwiched directly between the thick inner circular and thin outer longitudinal smooth muscle coats of the muscularis externa, the myenteric (Auerbach) plexus orchestrates rhythmic peristalsis and segmentation; situated nearer the lumen in the submucosa, the submucosal (Meissner) plexus primarily regulates glandular secretion, local blood flow, and muscularis mucosae activity.",
+        "This swaps the anatomical layers and primary functions of the myenteric and submucosal plexuses.",
+        "Both enteric plexuses are intrinsic components embedded throughout the wall of the gastrointestinal tract from esophagus to anal canal."
+      ],
+      "foundation_to_review": "Enteric nervous system wall sites: Submucosal (Meissner) plexus = inside submucosa (secretion/blood flow); Myenteric (Auerbach) plexus = between inner circular & outer longitudinal layers of muscularis externa (motility).",
+      "common_misconception": "Reversing the wall layers and functions of Meissner (submucosal) and Auerbach (myenteric) plexuses.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK532263/",
+      "source_locator": "Four Layers, Brunner Glands, and Myenteric Plexus",
+      "source_ids": [
+        "S1",
+        "S42"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gi_enteric_plexuses|myenteric_auerbach_between_muscularis_layers_vs_submucosal_meissner|auerbach_meissner_swap|ens_histology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000243",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the five epidermal strata of thick skin from deepest to most superficial and identify the single stratum distinguishing thick from thin skin.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Keratinocytes migrate upward from the basal lamina to the external skin surface through distinct histological strata. Which sequence accurately orders the five epidermal layers of thick skin from DEEPEST to MOST SUPERFICIAL, and which layer is present only in thick skin (palms and soles)?",
+      "options": [
+        "Stratum corneum → stratum lucidum → stratum granulosum → stratum spinosum → stratum basale; stratum basale occurs only in thick skin",
+        "Stratum basale → stratum granulosum → stratum spinosum → stratum corneum → stratum lucidum; stratum granulosum occurs only in thick skin",
+        "Stratum basale → stratum spinosum → stratum granulosum → stratum lucidum → stratum corneum; stratum lucidum occurs only in thick skin of the palms and soles",
+        "Stratum spinosum → stratum basale → stratum lucidum → stratum granulosum → stratum corneum; stratum corneum occurs only in thick skin"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the order from superficial to deep, and stratum basale exists in all skin (both thin and thick) to regenerate the epidermis.",
+        "This scrambles the middle and superficial layers; stratum spinosum precedes stratum granulosum, and stratum corneum is always outermost.",
+        "From deepest (resting on the basement membrane) to outermost, thick skin displays five layers—stratum basale, stratum spinosum, stratum granulosum, stratum lucidum (a thin clear eleidin-rich band unique to hairless thick skin on palms and soles), and stratum corneum—whereas thin skin covering the rest of the body contains four layers lacking stratum lucidum.",
+        "Stratum basale (not spinosum) is deepest, and stratum corneum forms the outer protective barrier across all skin surfaces."
+      ],
+      "foundation_to_review": "Epidermal strata (deep → superficial): Basale → Spinosum → Granulosum → Lucidum (thick skin of palms/soles ONLY) → Corneum.",
+      "common_misconception": "Assuming 'thick skin' refers primarily to dermal thickness rather than the thicker epidermis containing the extra stratum lucidum (and lacking hair follicles).",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+      "source_locator": "Structure and Function - Layers and Cells of the Epidermis",
+      "source_ids": [
+        "S1",
+        "S44"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skin_microscopy_epidermis|five_strata_deep_to_superficial_stratum_lucidum_palms_soles|thick_skin_dermis_or_order_confusion|cutaneous_membrane_strata",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000244",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate specialized epidermal cells and intracellular features (hemidesmosomes, melanocytes, desmosomes, Langerhans cells, keratohyalin/lamellar granules) with their specific epidermal strata.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Under high-power skin microscopy, each living epidermal stratum displays signature cellular structures. Which pairing accurately matches an epidermal stratum with its characteristic cells or microscopic hallmark?",
+      "options": [
+        "Stratum corneum: mitotically active cuboidal stem cells producing new keratinocytes",
+        "Stratum basale: dead anucleate horny scales filled solely with water-soluble mucus",
+        "Stratum granulosum: abundant blood capillaries nourishing melanocytes directly",
+        "Stratum basale: mitotically active stem cells anchored by hemidesmosomes plus UV-protective melanocytes; stratum spinosum: desmosome-linked 'prickle' keratinocytes plus immune dendritic (Langerhans) cells; stratum granulosum: keratohyalin and lipid-rich lamellar granules"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Stratum corneum consists of dead, flattened, anucleate keratinized scales; mitotic renewal occurs in the deepest stratum basale.",
+        "This inverts stratum basale and stratum corneum, and the skin barrier relies on water-repellent lipids/keratin rather than water-soluble mucus.",
+        "The entire epidermis is an avascular epithelium lacking internal blood capillaries; nutrients diffuse upward from vessels in the underlying papillary dermis.",
+        "Stratum basale houses dividing stem keratinocytes (anchored to the basal lamina via hemidesmosomes) and pigment-synthesizing melanocytes; stratum spinosum contains polyhedral keratinocytes joined by spiny-appearing desmosomes alongside antigen-presenting dendritic (Langerhans) cells; stratum granulosum accumulates basophilic keratohyalin granules and waterproofing glycolipid lamellar granules."
+      ],
+      "foundation_to_review": "Epidermal cellular landmarks: Basale = stem mitosis + hemidesmosomes + melanocytes; Spinosum = desmosome 'spines' + Langerhans dendritic cells; Granulosum = keratohyalin + waterproofing lamellar granules; Corneum = dead keratin squames.",
+      "common_misconception": "Thinking the epidermis contains its own blood capillaries or placing melanocytes exclusively in the outermost stratum corneum.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK470464/",
+      "source_locator": "Structure and Function - Layers and Cells of the Epidermis",
+      "source_ids": [
+        "S1",
+        "S44"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skin_microscopy_cells|basale_melanocytes_spinosum_desmosomes_langerhans_granulosum_lamellar|epidermis_vascular_or_corneum_mitosis_myth|epidermal_cell_roles",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000245",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the tissue composition and mechanical/nutritional roles of the papillary dermis and reticular dermis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Beneath the epidermal basement membrane lies the dermis, subdivided into a superficial papillary layer and a deeper reticular layer. Which comparison accurately contrasts these two dermal layers on skin microscopy?",
+      "options": [
+        "The superficial papillary dermis consists of loose, highly vascular connective tissue projecting upward as dermal papillae that interlock with epidermal rete ridges and nourish the avascular epidermis, whereas the deeper reticular dermis forms the bulk of the dermis with thick dense irregular collagen and elastic fibers providing strength and recoil",
+        "The superficial papillary dermis consists solely of avascular dead keratin, whereas the deeper reticular dermis consists strictly of adipose tissue (hypodermis)",
+        "The papillary dermis forms 80 percent of dermal thickness with rigid bone lamellae, whereas the reticular dermis is a single row of simple squamous epithelium",
+        "Both papillary and reticular dermis are stratified squamous epithelia separated from each other by the stratum lucidum"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The thin superficial papillary dermis uses loose, capillary-rich connective tissue forming finger-like dermal papillae that interdigitate with downward epidermal rete ridges (preventing shear separation and supplying nutrients/immune cells to the avascular epidermis), while the thick deep reticular dermis (~80 percent of dermal depth) consists of interwoven dense irregular collagen and thick elastic fibers imparting multidirectional tensile strength and elasticity.",
+        "Dead keratin belongs to the superficial epidermal stratum corneum, and the adipose-rich hypodermis (subcutaneous tissue) lies deep to the entire dermis rather than forming the reticular dermis.",
+        "The reticular layer—not the papillary layer—forms the bulk of dermal thickness, and neither dermal layer contains bone lamellae or simple squamous epithelium.",
+        "The dermis is a connective tissue layer underlying the epithelial epidermis; stratum lucidum resides inside the epidermis of thick skin rather than inside the dermis."
+      ],
+      "foundation_to_review": "Dermis two layers: Superficial papillary dermis = loose vascular connective tissue (dermal papillae interlocking with epidermal rete ridges → resists shear + nourishes epidermis); Deep reticular dermis = thick dense irregular collagen + elastic fibers (bulk strength/recoil). Hypodermis sits deeper still.",
+      "common_misconception": "Grouping the subcutaneous hypodermis as part of the dermis or reversing the connective-tissue density of the papillary and reticular layers.",
+      "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK535346/",
+      "source_locator": "Papillary vs Reticular Dermis and Dermal Papillae",
+      "source_ids": [
+        "S1",
+        "S45"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skin_microscopy_dermis|papillary_loose_vascular_papillae_vs_reticular_dense_collagen_elastic|hypodermis_in_dermis_or_layer_swap|cutaneous_connective_layers",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "independent_academic_review_pending",
+        "proposed_lesson_not_live",
+        "claim_verification_pending"
+      ],
+      "proposed_lesson_id": "LOCAL-UHS-006__L03"
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 245,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000246",
+    "remaining_outcomes": [
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Unit VIII neuroanatomy depth pass (covered in Batch 11 Q000246-Q000259): cranial nerves I-XII modalities, extraocular muscles, ANS gross layout, diencephalon, cerebellum, basal nuclei, limbic system, cortical areas, spinal tracts, BBB, and neuroglia",
+      "Units IX-X specialized histology depth pass (covered in Batch 11 Q000260-Q000270): sarcomeres, triad vs dyad, ossification, synovial joint histology, respiratory wall progression, hepatic lobule, exocrine pancreas vs parotid, renal filtration barrier and JGA, and lymphatic capillaries"
+    ],
+    "blocked_items": [
+      {
+        "id": "LOCAL-UHS-006__Q000221",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000222",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000223",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000224",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000225",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000226",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000227",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000228",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000229",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000230",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000231",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending",
+          "concept_overlap_review_required"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000232",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000233",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000234",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000235",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending",
+          "concept_overlap_review_required"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000236",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending",
+          "concept_overlap_review_required"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000237",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000238",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000239",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000240",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000241",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000242",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000243",
+        "reasons": [
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000244",
+        "reasons": [
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000245",
+        "reasons": [
+          "official_outcome_unverified",
+          "independent_academic_review_pending",
+          "proposed_lesson_not_live",
+          "claim_verification_pending"
+        ]
+      }
+    ]
+  }
+}

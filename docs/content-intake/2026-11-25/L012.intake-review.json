@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Hypothetical half-life model replaces general antivenom assumption",
+    "Naive T-cell priming versus effector killing",
+    "Long-lived plasma cells and variable SCID phenotypes",
+    "Qualified recall-response timing and passive-memory claims",
+    "Scoped herd effects and clinical examples",
+    "Synchronized exercises"
+  ],
+  "numerical_checks_passed": 7,
+  "remaining": [
+    "Exact official Unit 12 page locator not reverified; O53 checked against existing manifest.",
+    "Supplementary official guidance obtained through search; CDC direct rabies page had no readable lines. Full submitted T1/T2 references not verified.",
+    "Academic/medical review pending for antigen terminology, remaining diagram co-stimulation labels, MHC exceptions, antibody classes, immune-memory tables and clinical scenarios.",
+    "Review all flashcards and Roman Urdu for consistency before publication."
+  ],
+  "live_database_changed": false
+}

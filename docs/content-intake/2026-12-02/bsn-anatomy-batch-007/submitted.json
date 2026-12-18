@@ -1,0 +1,1110 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 7,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000145",
+    "next_id": "LOCAL-UHS-006__Q000171"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior turn search snippets confirmed Units V (Respiratory), VI (Reproductive), and VII (Endocrine) in Basic Anatomy; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S16",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Respiratory, Reproductive, Lymphatic, and Endocrine Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Authoritative standard anatomy textbook mapped for Units V, VI, and VII depth-pass drafts; specific chapter/section locators were not live-opened in this turn and require verification during editorial review."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000146",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the true vocal folds from the false (vestibular) folds inside the larynx by position, structure, and phonatory role.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Inside the laryngeal cavity, two pairs of mucosal folds project medially from the lateral walls. Which statement accurately distinguishes the true vocal folds from the false (vestibular) folds?",
+      "options": [
+        "The true vocal folds lie superior to the vestibular folds and consist solely of mucus-secreting glandular folds without ligaments",
+        "The true vocal folds lie inferior to the vestibular folds, contain the vocal ligaments and vocalis muscles, border the rima glottidis, and vibrate to produce sound",
+        "Both pairs of folds vibrate equally during normal speech and attach directly to the posterior wall of the esophagus",
+        "The vestibular folds lie inferior to the cricoid cartilage and are lined by keratinized skin to generate high-pitched sound"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This reverses their vertical order and structure: the upper vestibular (false) folds are protective mucosal folds, whereas the lower true vocal folds contain elastic vocal ligaments.",
+        "Situated inferior to the protective vestibular folds, the pearly white true vocal folds enclose the elastic vocal ligaments and vocalis skeletal muscles, frame the central rima glottidis (forming the glottis), and are surfaced by nonkeratinized stratified squamous epithelium to withstand mechanical vibration during phonation.",
+        "Only the true vocal folds directly generate primary vocal pitch; moreover, laryngeal folds span anteriorly from the thyroid cartilage posteriorly to the arytenoid cartilages rather than attaching to the esophagus.",
+        "The vestibular folds lie inside the larynx superior to the true vocal folds (above the cricoid arch) and are lined by respiratory mucosa rather than keratinized skin."
+      ],
+      "foundation_to_review": "Laryngeal folds: superior vestibular (false) folds = protective, non-phonatory; inferior true vocal folds (vocal ligaments + vocalis muscle, stratified squamous epithelium) = vibrate across the rima glottidis for phonation.",
+      "common_misconception": "Assuming the superior folds are the true vocal cords or that both pairs vibrate identically to produce voice.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "larynx_vocal_folds|true_inferior_vocal_ligament_vs_vestibular_superior|vocal_vestibular_order_reversal|glottis_anatomy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000147",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical borders and midline superficial location of the median cricothyroid ligament.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When palpating midline anterior neck cartilages downward from the laryngeal prominence (Adam's apple) on an anatomical model, a student feels a small, soft indentation immediately before reaching the first complete cartilage ring. Which ligament spans this midline gap?",
+      "options": [
+        "Thyrohyoid membrane spanning between the hyoid bone and the superior border of the thyroid cartilage",
+        "Vocal ligament spanning horizontally between the arytenoid cartilages and the epiglottis",
+        "Annular ligament spanning between the fourth and fifth tracheal C-rings posterior to the thyroid isthmus",
+        "Median cricothyroid ligament spanning between the inferior border of the thyroid cartilage and the superior border of the cricoid cartilage"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The thyrohyoid membrane lies superior—not inferior—to the thyroid cartilage, connecting it upward to the hyoid bone.",
+        "The vocal ligaments sit internally inside the laryngeal lumen spanning between the thyroid and arytenoid cartilages rather than forming an external midline indentation below the thyroid cartilage.",
+        "Tracheal annular ligaments link successive tracheal C-rings inferior to the cricoid cartilage and sit deeper behind the thyroid isthmus.",
+        "Directly inferior to the palpable thyroid cartilage and directly superior to the complete ring of the cricoid cartilage lies the superficial, relatively avascular median cricothyroid ligament, an essential anterior neck surface landmark."
+      ],
+      "foundation_to_review": "Anterior midline laryngeal landmarks (superior to inferior): hyoid bone → thyrohyoid membrane → thyroid cartilage → median cricothyroid ligament → cricoid cartilage → upper tracheal rings.",
+      "common_misconception": "Confusing the superior thyrohyoid membrane with the inferior cricothyroid ligament when tracing midline neck landmarks.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "larynx_surface_landmarks|median_cricothyroid_ligament_thyroid_to_cricoid|thyrohyoid_vs_cricothyroid_swap|anterior_neck_palpation",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000148",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the structural and vascular independence of a bronchopulmonary segment within a pulmonary lobe.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Each pulmonary lobe is subdivided into pyramid-shaped anatomical units called bronchopulmonary segments, allowing surgeons in select cases to remove one diseased segment while preserving the remainder of the lobe. Which anatomical arrangement makes each bronchopulmonary segment structurally independent?",
+      "options": [
+        "Each segment is separated by connective tissue septa and supplied centrally by its own tertiary (segmental) bronchus and a segmental pulmonary artery branch, while pulmonary venous tributaries run in the intersegmental septa",
+        "Each segment is enclosed inside its own separate parietal pleural sac isolated from the rest of the lung by ribs",
+        "Each segment is supplied by a single primary (main) bronchus shared directly across both the right and left lungs",
+        "Each segment receives blood exclusively from systemic intercostal arteries and drains air through the esophageal hiatus"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "A bronchopulmonary segment is the largest functionally independent subdivision of a lung lobe: it is wrapped by connective tissue septa, aerated by one tertiary (segmental) bronchus, and perfused centrally by an accompanying branch of the pulmonary artery, while pulmonary veins course between segments in the intersegmental septa as surgical landmarks.",
+        "Visceral pleura covers the outer lung surface and fissures between lobes, not individual bronchopulmonary segments, and parietal pleura lines the thoracic wall.",
+        "Primary (main) bronchi supply entire right or left lungs and secondary (lobar) bronchi supply whole lobes; tertiary (segmental) bronchi supply individual bronchopulmonary segments.",
+        "Intercostal arteries supply the thoracic wall (not lung alveoli), and the esophageal hiatus transmits the esophagus through the diaphragm."
+      ],
+      "foundation_to_review": "Airway hierarchy: main (primary) bronchus → lung; lobar (secondary) bronchus → lobe; segmental (tertiary) bronchus + segmental pulmonary artery → bronchopulmonary segment (veins run intersegmentally).",
+      "common_misconception": "Confusing secondary (lobar) bronchi with tertiary (segmental) bronchi or assuming pulmonary veins travel alongside the central bronchus inside the middle of each segment.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lung_segments|bronchopulmonary_segment_tertiary_bronchus_intersegmental_veins|lobar_vs_segmental_bronchus_error|independent_lung_units",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000149",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the primary anatomical structures forming the root of each lung at the pulmonary hilum and their typical anterior-to-posterior order.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On the mediastinal surface of each lung, major airways, vessels, nerves, and lymphatics enter and exit through a wedge-shaped depression called the pulmonary hilum. In typical bilateral anatomy, which structure generally occupies the most anterior and inferior position at the hilum, and which major tubular structure lies most posteriorly?",
+      "options": [
+        "Main bronchus lies most anteriorly; pulmonary veins lie most posteriorly",
+        "Thoracic aorta lies most anteriorly; inferior vena cava lies most posteriorly",
+        "Pulmonary veins lie most anteriorly and inferiorly; the main bronchus lies most posteriorly (with the pulmonary artery between them)",
+        "Phrenic nerve lies most posteriorly inside the parenchyma; bronchial arteries replace the pulmonary veins anteriorly"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the anterior-to-posterior hilum order: the rigid cartilaginous main bronchus lies posteriorly, while the thin-walled pulmonary veins lie anteriorly and inferiorly.",
+        "The thoracic aorta and inferior vena cava course through the mediastinum outside the lung parenchyma rather than forming the internal structures of the pulmonary hilum.",
+        "At both right and left pulmonary hila, the typical anterior-to-posterior sequence is pulmonary veins (anterior and inferior) → pulmonary artery (middle) → main bronchus (most posterior), accompanied by bronchial vessels, autonomic nerves, and hilar lymph nodes.",
+        "The phrenic nerve descends strictly anterior to the root of the lung (not posteriorly inside it), and bronchial arteries are tiny systemic vessels running along the posterior bronchial walls rather than replacing pulmonary veins."
+      ],
+      "foundation_to_review": "Pulmonary hilum (root of lung) typical anterior-to-posterior arrangement: Pulmonary Veins (anterior/inferior) → Pulmonary Artery → Main Bronchus (posterior), along with bronchial vessels, lymphatics, and nerves.",
+      "common_misconception": "Placing the main bronchus anteriorly at the pulmonary hilum or mistaking mediastinal great vessels (aorta/IVC) for hilar structures.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pulmonary_hilum|anterior_pulmonary_veins_posterior_main_bronchus|bronchus_anterior_hilum_error|lung_root_orientation",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000150",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the anatomical geometry of the costodiaphragmatic pleural recess relative to the inferior borders of the lung and parietal pleura.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During quiet resting breathing, the inferior border of each lung does not completely fill the lowest margin of its surrounding pleural cavity. What is this slit-like reserve space called, which two layers directly appose inside it during quiet expiration, and roughly how far below the lung margin does the parietal pleura extend?",
+      "options": [
+        "Costomediastinal recess; visceral pleura meets fibrous pericardium; extends six ribs below the lung",
+        "Costodiaphragmatic recess; costal parietal pleura meets diaphragmatic parietal pleura; extends roughly two rib levels inferior to the resting lung border",
+        "Pericardial transverse sinus; right visceral pleura meets left visceral pleura; extends into the iliac fossa",
+        "Pulmonary ligament cavity; alveoli contact the diaphragm directly without pleura; terminates superior to the fourth rib"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The costomediastinal recess sits anteriorly near the cardiac notch rather than along the inferior lung base, and six rib levels would extend well down through the abdomen.",
+        "Along the inferior thoracic circumference, the costal and diaphragmatic portions of the parietal pleura meet sharply to form the costodiaphragmatic recess, extending roughly two intercostal/rib levels below the resting lung border (e.g., lung ~6th/8th/10th rib vs. pleura ~8th/10th/12th rib at midclavicular, midaxillary, and paravertebral lines) so the lung can expand into it during deep inspiration and dependent pleural fluid collects there when upright.",
+        "The transverse pericardial sinus lies behind the aorta and pulmonary trunk inside the pericardial sac, not at the inferior pleural base.",
+        "Lung alveoli are always enclosed by visceral pleura and never contact the bare diaphragm directly, and the pleural cavity descends far below the fourth rib."
+      ],
+      "foundation_to_review": "Costodiaphragmatic recess = inferior pleural reserve space between costal and diaphragmatic parietal pleura (~2 rib spaces below resting lung border: lung 6-8-10 vs. pleura 8-10-12).",
+      "common_misconception": "Assuming the resting lung fills 100 percent of the inferior pleural sac down to the 12th rib during quiet breathing.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "pleural_recesses|costodiaphragmatic_recess_two_ribs_below_lung_border|lung_fills_entire_pleural_sac_myth|thoracic_pleural_reflection",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000151",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the costal-groove position and superior-to-inferior order of the intercostal neurovascular bundle.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Each intercostal space between adjacent ribs contains an intercostal vein, artery, and nerve traveling between the internal and innermost intercostal muscles. Where does this neurovascular bundle lie, and along which bony rib border is an anatomical corridor safest when avoiding these vessels and nerve?",
+      "options": [
+        "Lies in the costal groove along the inferior border of the upper rib (ordered Vein, Artery, Nerve from superior to inferior); the safest corridor hugs the superior border of the lower rib",
+        "Lies along the superior border of the lower rib (ordered Nerve, Artery, Vein from superior to inferior); the safest corridor hugs the inferior border of the upper rib",
+        "Runs strictly inside the bony marrow cavity of each rib; every part of the intercostal space is equally free of vessels and nerves",
+        "Courses directly on the external skin surface over the external intercostal muscle; the midline sternum is the only vascular area"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Tucked into the costal groove along the inferior margin of each upper rib—ordered superior to inferior as Vein, Artery, Nerve (VAN)—the main intercostal bundle is best avoided by keeping immediately superior to the upper border of the rib below.",
+        "This inverts both the costal-groove position and the superior-to-inferior VAN arrangement, placing the corridor directly into the main neurovascular bundle.",
+        "Intercostal vessels and nerves travel in the soft tissues of the costal groove inferior to the rib shaft rather than inside the bone marrow.",
+        "The intercostal neurovascular bundle sits deeply between the internal and innermost intercostal muscle layers rather than superficially on the skin."
+      ],
+      "foundation_to_review": "Intercostal neurovascular bundle (superior to inferior = Vein, Artery, Nerve [VAN]) runs sheltered in the costal groove along the inferior border of the upper rib; avoid it by tracking just above the superior border of the lower rib.",
+      "common_misconception": "Assuming the intercostal artery and nerve run along the top edge of each rib rather than in the inferior costal groove.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "intercostal_space|costal_groove_inferior_rib_van_order_safe_superior_border|bundle_on_superior_rib_border_error|thoracic_wall_neurovascular",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000152",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match the three major anatomical openings of the diaphragm to their thoracic vertebral levels and transmitted structures.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three major openings allow vital vessels and the digestive tube to traverse the musculotendinous diaphragm between the thoracic and abdominal cavities. Which pairing accurately matches each opening with its typical vertebral level and principal transmitted structure?",
+      "options": [
+        "Aortic hiatus at T8 (descending aorta); caval opening at T10 (inferior vena cava); esophageal hiatus at T12 (esophagus)",
+        "Esophageal hiatus at T8 (trachea); aortic hiatus at T10 (superior vena cava); caval opening at T12 (hepatic portal vein)",
+        "Caval opening at T12 (inferior vena cava); esophageal hiatus at T8 (esophagus); aortic hiatus at T10 (thoracic duct only)",
+        "Caval opening at T8 in the central tendon (inferior vena cava); esophageal hiatus at T10 in the muscular right crus (esophagus and vagus nerves); aortic hiatus at T12 posterior to the diaphragm (aorta, thoracic duct, and azygos vein)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This scrambles all three vertebral levels (T8, T10, T12) relative to the inferior vena cava, esophagus, and descending aorta.",
+        "The trachea terminates above the diaphragm in the thorax (at the carina ~T4–T5), the superior vena cava enters the heart from above without crossing the diaphragm, and the hepatic portal vein stays within the abdomen.",
+        "The inferior vena cava crosses highest (T8) inside the fibrous central tendon so diaphragmatic contraction does not pinch venous return, while the aorta crosses lowest (T12) behind the diaphragm.",
+        "Moving superiorly to inferiorly across the sloping dome of the diaphragm: T8 = caval opening (IVC in the rigid central tendon), T10 = esophageal hiatus (esophagus + vagal trunks surrounded by muscular fibers of the right crus), and T12 = aortic hiatus (aorta, thoracic duct, and azygos vein passing posterior to the median arcuate ligament so diaphragmatic contraction does not compress aortic flow)."
+      ],
+      "foundation_to_review": "Diaphragmatic openings from superior to inferior: T8 = Caval opening (IVC, central tendon); T10 = Esophageal hiatus (esophagus + vagus nerves, muscular right crus); T12 = Aortic hiatus (aorta + thoracic duct + azygos vein, posterior to diaphragm).",
+      "common_misconception": "Reversing T8 and T12 or assuming the aorta pierces the muscular diaphragm directly rather than passing posterior to it.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "diaphragm_openings|t8_ivc_t10_esophagus_t12_aorta_thoracic_duct|diaphragm_level_scramble|thoracoabdominal_hiatuses",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000153",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the cervical spinal cord origin, mediastinal course, and diaphragmatic motor function of the phrenic nerves.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Although the diaphragm sits at the inferior floor of the thoracic cavity, its sole motor nerve originates high in the neck. Which spinal cord levels form the phrenic nerve, and how does it travel through the thorax to reach the diaphragm?",
+      "options": [
+        "Thoracic levels T8–T12; travels posteriorly along the ribs alongside the intercostal arteries",
+        "Cranial nerve X (vagus) fibers from the brainstem; passes exclusively through the esophageal hiatus to innervate the diaphragm",
+        "Cervical levels C3, C4, and C5; descends anterior to the root of each lung between the mediastinal pleura and fibrous pericardium",
+        "Lumbar levels L1–L3; ascends retroperitoneally alongside the abdominal aorta into the central tendon"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Lower intercostal nerves (T7–T11) supply only peripheral sensory fibers to the outer rim of the diaphragm, not its motor innervation.",
+        "Although the vagus nerves pass through the esophageal hiatus to supply abdominal viscera, they do NOT provide motor innervation to the skeletal muscle of the diaphragm.",
+        "Because the diaphragm develops embryologically in the cervical region before descending, each phrenic nerve arises from cervical anterior rami C3, C4, and C5 and descends through the mediastinum anterior to the lung hilum (between mediastinal pleura and fibrous pericardium) to supply sole motor control to its ipsilateral hemidiaphragm.",
+        "Lumbar nerves supply the lower abdominal wall and lower limbs rather than ascending to innervate the diaphragm."
+      ],
+      "foundation_to_review": "Phrenic nerve = C3, C4, C5 (sole motor supply to diaphragm + sensory to central diaphragm, pericardium, and mediastinal pleura); descends anterior to the lung root, whereas the vagus nerve descends posterior to the lung root.",
+      "common_misconception": "Assuming the diaphragm is innervated by lower thoracic spinal nerves or the vagus nerve because of its lower thoracic position.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "phrenic_nerve_anatomy|c3_c4_c5_anterior_lung_root_diaphragm_motor|thoracic_or_vagus_diaphragm_motor_myth|diaphragmatic_innervation",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000154",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the serous tunica vaginalis from the dense fibrous tunica albuginea enclosing the testis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Each testis is enclosed by two distinct anatomical tunics. Which comparison accurately distinguishes the tunica vaginalis from the tunica albuginea?",
+      "options": [
+        "Tunica vaginalis is an outer double-layered serous membrane derived from peritoneum; tunica albuginea is the inner tough white fibrous capsule that sends septa inward to divide the testis into lobules",
+        "Tunica vaginalis is a thick voluntary skeletal muscle coat; tunica albuginea is a loose adipose pad surrounding the epididymis",
+        "Tunica albuginea is an outer peritoneal sac containing serous fluid; tunica vaginalis is the inner coiled tubule where sperm develop",
+        "Both tunica vaginalis and tunica albuginea belong exclusively to the female vaginal wall rather than the male testis"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "During fetal descent, the testis carries a pouch of peritoneum that forms the outer serous tunica vaginalis (parietal and visceral layers lubricated by a film of serous fluid); immediately deep to it, the tough fibrous tunica albuginea wraps the testis and extends internal septa creating 200 to 300 lobules housing the seminiferous tubules.",
+        "Skeletal muscle elevation of the testis is performed by the cremaster muscle in the spermatic cord, not by the tunica vaginalis.",
+        "This swaps the two coverings and confuses the tunica vaginalis with the seminiferous tubules.",
+        "Despite the Latin root 'vagina' meaning 'sheath,' both tunica vaginalis (serous sheath) and tunica albuginea (white fibrous coat) are classic anatomical coverings of the male testis."
+      ],
+      "foundation_to_review": "Testicular coats (outer to inner): tunica vaginalis (double-layered serous peritoneal pouch) → tunica albuginea (dense fibrous capsule projecting inward as lobular septa around seminiferous tubules).",
+      "common_misconception": "Misinterpreting the term 'tunica vaginalis' as a female reproductive structure rather than the serous sheath of the testis.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "testicular_tunics|tunica_vaginalis_serous_vs_tunica_albuginea_fibrous_septa|tunica_vaginalis_female_misnomer|testis_coverings",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000155",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Link the retroperitoneal abdominal origin and descent of the testes to their adult arterial supply and lymphatic drainage.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Although the adult testes reside externally inside the scrotum, their arterial blood supply and lymphatic drainage differ sharply from those of the overlying scrotal skin. Which anatomical explanation accounts for the testicular arteries and lymphatic drainage pathways?",
+      "options": [
+        "Because the testes develop inside the lower limb buds, they receive blood from the femoral artery and drain lymph into popliteal nodes",
+        "Because the testes share the same embryonic origin as scrotal skin, both testis and scrotal skin drain primarily into superficial inguinal lymph nodes",
+        "Because the testes originate inside the pelvic floor, they receive blood strictly from external pudendal arteries and drain into internal thoracic nodes",
+        "Because the testes develop retroperitoneally on the posterior abdominal wall and descend through the inguinal canal, testicular arteries arise high from the abdominal aorta and testicular lymph drains directly to para-aortic (lumbar) nodes rather than superficial inguinal nodes"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The testes never develop in the lower limb buds and are not supplied by the femoral artery or drained by popliteal nodes.",
+        "Scrotal skin (derived from external perineal skin) drains into superficial inguinal lymph nodes, whereas the testis itself retains its abdominal para-aortic (lumbar) lymphatic drainage.",
+        "External pudendal vessels supply the superficial scrotal skin rather than the testicular parenchyma, and internal thoracic nodes drain the anterior chest wall and medial breast.",
+        "Organs carry their developmental neurovascular and lymphatic attachments when they migrate: because the testes form high on the posterior abdominal wall near the kidneys and descend via the inguinal canal guided by the gubernaculum, the paired testicular arteries branch directly from the abdominal aorta (below the renal arteries) and testicular lymphatics ascend in the spermatic cord to para-aortic (lumbar) lymph nodes."
+      ],
+      "foundation_to_review": "Testicular embryological descent explains adult anatomy: testis = abdominal aorta (testicular artery) + para-aortic/lumbar lymph nodes; scrotal skin = pudendal vessels + superficial inguinal lymph nodes.",
+      "common_misconception": "Assuming lymphatic drainage from the testis itself goes first to the nearby superficial inguinal lymph nodes in the groin.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "testicular_descent_drainage|abdominal_aorta_para_aortic_nodes_vs_scrotal_inguinal_nodes|testis_drains_to_inguinal_nodes_myth|gonadal_vascular_origin",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000156",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three cylindrical erectile bodies of the penis and specify which column encloses the spongy urethra and forms the glans.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Internally, the shaft of the penis contains three cylindrical columns of vascular erectile tissue. Which description accurately identifies their relative positions and relationship to the spongy urethra?",
+      "options": [
+        "Two ventral corpora spongiosa enclose two separate urethral tubes, while a single dorsal corpus cavernosum forms the glans penis",
+        "Two dorsal corpora cavernosa provide primary erectile rigidity, while a single ventral midline corpus spongiosum encloses the spongy urethra and expands distally into the glans penis",
+        "Three identical corpora cavernosa fuse solidly around the prostatic urethra without surrounding connective tissue",
+        "A single central hyaline cartilage rod supports the shaft, surrounded circumferentially by skeletal muscle layers"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This reverses both number and placement: there are two dorsal corpora cavernosa and only ONE ventral corpus spongiosum enclosing a single midline urethra.",
+        "Paired dorsal corpora cavernosa fill with high-pressure arterial blood to generate rigidity, while the single ventral corpus spongiosum surrounds the spongy (penile) urethra and expands distally into the glans penis—maintaining lower internal stiffness during erection so the urethral lumen remains open for ejaculation.",
+        "The prostatic urethra lies inside the pelvic prostate rather than the penile shaft, and the three penile erectile columns consist of two corpora cavernosa plus one corpus spongiosum.",
+        "Human penile erection is a vascular engorgement mechanism inside spongy venous sinusoids rather than a skeletal cartilage rod."
+      ],
+      "foundation_to_review": "Penile erectile columns: paired dorsal corpora cavernosa (main rigidity) + single ventral corpus spongiosum (houses spongy urethra, forms bulb proximally and glans distally).",
+      "common_misconception": "Assuming the urethra runs through one of the corpora cavernosa or reversing dorsal and ventral column counts.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "penile_erectile_anatomy|two_dorsal_corpora_cavernosa_one_ventral_corpus_spongiosum_glans|urethra_in_corpus_cavernosum_error|penile_cross_section",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000157",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate the anatomical zones and posterior rectal relationship of the prostate gland with its surrounding pelvic landmarks.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In male pelvic anatomy, the fibromuscular prostate gland encircles the proximal urethra directly below the bladder neck. Which pairing accurately links prostatic zones with their surrounding pelvic structures?",
+      "options": [
+        "The transition zone lies solely on the superior surface of the pubic bone, whereas the peripheral zone opens into the ureters",
+        "The prostate sits posterior to the rectum, preventing any anatomical contact with the anterior rectal wall",
+        "The peripheral zone forms the largest posterior-lateral portion directly adjacent to the anterior rectal wall, whereas the transition zone tightly encircles the prostatic urethra",
+        "The ejaculatory ducts bypass the prostate completely and empty directly into the anterior urinary bladder dome"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The transition zone lies deep inside the prostate immediately surrounding the prostatic urethra rather than atop the pubic bone, and the ureters enter the urinary bladder rather than the prostate.",
+        "The prostate sits directly anterior to the rectum (separated by a thin fascial septum), which is why its posterior surface is anatomically accessible across the anterior rectal wall.",
+        "Anatomically, the peripheral zone accounts for roughly 70 percent of prostatic glandular tissue posteriorly adjacent to the anterior rectal wall, while the smaller transition zone wraps directly around the prostatic urethra (so enlargement there narrows the urethral lumen early).",
+        "Both ejaculatory ducts pierce the posterior central aspect of the prostate to empty directly into the prostatic urethra."
+      ],
+      "foundation_to_review": "Prostate topography: anterior to rectum, inferior to bladder neck, traversed by prostatic urethra and ejaculatory ducts; peripheral zone sits posteriorly near rectum while transition zone encircles the prostatic urethra.",
+      "common_misconception": "Placing the prostate posterior to the rectum or assuming all regions of the prostate sit equidistant from the urethral lumen.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "prostate_zones_relations|peripheral_zone_rectal_wall_transition_zone_urethra|prostate_posterior_to_rectum_error|male_pelvic_prostate",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000158",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the ovarian cortex from the ovarian medulla and order the anatomical progression of ovarian follicles.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a histological cross-section of a reproductive-age ovary, where are developing ovarian follicles located, and which sequence correctly orders the major structural stages before and after ovulation?",
+      "options": [
+        "Located in the outer ovarian cortex; primordial follicle → primary follicle → secondary follicle → mature vesicular (Graafian) follicle → corpus luteum → corpus albicans",
+        "Located exclusively in the inner vascular medulla; corpus albicans → corpus luteum → vesicular follicle → primordial follicle",
+        "Located inside the uterine myometrium; primary follicle → corpus luteum → secondary follicle → primordial follicle",
+        "Located inside the fimbriae of the uterine tube; vesicular follicle → primordial follicle → corpus albicans → secondary follicle"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Developing follicles reside in the outer ovarian cortex (surrounding the loose vascular inner medulla) and progress structurally from quiescent primordial follicles through primary, secondary, and fluid-filled antral vesicular (Graafian) follicles; after ovulation, the collapsed follicular wall transforms into the glandular corpus luteum and eventually regresses into a pale fibrous scar (corpus albicans).",
+        "This both misplaces follicles into the inner vascular medulla and reverses the developmental sequence backward from the post-ovulatory scar.",
+        "Ovarian follicles develop inside the ovary—not inside the smooth muscle wall of the uterus—and the corpus luteum forms only after ovulation of a mature vesicular follicle.",
+        "Fimbriae sweep the ovulated oocyte out of the peritoneal surface rather than housing developing ovarian follicles."
+      ],
+      "foundation_to_review": "Ovary internal zones: outer cortex (developing follicles) + inner medulla (vessels, nerves, lymphatics). Follicle sequence: primordial → primary → secondary → vesicular (Graafian) → ovulation → corpus luteum → corpus albicans.",
+      "common_misconception": "Placing ovarian follicles inside the inner medulla or reversing the corpus luteum (active post-ovulatory gland) and corpus albicans (regressed fibrous scar).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "ovarian_follicle_histology|cortex_primordial_to_graafian_corpus_luteum_albicans|medulla_follicles_or_luteum_albicans_swap|ovary_cross_section",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000159",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three subdivisions of the broad ligament and describe the anatomical crossing relationship between the uterine artery and ureter near the cervix.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In the female pelvis, the broad ligament drapes peritoneum over the uterus, uterine tubes, and ovaries into three named regions (mesometrium, mesosalpinx, and mesovarium). Deep at the base of the broad ligament just lateral to the cervix, how do the uterine artery and the ureter cross each other?",
+      "options": [
+        "The ureter passes superior (anterior) to the uterine artery while wrapping around the uterine fundus",
+        "The uterine artery and ureter run completely parallel inside the anterior abdominal wall without ever crossing",
+        "The ureter pierces directly through the cavity of the uterine cervix before entering the posterior rectum",
+        "The ureter passes inferior (underneath) to the uterine artery roughly 1.5 to 2 cm lateral to the cervix—classic anatomy remembered as water under the bridge"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The ureter travels deeply along the pelvic floor toward the bladder base and never ascends over the uterine fundus or superior to the uterine artery.",
+        "Both structures traverse the deep pelvic retroperitoneum/base of the broad ligament (cardinal ligament region) and directly cross one another lateral to the cervix.",
+        "The ureter empties into the posterior trigone of the urinary bladder—never piercing the uterine cavity or entering the rectum.",
+        "Near the lateral margin of the uterine cervix within the base of the broad ligament, the uterine artery crosses anteriorly and superiorly over the ureter, placing the ureter directly underneath ('water under the bridge') and explaining why pelvic anatomical dissection near the cervix requires careful identification of the ureter."
+      ],
+      "foundation_to_review": "Broad ligament parts: mesometrium (uterus), mesosalpinx (uterine tube), mesovarium (ovary). Lateral to the cervix at the base of the broad ligament, the uterine artery crosses superiorly over the ureter ('water under the bridge').",
+      "common_misconception": "Assuming the ureter stays far away from the female reproductive tract or reversing which vessel/duct passes superiorly at the lateral cervix.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "pelvic_broad_ligament|ureter_passes_inferior_to_uterine_artery_lateral_cervix|ureter_superior_to_uterine_artery_error|pelvic_neurovascular_crossing",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000160",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical regions of the uterus and relate the posterior vaginal fornix to the rectouterine pouch.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The narrow inferior neck of the uterus (the cervix) projects downward into the superior end of the vagina, creating circular mucosal recesses around it called vaginal fornices. Which anatomical relationship accurately describes the uterine regions and the deepest vaginal fornix?",
+      "options": [
+        "The uterine fundus sits inferiorly at the vaginal opening, and the anterior vaginal fornix contacts the sacrum directly",
+        "The uterine fundus is the superior rounded dome above the uterine tube entrances, the cervix connects the uterine body to the vagina via internal and external ora, and the deep posterior vaginal fornix lies directly adjacent to the rectouterine pouch",
+        "The uterine isthmus forms the superior dome above the bladder, and the lateral fornices open directly into the peritoneal cavity",
+        "The external os opens superiorly into the fallopian tubes, while the internal os opens externally at the vestibule"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The fundus is the superior—not inferior—rounded dome of the uterus above the tubal openings, and the anterior fornix faces the urinary bladder rather than the posterior sacrum.",
+        "From superior to inferior, the uterus comprises the rounded fundus (above tubal entry), main body, narrow isthmus, and cylindrical cervix (bounded by the internal os above and external os below); because the cervix enters the anterior upper vaginal wall obliquely, the posterior vaginal fornix is deepest and separated from the peritoneal rectouterine pouch (pouch of Douglas) only by a thin vaginal wall and peritoneum.",
+        "The isthmus is the constricted junction between uterine body and cervix (not the superior dome), and the vaginal fornices are closed blind mucosal recesses rather than open holes into the peritoneum.",
+        "This swaps the internal os (opening into the uterine cavity) and external os (opening into the upper vagina)."
+      ],
+      "foundation_to_review": "Uterus regions (superior to inferior): fundus → body → isthmus → cervix (internal os to external os). Deep posterior vaginal fornix lies directly beneath the peritoneal rectouterine pouch.",
+      "common_misconception": "Confusing the uterine fundus with the cervix (bottom) or assuming the anterior fornix is deeper than the posterior fornix.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "uterus_vaginal_fornices|fundus_dome_cervix_ora_deep_posterior_fornix_douglas|fundus_bottom_or_anterior_fornix_error|female_internal_reproductive",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000161",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the skeletal muscles forming the pelvic diaphragm and the central anchoring function of the perineal body.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A funnel-shaped muscular sling closes the inferior pelvic outlet to support the bladder, uterus, and rectum against intra-abdominal pressure. Which two muscles form this pelvic diaphragm, and what is the central fibromuscular node situated between the vagina (or bulb of penis) anteriorly and the anal canal posteriorly?",
+      "options": [
+        "Gluteus maximus and piriformis; pubic symphysis",
+        "Rectus abdominis and external oblique; iliac crest",
+        "Levator ani and coccygeus muscles; perineal body (central tendon of the perineum)",
+        "Iliopsoas and quadratus lumborum; ischial tuberosity"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Gluteus maximus and piriformis belong to the posterior gluteal hip musculature outside the pelvic outlet, and the pubic symphysis is an anterior midline bony joint.",
+        "Rectus abdominis and external oblique form the anterolateral abdominal wall rather than the inferior pelvic floor.",
+        "The pelvic diaphragm consists of the broad levator ani (puborectalis, pubococcygeus, and iliococcygeus) and the smaller posterior coccygeus muscle; centrally in the perineum between the urogenital and anal triangles lies the fibromuscular perineal body where multiple perineal and pelvic-floor muscles converge for structural support.",
+        "Iliopsoas and quadratus lumborum lie along the posterior abdominal wall and flex the hip or stabilize the lumbar spine rather than forming the pelvic floor."
+      ],
+      "foundation_to_review": "Pelvic diaphragm = levator ani + coccygeus muscles (supports pelvic organs and reinforces sphincters); perineal body = central fibromuscular anchor between the urogenital openings anteriorly and the anal canal posteriorly.",
+      "common_misconception": "Confusing posterior hip muscles (gluteus maximus/piriformis) with the deep muscular floor of the pelvic outlet (levator ani/coccygeus).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "pelvic_floor_perineum|levator_ani_coccygeus_perineal_body|gluteus_pelvic_diaphragm_error|pelvic_outlet_support",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000162",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the gross anatomical position, fibrous suspensory ligaments, ductal organization, and primary lymphatic drainage of the female mammary gland.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The adult female mammary gland is a modified sweat gland situated within the superficial fascia anterior to the pectoralis major muscle. Which statement accurately describes its structural support, milk-duct convergence, and primary lymphatic drainage?",
+      "options": [
+        "Supported by fibrous suspensory (Cooper) ligaments attaching skin to deep pectoral fascia; 15 to 20 lobes drain via lactiferous ducts toward the nipple; roughly 75 percent of lymph drains laterally to axillary lymph nodes",
+        "Anchored directly into the costal cartilage by bone trabeculae; all alveoli empty into a single large posterior sinus; 100 percent of lymph drains directly into the inguinal lymph nodes",
+        "Located deep to the pectoralis major muscle against the parietal pleura; lacks adipose tissue completely; lymph drains solely into the spleen",
+        "Contains voluntary skeletal muscle fibers in each lobule that pump milk directly into the subclavian vein"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Fibrous septa called suspensory (Cooper) ligaments span from the dermis through the breast parenchyma to the deep pectoral fascia, 15 to 20 glandular lobes converge via lactiferous ducts (each with an expanded lactiferous sinus) onto the nipple, and the majority (~75 percent, especially from lateral quadrants) of lymphatic drainage travels to the axillary lymph nodes (with medial regions draining partially to parasternal nodes).",
+        "The breast sits in superficial subcutaneous tissue without bony anchorage to ribs, drains via multiple lactiferous ducts opening on the nipple, and drains primarily to axillary (not lower-body inguinal) lymph nodes.",
+        "The mammary gland lies superficial—not deep—to the pectoralis major muscle, contains abundant adipose stroma, and drains via regional lymph nodes rather than into the spleen.",
+        "Milk ejection involves contractile myoepithelial cells responding to oxytocin (not voluntary skeletal muscle) and exits externally via lactiferous ducts rather than entering blood veins."
+      ],
+      "foundation_to_review": "Mammary gland: superficial to pectoralis major fascia, supported by suspensory (Cooper) ligaments, 15–20 lobes → lactiferous ducts/sinuses → nipple, ~75% lymphatic drainage to axillary lymph nodes.",
+      "common_misconception": "Placing the mammary gland deep to the pectoralis major muscle or assuming lymph drains exclusively into midline sternal nodes.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "mammary_gland_anatomy|cooper_ligaments_lactiferous_ducts_axillary_lymph_nodes|deep_to_pectoralis_major_error|breast_gross_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000163",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the vascular portal connection of the anterior pituitary (adenohypophysis) with the neural axonal tract connection of the posterior pituitary (neurohypophysis).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Although the anterior and posterior lobes of the pituitary gland sit side by side inside the sella turcica, they have distinct tissue origins and completely different anatomical connections to the hypothalamus. Which comparison accurately contrasts these two lobes?",
+      "options": [
+        "The anterior pituitary consists of neural axon terminals receiving hormones via the hypothalamo-hypophyseal tract, whereas the posterior pituitary consists of epithelial cells controlled by a venous portal system",
+        "Both lobes consist solely of glandular epithelium synthesized from bone marrow and have no direct connection to the hypothalamus",
+        "The posterior pituitary synthesizes all six anterior tropic hormones locally and sends them upward to the hypothalamus via arterial valves",
+        "The anterior pituitary (adenohypophysis) is glandular epithelium regulated via the vascular hypothalamo-hypophyseal portal system, whereas the posterior pituitary (neurohypophysis) consists of neural axon terminals descending via the hypothalamo-hypophyseal tract to store and release hypothalamic hormones"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This completely swaps the tissue composition and hypothalamic connecting pathway of the anterior and posterior pituitary lobes.",
+        "Only the anterior lobe is epithelial (derived from embryonic oral roof ectoderm), whereas the posterior lobe is a downward neural extension of the diencephalon directly linked to the hypothalamus.",
+        "The posterior pituitary does NOT synthesize hormones locally; hypothalamic neurons in the supraoptic and paraventricular nuclei synthesize ADH and oxytocin and transport them down axons for storage and release in the posterior lobe.",
+        "The glandular adenohypophysis receives hypothalamic releasing and inhibiting hormones through two capillary beds linked by portal veins (the hypothalamo-hypophyseal portal system), whereas the neural neurohypophysis consists of unmyelinated axons and pituicytes descending through the infundibulum (hypothalamo-hypophyseal tract) from hypothalamic nuclei."
+      ],
+      "foundation_to_review": "Anterior pituitary (adenohypophysis) = glandular epithelium + vascular hypothalamo-hypophyseal portal system (synthesizes its own hormones). Posterior pituitary (neurohypophysis) = neural tissue + axonal hypothalamo-hypophyseal tract (stores/releases hypothalamic ADH & oxytocin).",
+      "common_misconception": "Believing the posterior pituitary synthesizes ADH and oxytocin itself, or reversing the vascular portal system and neural axonal tract.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pituitary_hypothalamus_link|anterior_portal_system_vs_posterior_axonal_tract|posterior_pituitary_synthesizes_hormones_myth|hypophysis_dual_origin",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000164",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the paired arterial blood supply of the thyroid gland and the close posterior relationship of the recurrent laryngeal nerve.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The thyroid gland is one of the most richly vascularized organs in the body and lies intimately close to nerves controlling voice production. Which statement accurately identifies its primary paired arteries and the laryngeal nerve running posteriorly in the tracheoesophageal groove close to the inferior thyroid artery?",
+      "options": [
+        "Supplied by internal carotid and vertebral arteries; closely related posteriorly to the optic nerve (CN II)",
+        "Supplied exclusively by the aortic arch via a single midline duct; closely related posteriorly to the hypoglossal nerve (CN XII)",
+        "Supplied by superior thyroid arteries (from external carotid arteries) and inferior thyroid arteries (from thyrocervical trunks of subclavian arteries); closely related posteriorly to the recurrent laryngeal nerves (branches of vagus nerve CN X)",
+        "Supplied by bronchial arteries from the thoracic aorta; closely related posteriorly to the lumbar sympathetic chain"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The internal carotid and vertebral arteries ascend to supply the brain without giving off the primary paired thyroid arteries, and the optic nerve lies inside the cranial orbit.",
+        "The thyroid receives rich paired dual arterial supply from both external carotid and subclavian systems, and the hypoglossal nerve runs higher beneath the tongue rather than in the tracheoesophageal groove.",
+        "Paired superior thyroid arteries (arising from external carotid arteries) supply the upper poles and paired inferior thyroid arteries (arising from the thyrocervical trunks of the subclavian arteries) supply the lower poles; ascending right behind the thyroid lobes in the tracheoesophageal grooves are the recurrent laryngeal nerves (vagus branches innervating almost all intrinsic laryngeal muscles), placing voice at risk during neck surgery.",
+        "Bronchial arteries supply lung airways in the thorax, and the lumbar sympathetic chain lies in the abdomen."
+      ],
+      "foundation_to_review": "Thyroid arteries: superior thyroid (external carotid) + inferior thyroid (thyrocervical trunk of subclavian). Posterior neurovascular relation: recurrent laryngeal nerve (from vagus CN X) ascends in tracheoesophageal groove adjacent to inferior thyroid artery.",
+      "common_misconception": "Assuming the thyroid receives blood from the internal carotid artery or overlooking the proximity of the recurrent laryngeal nerve to the posterior thyroid lobe.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "thyroid_neurovascular|superior_inferior_thyroid_arteries_recurrent_laryngeal_nerve|internal_carotid_thyroid_supply_error|tracheoesophageal_groove",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000165",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the two distinct endocrine cell populations and extracellular colloid arrangement in thyroid gland histology.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Unlike most endocrine glands that store hormones inside intracellular secretory granules, the thyroid gland stores hormone precursor extracellularly inside spherical microscopic chambers. Which histological description accurately identifies these chambers and the two thyroid endocrine cell types?",
+      "options": [
+        "Solid concentric Hassall corpuscles containing keratin surrounded by chief cells and oxyphil cells",
+        "Spherical thyroid follicles lined by simple cuboidal follicular cells enclosing thyroglobulin-rich colloid (for T3/T4), with calcitonin-producing parafollicular (C) cells situated adjacent to follicles",
+        "Branched exocrine acini lined by tall ciliated columnar cells emptying colloid into the tracheal lumen",
+        "Long vertical cords of lipid-filled cells arranged in three concentric cortical layers around a central vein"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Hassall corpuscles identify the thymus, while chief (principal) and oxyphil cells are the two cell types of the parathyroid glands rather than the thyroid.",
+        "Thyroid microscopy displays unmistakable round follicles lined by simple cuboidal (varying with activity) follicular cells encircling pink-staining extracellular colloid (thyroglobulin, precursor to thyroid hormones T3 and T4), while paler parafollicular (C) cells lie beside the follicles to secrete calcitonin.",
+        "The thyroid is a ductless endocrine gland with no ciliated ducts emptying into the trachea.",
+        "Three concentric cortical layers of lipid-rich cells encircling a central medullary vein describe the adrenal gland rather than the thyroid."
+      ],
+      "foundation_to_review": "Thyroid histology: spherical follicles (simple cuboidal follicular cells + central thyroglobulin colloid → T3/T4) + adjacent parafollicular (C) cells (→ calcitonin). Contrast with parathyroid chief/oxyphil cells.",
+      "common_misconception": "Confusing thyroid parafollicular (C) cells with parathyroid chief cells or assuming colloid is empty air space.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "thyroid_histology|follicular_cells_colloid_vs_parafollicular_c_cells|parathyroid_chief_cell_confusion|endocrine_microscopy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000166",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the three concentric histological zones of the adrenal cortex from the outer fibrous capsule inward to the adrenal medulla.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Under light microscopy, the outer steroid-producing adrenal cortex displays three distinct concentric zones beneath its fibrous capsule. Which sequence accurately orders these cortical zones from superficial (outermost) to deep (bordering the adrenal medulla)?",
+      "options": [
+        "Zona glomerulosa → zona fasciculata → zona reticularis",
+        "Zona reticularis → zona fasciculata → zona glomerulosa",
+        "Zona fasciculata → zona glomerulosa → zona reticularis",
+        "Zona pellucida → zona reticularis → zona glomerulosa"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Moving from the outer capsule inward toward the medulla, the adrenal cortex is organized as zona glomerulosa (small outer clusters; mineralocorticoids such as aldosterone), zona fasciculata (thickest middle radial cords; glucocorticoids such as cortisol), and zona reticularis (innermost branching meshwork; adrenal androgens).",
+        "This completely reverses the superficial-to-deep order from the medulla outward.",
+        "The thick zona fasciculata occupies the middle cortical zone rather than sitting immediately beneath the outer fibrous capsule.",
+        "The zona pellucida is a glycoprotein coat surrounding a developing mammalian oocyte inside an ovarian follicle, not a layer of the adrenal cortex."
+      ],
+      "foundation_to_review": "Adrenal cortex layers from outer capsule to inner medulla (G-F-R): zona Glomerulosa (mineralocorticoids) → zona Fasciculata (glucocorticoids) → zona Reticularis (androgens).",
+      "common_misconception": "Reversing the outer-to-inner sequence of zona glomerulosa and zona reticularis or confusing zona pellucida with an adrenal layer.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "adrenal_cortex_zones|glomerulosa_fasciculata_reticularis_outer_to_inner|gfr_zone_reversal|adrenal_histology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000167",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the unique neuroendocrine anatomy of the adrenal medulla as modified sympathetic postganglionic chromaffin cells.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Unlike the mesoderm-derived adrenal cortex, the inner adrenal medulla originates from embryonic neural crest tissue and behaves anatomically like a specialized part of the autonomic nervous system. Which statement accurately describes the cells and direct innervation of the adrenal medulla?",
+      "options": [
+        "Its secretory cells are thyroid-like epithelial follicles regulated strictly by anterior pituitary releasing hormones via a portal vein",
+        "Its secretory cells are somatic skeletal myocytes innervated by the voluntary phrenic nerve",
+        "Its chromaffin cells are modified sympathetic postganglionic neurons without axons that receive direct preganglionic sympathetic fibers and release epinephrine and norepinephrine into blood capillaries",
+        "Its secretory cells are parasympathetic sensory receptors relaying pain signals back to the spinal cord via dorsal roots"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Anterior pituitary ACTH regulates the adrenal cortex (especially glucocorticoid output), whereas the adrenal medulla is directly neurally driven by sympathetic preganglionic axons rather than a pituitary portal vein.",
+        "The adrenal medulla contains neuroendocrine chromaffin cells rather than skeletal muscle, and the phrenic nerve supplies the diaphragm.",
+        "Embryologically derived from neural crest, adrenal medullary chromaffin cells function as modified postganglionic sympathetic neurons lacking axons; preganglionic sympathetic fibers (via thoracic splanchnic nerves) pass straight through sympathetic ganglia to synapse directly on chromaffin cells, triggering systemic blood release of catecholamines.",
+        "Chromaffin cells are efferent sympathetic neuroendocrine effectors rather than parasympathetic sensory receptors."
+      ],
+      "foundation_to_review": "Adrenal medulla = neural crest origin; chromaffin cells act as axonless modified postganglionic sympathetic neurons innervated directly by preganglionic sympathetic fibers (splanchnic nerves).",
+      "common_misconception": "Assuming the adrenal medulla is regulated primarily by anterior pituitary hormones like the adrenal cortex, or thinking postganglionic axons must synapse onto it.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "adrenal_medulla_neuroanatomy|chromaffin_modified_sympathetic_postganglionic_direct_preganglionic|pituitary_control_adrenal_medulla_myth|sympathoadrenal_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000168",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the histological appearance, capillary architecture, and primary hormone-secreting cell populations of pancreatic islets.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a stained histological section of the pancreas, pale-staining ovoid clusters (pancreatic islets) stand out sharply from the surrounding darker exocrine acini. Which description accurately characterizes the microanatomy and major endocrine cells of a pancreatic islet?",
+      "options": [
+        "Lacks blood vessels completely and relies on intercalated ducts to empty insulin into the duodenum",
+        "Consists exclusively of identical alpha cells concentrated strictly inside the pancreatic head",
+        "Contains thick hyaline cartilage walls encircling mucus-secreting goblet cells",
+        "Permeated by dense fenestrated capillaries, most concentrated in the pancreatic tail, and houses distinct endocrine populations including insulin-producing beta cells, glucagon-producing alpha cells, and somatostatin-producing delta cells"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Intercalated ducts carry exocrine digestive enzymes to the duodenum; endocrine pancreatic islets are ductless and richly vascularized so hormones enter blood rapidly.",
+        "Pancreatic islets contain multiple specialized endocrine cell types (with beta cells typically comprising the largest fraction) and are actually most densely distributed in the tail of the pancreas rather than strictly in the head.",
+        "Hyaline cartilage and goblet cells characterize conducting respiratory airways rather than endocrine pancreatic islets.",
+        "Each pancreatic islet is interlaced with fenestrated capillaries enabling rapid glucose sensing and hormone delivery, occurs in greatest density in the pancreatic tail, and contains distinct alpha (glucagon), beta (insulin), delta (somatostatin), and PP (pancreatic polypeptide) cells."
+      ],
+      "foundation_to_review": "Pancreatic islets (islets of Langerhans): pale clusters among dark exocrine acini, richest in the pancreatic tail, dense fenestrated capillaries; alpha cells (glucagon), beta cells (insulin, most abundant), delta cells (somatostatin).",
+      "common_misconception": "Swapping alpha-cell and beta-cell hormones or thinking pancreatic islets are concentrated mainly in the head near the duodenal papilla.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pancreatic_islets_histology|fenestrated_capillaries_tail_density_alpha_beta_delta_cells|alpha_beta_hormone_swap|endocrine_pancreas_microanatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000169",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the mediastinal position, dual endocrine-lymphoid role, and normal age-related involution of the thymus gland.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The thymus serves both the lymphoid system (T-lymphocyte maturation) and the endocrine system (thymosin hormones). How do its anatomical position and gross tissue composition normally change from early childhood into older adulthood?",
+      "options": [
+        "It lies in the posterior abdominal cavity beside the kidneys and doubles in muscular mass each decade throughout adulthood",
+        "It lies in the superior and anterior mediastinum posterior to the sternum, is relatively large and active in infancy/childhood, and undergoes progressive age-related involution after puberty as adipose and fibrous tissue replace much of its parenchyma",
+        "It lies inside the anterior neck fused to the epiglottis and ossifies completely into bone before age two",
+        "It sits inside the pelvic cavity posterior to the bladder and disappears completely during fetal life prior to birth"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The adrenal glands—not the thymus—sit retroperitoneally beside the kidneys, and the thymus shrinks rather than doubling in mass during adulthood.",
+        "Positioned in the superior/anterior mediastinum directly behind the manubrium and upper sternal body (anterior to the aortic arch, brachiocephalic veins, and pericardium), the bilobed thymus reaches maximum relative size in infancy and childhood and gradually undergoes physiological involution after puberty, becoming largely infiltrated by adipose and fibrous tissue while retaining residual islands of functional thymic tissue.",
+        "The thyroid gland sits in the anterior neck (not fused to the epiglottis), and the thymus never ossifies into bone.",
+        "The thymus is a mediastinal organ that is actually largest relative to body size during infancy and early childhood—not vanished before birth."
+      ],
+      "foundation_to_review": "Thymus gross anatomy: bilobed organ in superior/anterior mediastinum posterior to sternum; peak relative size in childhood followed by progressive post-pubertal adipose/fibrous involution.",
+      "common_misconception": "Confusing the mediastinal thymus with the cervical thyroid gland or assuming the thymus stays equally large throughout adult life.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "thymus_gross_anatomy|anterior_superior_mediastinum_postpubertal_adipose_involution|thymus_constant_adult_size_myth|mediastinal_endocrine_organ",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000170",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the exact microscopic compartments and functions of testicular interstitial (Leydig) cells versus sustentacular (Sertoli) cells.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A histological section of the testis shows coiled seminiferous tubules separated by vascularized interstitial connective tissue. Which comparison accurately locates and distinguishes sustentacular (Sertoli) cells from interstitial (Leydig) cells?",
+      "options": [
+        "Interstitial (Leydig) cells line the inner lumen of seminiferous tubules to form the blood-testis barrier, while sustentacular (Sertoli) cells sit outside in the scrotal dermis",
+        "Both Sertoli and Leydig cells reside exclusively inside the prostate gland and secrete prostatic fluid into the urethra",
+        "Sustentacular (Sertoli) cells divide meiotically into mature spermatozoa, while interstitial (Leydig) cells form the fibrous tunica albuginea",
+        "Sustentacular (Sertoli) cells reside inside the seminiferous tubules supporting developing germ cells and forming tight junctions of the blood-testis barrier, whereas endocrine interstitial (Leydig) cells sit in the connective tissue between tubules producing testosterone"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This reverses the intratubular versus extratubular compartments of Sertoli and Leydig cells, and Sertoli cells sit inside seminiferous tubules rather than in scrotal skin.",
+        "Both cell types belong to the testis parenchyma rather than the prostate gland.",
+        "Spermatogonia (germ cells)—not somatic Sertoli support cells—undergo meiosis to form spermatozoa, and fibroblasts produce the fibrous tunica albuginea.",
+        "Inside the seminiferous tubule epithelium, tall columnar sustentacular (Sertoli) cells nourish developing sperm and link via tight junctions to create the protective blood-testis barrier; outside the tubules in the adjacent interstitial spaces, clusters of endocrine interstitial (Leydig) cells synthesize and secrete testosterone into surrounding capillaries."
+      ],
+      "foundation_to_review": "Testicular microcompartments: inside seminiferous tubules = germ cells + sustentacular (Sertoli) cells (nourishment + blood-testis barrier); outside tubules in interstitium = interstitial (Leydig) cells (testosterone synthesis).",
+      "common_misconception": "Reversing the locations and roles of Sertoli (intratubular support/barrier) and Leydig (interstitial testosterone) cells.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gonadal_endocrine_histology|sertoli_intratubular_blood_testis_barrier_vs_leydig_interstitial_testosterone|sertoli_leydig_compartment_swap|testis_microanatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 170,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000171",
+    "remaining_outcomes": [
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Unit VIII depth pass: cranial nerves I to XII individual modalities and foramina, spinal nerve plexuses (cervical, brachial, lumbar, sacral), autonomic sympathetic vs parasympathetic gross layout, diencephalon, basal nuclei, cerebellum, and limbic system",
+      "Units IX and X depth pass: stratified and transitional epithelial subtypes, histological comparison of elastic arteries vs muscular arteries vs arterioles vs veins, skeletal muscle sarcomere bands (A, I, H, Z, M) and triad architecture, and peripheral nerve connective tissue sheaths (endoneurium, perineurium, epineurium)"
+    ],
+    "blocked_items": []
+  }
+}

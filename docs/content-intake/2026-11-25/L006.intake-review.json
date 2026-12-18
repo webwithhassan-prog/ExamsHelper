@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Qualified temperature, Q10 and recovery assumptions",
+    "Corrected enzyme-concentration versus finite-yield distinction",
+    "Replaced inaccurate glucokinase hyperbolic model with hypothetical enzymes",
+    "Removed cyanide and broad heavy-metal irreversible examples; revised Q023",
+    "Rebuilt practice from corrected structured exercises",
+    "Updated flashcards, revision sheet and Roman Urdu temperature explanation"
+  ],
+  "numerical_checks_passed": 12,
+  "remaining": [
+    "Confirm exact official Unit 6 PDF page locator; official PDF opened but locator lookup timed out.",
+    "T1 and supplemental ED1 checked; submitted T2 returned a browser challenge and remains unverified.",
+    "Academic review pending for all distractors, cofactor terminology, zymogen activation, inhibitor examples and remaining summary consistency.",
+    "Roman Urdu requires qualified language review."
+  ],
+  "live_database_changed": false
+}

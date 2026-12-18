@@ -1,0 +1,363 @@
+{
+  "question_count": 50,
+  "lesson_count": 6,
+  "total_drafts": 270,
+  "edited_items": 12,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000232",
+      "field": "stem",
+      "before": "In the brachial plexus, each trunk splits into an anterior division and a posterior division that cleanly separate upper-limb functional compartments. Which grouping correctly pairs the divisions, cords, five terminal nerves, and primary upper-limb actions?",
+      "after": "In the brachial plexus, each trunk splits into an anterior division and a posterior division that predominantly organize upper-limb functional compartments. Which grouping correctly pairs the divisions, cords, five terminal nerves, and primary upper-limb actions?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "stem",
+      "before": "The sciatic nerve is the largest peripheral nerve in the human body and the principal trunk of the sacral plexus. Which anatomical description accurately traces its root origins, pelvic exit, thigh compartment, and bifurcation near the knee?",
+      "after": "The sciatic nerve is the largest peripheral nerve in the human body and the principal trunk of the sacral plexus. Which anatomical description accurately traces its root origins, pelvic exit, thigh compartment, and division into terminal components?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "options",
+      "before": [
+        "Arises from L1–L2, exits through the obturator foramen, innervates the medial thigh adductors, and divides into femoral and saphenous nerves",
+        "Arises from T12–L3, exits beneath the inguinal ligament, innervates the anterior quadriceps, and divides into superior and inferior gluteal nerves",
+        "Arises strictly from S2–S4, remains inside the perineal floor to innervate the external anal sphincter, and never enters the thigh",
+        "Arises from L4–S3, exits the pelvis through the greater sciatic foramen (typically inferior to piriformis), innervates the posterior thigh hamstrings, and divides near the superior popliteal fossa into the tibial and common fibular (peroneal) nerves"
+      ],
+      "after": [
+        "Arises from L1–L2, exits through the obturator foramen, innervates the medial thigh adductors, and divides into femoral and saphenous nerves",
+        "Arises from T12–L3, exits beneath the inguinal ligament, innervates the anterior quadriceps, and divides into superior and inferior gluteal nerves",
+        "Arises strictly from S2–S4, remains inside the perineal floor to innervate the external anal sphincter, and never enters the thigh",
+        "Arises from L4–S3, exits the pelvis through the greater sciatic foramen (typically inferior to piriformis), innervates the posterior thigh hamstrings, and divides at a variable level, commonly near the upper popliteal fossa into the tibial and common fibular (peroneal) nerves"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "option_explanations",
+      "before": [
+        "L1–L2 form upper lumbar branches (ilioinguinal/genitofemoral), the obturator foramen transmits the obturator nerve, and femoral/saphenous nerves belong to the anterior thigh.",
+        "The femoral nerve passes beneath the inguinal ligament to supply quadriceps, while the superior and inferior gluteal nerves are separate sacral plexus branches to gluteal muscles.",
+        "S2–S4 forming a perineal nerve supplying external anal and urethral sphincters describes the pudendal nerve, not the sciatic nerve.",
+        "Formed by L4–S3 ventral rami (two bundled trunks—tibial and common fibular—wrapped in one epineurial sheath), the sciatic nerve leaves the pelvis via the greater sciatic foramen (usually inferior to piriformis), descends the posterior thigh supplying the hamstrings, and splits proximal to the popliteal fossa into the tibial nerve and common fibular nerve."
+      ],
+      "after": [
+        "L1–L2 form upper lumbar branches (ilioinguinal/genitofemoral), the obturator foramen transmits the obturator nerve, and femoral/saphenous nerves belong to the anterior thigh.",
+        "The femoral nerve passes beneath the inguinal ligament to supply quadriceps, while the superior and inferior gluteal nerves are separate sacral plexus branches to gluteal muscles.",
+        "S2–S4 forming a perineal nerve supplying external anal and urethral sphincters describes the pudendal nerve, not the sciatic nerve.",
+        "The sciatic nerve usually exits below piriformis and supplies the posterior thigh. Tibial and common fibular components may separate at different levels, including higher in the pelvis or thigh."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "foundation_to_review",
+      "before": "Sciatic nerve (L4–S3, sacral plexus): exits greater sciatic foramen below piriformis → posterior thigh (hamstrings) → splits above popliteal fossa into tibial nerve + common fibular (peroneal) nerve. Contrast with pudendal nerve (S2–S4, perineum).",
+      "after": "Sciatic nerve: L4-S3, usually below piriformis, posterior thigh supply, tibial/common fibular division at a variable level."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "field": "options",
+      "before": [
+        "Duodenum: abundant Peyer patches; jejunum: dense submucosal Brunner glands; ileum: complete absence of intestinal villi",
+        "Duodenum: stratified squamous epithelium; jejunum: gastric parietal glands; ileum: dense submucosal Brunner glands",
+        "Duodenum: mucous-secreting Brunner glands in the submucosa; jejunum: prominent plicae circulares and tall villi with scant Brunner glands or Peyer patches; ileum: large aggregated lymphoid nodules (Peyer patches) in the lamina propria/submucosa",
+        "Duodenum, jejunum, and ileum have identical submucosa and lymphoid architecture and can only be separated by gross length"
+      ],
+      "after": [
+        "Duodenum: abundant Peyer patches; jejunum: dense submucosal Brunner glands; ileum: complete absence of intestinal villi",
+        "Duodenum: stratified squamous epithelium; jejunum: gastric parietal glands; ileum: dense submucosal Brunner glands",
+        "Duodenum: mucous-secreting Brunner glands in the submucosa; jejunum: prominent plicae circulares and tall villi with no Brunner glands and less prominent aggregated lymphoid tissue; ileum: large aggregated lymphoid nodules (Peyer patches) in the lamina propria/submucosa",
+        "Duodenum, jejunum, and ileum have identical submucosa and lymphoid architecture and can only be separated by gross length"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "field": "option_explanations",
+      "before": [
+        "This shifts the diagnostic features to the wrong segments: Brunner glands identify the duodenum (not jejunum), Peyer patches identify the ileum (not duodenum), and the ileum still retains villi.",
+        "Stratified squamous epithelium identifies the esophagus (not duodenum) and gastric glands belong to the stomach.",
+        "Regional small-bowel histology matches local function: the duodenum uniquely packs alkaline mucus-secreting Brunner glands into its submucosa to neutralize acidic chyme from the stomach; the jejunum maximizes absorption with tall plicae circulares and long villi while lacking abundant Brunner glands or large Peyer patches; the distal ileum houses prominent aggregated lymphoid follicles (Peyer patches) guarding against ascending colonic flora.",
+        "Submucosal Brunner glands (duodenum) and prominent aggregated Peyer patches (ileum) make the three small-bowel segments classic textbook microscopy differentials."
+      ],
+      "after": [
+        "This shifts the diagnostic features to the wrong segments: Brunner glands identify the duodenum (not jejunum), Peyer patches identify the ileum (not duodenum), and the ileum still retains villi.",
+        "Stratified squamous epithelium identifies the esophagus (not duodenum) and gastric glands belong to the stomach.",
+        "Brunner glands characterize duodenal submucosa. Jejunum lacks Brunner glands; prominent aggregated lymphoid tissue favors ileum. Use several features together and account for section orientation.",
+        "Submucosal Brunner glands (duodenum) and prominent aggregated Peyer patches (ileum) make the three small-bowel segments classic textbook microscopy differentials."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "field": "foundation_to_review",
+      "before": "Small-intestine microscopy differentials (all have villi): Duodenum = submucosal Brunner glands; Jejunum = tall plicae/villi, few Brunner glands or Peyer patches; Ileum = prominent aggregated Peyer patches.",
+      "after": "Duodenum: submucosal Brunner glands. Jejunum: prominent folds and villi, no Brunner glands. Ileum: prominent Peyer patches; lymphoid tissue is not exclusive to ileum."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000240",
+      "field": "stem",
+      "before": "Small-intestinal epithelium renews rapidly every 3 to 5 days from crypt stem cells and differentiates into specialized lineages with distinct defensive and absorptive tasks. Which pairing accurately matches Paneth cells and M (microfold) cells with their microscopic location and primary function?",
+      "after": "Small-intestinal crypt stem cells produce lineages with different lifespans. Which pairing matches Paneth and microfold M cells with their locations and functions?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000249",
+      "field": "stem",
+      "before": "Both divisions of the autonomic nervous system use a two-neuron efferent chain from the CNS to smooth muscle, cardiac muscle, or glands, yet their gross anatomical architectures differ sharply. Which comparison accurately contrasts the sympathetic and parasympathetic divisions?",
+      "after": "Typical autonomic pathways use a two-neuron efferent chain from the CNS to smooth muscle, cardiac muscle, or glands, yet their gross anatomical architectures differ sharply. Which comparison accurately contrasts the sympathetic and parasympathetic divisions?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000249",
+      "field": "foundation_to_review",
+      "before": "ANS gross layout: Sympathetic = thoracolumbar (T1–L2), paravertebral/prevertebral ganglia, short pre / long post; Parasympathetic = craniosacral (CN III, VII, IX, X + S2–S4), terminal/intramural ganglia, long pre / short post.",
+      "after": "ANS gross layout: Sympathetic = thoracolumbar (T1–L2), paravertebral/prevertebral ganglia, short pre / long post; Parasympathetic = craniosacral (CN III, VII, IX, X + S2–S4), terminal/intramural ganglia, long pre / short post. Fiber-length patterns are generalizations; the adrenal medulla is an exception to the ordinary two-neuron efferent chain."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000251",
+      "field": "stem",
+      "before": "In gross autonomic anatomy, nerves named 'splanchnic' carry visceral fibers to abdominal and pelvic organs, yet not all splanchnic nerves belong to the same autonomic division. Which statement accurately distinguishes thoracic/lumbar splanchnic nerves from pelvic splanchnic nerves?",
+      "after": "In gross autonomic anatomy, nerves named 'splanchnic' carry visceral fibers to abdominal and pelvic organs, yet not all splanchnic nerves belong to the same autonomic division. Which statement accurately distinguishes abdominopelvic thoracic (greater, lesser, least) and lumbar splanchnic nerves from pelvic splanchnic nerves?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000252",
+      "field": "stem",
+      "before": "Surrounding the narrow midline third ventricle deep inside the forebrain sits the diencephalon, composed of three major anatomical regions. Which statement accurately matches the thalamus, hypothalamus, and epithalamus with their primary roles?",
+      "after": "Surrounding the narrow midline third ventricle deep inside the forebrain sits the diencephalon, including the thalamus, hypothalamus, epithalamus and subthalamus. Which statement accurately matches the thalamus, hypothalamus, and epithalamus with their primary roles?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000252",
+      "field": "options",
+      "before": [
+        "Thalamus is the primary sensory relay and sorting gateway to the cerebral cortex (for all senses except olfaction); hypothalamus regulates autonomic, endocrine, thermal, and fluid homeostasis; epithalamus forms the posterior roof housing the pineal gland",
+        "Hypothalamus relays all visual and auditory pathways directly to the spinal cord; thalamus secretes melatonin; epithalamus controls voluntary skeletal muscle strength",
+        "Thalamus lies inferior to the pons; hypothalamus forms the outer gray fold of the occipital lobe; epithalamus consists exclusively of the corpus callosum",
+        "All three diencephalic structures belong to the brainstem and generate primary respiratory rhythm"
+      ],
+      "after": [
+        "Thalamus relays most sensory information to cortex, with initial olfactory pathways bypassing it; hypothalamus regulates homeostasis; epithalamus includes pineal and habenular structures",
+        "Hypothalamus relays all visual and auditory pathways directly to the spinal cord; thalamus secretes melatonin; epithalamus controls voluntary skeletal muscle strength",
+        "Thalamus lies inferior to the pons; hypothalamus forms the outer gray fold of the occipital lobe; epithalamus consists exclusively of the corpus callosum",
+        "All three diencephalic structures belong to the brainstem and generate primary respiratory rhythm"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000252",
+      "field": "option_explanations",
+      "before": [
+        "The egg-shaped paired thalami form roughly 80 percent of the diencephalon and relay/edit ascending sensory pathways (except direct olfactory input) to the cortex; the inferior hypothalamus forms the floor/lower walls of the third ventricle governing homeostasis, circadian rhythm, autonomic drive, and pituitary control; the superior-posterior epithalamus houses the pineal gland and third-ventricle choroid plexus.",
+        "Melatonin is secreted by the pineal gland inside the epithalamus (not the thalamus), and voluntary skeletal muscle drive originates in cortical motor pathways.",
+        "The diencephalon sits superior to the midbrain—not inferior to the pons—and the corpus callosum is a cerebral commissure rather than the epithalamus.",
+        "The diencephalon is part of the forebrain superior to the brainstem, while basic respiratory rhythmogenesis resides in the pons and medulla."
+      ],
+      "after": [
+        "The diencephalon also includes the subthalamus. Initial olfactory cortical input bypasses a thalamic relay, but later olfactory processing has thalamic connections.",
+        "Melatonin is secreted by the pineal gland inside the epithalamus (not the thalamus), and voluntary skeletal muscle drive originates in cortical motor pathways.",
+        "The diencephalon sits superior to the midbrain—not inferior to the pons—and the corpus callosum is a cerebral commissure rather than the epithalamus.",
+        "The diencephalon is part of the forebrain superior to the brainstem, while basic respiratory rhythmogenesis resides in the pons and medulla."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000252",
+      "field": "foundation_to_review",
+      "before": "Diencephalon (walls/floor/roof of 3rd ventricle): Thalamus = cortical sensory relay (except olfaction); Hypothalamus = visceral/endocrine/homeostatic master hub; Epithalamus = pineal gland + choroid plexus.",
+      "after": "Diencephalon includes thalamus, hypothalamus, epithalamus and subthalamus. Epithalamus includes pineal and habenular structures; avoid defining it solely by choroid plexus."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000258",
+      "field": "stem",
+      "before": "Central nervous system neurons are shielded from bloodborne toxins and rapid plasma ion shifts by the blood-brain barrier (BBB). Which anatomical triad forms the BBB, and why do specialized midline circumventricular organs (such as the hypothalamic median eminence and medullary area postrema) have fenestrated capillaries lacking a tight BBB?",
+      "after": "Which description identifies the principal cellular blood-brain barrier and explains the specialized capillaries of circumventricular organs?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000258",
+      "field": "options",
+      "before": [
+        "Sinusoidal capillaries, oligodendrocyte myelin sheaths, and bony skull plates; circumventricular organs lack a BBB solely due to developmental trauma",
+        "Continuous brain capillary endothelium linked by tight junctions, a thick continuous basement membrane, and perivascular astrocyte end-feet; circumventricular organs use fenestrated capillaries so the brain can directly sample circulating hormones, osmolarity, or bloodborne toxins",
+        "Cranial dura mater, arachnoid granulations, and microglial cells; circumventricular organs allow whole red blood cells to flood the ventricles continuously",
+        "Stratified squamous epithelium, collagen tendons, and Schwann cells; circumventricular organs prevent water from entering the hypothalamus"
+      ],
+      "after": [
+        "Sinusoidal capillaries, oligodendrocyte myelin sheaths, and bony skull plates; circumventricular organs lack a BBB solely due to developmental trauma",
+        "Brain endothelial tight junctions and regulated transport form the principal barrier, supported by basement membrane, pericytes and astrocytes; specialized circumventricular capillaries permit sensing or secretion",
+        "Cranial dura mater, arachnoid granulations, and microglial cells; circumventricular organs allow whole red blood cells to flood the ventricles continuously",
+        "Stratified squamous epithelium, collagen tendons, and Schwann cells; circumventricular organs prevent water from entering the hypothalamus"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000258",
+      "field": "option_explanations",
+      "before": [
+        "Brain capillaries are continuous (NOT wide-gap sinusoidal), oligodendrocytes form myelin rather than capillary perivascular cuffs, and circumventricular fenestrations are normal physiological windows rather than trauma.",
+        "The BBB restricts paracellular leakage using non-fenestrated continuous capillary endothelial cells sealed by extensive tight junctions, supported by a thick basal lamina and surrounding astrocyte perivascular foot processes; conversely, circumventricular organs (e.g., area postrema vomiting center, posterior pituitary, median eminence) intentionally possess fenestrated capillaries so neurons can monitor blood composition or release neurohormones directly into blood.",
+        "Dura mater and arachnoid granulations are external meningeal/CSF structures rather than the microscopic capillary-level BBB, and red blood cells do not normally enter CSF ventricles.",
+        "Stratified squamous epithelium and Schwann cells do not exist inside the brain parenchyma."
+      ],
+      "after": [
+        "Brain capillaries are continuous (NOT wide-gap sinusoidal), oligodendrocytes form myelin rather than capillary perivascular cuffs, and circumventricular fenestrations are normal physiological windows rather than trauma.",
+        "The endothelial barrier functions within a neurovascular unit. Pericytes and astrocytes support it; basement membrane thickness alone does not define it. Circumventricular organs have specialized local barriers and blood interfaces.",
+        "Dura mater and arachnoid granulations are external meningeal/CSF structures rather than the microscopic capillary-level BBB, and red blood cells do not normally enter CSF ventricles.",
+        "Stratified squamous epithelium and Schwann cells do not exist inside the brain parenchyma."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000258",
+      "field": "foundation_to_review",
+      "before": "Blood-brain barrier = continuous capillary tight junctions + thick basement membrane + astrocyte perivascular foot processes. Circumventricular organs (e.g., area postrema, median eminence, neurohypophysis) lack tight BBB to sense blood signals/secrete hormones.",
+      "after": "BBB: specialized endothelium with tight junctions and regulated transport, supported by pericytes, basement membrane and astrocytes. Circumventricular organs have specialized interfaces, not unrestricted access to the whole brain."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000259",
+      "field": "stem",
+      "before": "Supportive neuroglial cells outnumber neurons in nervous tissue and differ between the central nervous system (CNS) and peripheral nervous system (PNS). Which comparison accurately distinguishes CNS myelinating glia and resident CNS phagocytes from PNS myelinating glia?",
+      "after": "Neuroglial populations vary by region and differ between the central nervous system (CNS) and peripheral nervous system (PNS). Which comparison accurately distinguishes CNS myelinating glia and resident CNS phagocytes from PNS myelinating glia?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000262",
+      "field": "options",
+      "before": [
+        "Intramembranous ossification replaces a hyaline cartilage model to form the femur and humerus, whereas endochondral ossification forms flat cranial vault bones directly from fibrous membranes",
+        "Intramembranous ossification forms bone directly within mesenchymal fibrous connective tissue (producing flat skull bones, mandible, and clavicles), whereas endochondral ossification progressively replaces a hyaline cartilage template (producing most axial and limb long bones)",
+        "Both pathways convert adult elastic cartilage directly into bone marrow after puberty",
+        "Endochondral ossification occurs strictly in the cranial sutures, whereas intramembranous ossification occurs strictly inside synovial joint cavities"
+      ],
+      "after": [
+        "Intramembranous ossification replaces a hyaline cartilage model to form the femur and humerus, whereas endochondral ossification forms flat cranial vault bones directly from fibrous membranes",
+        "Intramembranous ossification forms bone directly in mesenchyme; endochondral ossification replaces a cartilage model. Many cranial vault regions are intramembranous, while long bones are predominantly endochondral",
+        "Both pathways convert adult elastic cartilage directly into bone marrow after puberty",
+        "Endochondral ossification occurs strictly in the cranial sutures, whereas intramembranous ossification occurs strictly inside synovial joint cavities"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000262",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the developmental templates and bone examples of the two ossification modes.",
+        "In intramembranous ossification, mesenchymal cells differentiate directly into osteoblasts inside fibrous connective tissue sheets without a cartilage precursor—forming the flat bones of the skull vault, facial bones/mandible, and clavicles; in endochondral ossification, a miniature hyaline cartilage model is gradually replaced from primary (diaphyseal) and secondary (epiphyseal) ossification centers to form virtually all bones below the skull base (such as femur, tibia, vertebrae, and pelvis).",
+        "Elastic cartilage (ear, epiglottis) does not normally ossify into bone, and bone development begins in early embryonic/fetal life rather than after puberty.",
+        "Synovial joint cavities remain fluid-filled and lined by hyaline articular cartilage rather than ossifying."
+      ],
+      "after": [
+        "This reverses the developmental templates and bone examples of the two ossification modes.",
+        "Some bones, including the clavicle and mandible, have contributions from both processes. Avoid treating a named bone as exclusively one pathway in every region.",
+        "Elastic cartilage (ear, epiglottis) does not normally ossify into bone, and bone development begins in early embryonic/fetal life rather than after puberty.",
+        "Synovial joint cavities remain fluid-filled and lined by hyaline articular cartilage rather than ossifying."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000262",
+      "field": "foundation_to_review",
+      "before": "Bone formation: Intramembranous = direct mesenchymal membrane → bone (flat skull vault bones, facial bones, clavicles); Endochondral = hyaline cartilage model → bone (limb long bones, vertebrae, ribs, skull base).",
+      "after": "Intramembranous: direct bone formation in mesenchyme. Endochondral: replacement of a cartilage template. Individual bones can have mixed developmental contributions."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000265",
+      "field": "options",
+      "before": [
+        "Cartilage thickens into continuous bony tubes in terminal bronchioles while smooth muscle disappears completely from all bronchioles",
+        "Goblet cells multiply into thick sheets inside respiratory bronchioles while cilia vanish in the primary bronchi so mucus pools freely inside alveoli",
+        "Hyaline cartilage C-rings become irregular cartilage plates in bronchi and vanish in bronchioles; goblet cells disappear before cilia disappear (preventing mucus drowning of alveoli); and dome-shaped club (Clara) cells appear in terminal/respiratory bronchioles as epithelium thins from pseudostratified columnar to simple cuboidal",
+        "Simple squamous epithelium lines the trachea and gradually thickens into keratinized stratified squamous epithelium inside alveolar ducts"
+      ],
+      "after": [
+        "Cartilage thickens into continuous bony tubes in terminal bronchioles while smooth muscle disappears completely from all bronchioles",
+        "Goblet cells multiply into thick sheets inside respiratory bronchioles while cilia vanish in the primary bronchi so mucus pools freely inside alveoli",
+        "Tracheal cartilage rings become bronchial plates and are absent in bronchioles; distal epithelium becomes lower, with fewer goblet cells and increasing club-cell prominence",
+        "Simple squamous epithelium lines the trachea and gradually thickens into keratinized stratified squamous epithelium inside alveolar ducts"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000265",
+      "field": "option_explanations",
+      "before": [
+        "Cartilage vanishes in bronchioles while smooth muscle becomes the predominant wall component regulating airflow resistance.",
+        "If goblet cells persisted distal to ciliated cells, mucus would accumulate in alveoli without mucociliary clearance.",
+        "Histological airway progression matches physiological safety: tracheal C-rings become irregular hyaline cartilage plates in bronchi and disappear entirely in bronchioles (where relative smooth muscle peaks); critically, mucus-producing goblet cells disappear proximal to terminal bronchioles while cilia persist slightly farther down so no mucus is secreted without cilia to sweep it upward, and non-ciliated club (Clara) cells emerge to secrete protective surfactant-like proteins and detoxify inhaled agents as epithelium thins to simple cuboidal.",
+        "This completely reverses the epithelial thinning gradient from pseudostratified columnar (trachea) down to simple squamous (alveoli)."
+      ],
+      "after": [
+        "Cartilage vanishes in bronchioles while smooth muscle becomes the predominant wall component regulating airflow resistance.",
+        "If goblet cells persisted distal to ciliated cells, mucus would accumulate in alveoli without mucociliary clearance.",
+        "In normal distal conducting airways, club cells become prominent and cilia persist into smaller airways. Goblet-cell distribution varies with level and disease; avoid claiming a universal protective cutoff or absence of all distal mucus.",
+        "This completely reverses the epithelial thinning gradient from pseudostratified columnar (trachea) down to simple squamous (alveoli)."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000265",
+      "field": "foundation_to_review",
+      "before": "Airway microscopy gradient: Trachea (C-rings, PSCC + goblet) → Bronchi (cartilage plates, spiral smooth muscle) → Bronchioles (no cartilage, prominent smooth muscle, goblet cells vanish BEFORE cilia) → Terminal/respiratory bronchioles (simple cuboidal + club/Clara cells) → Alveoli (simple squamous).",
+      "after": "Airway gradient: tracheal rings, bronchial plates, no bronchiolar cartilage; lower distal epithelium with club cells and variable ciliation. Pathology can alter goblet-cell distribution."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000269",
+      "field": "foundation_to_review",
+      "before": "Glomerular filtration barrier (blood → Bowman space): fenestrated endothelium → fused glomerular basement membrane → podocyte pedicels/slit diaphragms. JGA = macula densa (distal tubule NaCl sensor) + juxtaglomerular granular cells (afferent arteriole renin).",
+      "after": "Glomerular filtration barrier (blood → Bowman space): fenestrated endothelium → fused glomerular basement membrane → podocyte pedicels/slit diaphragms. JGA = macula densa (distal tubule NaCl sensor) + juxtaglomerular granular cells (afferent arteriole renin). The JGA also includes extraglomerular mesangial cells; the two listed populations are not an exhaustive inventory."
+    }
+  ],
+  "existing_catalog_mappings": 7,
+  "proposed_lesson_links": 50,
+  "total_missing_live_mapping": 196,
+  "exact_prior_stem_duplicates": [],
+  "exact_database_stem_duplicates": [],
+  "concept_overlap_candidates": {
+    "231": [
+      181
+    ],
+    "235": [
+      182
+    ],
+    "236": [
+      182
+    ],
+    "246": [
+      175
+    ],
+    "247": [
+      179
+    ],
+    "248": [
+      176
+    ],
+    "249": [
+      183,
+      184
+    ],
+    "252": [
+      171
+    ],
+    "253": [
+      172
+    ],
+    "254": [
+      173
+    ],
+    "255": [
+      174
+    ],
+    "259": [
+      187
+    ],
+    "260": [
+      193
+    ],
+    "261": [
+      194
+    ]
+  },
+  "global_semantic_deduplication_verified": false,
+  "archive_sha256": "a58df0f6a18aa8186f9eae4fbe12f721420a59650d52a444f7cbb1f789f8f846",
+  "member_sha256": {
+    "README.md": "3054e6283cc9db3bd9ae99dd898190e09edfa4d8c0330fdbd7d426e37b7d5058",
+    "manifest.json": "06a62fe854017fb116e7ff9f4bdb145d94ddb36f26d35bb2a68339f8acc3c4bf",
+    "lessons/L01_regional_topographical_spaces.md": "30c93bb23f977912a0ba1cc3ffced2b7b4f4e4679cf4e45e4abd6cb9289acd75",
+    "lessons/L02_peripheral_nerve_plexuses.md": "210b2005a4ba78ac8ce0fc531214ab95319bd44bb23b66c2bd76ea4b0831585a",
+    "lessons/L03_gi_and_cutaneous_microscopy.md": "2ed049892cfe35190a32145be0d9fe33e90911ce69ba9b1d39f3b12cd707b4ae",
+    "lessons/L04_cranial_nerves_and_autonomic_layout.md": "05ce8fe3a1bf3ac34d03ca88d81452711897384645008499d3d92dbc758a3846",
+    "lessons/L05_brain_subregions_tracts_and_neuroglia.md": "620d8d29036050a0c5b2f49d4bb6f10952d5cb84001b1515a1e3bb0afb674e6e",
+    "lessons/L06_specialized_organ_and_musculoskeletal_histology.md": "8888db1f6a59c50f8a8df3df267470940c9e8ba91a3a1c09d29304d8b8ff43d6",
+    "lessons/lesson_mapping.json": "a3e47d6f77c0639ba7de7f6f994185fa0567e164121e389fe894da3001627b39",
+    "questions/LOCAL-UHS-006__batch_10__Q000221-Q000245.json": "e9953a81033e7751e869a6b689a91057b0fe437b276b71c332272e2bd7857d57",
+    "questions/LOCAL-UHS-006__batch_11__Q000246-Q000270.json": "23d41e26fcd217022df9ad71022081f36028a2532d7c210e5f0623cb07682452",
+    "sources/source_registry.json": "664f3618f985cce66be4ccdbace522c4c98a3246262bfef45c73aa66696600be"
+  },
+  "database_writes": 0
+}

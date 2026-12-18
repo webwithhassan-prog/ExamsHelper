@@ -1,0 +1,103 @@
+{
+  "item_count": 25,
+  "edited_items": 4,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000232",
+      "field": "stem",
+      "before": "In the brachial plexus, each trunk splits into an anterior division and a posterior division that cleanly separate upper-limb functional compartments. Which grouping correctly pairs the divisions, cords, five terminal nerves, and primary upper-limb actions?",
+      "after": "In the brachial plexus, each trunk splits into an anterior division and a posterior division that predominantly organize upper-limb functional compartments. Which grouping correctly pairs the divisions, cords, five terminal nerves, and primary upper-limb actions?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "stem",
+      "before": "The sciatic nerve is the largest peripheral nerve in the human body and the principal trunk of the sacral plexus. Which anatomical description accurately traces its root origins, pelvic exit, thigh compartment, and bifurcation near the knee?",
+      "after": "The sciatic nerve is the largest peripheral nerve in the human body and the principal trunk of the sacral plexus. Which anatomical description accurately traces its root origins, pelvic exit, thigh compartment, and division into terminal components?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "options",
+      "before": [
+        "Arises from L1–L2, exits through the obturator foramen, innervates the medial thigh adductors, and divides into femoral and saphenous nerves",
+        "Arises from T12–L3, exits beneath the inguinal ligament, innervates the anterior quadriceps, and divides into superior and inferior gluteal nerves",
+        "Arises strictly from S2–S4, remains inside the perineal floor to innervate the external anal sphincter, and never enters the thigh",
+        "Arises from L4–S3, exits the pelvis through the greater sciatic foramen (typically inferior to piriformis), innervates the posterior thigh hamstrings, and divides near the superior popliteal fossa into the tibial and common fibular (peroneal) nerves"
+      ],
+      "after": [
+        "Arises from L1–L2, exits through the obturator foramen, innervates the medial thigh adductors, and divides into femoral and saphenous nerves",
+        "Arises from T12–L3, exits beneath the inguinal ligament, innervates the anterior quadriceps, and divides into superior and inferior gluteal nerves",
+        "Arises strictly from S2–S4, remains inside the perineal floor to innervate the external anal sphincter, and never enters the thigh",
+        "Arises from L4–S3, exits the pelvis through the greater sciatic foramen (typically inferior to piriformis), innervates the posterior thigh hamstrings, and divides at a variable level, commonly near the upper popliteal fossa into the tibial and common fibular (peroneal) nerves"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "option_explanations",
+      "before": [
+        "L1–L2 form upper lumbar branches (ilioinguinal/genitofemoral), the obturator foramen transmits the obturator nerve, and femoral/saphenous nerves belong to the anterior thigh.",
+        "The femoral nerve passes beneath the inguinal ligament to supply quadriceps, while the superior and inferior gluteal nerves are separate sacral plexus branches to gluteal muscles.",
+        "S2–S4 forming a perineal nerve supplying external anal and urethral sphincters describes the pudendal nerve, not the sciatic nerve.",
+        "Formed by L4–S3 ventral rami (two bundled trunks—tibial and common fibular—wrapped in one epineurial sheath), the sciatic nerve leaves the pelvis via the greater sciatic foramen (usually inferior to piriformis), descends the posterior thigh supplying the hamstrings, and splits proximal to the popliteal fossa into the tibial nerve and common fibular nerve."
+      ],
+      "after": [
+        "L1–L2 form upper lumbar branches (ilioinguinal/genitofemoral), the obturator foramen transmits the obturator nerve, and femoral/saphenous nerves belong to the anterior thigh.",
+        "The femoral nerve passes beneath the inguinal ligament to supply quadriceps, while the superior and inferior gluteal nerves are separate sacral plexus branches to gluteal muscles.",
+        "S2–S4 forming a perineal nerve supplying external anal and urethral sphincters describes the pudendal nerve, not the sciatic nerve.",
+        "The sciatic nerve usually exits below piriformis and supplies the posterior thigh. Tibial and common fibular components may separate at different levels, including higher in the pelvis or thigh."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000236",
+      "field": "foundation_to_review",
+      "before": "Sciatic nerve (L4–S3, sacral plexus): exits greater sciatic foramen below piriformis → posterior thigh (hamstrings) → splits above popliteal fossa into tibial nerve + common fibular (peroneal) nerve. Contrast with pudendal nerve (S2–S4, perineum).",
+      "after": "Sciatic nerve: L4-S3, usually below piriformis, posterior thigh supply, tibial/common fibular division at a variable level."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "field": "options",
+      "before": [
+        "Duodenum: abundant Peyer patches; jejunum: dense submucosal Brunner glands; ileum: complete absence of intestinal villi",
+        "Duodenum: stratified squamous epithelium; jejunum: gastric parietal glands; ileum: dense submucosal Brunner glands",
+        "Duodenum: mucous-secreting Brunner glands in the submucosa; jejunum: prominent plicae circulares and tall villi with scant Brunner glands or Peyer patches; ileum: large aggregated lymphoid nodules (Peyer patches) in the lamina propria/submucosa",
+        "Duodenum, jejunum, and ileum have identical submucosa and lymphoid architecture and can only be separated by gross length"
+      ],
+      "after": [
+        "Duodenum: abundant Peyer patches; jejunum: dense submucosal Brunner glands; ileum: complete absence of intestinal villi",
+        "Duodenum: stratified squamous epithelium; jejunum: gastric parietal glands; ileum: dense submucosal Brunner glands",
+        "Duodenum: mucous-secreting Brunner glands in the submucosa; jejunum: prominent plicae circulares and tall villi with no Brunner glands and less prominent aggregated lymphoid tissue; ileum: large aggregated lymphoid nodules (Peyer patches) in the lamina propria/submucosa",
+        "Duodenum, jejunum, and ileum have identical submucosa and lymphoid architecture and can only be separated by gross length"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "field": "option_explanations",
+      "before": [
+        "This shifts the diagnostic features to the wrong segments: Brunner glands identify the duodenum (not jejunum), Peyer patches identify the ileum (not duodenum), and the ileum still retains villi.",
+        "Stratified squamous epithelium identifies the esophagus (not duodenum) and gastric glands belong to the stomach.",
+        "Regional small-bowel histology matches local function: the duodenum uniquely packs alkaline mucus-secreting Brunner glands into its submucosa to neutralize acidic chyme from the stomach; the jejunum maximizes absorption with tall plicae circulares and long villi while lacking abundant Brunner glands or large Peyer patches; the distal ileum houses prominent aggregated lymphoid follicles (Peyer patches) guarding against ascending colonic flora.",
+        "Submucosal Brunner glands (duodenum) and prominent aggregated Peyer patches (ileum) make the three small-bowel segments classic textbook microscopy differentials."
+      ],
+      "after": [
+        "This shifts the diagnostic features to the wrong segments: Brunner glands identify the duodenum (not jejunum), Peyer patches identify the ileum (not duodenum), and the ileum still retains villi.",
+        "Stratified squamous epithelium identifies the esophagus (not duodenum) and gastric glands belong to the stomach.",
+        "Brunner glands characterize duodenal submucosa. Jejunum lacks Brunner glands; prominent aggregated lymphoid tissue favors ileum. Use several features together and account for section orientation.",
+        "Submucosal Brunner glands (duodenum) and prominent aggregated Peyer patches (ileum) make the three small-bowel segments classic textbook microscopy differentials."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000239",
+      "field": "foundation_to_review",
+      "before": "Small-intestine microscopy differentials (all have villi): Duodenum = submucosal Brunner glands; Jejunum = tall plicae/villi, few Brunner glands or Peyer patches; Ileum = prominent aggregated Peyer patches.",
+      "after": "Duodenum: submucosal Brunner glands. Jejunum: prominent folds and villi, no Brunner glands. Ileum: prominent Peyer patches; lymphoid tissue is not exclusive to ileum."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000240",
+      "field": "stem",
+      "before": "Small-intestinal epithelium renews rapidly every 3 to 5 days from crypt stem cells and differentiates into specialized lineages with distinct defensive and absorptive tasks. Which pairing accurately matches Paneth cells and M (microfold) cells with their microscopic location and primary function?",
+      "after": "Small-intestinal crypt stem cells produce lineages with different lifespans. Which pairing matches Paneth and microfold M cells with their locations and functions?"
+    }
+  ],
+  "mapped_count": 3,
+  "database_writes": 0,
+  "source_package": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270"
+}

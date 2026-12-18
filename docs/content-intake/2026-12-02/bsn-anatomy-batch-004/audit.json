@@ -1,0 +1,333 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "cc4af8a79618243c5bad6764724de45e71e49e918264b3057fd3765e221d3ee2",
+  "item_count": 25,
+  "edited_items": 14,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000071",
+      "field": "stem",
+      "before": "On a midsagittal cranial model, a student locates the pituitary gland (hypophysis) at the base of the brain. Which triad accurately identifies its protective bony depression, its superior connecting stalk, and the visual pathway crossing directly above it?",
+      "after": "On a midsagittal cranial model, a student locates the pituitary gland (hypophysis) at the base of the brain. Which triad accurately identifies its protective bony depression, its superior connecting stalk, and the visual pathway normally located superior to it?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000071",
+      "field": "option_explanations",
+      "before": [
+        "The ethmoid cribriform plate sits anteriorly in the floor of the anterior cranial fossa beneath the olfactory bulbs, and the cerebral aqueduct passes through the midbrain rather than attaching to the pituitary.",
+        "The temporal petrous ridge houses inner ear structures, the corpus callosum links the two cerebral hemispheres, and the trigeminal ganglion sits laterally in the middle cranial fossa.",
+        "The pituitary gland sits securely inside the hypophyseal fossa of the sphenoid bone's sella turcica, attaches superiorly to the hypothalamus via the infundibulum, and lies directly inferior to the optic chiasm (explaining why pituitary enlargement can compress crossing visual fibers).",
+        "The foramen magnum transmits the brainstem-to-spinal cord transition posteriorly, while the pineal gland projects posteriorly from the epithalamus rather than crossing above the pituitary."
+      ],
+      "after": [
+        "The ethmoid cribriform plate sits anteriorly in the floor of the anterior cranial fossa beneath the olfactory bulbs, and the cerebral aqueduct passes through the midbrain rather than attaching to the pituitary.",
+        "The temporal petrous ridge houses inner ear structures, the corpus callosum links the two cerebral hemispheres, and the trigeminal ganglion sits laterally in the middle cranial fossa.",
+        "The pituitary occupies the hypophyseal fossa in the sphenoid sella turcica and connects to the hypothalamus by the infundibulum. The optic chiasm lies superiorly, with positional variation; an enlarging pituitary mass can affect crossing visual fibers.",
+        "The foramen magnum transmits the brainstem-to-spinal cord transition posteriorly, while the pineal gland projects posteriorly from the epithalamus rather than crossing above the pituitary."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000072",
+      "field": "option_explanations",
+      "before": [
+        "The butterfly-shaped thyroid gland consists of right and left lateral lobes connected across the midline by a narrow isthmus draped anteriorly over the upper tracheal rings just inferior to the thyroid and cricoid cartilages of the larynx.",
+        "The thyroid lies anterior and lateral to the trachea and larynx—never posterior to the esophagus against the vertebral bodies.",
+        "The thymus—not the thyroid—occupies the anterior superior mediastinum behind the manubrium, and the thyroid is a bilobed midline organ rather than four separate nodules.",
+        "The lateral nasopharynx contains the auditory tube openings and pharyngeal lymphoid tissue rather than thyroid lobes."
+      ],
+      "after": [
+        "The butterfly-shaped thyroid gland consists of right and left lateral lobes connected across the midline by a narrow isthmus draped anteriorly over the upper tracheal rings just inferior to the thyroid and cricoid cartilages of the larynx.",
+        "In its usual position, the thyroid lies anterior and lateral to the upper trachea, rather than as the posterior spherical mass described.",
+        "The thymus—not the thyroid—occupies the anterior superior mediastinum behind the manubrium, and the thyroid is a bilobed midline organ rather than four separate nodules.",
+        "The lateral nasopharynx contains the auditory tube openings and pharyngeal lymphoid tissue rather than thyroid lobes."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000075",
+      "field": "option_explanations",
+      "before": [
+        "Roughly 99 percent of pancreatic tissue consists of ducted exocrine acini, among which scattered vascularized clusters—pancreatic islets (islets of Langerhans)—secrete hormones directly into blood; in the brain, the unpaired pineal gland projects posteriorly from the epithalamus at the posterior roof of the third ventricle.",
+        "Pancreatic islets are internal cellular clusters rather than an external fibrous sheath, and the sella turcica houses the pituitary gland rather than the pineal gland.",
+        "Exocrine pancreatic digestive enzymes—not endocrine islet hormones—travel through the main pancreatic duct into the duodenum, and the pineal gland lies superior to the midbrain rather than inferior to the pons.",
+        "Pancreatic islets are distributed throughout the pancreas (most densely in the tail) rather than inside the duodenum, and the posterior thyroid hosts the parathyroid glands."
+      ],
+      "after": [
+        "Pancreatic islets are endocrine cell clusters among predominantly exocrine pancreatic tissue. The pineal gland is an unpaired structure projecting posteriorly from the epithalamus near the roof of the third ventricle.",
+        "Pancreatic islets are internal cellular clusters rather than an external fibrous sheath, and the sella turcica houses the pituitary gland rather than the pineal gland.",
+        "Exocrine pancreatic digestive enzymes—not endocrine islet hormones—travel through the main pancreatic duct into the duodenum, and the pineal gland lies superior to the midbrain rather than inferior to the pons.",
+        "Pancreatic islets are distributed throughout the pancreas (most densely in the tail) rather than inside the duodenum, and the posterior thyroid hosts the parathyroid glands."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000076",
+      "field": "option_explanations",
+      "before": [
+        "The lateral sulcus bounds the temporal lobe inferiorly rather than dividing frontal from parietal, and the longitudinal fissure divides the entire right and left cerebral hemispheres along the midline.",
+        "The transverse cerebral fissure separates the cerebrum superiorly from the cerebellum inferiorly rather than dividing frontal and parietal lobes.",
+        "The central sulcus runs obliquely across the superolateral surface to divide the anterior frontal lobe (precentral gyrus) from the posterior parietal lobe (postcentral gyrus), while the deep lateral (Sylvian) sulcus separates the inferior temporal lobe from the frontal and parietal lobes above.",
+        "The parieto-occipital sulcus demarcates the posterior border between parietal and occipital lobes (best seen medially), and the central sulcus does not border the cerebellum."
+      ],
+      "after": [
+        "The lateral sulcus separates the temporal lobe below from the frontal and parietal lobes above. The longitudinal fissure separates the cerebral hemispheres; neither substitutes for the central sulcus between frontal and parietal lobes.",
+        "The transverse cerebral fissure separates the cerebrum superiorly from the cerebellum inferiorly rather than dividing frontal and parietal lobes.",
+        "The central sulcus runs obliquely across the superolateral surface to divide the anterior frontal lobe (precentral gyrus) from the posterior parietal lobe (postcentral gyrus), while the deep lateral (Sylvian) sulcus separates the inferior temporal lobe from the frontal and parietal lobes above.",
+        "The parieto-occipital sulcus demarcates the posterior border between parietal and occipital lobes (best seen medially), and the central sulcus does not border the cerebellum."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000079",
+      "field": "stem",
+      "before": "Cerebrospinal fluid produced by choroid plexuses cushions the brain and spinal cord along a continuous internal-to-external route. Which sequence accurately traces cerebrospinal fluid from the cerebral hemispheres to its reabsorption into dural venous blood?",
+      "after": "Which sequence describes the conventional ventricular-to-dural-venous pathway of cerebrospinal fluid starting in the lateral ventricles?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000079",
+      "field": "options",
+      "before": [
+        "Lateral ventricles → interventricular foramina → third ventricle → cerebral aqueduct → fourth ventricle → subarachnoid space → arachnoid granulations",
+        "Fourth ventricle → cerebral aqueduct → third ventricle → interventricular foramina → lateral ventricles → internal carotid arteries",
+        "Lateral ventricles → cerebral aqueduct → fourth ventricle → interventricular foramina → third ventricle → epidural venous plexus",
+        "Third ventricle → lateral ventricles → foramen magnum → cerebral aqueduct → fourth ventricle → thoracic lymphatic duct"
+      ],
+      "after": [
+        "Lateral ventricles → interventricular foramina → third ventricle → cerebral aqueduct → fourth ventricle → subarachnoid space → arachnoid granulations → dural venous sinuses",
+        "Fourth ventricle → cerebral aqueduct → third ventricle → interventricular foramina → lateral ventricles → internal carotid arteries",
+        "Lateral ventricles → cerebral aqueduct → fourth ventricle → interventricular foramina → third ventricle → epidural venous plexus",
+        "Third ventricle → lateral ventricles → foramen magnum → cerebral aqueduct → fourth ventricle → thoracic lymphatic duct"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000079",
+      "field": "option_explanations",
+      "before": [
+        "CSF flows from the paired lateral ventricles through the interventricular foramina (of Monro) into the midline third ventricle, descends through the midbrain cerebral aqueduct into the fourth ventricle, exits via median and lateral apertures into the subarachnoid space, and is reabsorbed into dural venous sinuses (notably superior sagittal sinus) via arachnoid granulations.",
+        "This completely reverses ventricular CSF flow from the fourth ventricle upward and erroneously routes CSF reabsorption into high-pressure arterial blood.",
+        "The interventricular foramina connect the lateral ventricles to the third ventricle (not fourth to third), and the cerebral aqueduct links the third ventricle to the fourth ventricle.",
+        "The lateral ventricles drain into—not from—the third ventricle, and the primary reabsorption route is via arachnoid granulations into dural venous sinuses rather than directly into the thoracic duct."
+      ],
+      "after": [
+        "CSF flows from the paired lateral ventricles through the interventricular foramina (of Monro) into the midline third ventricle, descends through the midbrain cerebral aqueduct into the fourth ventricle, exits via median and lateral apertures into the subarachnoid space, and is reabsorbed into dural venous sinuses (notably superior sagittal sinus) via arachnoid granulations.",
+        "This completely reverses ventricular CSF flow from the fourth ventricle upward and erroneously routes CSF reabsorption into high-pressure arterial blood.",
+        "The interventricular foramina connect the lateral ventricles to the third ventricle (not fourth to third), and the cerebral aqueduct links the third ventricle to the fourth ventricle.",
+        "This reverses the usual ventricular sequence and misplaces the aqueduct. The question asks specifically for the conventional route to dural venous sinuses; it does not claim that all CSF clearance occurs by that route."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000080",
+      "field": "option_explanations",
+      "before": [
+        "The adult spinal cord ends far superior to S5 (around L1–L2), and the subarachnoid space filled with CSF continues down to approximately the S2 vertebral level.",
+        "T6 is well above the adult termination level; entering the canal at thoracic levels risks direct mechanical injury to solid spinal cord tissue.",
+        "Because the vertebral column grows faster than the spinal cord during development, the adult cord tapers to the conus medullaris around the L1–L2 vertebral level; below L2, the dural sac continues to S2 as a CSF-filled lumbar cistern containing floating lumbosacral nerve roots (cauda equina) that tend to deflect away from a needle.",
+        "The cervical enlargement ends around C7–T1, not the entire spinal cord, and the filum terminale is a thin fibrous pia extension accompanied by numerous cauda equina nerve roots."
+      ],
+      "after": [
+        "The adult spinal cord ends far superior to S5 (around L1–L2), and the subarachnoid space filled with CSF continues down to approximately the S2 vertebral level.",
+        "T6 is well above the adult termination level; entering the canal at thoracic levels risks direct mechanical injury to solid spinal cord tissue.",
+        "In most adults, the conus medullaris lies around L1-L2. Below it, the lumbar cistern contains CSF and cauda equina roots within the dural sac, which extends approximately to S2. This explains the anatomical rationale for lower lumbar access, but level variation and procedural risks still require clinical assessment.",
+        "The cervical enlargement ends around C7–T1, not the entire spinal cord, and the filum terminale is a thin fibrous pia extension accompanied by numerous cauda equina nerve roots."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000080",
+      "field": "option_explanations",
+      "before": [
+        "The adult spinal cord ends far superior to S5 (around L1–L2), and the subarachnoid space filled with CSF continues down to approximately the S2 vertebral level.",
+        "T6 is well above the adult termination level; entering the canal at thoracic levels risks direct mechanical injury to solid spinal cord tissue.",
+        "In most adults, the conus medullaris lies around L1-L2. Below it, the lumbar cistern contains CSF and cauda equina roots within the dural sac, which extends approximately to S2. This explains the anatomical rationale for lower lumbar access, but level variation and procedural risks still require clinical assessment.",
+        "The cervical enlargement ends around C7–T1, not the entire spinal cord, and the filum terminale is a thin fibrous pia extension accompanied by numerous cauda equina nerve roots."
+      ],
+      "after": [
+        "The adult spinal cord ends far superior to S5 (around L1–L2), and the subarachnoid space filled with CSF continues down to approximately the S2 vertebral level.",
+        "T6 is well above the adult termination level; entering the canal at thoracic levels risks direct mechanical injury to solid spinal cord tissue.",
+        "In most adults, the conus medullaris lies around L1-L2. Below it, the lumbar cistern contains CSF and cauda equina roots within the dural sac, which extends approximately to S2. This explains the anatomical rationale for lower lumbar access, but level variation and procedural risks still require clinical assessment.",
+        "C7 is not the usual adult termination level of the spinal cord. Below the conus, the filum terminale is accompanied by cauda equina nerve roots rather than being the sole structure in the canal."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000081",
+      "field": "option_explanations",
+      "before": [
+        "Unlike the cerebral cortex, the spinal cord reverses tissue placement: gray matter sits centrally and myelinated white matter tracts sit peripherally; moreover, sensory ganglia belong to dorsal roots, not ventral roots.",
+        "Outer gray matter characterizes the cerebrum and cerebellum rather than the spinal cord, and dorsal and ventral roots have opposite sensory-versus-motor polarity.",
+        "Every spinal cord segment maintains inner gray matter surrounded by outer white matter funiculi, and dorsal roots are strictly afferent (sensory) with cell bodies in the dorsal root ganglion.",
+        "In the spinal cord, unmyelinated neuron cell bodies form the central butterfly/H-shaped gray matter (dorsal, lateral, and ventral horns) surrounded by outer myelinated white matter tracts; dorsal (posterior) roots carry sensory input via dorsal root ganglia, while ventral (anterior) roots carry motor output before both unite into a mixed spinal nerve."
+      ],
+      "after": [
+        "Unlike the cerebral cortex, the spinal cord reverses tissue placement: gray matter sits centrally and myelinated white matter tracts sit peripherally; moreover, sensory ganglia belong to dorsal roots, not ventral roots.",
+        "Outer gray matter characterizes the cerebrum and cerebellum rather than the spinal cord, and dorsal and ventral roots have opposite sensory-versus-motor polarity.",
+        "Every spinal cord segment maintains inner gray matter surrounded by outer white matter funiculi, and dorsal roots are strictly afferent (sensory) with cell bodies in the dorsal root ganglion.",
+        "Spinal gray matter contains neuronal cell bodies, dendrites, synapses, axons and glia; it is not simply a collection of unmyelinated cell bodies. It forms the central H-shaped region, surrounded by white matter rich in myelinated axons. Dorsal roots carry sensory input and ventral roots carry motor output."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000082",
+      "field": "foundation_to_review",
+      "before": "Of the 12 cranial nerves, the vagus nerve (CN X) is the primary cranial nerve extending into the thoracic and abdominal cavities, carrying roughly three-quarters of all parasympathetic outflow.",
+      "after": "The vagus (CN X) extends into the thorax and abdomen and carries parasympathetic and visceral sensory fibers. Its digestive distribution does not include the entire gastrointestinal tract."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000088",
+      "field": "option_explanations",
+      "before": [
+        "Tight junctions fuse adjacent apical membranes to restrict uncontrolled paracellular movement, spot-weld-like desmosomes tie intermediate filaments across neighboring cells to resist mechanical tearing, and connexon-built gap junctions open regulated pores allowing ions and small signaling molecules to pass directly between adjacent cytoplasms.",
+        "This swaps tight junctions and gap junctions, and goblet cells—not desmosomes—secrete luminal mucus.",
+        "Hemidesmosomes (not tight junctions) anchor basal epithelial membranes to the basement membrane, and gap junctions enable—rather than prevent—rapid electrical and chemical coupling.",
+        "All three are specialized transmembrane protein complexes joining lateral membranes of adjacent cells, not extracellular matrix collagen fibers."
+      ],
+      "after": [
+        "Tight-junction proteins create a selective barrier between adjacent cells. Desmosomes anchor intermediate-filament networks through membrane adhesion complexes, resisting mechanical stress. Gap-junction channels permit regulated exchange of ions and small molecules. These junctions do not fuse the cells into one continuous cell.",
+        "This swaps tight junctions and gap junctions, and goblet cells—not desmosomes—secrete luminal mucus.",
+        "Hemidesmosomes (not tight junctions) anchor basal epithelial membranes to the basement membrane, and gap junctions enable—rather than prevent—rapid electrical and chemical coupling.",
+        "All three are specialized transmembrane protein complexes joining lateral membranes of adjacent cells, not extracellular matrix collagen fibers."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000090",
+      "field": "option_explanations",
+      "before": [
+        "Blood arises embryologically from mesenchyme and has an abundant fluid extracellular matrix (plasma), making it a fluid connective tissue rather than epithelium; adipocytes store lipid rather than calcified lamellae.",
+        "Mature human red blood cells eject their nuclei before entering circulation (so they cannot divide), and platelets are membrane-bound cytoplasmic fragments of megakaryocytes rather than nucleated leukocytes.",
+        "Like all connective tissues, blood pairs mesenchymal cells/formed elements (anucleate biconcave RBCs, nucleated WBCs, platelet fragments) with an extracellular matrix (liquid plasma containing dissolved fibrinogen); white adipose tissue features signet-ring-like adipocytes whose single large triglyceride droplet pushes the cytoplasm and flattened nucleus to the cell rim.",
+        "Circulating blood plasma contains soluble proteins (fibrinogen converts to insoluble fibrin fibers only during clotting), and adipocytes store energy/cushion organs rather than contracting with myofibrils."
+      ],
+      "after": [
+        "Blood arises embryologically from mesenchyme and has an abundant fluid extracellular matrix (plasma), making it a fluid connective tissue rather than epithelium; adipocytes store lipid rather than calcified lamellae.",
+        "Erythroblasts expel their nuclei during maturation. Enucleated reticulocytes normally enter blood and complete maturation there. Mature erythrocytes cannot divide; platelets are cytoplasmic fragments of megakaryocytes.",
+        "Like all connective tissues, blood pairs mesenchymal cells/formed elements (anucleate biconcave RBCs, nucleated WBCs, platelet fragments) with an extracellular matrix (liquid plasma containing dissolved fibrinogen); white adipose tissue features signet-ring-like adipocytes whose single large triglyceride droplet pushes the cytoplasm and flattened nucleus to the cell rim.",
+        "Circulating blood plasma contains soluble proteins (fibrinogen converts to insoluble fibrin fibers only during clotting), and adipocytes store energy/cushion organs rather than contracting with myofibrils."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000090",
+      "field": "option_explanations",
+      "before": [
+        "Blood arises embryologically from mesenchyme and has an abundant fluid extracellular matrix (plasma), making it a fluid connective tissue rather than epithelium; adipocytes store lipid rather than calcified lamellae.",
+        "Erythroblasts expel their nuclei during maturation. Enucleated reticulocytes normally enter blood and complete maturation there. Mature erythrocytes cannot divide; platelets are cytoplasmic fragments of megakaryocytes.",
+        "Like all connective tissues, blood pairs mesenchymal cells/formed elements (anucleate biconcave RBCs, nucleated WBCs, platelet fragments) with an extracellular matrix (liquid plasma containing dissolved fibrinogen); white adipose tissue features signet-ring-like adipocytes whose single large triglyceride droplet pushes the cytoplasm and flattened nucleus to the cell rim.",
+        "Circulating blood plasma contains soluble proteins (fibrinogen converts to insoluble fibrin fibers only during clotting), and adipocytes store energy/cushion organs rather than contracting with myofibrils."
+      ],
+      "after": [
+        "Blood arises embryologically from mesenchyme and has an abundant fluid extracellular matrix (plasma), making it a fluid connective tissue rather than epithelium; adipocytes store lipid rather than calcified lamellae.",
+        "Erythroblasts expel their nuclei during maturation. Enucleated reticulocytes normally enter blood and complete maturation there. Mature erythrocytes cannot divide; platelets are cytoplasmic fragments of megakaryocytes.",
+        "Blood contains formed elements suspended in plasma: erythrocytes, leukocytes and platelet fragments. White adipocytes have a dominant lipid droplet and a peripheral nucleus; routine processing commonly removes the lipid, leaving an apparently empty space. Circulating blood cells should not be called mesenchymal cells.",
+        "Circulating blood plasma contains soluble proteins (fibrinogen converts to insoluble fibrin fibers only during clotting), and adipocytes store energy/cushion organs rather than contracting with myofibrils."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000091",
+      "field": "stem",
+      "before": "Under the microscope, a transverse ground section of compact bone displays bull's-eye-shaped structural units called osteons (Haversian systems). Which set of microstructures composes an osteon and delivers nutrients to trapped osteocytes?",
+      "after": "A compact-bone preparation shows osteons. Which description correctly identifies their lamellae, central canals and osteocyte connections, and the canals linking the vascular network?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000091",
+      "field": "options",
+      "before": [
+        "Branching striated myofibrils connected by intercalated discs and surrounded by endomysium",
+        "Concentric calcified lamellae surrounding a vascular central canal, with osteocytes in lacunae linked by microscopic canaliculi and joined transversely by perforating (Volkmann) canals",
+        "Unorganized elastic fibers floating in liquid ground substance without blood vessels or canals",
+        "Honeycomb trabeculae lacking central canals and lined exclusively by simple ciliated columnar epithelium"
+      ],
+      "after": [
+        "Branching striated myofibrils connected by intercalated discs and surrounded by endomysium",
+        "Concentric lamellae surround a central canal; osteocytes occupy lacunae connected by canaliculi; perforating canals connect central canals with other vascular channels",
+        "Unorganized elastic fibers floating in liquid ground substance without blood vessels or canals",
+        "Honeycomb trabeculae lacking central canals and lined exclusively by simple ciliated columnar epithelium"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000092",
+      "field": "option_explanations",
+      "before": [
+        "Osteoblasts build bone by secreting unmineralized osteoid (becoming osteocytes once surrounded by matrix inside lacunae to maintain bone tissue), whereas large multinucleated osteoclasts break down/resorb matrix; spongy (cancellous) bone forms thin stress-aligned struts (trabeculae) without true central-canal osteons, allowing canaliculi to connect osteocytes directly to capillaries in the surrounding marrow spaces.",
+        "This swaps osteoblast (building) and osteoclast (resorbing) functions, and spongy trabeculae are thin enough that they do not contain typical Haversian central canals.",
+        "Multinucleated bone-resorbing cells derived from the monocyte/macrophage lineage are osteoclasts (not osteocytes), and spongy trabeculae definitely contain osteocytes inside lacunae linked by canaliculi.",
+        "Osteogenic cells divide to produce osteoblasts (not to resorb bone), osteoblasts line bone surfaces rather than floating in plasma, and spongy bone is defined by open marrow-filled spaces between trabeculae."
+      ],
+      "after": [
+        "Osteoblasts secrete osteoid, osteocytes maintain bone tissue, and osteoclasts resorb matrix. Typical thin trabeculae lack central-canal osteons; nutrients diffuse from nearby marrow capillaries through tissue fluid and the lacunocanalicular network. Canaliculi do not join directly to capillary lumens.",
+        "This swaps osteoblast (building) and osteoclast (resorbing) functions, and spongy trabeculae are thin enough that they do not contain typical Haversian central canals.",
+        "Multinucleated bone-resorbing cells derived from the monocyte/macrophage lineage are osteoclasts (not osteocytes), and spongy trabeculae definitely contain osteocytes inside lacunae linked by canaliculi.",
+        "Osteogenic cells divide to produce osteoblasts (not to resorb bone), osteoblasts line bone surfaces rather than floating in plasma, and spongy bone is defined by open marrow-filled spaces between trabeculae."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000093",
+      "field": "options",
+      "before": [
+        "Mature cartilage contains dense internal Haversian blood canals that clot permanently after minor stretch",
+        "Chondrocytes divide uncontrollably inside blood plasma without any extracellular matrix to bridge gaps",
+        "A thick vascular periosteum wraps every articular cartilage surface and blocks nutrient entry into the joint",
+        "Mature cartilage is avascular and aneural, so chondrocytes trapped in lacunae rely solely on slow diffusion from surrounding perichondrium or synovial fluid"
+      ],
+      "after": [
+        "Mature cartilage contains dense internal Haversian blood canals that clot permanently after minor stretch",
+        "Chondrocytes divide uncontrollably inside blood plasma without any extracellular matrix to bridge gaps",
+        "A thick vascular periosteum wraps every articular cartilage surface and blocks nutrient entry into the joint",
+        "Mature cartilage is avascular, so nutrients reach chondrocytes by diffusion through matrix and direct vascular access for repair is limited"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000093",
+      "field": "option_explanations",
+      "before": [
+        "Haversian vascular canals exist in compact bone, not in mature cartilage.",
+        "Chondrocytes occupy discrete matrix chambers (lacunae) inside a firm hydrated proteoglycan-collagen matrix and have very limited mitotic capacity in adults.",
+        "Articular hyaline cartilage inside synovial joints specifically lacks a perichondrium (and periosteum covers bone, not cartilage), receiving nutrients by diffusion from synovial fluid.",
+        "Because mature cartilage lacks internal blood vessels and nerves, oxygen, nutrients, and repair cells cannot travel rapidly to an injury site; chondrocytes inside lacunae depend entirely on slow diffusion through the gel-like matrix from the outer perichondrium (or synovial fluid at articular surfaces)."
+      ],
+      "after": [
+        "Haversian vascular canals exist in compact bone, not in mature cartilage.",
+        "Chondrocytes occupy discrete matrix chambers (lacunae) inside a firm hydrated proteoglycan-collagen matrix and have very limited mitotic capacity in adults.",
+        "Articular hyaline cartilage inside synovial joints specifically lacks a perichondrium (and periosteum covers bone, not cartilage), receiving nutrients by diffusion from synovial fluid.",
+        "Avascularity limits direct vascular delivery and contributes to poor repair. Nutrients diffuse through the matrix, from surrounding tissues or synovial fluid at articular surfaces. Matrix properties and limited cell responses also matter; lack of nerves alone does not explain healing capacity."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000094",
+      "field": "option_explanations",
+      "before": [
+        "This inverts the least permeable and most permeable capillary subtypes: continuous capillaries (not sinusoidal) form the selective blood-brain barrier, while wide-gap sinusoidal capillaries allow newly formed blood cells to enter circulation in red bone marrow.",
+        "Fenestrated capillaries retain an intact basement membrane beneath their endothelial pores to allow rapid filtration in renal glomeruli, and liver sinusoids are maximally permeable to exchange large plasma proteins rather than tightly sealed.",
+        "Capillary permeability increases systematically across the three subtypes: continuous (complete endothelial lining + tight junctions; skin, muscle, lungs, CNS), fenestrated (transcellular pores + complete basement membrane; kidneys, small intestine, endocrine glands), and sinusoidal/discontinuous (large intercellular clefts + incomplete/absent basement membrane; liver, spleen, red bone marrow).",
+        "Capillaries lack both tunica media (smooth muscle) and internal valves; their wall consists only of a single endothelial layer and basement membrane."
+      ],
+      "after": [
+        "This inverts the least permeable and most permeable capillary subtypes: continuous capillaries (not sinusoidal) form the selective blood-brain barrier, while wide-gap sinusoidal capillaries allow newly formed blood cells to enter circulation in red bone marrow.",
+        "Fenestrated capillaries retain an intact basement membrane beneath their endothelial pores to allow rapid filtration in renal glomeruli, and liver sinusoids are maximally permeable to exchange large plasma proteins rather than tightly sealed.",
+        "Continuous capillaries have an unbroken endothelial lining, but permeability varies by organ: CNS endothelium has specialized barrier junctions. Fenestrated capillaries have endothelial pores, and discontinuous sinusoids have larger gaps. These are structural categories, not a uniform permeability ranking for every substance.",
+        "Capillaries lack both tunica media (smooth muscle) and internal valves; their wall consists only of a single endothelial layer and basement membrane."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000094",
+      "field": "option_explanations",
+      "before": [
+        "This inverts the least permeable and most permeable capillary subtypes: continuous capillaries (not sinusoidal) form the selective blood-brain barrier, while wide-gap sinusoidal capillaries allow newly formed blood cells to enter circulation in red bone marrow.",
+        "Fenestrated capillaries retain an intact basement membrane beneath their endothelial pores to allow rapid filtration in renal glomeruli, and liver sinusoids are maximally permeable to exchange large plasma proteins rather than tightly sealed.",
+        "Continuous capillaries have an unbroken endothelial lining, but permeability varies by organ: CNS endothelium has specialized barrier junctions. Fenestrated capillaries have endothelial pores, and discontinuous sinusoids have larger gaps. These are structural categories, not a uniform permeability ranking for every substance.",
+        "Capillaries lack both tunica media (smooth muscle) and internal valves; their wall consists only of a single endothelial layer and basement membrane."
+      ],
+      "after": [
+        "This inverts the least permeable and most permeable capillary subtypes: continuous capillaries (not sinusoidal) form the selective blood-brain barrier, while wide-gap sinusoidal capillaries allow newly formed blood cells to enter circulation in red bone marrow.",
+        "Fenestrated capillaries retain an intact basement membrane beneath their endothelial pores to allow rapid filtration in renal glomeruli, and liver sinusoids are maximally permeable to exchange large plasma proteins rather than tightly sealed.",
+        "Continuous capillaries have an unbroken endothelial lining, but permeability varies by organ: CNS endothelium has specialized barrier junctions. Fenestrated capillaries have endothelial pores, and discontinuous sinusoids have larger gaps. These are structural categories, not a uniform permeability ranking for every substance.",
+        "Capillaries lack the muscular tunica media and valves of larger vessels. Endothelium forms the wall, with basal-lamina structure varying by subtype; associated pericytes can also be present."
+      ]
+    }
+  ],
+  "answer_distribution": {
+    "C": 6,
+    "A": 6,
+    "D": 6,
+    "B": 7
+  },
+  "mapped_count": 5,
+  "exact_existing_stem_duplicates": [],
+  "combined_count": 95,
+  "combined_missing_mapping_count": 58,
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0,
+  "answer_key_letters_changed": false
+}

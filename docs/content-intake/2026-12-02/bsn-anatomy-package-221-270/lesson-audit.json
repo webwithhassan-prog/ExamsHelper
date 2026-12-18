@@ -1,0 +1,38 @@
+[
+  {
+    "file": "lessons/L01_regional_topographical_spaces.md",
+    "before_sha256": "30c93bb23f977912a0ba1cc3ffced2b7b4f4e4679cf4e45e4abd6cb9289acd75",
+    "after_sha256": "02d342d0d5e787d2ceadb10f0c8239340b059edf95ea850d46c2817a38e8b7e1",
+    "review_note": "Anatomical relationships do not establish a safe puncture or biopsy corridor. Axillary lymph can bypass central nodes. Sciatic division level varies. The nerve to vastus medialis has a variable relationship to the canal and its fascial compartments."
+  },
+  {
+    "file": "lessons/L02_peripheral_nerve_plexuses.md",
+    "before_sha256": "210b2005a4ba78ac8ce0fc531214ab95319bd44bb23b66c2bd76ea4b0831585a",
+    "after_sha256": "e0951cf268e661a9f47a890f5eb4b1345a79d06b205b2a59850a26f962cfcd47",
+    "review_note": "T12 is subcostal, not intercostal. Plexus roots, terminal division levels and injury patterns vary. Clinical cases are teaching examples, not sufficient grounds for diagnosis."
+  },
+  {
+    "file": "lessons/L03_gi_and_cutaneous_microscopy.md",
+    "before_sha256": "2ed049892cfe35190a32145be0d9fe33e90911ce69ba9b1d39f3b12cd707b4ae",
+    "after_sha256": "446d4b20aa7deb5472f1192357d7dee5b809d576c0493f52590f344d9ad2a478",
+    "review_note": "Normal jejunum lacks Brunner glands. Enterocyte turnover does not describe the lifespan of every epithelial lineage; Paneth cells are longer-lived. Histology identification requires multiple features and appropriate section orientation."
+  },
+  {
+    "file": "lessons/L04_cranial_nerves_and_autonomic_layout.md",
+    "before_sha256": "05ce8fe3a1bf3ac34d03ca88d81452711897384645008499d3d92dbc758a3846",
+    "after_sha256": "eed7519dd3807733e1fcf4ffa218b84a9dd7a3c0186a35bbcd750df2c55714b2",
+    "review_note": "The ordinary two-neuron autonomic model has an adrenal-medulla exception. Fiber lengths are typical patterns. CN XI has spinal origins; cranial nerves do not all arise only from forebrain/brainstem. Abdominopelvic splanchnics must be distinguished from cardiopulmonary splanchnic nerves."
+  },
+  {
+    "file": "lessons/L05_brain_subregions_tracts_and_neuroglia.md",
+    "before_sha256": "620d8d29036050a0c5b2f49d4bb6f10952d5cb84001b1515a1e3bb0afb674e6e",
+    "after_sha256": "18ec1e29af732f27b0410ec690bf664c7b4741a0a048dab4c7f435534cd5da91",
+    "review_note": "Diencephalon includes subthalamus as well as thalamus, hypothalamus and epithalamus. The BBB is principally specialized endothelium supported by pericytes, astrocytes and basement membrane. Language and clinical localization examples simplify distributed networks."
+  },
+  {
+    "file": "lessons/L06_specialized_organ_and_musculoskeletal_histology.md",
+    "before_sha256": "8888db1f6a59c50f8a8df3df267470940c9e8ba91a3a1c09d29304d8b8ff43d6",
+    "after_sha256": "370ae01043f0d274accbdb921f57027528931493461111ed85a9d1d1fca381fd",
+    "review_note": "Clavicle and mandible have mixed developmental contributions. Animal lineage-tracing studies show that some hypertrophic chondrocytes contribute to bone-cell lineages; universal claims that all must die are incorrect. The JGA also includes extraglomerular mesangial cells. Distinguish Kupffer macrophages from hepatic stellate cells. Lymphatic anchoring fibers should not be reduced to an unverified collagen-only composition."
+  }
+]

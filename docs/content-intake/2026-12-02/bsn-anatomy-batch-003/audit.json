@@ -1,0 +1,309 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "758cac57bd9b7b5e38ea2f5ac847523c050cbbd5787385252fbb5dbc2950edee",
+  "item_count": 25,
+  "edited_items": 14,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000047",
+      "field": "option_explanations",
+      "before": [
+        "The descending thoracic aorta supplies posterior thoracic wall structures and organs distally, and draining deoxygenated myocardial venous blood into the left atrium would contaminate systemic arterial blood.",
+        "The pulmonary trunk carries deoxygenated blood toward the lungs rather than oxygenated blood to the myocardium, and venous return enters atria rather than directly into ventricles.",
+        "The brachiocephalic trunk supplies the right head, neck, and right upper limb rather than the myocardium, and the coronary sinus opens directly into the right atrium rather than into the superior vena cava.",
+        "The right and left coronary arteries arise from the aortic sinuses at the very base of the ascending aorta immediately above the aortic semilunar valve, and most cardiac veins converge into the posterior coronary sinus, which opens directly into the right atrium."
+      ],
+      "after": [
+        "The coronary arteries arise near the aortic root, not from the descending thoracic aorta. The coronary sinus empties into the right atrium, not the left.",
+        "The pulmonary trunk carries deoxygenated blood toward the lungs rather than oxygenated blood to the myocardium, and venous return enters atria rather than directly into ventricles.",
+        "The brachiocephalic trunk supplies the right head, neck, and right upper limb rather than the myocardium, and the coronary sinus opens directly into the right atrium rather than into the superior vena cava.",
+        "The right and left coronary arteries arise from the aortic sinuses at the very base of the ascending aorta immediately above the aortic semilunar valve, and most cardiac veins converge into the posterior coronary sinus, which opens directly into the right atrium."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000047",
+      "field": "option_explanations",
+      "before": [
+        "The coronary arteries arise near the aortic root, not from the descending thoracic aorta. The coronary sinus empties into the right atrium, not the left.",
+        "The pulmonary trunk carries deoxygenated blood toward the lungs rather than oxygenated blood to the myocardium, and venous return enters atria rather than directly into ventricles.",
+        "The brachiocephalic trunk supplies the right head, neck, and right upper limb rather than the myocardium, and the coronary sinus opens directly into the right atrium rather than into the superior vena cava.",
+        "The right and left coronary arteries arise from the aortic sinuses at the very base of the ascending aorta immediately above the aortic semilunar valve, and most cardiac veins converge into the posterior coronary sinus, which opens directly into the right atrium."
+      ],
+      "after": [
+        "The coronary arteries arise near the aortic root, not from the descending thoracic aorta. The coronary sinus empties into the right atrium, not the left.",
+        "The pulmonary trunk is not the normal origin of the coronary arteries. The coronary sinus opens into the right atrium, not the right ventricle; this does not imply that every cardiac vein drains through the sinus.",
+        "The brachiocephalic trunk supplies the right head, neck, and right upper limb rather than the myocardium, and the coronary sinus opens directly into the right atrium rather than into the superior vena cava.",
+        "The right and left coronary arteries arise from the aortic sinuses at the very base of the ascending aorta immediately above the aortic semilunar valve, and most cardiac veins converge into the posterior coronary sinus, which opens directly into the right atrium."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000049",
+      "field": "options",
+      "before": [
+        "Superior mesenteric vein → inferior vena cava → hepatic artery → hepatic sinusoids → right atrium",
+        "Hepatic veins → hepatic portal vein → splenic vein → inferior vena cava → right atrium",
+        "Superior mesenteric vein → hepatic portal vein → hepatic sinusoids → hepatic veins → inferior vena cava",
+        "Celiac trunk → hepatic portal vein → central veins → pulmonary veins → right atrium"
+      ],
+      "after": [
+        "Superior mesenteric vein → inferior vena cava → hepatic artery → hepatic sinusoids → right atrium",
+        "Hepatic veins → hepatic portal vein → splenic vein → inferior vena cava → right atrium",
+        "Superior mesenteric vein → hepatic portal vein → hepatic sinusoids → hepatic veins → inferior vena cava → right atrium",
+        "Celiac trunk → hepatic portal vein → central veins → pulmonary veins → right atrium"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000049",
+      "field": "option_explanations",
+      "before": [
+        "Intestinal venous blood bypasses the inferior vena cava initially and never flows retrograde into the hepatic artery.",
+        "This reverses hepatic portal direction: the hepatic portal vein carries blood into the liver, while the hepatic veins carry processed blood out of the liver into the inferior vena cava.",
+        "Venous blood from the small intestine (via the superior mesenteric vein) joins the splenic vein to form the hepatic portal vein, passes through a second capillary bed (hepatic sinusoids) for metabolic processing and detoxification, and exits via hepatic veins into the inferior vena cava.",
+        "The celiac trunk is an arterial vessel, and pulmonary veins drain oxygenated blood from the lungs into the left atrium rather than into the right atrium."
+      ],
+      "after": [
+        "The normal route passes through the hepatic portal vein and liver sinusoids before reaching the inferior vena cava; the hepatic artery is not a downstream segment of intestinal venous return.",
+        "This reverses hepatic portal direction: the hepatic portal vein carries blood into the liver, while the hepatic veins carry processed blood out of the liver into the inferior vena cava.",
+        "Venous blood from the small intestine (via the superior mesenteric vein) joins the splenic vein to form the hepatic portal vein, passes through a second capillary bed (hepatic sinusoids) for metabolic processing and detoxification, and exits via hepatic veins into the inferior vena cava.",
+        "The celiac trunk is an arterial vessel, and pulmonary veins drain oxygenated blood from the lungs into the left atrium rather than into the right atrium."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000050",
+      "field": "stem",
+      "before": "On a transverse histological cross-section containing a companion medium-sized limb artery and vein side by side, which combination of structural traits reliably identifies the vein?",
+      "after": "A student compares a medium-sized limb vein with its accompanying artery on histological sections. Which combination is most characteristic of the vein, recognizing that valves are visible only where the section passes through one?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000050",
+      "field": "options",
+      "before": [
+        "Thick muscular tunica media, narrow rounded patent lumen, and absence of internal valves",
+        "Thinner tunica media, wider often collapsed lumen, relatively thick tunica externa, and presence of internal semilunar valves",
+        "Single layer of endothelial cells with no tunica media or tunica externa",
+        "Thick internal elastic lamina surrounded exclusively by voluntary skeletal muscle"
+      ],
+      "after": [
+        "Thick muscular tunica media, narrow rounded patent lumen, and absence of internal valves",
+        "Thinner tunica media, larger often collapsed lumen, relatively prominent tunica externa, and valves at intervals along the vessel",
+        "Single layer of endothelial cells with no tunica media or tunica externa",
+        "Thick internal elastic lamina surrounded exclusively by voluntary skeletal muscle"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000052",
+      "field": "stem",
+      "before": "Lymphatic drainage back into the bloodstream is anatomically asymmetric. Which body regions drain into the right lymphatic duct, and where does the much larger thoracic duct empty lymph into the venous circulation?",
+      "after": "In the usual anatomical drainage pattern, which regions drain through the right lymphatic duct, and where does the thoracic duct join the venous circulation?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000052",
+      "field": "foundation_to_review",
+      "before": "Lymphatic drainage is asymmetric: right lymphatic duct = right upper quadrant only (~25%); thoracic duct (starting at cisterna chyli) = everything inferior to diaphragm + left upper quadrant (~75%), emptying at the left venous angle.",
+      "after": "The right lymphatic duct typically serves the right head and neck, right upper limb and right thorax. The thoracic duct serves the remaining regions and usually ends at the left venous angle. Territorial descriptions are not measured percentages of lymph flow; duct anatomy varies."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000053",
+      "field": "option_explanations",
+      "before": [
+        "The spleen and lymph nodes are encapsulated secondary lymphoid organs where mature lymphocytes monitor blood and lymph for antigens.",
+        "Tonsils and Peyer patches are unencapsulated mucosa-associated lymphoid tissue (MALT), classified as secondary lymphoid structures.",
+        "Both B and T lymphocytes arise from hematopoietic stem cells in red bone marrow; B cells complete maturation in red bone marrow while T-cell precursors migrate to the thymus to mature, making red bone marrow and thymus the two primary lymphoid organs.",
+        "The adult liver is a metabolic/digestive organ (hematopoietic mainly in fetal life) and the appendix contains secondary mucosa-associated lymphoid follicles."
+      ],
+      "after": [
+        "The spleen and lymph nodes are encapsulated secondary lymphoid organs where mature lymphocytes monitor blood and lymph for antigens.",
+        "Tonsils and Peyer patches are secondary lymphoid structures associated with mucosa. Capsule arrangements vary; palatine tonsils have a partial capsule.",
+        "Both B and T lymphocytes arise from hematopoietic stem cells in red bone marrow; B cells complete maturation in red bone marrow while T-cell precursors migrate to the thymus to mature, making red bone marrow and thymus the two primary lymphoid organs.",
+        "The adult liver is a metabolic/digestive organ (hematopoietic mainly in fetal life) and the appendix contains secondary mucosa-associated lymphoid follicles."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000054",
+      "field": "option_explanations",
+      "before": [
+        "This reverses both vessel count and entry site: having fewer exits than entries—not more exits—creates the bottleneck that slows flow, and the spleen filters circulating blood rather than lymph.",
+        "Having multiple afferent lymphatic vessels entering the convex capsule and only one or two efferent vessels exiting the indented hilum slows lymph flow through internal sinuses so macrophages and lymphocytes can clear pathogens; unlike lymph nodes, the spleen lacks afferent lymphatics and filters blood.",
+        "Lymphatic vessels are distinct from systemic arteries and pulmonary veins, and the spleen does not filter cerebrospinal fluid.",
+        "Internal lymphatic valves keep flow unidirectional through a lymph node, and the spleen filters systemic blood via the splenic artery rather than draining skin interstitial fluid directly."
+      ],
+      "after": [
+        "This reverses both vessel count and entry site: having fewer exits than entries—not more exits—creates the bottleneck that slows flow, and the spleen filters circulating blood rather than lymph.",
+        "Having multiple afferent lymphatic vessels entering the convex capsule and only one or two efferent vessels exiting the indented hilum slows lymph flow through internal sinuses so macrophages and lymphocytes can clear pathogens; unlike lymph nodes, the spleen lacks afferent lymphatics and filters blood.",
+        "Lymphatic vessels are distinct from systemic arteries and pulmonary veins, and the spleen does not filter cerebrospinal fluid.",
+        "Lymph normally travels from afferent vessels through nodal sinuses to efferent vessels. Valves in collecting lymphatic vessels resist backflow; this should not be read as a claim that all nodal sinuses contain valves. The spleen filters blood."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000058",
+      "field": "stem",
+      "before": "Among the cartilages forming the skeleton of the larynx, which cartilage forms the ONLY complete 360-degree ring encircling the airway, and which unpaired cartilage is composed of flexible elastic cartilage to fold over the glottis during swallowing?",
+      "after": "Among the cartilages forming the skeleton of the larynx, which cartilage forms the ONLY complete 360-degree ring encircling the airway, and which unpaired cartilage is composed of flexible elastic cartilage to help protect the laryngeal inlet during swallowing?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000060",
+      "field": "stem",
+      "before": "At the internal ridge called the carina, the trachea bifurcates into the right and left main (primary) bronchi. Why does an accidentally aspirated small object more commonly lodge in the right main bronchus than in the left?",
+      "after": "At the internal ridge called the carina, the trachea bifurcates into the right and left main (primary) bronchi. In typical adult anatomy, why does an accidentally aspirated small object more commonly lodge in the right main bronchus than in the left?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000060",
+      "field": "option_explanations",
+      "before": [
+        "Because the heart and aortic arch displace the left main bronchus more horizontally, the right main bronchus is wider, shorter, and more vertically aligned with the trachea—creating a straighter path for aspirated material.",
+        "Neither main bronchus possesses a swallowing sphincter; protection against aspiration occurs superiorly at the epiglottis and vocal folds of the larynx.",
+        "Both right and left main bronchi are supported by hyaline cartilage rings/plates to remain patent.",
+        "The carina splits inspired air bilaterally into both lungs simultaneously; air does not cross from the right lung into the left lung."
+      ],
+      "after": [
+        "In adults, the right main bronchus is generally wider, shorter and more vertical, providing a straighter route for aspirated material. Lodgement also depends on posture and object characteristics; this is a tendency, not a rule for every patient.",
+        "Neither main bronchus possesses a swallowing sphincter; protection against aspiration occurs superiorly at the epiglottis and vocal folds of the larynx.",
+        "Both right and left main bronchi are supported by hyaline cartilage rings/plates to remain patent.",
+        "The carina splits inspired air bilaterally into both lungs simultaneously; air does not cross from the right lung into the left lung."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000061",
+      "field": "options",
+      "before": [
+        "Pulmonary arteries arising from the right ventricle",
+        "Pulmonary veins draining into the left atrium",
+        "Internal jugular veins descending through the mediastinum",
+        "Bronchial arteries branching from the descending thoracic aorta"
+      ],
+      "after": [
+        "Pulmonary arteries arising from the right ventricle",
+        "Pulmonary veins draining into the left atrium",
+        "Internal jugular veins descending through the mediastinum",
+        "Bronchial arteries supplied from the systemic arterial circulation, usually directly or indirectly from the thoracic aorta"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000061",
+      "field": "option_explanations",
+      "before": [
+        "Pulmonary arteries carry low-oxygen venous blood from the right ventricle to alveolar capillaries specifically for external gas exchange, not systemic oxygen delivery to airway tissue.",
+        "Pulmonary veins carry newly oxygenated blood away from the alveoli back to the left atrium rather than serving as the systemic arterial supply to the bronchial tree.",
+        "Internal jugular veins drain deoxygenated venous blood from the head and neck into the brachiocephalic veins and do not supply the lungs.",
+        "Bronchial arteries are systemic branches arising from the thoracic aorta that deliver oxygen and nutrients to the living cells of the bronchi, pulmonary connective tissue, and visceral pleura."
+      ],
+      "after": [
+        "Pulmonary arteries carry low-oxygen venous blood from the right ventricle to alveolar capillaries specifically for external gas exchange, not systemic oxygen delivery to airway tissue.",
+        "Pulmonary veins carry newly oxygenated blood away from the alveoli back to the left atrium rather than serving as the systemic arterial supply to the bronchial tree.",
+        "Internal jugular veins drain deoxygenated venous blood from the head and neck into the brachiocephalic veins and do not supply the lungs.",
+        "Bronchial arteries provide systemic nutritive blood to supporting lung tissues and airway walls. Their origins vary, so not every bronchial artery should be described as an identical direct aortic branch."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000061",
+      "field": "foundation_to_review",
+      "before": "Dual lung blood supply: pulmonary circulation (right ventricle → alveolar capillaries → left atrium) performs gas exchange; bronchial circulation (bronchial arteries from thoracic aorta) nourishes lung parenchyma and airway walls.",
+      "after": "Pulmonary circulation primarily supports alveolar gas exchange; bronchial circulation provides systemic nutritive supply to conducting airways and supporting tissues. Connections exist between these vascular systems."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000063",
+      "field": "stem",
+      "before": "Trace mature sperm from their site of initial synthesis inside the testis to their passage out of the body during ejaculation. Which sequence orders the major anatomical ducts accurately?",
+      "after": "Which simplified sequence orders the main sites of sperm production, maturation and transport from the testis to the exterior, omitting intermediate ducts within the testis?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000063",
+      "field": "option_explanations",
+      "before": [
+        "Sperm are synthesized inside the seminiferous tubules first and then move to the epididymis for maturation and storage, not the reverse; likewise, the ductus deferens precedes the ejaculatory duct.",
+        "The ureter is strictly a urinary duct transporting urine from the kidney to the bladder and never carries sperm.",
+        "Sperm form in the seminiferous tubules (passing through rete testis and efferent ductules), mature and are stored in the epididymis, ascend via the ductus (vas) deferens, enter the ejaculatory duct inside the prostate, and exit through the urethra.",
+        "Seminal vesicles are accessory glands that secrete fluid into the ejaculatory duct; they do not produce or store sperm."
+      ],
+      "after": [
+        "Sperm develop in seminiferous tubules before passing to the epididymis for further maturation and storage. The ductus deferens precedes the ejaculatory duct.",
+        "The ureter is strictly a urinary duct transporting urine from the kidney to the bladder and never carries sperm.",
+        "Sperm form in the seminiferous tubules (passing through rete testis and efferent ductules), mature and are stored in the epididymis, ascend via the ductus (vas) deferens, enter the ejaculatory duct inside the prostate, and exit through the urethra.",
+        "Seminal vesicles are accessory glands that secrete fluid into the ejaculatory duct; they do not produce or store sperm."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000064",
+      "field": "option_explanations",
+      "before": [
+        "The ureter travels retroperitoneally into the posterior bladder, the internal iliac artery remains within the pelvis, and the ejaculatory duct lies inside the prostate; none enter the inguinal canal.",
+        "The prostatic urethra, seminal vesicle ducts, and bulbourethral glands lie deep within the pelvic floor and perineum rather than in the spermatic cord.",
+        "The epididymis sits on the posterior border of the testis inside the scrotum rather than ascending inside the cord, and the external urethral sphincter surrounds the membranous urethra.",
+        "The spermatic cord bundles the ductus deferens with its supporting neurovascular supply—the testicular artery, heat-exchanging pampiniform venous plexus, lymphatics, and nerves—wrapped in fascial layers and cremaster fibers."
+      ],
+      "after": [
+        "The ureter travels retroperitoneally into the posterior bladder, the internal iliac artery remains within the pelvis, and the ejaculatory duct lies inside the prostate; none enter the inguinal canal.",
+        "These structures lie in the pelvis or perineum rather than within the spermatic cord. They do not all occupy the same pelvic-floor compartment.",
+        "The epididymis sits on the posterior border of the testis inside the scrotum rather than ascending inside the cord, and the external urethral sphincter surrounds the membranous urethra.",
+        "The spermatic cord bundles the ductus deferens with its supporting neurovascular supply—the testicular artery, heat-exchanging pampiniform venous plexus, lymphatics, and nerves—wrapped in fascial layers and cremaster fibers."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000067",
+      "field": "options",
+      "before": [
+        "Perimetrium (middle muscular layer); stratum basalis of the endometrium (shed monthly)",
+        "Endometrium (middle muscular layer); perimetrium (shed monthly)",
+        "Myometrium (middle smooth muscle layer); stratum functionalis of the endometrium (shed monthly and regenerated from the deeper stratum basalis)",
+        "Myometrium (outermost serous layer); stratum basalis of the myometrium (shed monthly)"
+      ],
+      "after": [
+        "Perimetrium (middle muscular layer); stratum basalis of the endometrium (shed monthly)",
+        "Endometrium (middle muscular layer); perimetrium (shed monthly)",
+        "Myometrium (middle smooth muscle layer); stratum functionalis of the endometrium (shed during menstruation and regenerated from the deeper stratum basalis)",
+        "Myometrium (outermost serous layer); stratum basalis of the myometrium (shed monthly)"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000068",
+      "field": "option_explanations",
+      "before": [
+        "In the female pelvis, the urinary bladder sits anteriorly behind the pubic symphysis beneath the anteverted uterine body, while the rectum sits posteriorly; peritoneum reflecting from the posterior uterus and upper vagina onto the anterior rectum forms the deep rectouterine pouch (pouch of Douglas), the lowest point of the peritoneal cavity.",
+        "This reverses anterior and posterior pelvic organs; the shallower vesicouterine pouch lies anteriorly between the bladder and uterus, not posteriorly.",
+        "The urinary bladder—not the sigmoid colon—lies immediately behind the pubic symphysis, and the renal sinus is inside the kidney.",
+        "The vagina extends inferiorly from the cervix rather than superiorly above the fundus, and the pleural cavity is in the thorax."
+      ],
+      "after": [
+        "The bladder lies anterior and inferior to the usual uterine position, and the rectum lies posteriorly. Peritoneum reflecting between the posterior uterus and upper vagina and the rectum forms the rectouterine pouch, a dependent pelvic recess; fluid distribution also depends on posture.",
+        "This reverses anterior and posterior pelvic organs; the shallower vesicouterine pouch lies anteriorly between the bladder and uterus, not posteriorly.",
+        "The urinary bladder—not the sigmoid colon—lies immediately behind the pubic symphysis, and the renal sinus is inside the kidney.",
+        "The vagina extends inferiorly from the cervix rather than superiorly above the fundus, and the pleural cavity is in the thorax."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000070",
+      "field": "option_explanations",
+      "before": [
+        "The vestibule is directly framed by the inner labia minora (with labia majora lying more laterally), and the cervix sits internally at the superior end of the vagina rather than anterior to the clitoris.",
+        "The vestibule sits anterior—not posterior—to the perineal body and anus, and seminal vesicles are exclusively male accessory glands.",
+        "Bounded laterally by the hairless labia minora, the vestibule contains distinct midline openings from anterior to posterior—clitoris at the anterior junction, external urethral orifice, and vaginal orifice—along with ducts of the mucus-secreting greater vestibular (Bartholin) glands opening posterolateral to the vaginal orifice.",
+        "Unlike the male spongy urethra, the female urinary and reproductive tracts remain completely separate externally, opening through two distinct orifices within the vestibule."
+      ],
+      "after": [
+        "The vestibule is directly framed by the inner labia minora (with labia majora lying more laterally), and the cervix sits internally at the superior end of the vagina rather than anterior to the clitoris.",
+        "The vestibule sits anterior—not posterior—to the perineal body and anus, and seminal vesicles are exclusively male accessory glands.",
+        "The vestibule lies between the labia minora and contains separate urethral and vaginal openings, with the urethral opening anterior to the vaginal opening. Greater vestibular gland ducts open near the posterolateral vaginal orifice. The clitoral glans is an anterior landmark, not an opening.",
+        "Unlike the male spongy urethra, the female urinary and reproductive tracts remain completely separate externally, opening through two distinct orifices within the vestibule."
+      ]
+    }
+  ],
+  "answer_distribution": {
+    "B": 6,
+    "D": 6,
+    "A": 6,
+    "C": 7
+  },
+  "difficulty_distribution": {
+    "Easy": 6,
+    "Medium": 13,
+    "Hard": 6
+  },
+  "mapped_count": 13,
+  "exact_existing_stem_duplicates": [],
+  "combined_count": 70,
+  "combined_missing_mapping_count": 38,
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0,
+  "answer_key_letters_changed": false,
+  "source_checks_note": "Five publisher pages opened. Legacy reproductive chapter URLs returned 404; current testicular/ovarian chapter URLs were found and opened. Official outcomes remain unverified."
+}

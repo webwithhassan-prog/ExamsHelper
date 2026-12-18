@@ -1,0 +1,179 @@
+{
+  "format": "prepvault-bsn-lesson-mapping-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "course_code": "LOCAL-UHS-006",
+  "total_lessons": 6,
+  "total_mapped_questions": 50,
+  "lessons": [
+    {
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "filename": "lessons/L01_regional_topographical_spaces.md",
+      "title": "Regional Topographical Anatomy: Neck Triangles, Axilla, Cubital Fossa, Femoral Triangle, Adductor Canal, and Popliteal Fossa",
+      "existing_catalog_lesson_title": null,
+      "catalog_mapping_status": "proposed_new_lesson",
+      "covered_id_range": "LOCAL-UHS-006__Q000221 to LOCAL-UHS-006__Q000230",
+      "covered_question_ids": [
+        "LOCAL-UHS-006__Q000221",
+        "LOCAL-UHS-006__Q000222",
+        "LOCAL-UHS-006__Q000223",
+        "LOCAL-UHS-006__Q000224",
+        "LOCAL-UHS-006__Q000225",
+        "LOCAL-UHS-006__Q000226",
+        "LOCAL-UHS-006__Q000227",
+        "LOCAL-UHS-006__Q000228",
+        "LOCAL-UHS-006__Q000229",
+        "LOCAL-UHS-006__Q000230"
+      ],
+      "source_ids": [
+        "S1",
+        "S28",
+        "S29",
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S34",
+        "S35",
+        "S36"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "intake_status": "draft_link_validated_content_review_pending"
+    },
+    {
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "filename": "lessons/L02_peripheral_nerve_plexuses.md",
+      "title": "Peripheral Nerve Plexuses of the Limbs: Brachial, Lumbar, and Sacral Plexuses",
+      "existing_catalog_lesson_title": null,
+      "catalog_mapping_status": "proposed_new_lesson",
+      "covered_id_range": "LOCAL-UHS-006__Q000231 to LOCAL-UHS-006__Q000237",
+      "covered_question_ids": [
+        "LOCAL-UHS-006__Q000231",
+        "LOCAL-UHS-006__Q000232",
+        "LOCAL-UHS-006__Q000233",
+        "LOCAL-UHS-006__Q000234",
+        "LOCAL-UHS-006__Q000235",
+        "LOCAL-UHS-006__Q000236",
+        "LOCAL-UHS-006__Q000237"
+      ],
+      "source_ids": [
+        "S1",
+        "S30",
+        "S34",
+        "S36",
+        "S37",
+        "S38",
+        "S39"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "intake_status": "draft_link_validated_content_review_pending"
+    },
+    {
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "filename": "lessons/L03_gi_and_cutaneous_microscopy.md",
+      "title": "Digestive Tract and Cutaneous Membrane Microscopy Differentials",
+      "existing_catalog_lesson_title": "Tissues, organs and protective membranes (Q000243-Q000245 only); null for GI histology (Q000238-Q000242)",
+      "catalog_mapping_status": "partial_existing_and_proposed_new_lesson",
+      "covered_id_range": "LOCAL-UHS-006__Q000238 to LOCAL-UHS-006__Q000245",
+      "covered_question_ids": [
+        "LOCAL-UHS-006__Q000238",
+        "LOCAL-UHS-006__Q000239",
+        "LOCAL-UHS-006__Q000240",
+        "LOCAL-UHS-006__Q000241",
+        "LOCAL-UHS-006__Q000242",
+        "LOCAL-UHS-006__Q000243",
+        "LOCAL-UHS-006__Q000244",
+        "LOCAL-UHS-006__Q000245"
+      ],
+      "source_ids": [
+        "S1",
+        "S40",
+        "S41",
+        "S42",
+        "S43",
+        "S44",
+        "S45"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "intake_status": "draft_link_validated_content_review_pending"
+    },
+    {
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "filename": "lessons/L04_cranial_nerves_and_autonomic_layout.md",
+      "title": "Cranial Nerves I-XII Modalities, Extraocular Motor Control, and Autonomic Nervous System Gross Layout",
+      "existing_catalog_lesson_title": null,
+      "catalog_mapping_status": "proposed_new_lesson",
+      "covered_id_range": "LOCAL-UHS-006__Q000246 to LOCAL-UHS-006__Q000251",
+      "covered_question_ids": [
+        "LOCAL-UHS-006__Q000246",
+        "LOCAL-UHS-006__Q000247",
+        "LOCAL-UHS-006__Q000248",
+        "LOCAL-UHS-006__Q000249",
+        "LOCAL-UHS-006__Q000250",
+        "LOCAL-UHS-006__Q000251"
+      ],
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "intake_status": "draft_link_validated_content_review_pending"
+    },
+    {
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "filename": "lessons/L05_brain_subregions_tracts_and_neuroglia.md",
+      "title": "Brain Subregions, Functional Cortex, Spinal Tracts, Blood-Brain Barrier, and Neuroglia",
+      "existing_catalog_lesson_title": "Tissues, organs and protective membranes (Q000259 only); null for CNS neuroanatomy (Q000252-Q000258)",
+      "catalog_mapping_status": "partial_existing_and_proposed_new_lesson",
+      "covered_id_range": "LOCAL-UHS-006__Q000252 to LOCAL-UHS-006__Q000259",
+      "covered_question_ids": [
+        "LOCAL-UHS-006__Q000252",
+        "LOCAL-UHS-006__Q000253",
+        "LOCAL-UHS-006__Q000254",
+        "LOCAL-UHS-006__Q000255",
+        "LOCAL-UHS-006__Q000256",
+        "LOCAL-UHS-006__Q000257",
+        "LOCAL-UHS-006__Q000258",
+        "LOCAL-UHS-006__Q000259"
+      ],
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "intake_status": "draft_link_validated_content_review_pending"
+    },
+    {
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "filename": "lessons/L06_specialized_organ_and_musculoskeletal_histology.md",
+      "title": "Specialized Organ and Musculoskeletal Histology: Sarcomeres, Ossification, Joints, Airways, Liver, Pancreas, Kidney, and Lymphatics",
+      "existing_catalog_lesson_title": "Tissues, organs and protective membranes (Q000264); Tracing circulation and respiratory anatomy (Q000265-Q000266); null for remaining items",
+      "catalog_mapping_status": "partial_existing_and_proposed_new_lesson",
+      "covered_id_range": "LOCAL-UHS-006__Q000260 to LOCAL-UHS-006__Q000270",
+      "covered_question_ids": [
+        "LOCAL-UHS-006__Q000260",
+        "LOCAL-UHS-006__Q000261",
+        "LOCAL-UHS-006__Q000262",
+        "LOCAL-UHS-006__Q000263",
+        "LOCAL-UHS-006__Q000264",
+        "LOCAL-UHS-006__Q000265",
+        "LOCAL-UHS-006__Q000266",
+        "LOCAL-UHS-006__Q000267",
+        "LOCAL-UHS-006__Q000268",
+        "LOCAL-UHS-006__Q000269",
+        "LOCAL-UHS-006__Q000270"
+      ],
+      "source_ids": [
+        "S1",
+        "S46"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "intake_status": "draft_link_validated_content_review_pending"
+    }
+  ]
+}

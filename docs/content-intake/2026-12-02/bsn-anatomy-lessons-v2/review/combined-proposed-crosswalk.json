@@ -1,0 +1,1444 @@
+{
+  "format": "prepvault-proposed-crosswalk-v1",
+  "publication_status": "review_required",
+  "live_catalog_updated": false,
+  "lessons": {
+    "LOCAL-UHS-006__L01": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270\\review\\lessons\\L01_regional_topographical_spaces.md",
+      "source_namespace": "package-v1"
+    },
+    "LOCAL-UHS-006__L02": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270\\review\\lessons\\L02_peripheral_nerve_plexuses.md",
+      "source_namespace": "package-v1"
+    },
+    "LOCAL-UHS-006__L03": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270\\review\\lessons\\L03_gi_and_cutaneous_microscopy.md",
+      "source_namespace": "package-v1"
+    },
+    "LOCAL-UHS-006__L04": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270\\review\\lessons\\L04_cranial_nerves_and_autonomic_layout.md",
+      "source_namespace": "package-v1"
+    },
+    "LOCAL-UHS-006__L05": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270\\review\\lessons\\L05_brain_subregions_tracts_and_neuroglia.md",
+      "source_namespace": "package-v1"
+    },
+    "LOCAL-UHS-006__L06": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-package-221-270\\review\\lessons\\L06_specialized_organ_and_musculoskeletal_histology.md",
+      "source_namespace": "package-v1"
+    },
+    "LOCAL-UHS-006__L07": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L07_anatomical_position_planes_cavities_and_body_wall.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L08": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L08_tissues_membranes_and_general_histology.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L09": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L09_musculoskeletal_system_axial_appendicular_and_myology.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L10": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L10_cardiovascular_and_lymphatic_gross_anatomy.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L11": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L11_respiratory_gross_anatomy_pleura_and_diaphragm.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L12": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L12_digestive_system_gross_anatomy_and_peritoneum.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L13": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L13_urinary_and_reproductive_gross_anatomy.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L14": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L14_endocrine_system_gross_and_microscopic_anatomy.md",
+      "source_namespace": "package-v2"
+    },
+    "LOCAL-UHS-006__L15": {
+      "path": "D:\\Exam_helper\\docs\\content-intake\\2026-12-02\\bsn-anatomy-lessons-v2\\review\\lessons\\L15_nervous_system_sensory_organs_dermatomes_and_cranial_foramina.md",
+      "source_namespace": "package-v2"
+    }
+  },
+  "links": [
+    {
+      "question_id": "LOCAL-UHS-006__Q000001",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000002",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000003",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000004",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000005",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000006",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000007",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000008",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000009",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000010",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000011",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000012",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000013",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000014",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000015",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000016",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000017",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000018",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000019",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000020",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000021",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000022",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000023",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000024",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000025",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000026",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000027",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000028",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000029",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000030",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000031",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000032",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000033",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000034",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000035",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000036",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000037",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000038",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000039",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000040",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000041",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000042",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000043",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000044",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000045",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000046",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000047",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000048",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000049",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000050",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000051",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000052",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000053",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000054",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000055",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000056",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000057",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000058",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000059",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000060",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000061",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000062",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000063",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000064",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000065",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000066",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000067",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000068",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000069",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000070",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000071",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000072",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000073",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000074",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000075",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000076",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000077",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000078",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000079",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000080",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000081",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000082",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000083",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000084",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000085",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000086",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000087",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000088",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000089",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000090",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000091",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000092",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000093",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000094",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000095",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000096",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000097",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000098",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000099",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000100",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000101",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000102",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000103",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000104",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000105",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000106",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000107",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000108",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000109",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000110",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000111",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000112",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000113",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000114",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000115",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000116",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000117",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000118",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000119",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000120",
+      "lesson_id": "LOCAL-UHS-006__L09",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000121",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000122",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000123",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000124",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000125",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000126",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000127",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000128",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000129",
+      "lesson_id": "LOCAL-UHS-006__L12",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000130",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000131",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000132",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000133",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000134",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000135",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000136",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000137",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000138",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000139",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000140",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000141",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000142",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000143",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000144",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000145",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000146",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000147",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000148",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000149",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000150",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000151",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000152",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000153",
+      "lesson_id": "LOCAL-UHS-006__L11",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000154",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000155",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000156",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000157",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000158",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000159",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000160",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000161",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000162",
+      "lesson_id": "LOCAL-UHS-006__L13",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000163",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000164",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000165",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000166",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000167",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000168",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000169",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000170",
+      "lesson_id": "LOCAL-UHS-006__L14",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000171",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Distinguish the anatomical positions and core functional roles of the thalamus and hypothalamus within the diencephalon."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000172",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the anatomical position, internal white-matter architecture, brainstem connections, and primary motor role of the cerebellum."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000173",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the anatomical composition and motor-loop role of the basal nuclei alongside the interhemispheric function of the corpus callosum."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000174",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Distinguish the anatomical components and roles of the limbic system from the brainstem reticular formation."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000175",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the three purely special-sensory cranial nerves (CN I, CN II, and CN VIII) and their sensory modalities."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000176",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Assign the six extraocular skeletal muscles accurately across cranial nerves III (oculomotor), IV (trochlear), and VI (abducens)."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000177",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Differentiate the sensory and motor distributions of the trigeminal nerve (CN V) from those of the facial nerve (CN VII)."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000178",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Assign the primary anatomical targets of the glossopharyngeal (CN IX), accessory (CN XI), and hypoglossal (CN XII) nerves."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000179",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the exact four cranial nerves that carry preganglionic parasympathetic outflow from the brainstem."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000180",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify which spinal nerve rami form major nerve plexuses and explain why thoracic spinal nerves T2 through T12 remain segmental."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000181",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Order the five anatomical stages of the brachial plexus and explain how multisegmental fiber redistribution differentiates nerve-root from terminal-branch deficits."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000182",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Match the femoral, obturator, and sciatic nerves to their parent lower-limb plexuses and thigh/leg muscular compartments."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000183",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the anatomical central nervous system origins of the sympathetic (thoracolumbar) and parasympathetic (craniosacral) divisions."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000184",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Contrast the ganglionic locations, preganglionic-to-postganglionic axon lengths, and structural divergence of sympathetic versus parasympathetic pathways."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000185",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Contrast the somatic motor efferent pathway with the autonomic efferent pathway and identify the anatomical organization of the enteric nervous system."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000186",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Contrast keratinized stratified squamous, nonkeratinized stratified squamous, and transitional epithelia by microscopic surface features and anatomical sites."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000187",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Contrast central nervous system neuroglia (oligodendrocytes and astrocytes) with peripheral nervous system neuroglia (Schwann cells and satellite cells)."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000188",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Order the three nested connective tissue sheaths of a peripheral nerve from individual axon outward and parallel them to skeletal muscle wrappings."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000189",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Contrast the histological tunica media composition and mechanical roles of elastic (conducting) arteries versus muscular (distributing) arteries."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000190",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the microscopic structure and hemodynamic flow-control functions of arterioles and precapillary sphincters."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000191",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Explain the nutritional role of the vasa vasorum in large blood vessel walls and contrast arterial versus venous tunica intima and tunica externa histology."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000192",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the anatomical boundaries and myofilament composition of the Z-disc, A band, I band, H zone, and M line within a skeletal muscle sarcomere."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000193",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Predict how sarcomere band widths change during skeletal muscle shortening based on the sliding-filament geometry of thick and thin myofilaments."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000194",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Identify the three membrane structures comprising a skeletal muscle triad and explain how it couples sarcolemmal depolarization to deep myofibrillar calcium release."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000195",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "local_topic_candidate_depth_review_required",
+      "question_objective": "Explain the structural basis for the absence of visible striations in smooth muscle despite the presence of actin and myosin myofilaments."
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000196",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000197",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000198",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000199",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000200",
+      "lesson_id": "LOCAL-UHS-006__L10",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000201",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000202",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000203",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000204",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000205",
+      "lesson_id": "LOCAL-UHS-006__L07",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000206",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000207",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000208",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000209",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000210",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000211",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000212",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000213",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000214",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000215",
+      "lesson_id": "LOCAL-UHS-006__L15",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000216",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000217",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000218",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000219",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000220",
+      "lesson_id": "LOCAL-UHS-006__L08",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000221",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000222",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000223",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000224",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000225",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000226",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000227",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000228",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000229",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000230",
+      "lesson_id": "LOCAL-UHS-006__L01",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000231",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000232",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000233",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000234",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000235",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000236",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000237",
+      "lesson_id": "LOCAL-UHS-006__L02",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000238",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000239",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000240",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000241",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000242",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000243",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000244",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000245",
+      "lesson_id": "LOCAL-UHS-006__L03",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000246",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000247",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000248",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000249",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000250",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000251",
+      "lesson_id": "LOCAL-UHS-006__L04",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000252",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000253",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000254",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000255",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000256",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000257",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000258",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000259",
+      "lesson_id": "LOCAL-UHS-006__L05",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000260",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000261",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000262",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000263",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000264",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000265",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000266",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000267",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000268",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000269",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    },
+    {
+      "question_id": "LOCAL-UHS-006__Q000270",
+      "lesson_id": "LOCAL-UHS-006__L06",
+      "status": "supplied_topic_link_content_depth_unverified"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "status": "revision_required_not_imported",
+  "json_valid": true,
+  "counts": {
+    "mcqs": 24,
+    "exercises": 4,
+    "flashcards": 12
+  },
+  "manifest_mapping_mismatches": [
+    {
+      "outcome": "O2",
+      "assessment": "L001-Q002",
+      "actual_outcomes": [
+        "O1"
+      ]
+    },
+    {
+      "outcome": "O2",
+      "assessment": "L001-E002",
+      "actual_outcomes": [
+        "O1"
+      ]
+    }
+  ],
+  "findings": [
+    "Morphology table places HIV under icosahedral while later notes specify a conical capsid; reconcile.",
+    "Worked comparison Y contains contradictory detergent and T4-like evidence but still identifies T4; rewrite or leave identification unresolved.",
+    "Q020 explanation incorrectly requires CD4 depletion accompanied by symptoms; distinguish alternative AIDS diagnostic criteria and characteristic findings.",
+    "Add symptoms alone cannot diagnose HIV and effective ART with sustained undetectable viral load prevents sexual transmission, per CDC/WHO.",
+    "Q012 says distractor D describes retroviruses, but D incorrectly says reverse transcriptase makes mRNA; correct explanation.",
+    "Replace broad statements never both DNA and RNA in a virion with precise genome-type wording; review other universal claims.",
+    "Clinical/faculty and Roman Urdu review remain pending; no publication approval."
+  ],
+  "references_checked": [
+    "https://www.cdc.gov/hiv/about/index.html",
+    "https://www.who.int/news-room/fact-sheets/detail/hiv-aids",
+    "https://openstax.org/books/biology-2e/pages/21-1-viral-evolution-morphology-and-classification"
+  ]
+}

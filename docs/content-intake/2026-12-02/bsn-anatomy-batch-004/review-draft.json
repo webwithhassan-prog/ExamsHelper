@@ -1,0 +1,1493 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 4,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000070",
+    "next_id": "LOCAL-UHS-006__Q000096"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior turn search snippets exposed Units VII, VIII, IX, and X headings for Basic Anatomy; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S13",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Endocrine, Nervous System, Special Senses, Cellular, Tissues, Bone, Vessels, and Lymphoid Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Authoritative standard anatomy textbook mapped for Units VII, VIII, IX, and X foundation drafts; specific chapter/section locators were not live-opened in this turn and require verification during editorial review."
+    },
+    {
+      "source_id": "B4-S14",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "title": "17.3 The Pituitary Gland and Hypothalamus",
+      "locator": "17.3 The Pituitary Gland and Hypothalamus",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    },
+    {
+      "source_id": "B4-S15",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "title": "13.2 The Central Nervous System",
+      "locator": "13.2 The Central Nervous System",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    },
+    {
+      "source_id": "B4-S16",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+      "title": "13.3 Circulation and the Central Nervous System",
+      "locator": "13.3 Circulation and the Central Nervous System",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    },
+    {
+      "source_id": "B4-S17",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "title": "14.1 Sensory Perception",
+      "locator": "14.1 Sensory Perception",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    },
+    {
+      "source_id": "B4-S18",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "title": "4.2 Epithelial Tissue",
+      "locator": "4.2 Epithelial Tissue",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    },
+    {
+      "source_id": "B4-S19",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "title": "6.3 Bone Structure",
+      "locator": "6.3 Bone Structure",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    },
+    {
+      "source_id": "B4-S20",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "title": "20.1 Structure and Function of Blood Vessels",
+      "locator": "20.1 Structure and Function of Blood Vessels",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page opened in editorial review. Access verified, not every item claim; independent academic review and official outcome alignment remain pending."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000071",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the cranial bony fossa housing the pituitary gland, its hypothalamic stalk, and its superior neural relation.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a midsagittal cranial model, a student locates the pituitary gland (hypophysis) at the base of the brain. Which triad accurately identifies its protective bony depression, its superior connecting stalk, and the visual pathway normally located superior to it?",
+      "options": [
+        "Cribriform plate of ethmoid bone; cerebral aqueduct; olfactory bulb",
+        "Petrous ridge of temporal bone; corpus callosum; trigeminal ganglion",
+        "Sella turcica of sphenoid bone; infundibulum; optic chiasm",
+        "Foramen magnum of occipital bone; cerebellar peduncle; pineal gland"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The ethmoid cribriform plate sits anteriorly in the floor of the anterior cranial fossa beneath the olfactory bulbs, and the cerebral aqueduct passes through the midbrain rather than attaching to the pituitary.",
+        "The temporal petrous ridge houses inner ear structures, the corpus callosum links the two cerebral hemispheres, and the trigeminal ganglion sits laterally in the middle cranial fossa.",
+        "The pituitary occupies the hypophyseal fossa in the sphenoid sella turcica and connects to the hypothalamus by the infundibulum. The optic chiasm lies superiorly, with positional variation; an enlarging pituitary mass can affect crossing visual fibers.",
+        "The foramen magnum transmits the brainstem-to-spinal cord transition posteriorly, while the pineal gland projects posteriorly from the epithalamus rather than crossing above the pituitary."
+      ],
+      "foundation_to_review": "Pituitary gland topography: housed in the sphenoid sella turcica (hypophyseal fossa), suspended from the hypothalamus by the infundibulum, with the optic chiasm directly superior.",
+      "common_misconception": "Confusing the sella turcica with the ethmoid cribriform plate or assuming the pituitary sits posteriorly near the pineal gland.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus",
+      "source_locator": "17.3 The Pituitary Gland and Hypothalamus",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S14"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "endocrine_pituitary|sella_turcica_infundibulum_optic_chiasm|ethmoid_pineal_location_confusion|midsagittal_skull_pituitary",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000072",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the gross external shape and anterior neck landmarks of the thyroid gland.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "When palpating anterior neck surface landmarks on an anatomical model, which description accurately characterizes the gross structure and position of the thyroid gland?",
+      "options": [
+        "Two lateral lobes joined by a midline isthmus lying anterior to the trachea just inferior to the larynx",
+        "A single spherical mass lying posterior to the esophagus directly against the cervical vertebral bodies",
+        "Four separate nodules resting inside the superior mediastinum directly posterior to the manubrium",
+        "Paired crescent-shaped lobes lying along the lateral walls of the nasopharynx beside the auditory tubes"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The butterfly-shaped thyroid gland consists of right and left lateral lobes connected across the midline by a narrow isthmus draped anteriorly over the upper tracheal rings just inferior to the thyroid and cricoid cartilages of the larynx.",
+        "In its usual position, the thyroid lies anterior and lateral to the upper trachea, rather than as the posterior spherical mass described.",
+        "The thymus—not the thyroid—occupies the anterior superior mediastinum behind the manubrium, and the thyroid is a bilobed midline organ rather than four separate nodules.",
+        "The lateral nasopharynx contains the auditory tube openings and pharyngeal lymphoid tissue rather than thyroid lobes."
+      ],
+      "foundation_to_review": "The thyroid gland has two lateral lobes connected by a central isthmus situated in the anterior neck over the upper trachea just below the laryngeal prominence.",
+      "common_misconception": "Confusing the anterior neck position of the thyroid gland with the posterior mediastinal thymus or placing it inside the larynx itself.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "endocrine_thyroid|bilobed_isthmus_anterior_trachea_inferior_larynx|thyroid_thymus_position_confusion|anterior_neck_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000073",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the typical number and posterior anatomical relationship of the parathyroid glands to the thyroid lobes.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During an anatomy seminar linking structure to surgical care, an instructor explains why surgeons carefully inspect the back side of the thyroid during a thyroidectomy. Which endocrine glands are typically embedded in that location?",
+      "options": [
+        "Two paired adrenal glands resting along the superior border of the thyroid isthmus",
+        "A single bilobed thymus gland fused directly onto the posterior surface of the cricoid cartilage",
+        "Multiple pancreatic islets scattered along the anterior surface of the tracheal rings",
+        "Typically four small parathyroid glands embedded on the posterior surface of the lateral thyroid lobes"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Adrenal glands are retroperitoneal abdominal organs capping the kidneys, not neck structures.",
+        "The thymus lies inferiorly in the superior/anterior mediastinum behind the sternum rather than fused to the posterior cricoid cartilage.",
+        "Pancreatic islets are microscopic endocrine clusters embedded inside the abdominal pancreas.",
+        "Most individuals have four small rice-grain-sized parathyroid glands (two superior, two inferior) embedded on the posterior aspect of the right and left thyroid lobes, placing them at risk of inadvertent injury during thyroid surgery."
+      ],
+      "foundation_to_review": "Usually four parathyroid glands (superior and inferior pairs) sit on the posterior surface of the thyroid gland lobes, sharing close vascular proximity with thyroid tissue.",
+      "common_misconception": "Assuming the parathyroid glands sit beside the thyroid anteriorly or thinking they are merely sub-regions of thyroid follicles.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "endocrine_parathyroid|four_glands_posterior_thyroid_lobes|anterior_or_follicle_subregion_myth|thyroidectomy_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000074",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the retroperitoneal position and two-part internal structural organization of the adrenal (suprarenal) glands.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A cross-section of an adrenal (suprarenal) gland reveals two sharply demarcated internal regions surrounding a central vein. Which statement accurately describes both the body location and the two internal divisions of these glands?",
+      "options": [
+        "Intraperitoneal glands suspended in the lesser omentum; divided into an anterior lobe and a posterior lobe",
+        "Retroperitoneal glands capping the superior poles of the kidneys; divided into an outer adrenal cortex and an inner adrenal medulla",
+        "Pelvic glands positioned posterior to the urinary bladder; divided into an outer white pulp and an inner red pulp",
+        "Mediastinal glands flanking the aortic arch; divided into superficial exocrine acini and deep endocrine follicles"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Adrenal glands are retroperitoneal rather than suspended in the lesser omentum, and division into anterior and posterior lobes describes the pituitary gland.",
+        "Each adrenal gland sits retroperitoneally atop the superomedial pole of a kidney within the renal fascia and consists of two anatomically and functionally distinct regions: an outer steroid-producing adrenal cortex and an inner neuroendocrine adrenal medulla.",
+        "White pulp and red pulp are internal divisions of the spleen, not pelvic glands behind the bladder.",
+        "The adrenal glands sit in the upper posterior abdomen rather than the mediastinum, and they are purely endocrine rather than mixed exocrine-endocrine organs."
+      ],
+      "foundation_to_review": "Paired adrenal (suprarenal) glands lie retroperitoneally on the superior poles of the kidneys and comprise an outer cortex (three histological zones) and an inner medulla.",
+      "common_misconception": "Treating the adrenal cortex and adrenal medulla as identical glandular tissue or thinking the adrenal glands are fused inside the renal parenchyma itself.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "endocrine_adrenal|retroperitoneal_superior_kidney_cortex_medulla|pituitary_lobe_or_renal_fusion_confusion|adrenal_cross_section",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000075",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the microscopic anatomical arrangement of the endocrine pancreas with the gross brain location of the pineal gland.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "A student compares two small endocrine structures: the endocrine portion of the pancreas and the pineal gland. Which pairing accurately identifies the anatomical organization of each?",
+      "options": [
+        "Pancreatic islets are small endocrine clusters scattered among exocrine acini; the pineal gland projects posteriorly from the epithalamus of the diencephalon",
+        "Pancreatic islets form a continuous outer fibrous sheath around the pancreas; the pineal gland lies inside the sella turcica beneath the optic chiasm",
+        "Pancreatic islets drain hormones through the main pancreatic duct into the duodenum; the pineal gland sits inferior to the pons in the posterior cranial fossa",
+        "Pancreatic islets are confined strictly to the uncinate process of the duodenum; the pineal gland rests bilaterally along the posterior thyroid lobes"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Pancreatic islets are endocrine cell clusters among predominantly exocrine pancreatic tissue. The pineal gland is an unpaired structure projecting posteriorly from the epithalamus near the roof of the third ventricle.",
+        "Pancreatic islets are internal cellular clusters rather than an external fibrous sheath, and the sella turcica houses the pituitary gland rather than the pineal gland.",
+        "Exocrine pancreatic digestive enzymes—not endocrine islet hormones—travel through the main pancreatic duct into the duodenum, and the pineal gland lies superior to the midbrain rather than inferior to the pons.",
+        "Pancreatic islets are distributed throughout the pancreas (most densely in the tail) rather than inside the duodenum, and the posterior thyroid hosts the parathyroid glands."
+      ],
+      "foundation_to_review": "The pancreas is a mixed gland (ducted exocrine acini + ductless endocrine pancreatic islets); the pineal gland is a midline diencephalic endocrine organ projecting posteriorly from the epithalamus.",
+      "common_misconception": "Confusing the pineal gland with the pituitary gland inside the sella turcica or assuming pancreatic hormones exit via the pancreatic duct.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "endocrine_pancreas_pineal|pancreatic_islets_among_acini_pineal_epithalamus|pineal_pituitary_location_swap|dual_endocrine_comparison",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000076",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Use the major cerebral sulci to delineate the frontal, parietal, temporal, and occipital lobes on a lateral view of the brain.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When examining the lateral surface of a cerebral hemisphere, which anatomical landmark separates the frontal lobe from the parietal lobe, and which landmark separates the temporal lobe from the frontal and parietal lobes above it?",
+      "options": [
+        "Lateral sulcus separates frontal from parietal; longitudinal fissure separates temporal from frontal and parietal",
+        "Transverse cerebral fissure separates frontal from parietal; parieto-occipital sulcus separates temporal from occipital",
+        "Central sulcus separates frontal from parietal; lateral sulcus separates temporal from frontal and parietal",
+        "Parieto-occipital sulcus separates frontal from parietal; central sulcus separates temporal from cerebellum"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The lateral sulcus separates the temporal lobe below from the frontal and parietal lobes above. The longitudinal fissure separates the cerebral hemispheres; neither substitutes for the central sulcus between frontal and parietal lobes.",
+        "The transverse cerebral fissure separates the cerebrum superiorly from the cerebellum inferiorly rather than dividing frontal and parietal lobes.",
+        "The central sulcus runs obliquely across the superolateral surface to divide the anterior frontal lobe (precentral gyrus) from the posterior parietal lobe (postcentral gyrus), while the deep lateral (Sylvian) sulcus separates the inferior temporal lobe from the frontal and parietal lobes above.",
+        "The parieto-occipital sulcus demarcates the posterior border between parietal and occipital lobes (best seen medially), and the central sulcus does not border the cerebellum."
+      ],
+      "foundation_to_review": "Key surface landmarks of the cerebrum: longitudinal fissure (right vs. left hemisphere), central sulcus (frontal vs. parietal), lateral sulcus (temporal vs. frontal/parietal), and parieto-occipital sulcus (parietal vs. occipital).",
+      "common_misconception": "Confusing the midline longitudinal fissure with the central sulcus or mixing up the central and lateral sulci.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cerebral_lobes|central_sulcus_lateral_sulcus_boundaries|longitudinal_vs_central_sulcus_confusion|lateral_brain_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000077",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the three anatomical subdivisions of the brainstem from superior to inferior and identify its transition to the spinal cord.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which sequence lists the three anatomical divisions of the brainstem from superior to inferior, and where does its lowest segment transition into the spinal cord?",
+      "options": [
+        "Thalamus → midbrain → pons; transitions at the sella turcica",
+        "Midbrain → pons → medulla oblongata; transitions at the foramen magnum",
+        "Medulla oblongata → pons → midbrain; transitions at the transverse fissure",
+        "Hypothalamus → cerebellum → medulla oblongata; transitions at the jugular foramen"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The thalamus belongs to the diencephalon rather than the brainstem, and the sella turcica houses the pituitary gland.",
+        "Moving superiorly to inferiorly beneath the diencephalon, the brainstem comprises the midbrain, pons, and medulla oblongata; the medulla continues seamlessly into the spinal cord as it passes through the foramen magnum of the occipital bone.",
+        "This reverses the superior-to-inferior sequence from inferior to superior, and the transverse fissure separates the cerebrum from the cerebellum.",
+        "The hypothalamus belongs to the diencephalon, the cerebellum is a separate hindbrain organ posterior to the pons/medulla, and the jugular foramen transmits venous blood and cranial nerves IX–XI."
+      ],
+      "foundation_to_review": "Brainstem subdivisions (superior to inferior): midbrain → pons → medulla oblongata, continuous inferiorly with the spinal cord at the foramen magnum.",
+      "common_misconception": "Including the cerebellum or diencephalon (thalamus/hypothalamus) as part of the brainstem, or reversing the order of pons and medulla.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "brainstem_anatomy|midbrain_pons_medulla_foramen_magnum|cerebellum_diencephalon_in_brainstem_error|brainstem_order",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000078",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the three cranial meninges from superficial to deep and identify the meningeal space housing cerebrospinal fluid.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three connective tissue membranes (meninges) protect the brain inside the cranial vault. Which sequence orders these layers from outermost (adjacent to skull bone) to innermost (adhering directly to brain gyri and sulci), and which space contains cerebrospinal fluid?",
+      "options": [
+        "Pia mater → arachnoid mater → dura mater; epidural space",
+        "Arachnoid mater → dura mater → pia mater; subdural space",
+        "Dura mater → pia mater → arachnoid mater; dural venous sinus",
+        "Dura mater → arachnoid mater → pia mater; subarachnoid space"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This completely reverses the superficial-to-deep sequence; pia mater is the delicate innermost layer directly hugging neural tissue, and the cranial epidural space is normally only a potential space without CSF.",
+        "The tough bilaminar dura mater lies external—not deep—to the arachnoid mater, and the subdural space is a potential space rather than the normal CSF compartment.",
+        "The arachnoid mater sits between the outer dura mater and the inner pia mater; dural venous sinuses carry venous blood (receiving absorbed CSF) rather than being the primary space surrounding the brain.",
+        "From superficial to deep, the cranial meninges are dura mater (tough outer two-layered membrane), arachnoid mater (middle web-like layer), and pia mater (delicate vascular innermost layer); cerebrospinal fluid and superficial cerebral vessels occupy the subarachnoid space between arachnoid and pia."
+      ],
+      "foundation_to_review": "Meninges from outside in: Dura mater → Arachnoid mater → (Subarachnoid space with CSF) → Pia mater.",
+      "common_misconception": "Reversing dura and pia mater or assuming cerebrospinal fluid circulates in the epidural or subdural space.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+      "source_locator": "13.3 Circulation and the Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cranial_meninges|dura_arachnoid_pia_subarachnoid_csf|epidural_csf_or_layer_reversal|meningeal_layers_order",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000079",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the sequential circulation of cerebrospinal fluid from the lateral ventricles to venous reabsorption.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Which sequence describes the conventional ventricular-to-dural-venous pathway of cerebrospinal fluid starting in the lateral ventricles?",
+      "options": [
+        "Lateral ventricles → interventricular foramina → third ventricle → cerebral aqueduct → fourth ventricle → subarachnoid space → arachnoid granulations → dural venous sinuses",
+        "Fourth ventricle → cerebral aqueduct → third ventricle → interventricular foramina → lateral ventricles → internal carotid arteries",
+        "Lateral ventricles → cerebral aqueduct → fourth ventricle → interventricular foramina → third ventricle → epidural venous plexus",
+        "Third ventricle → lateral ventricles → foramen magnum → cerebral aqueduct → fourth ventricle → thoracic lymphatic duct"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "CSF flows from the paired lateral ventricles through the interventricular foramina (of Monro) into the midline third ventricle, descends through the midbrain cerebral aqueduct into the fourth ventricle, exits via median and lateral apertures into the subarachnoid space, and is reabsorbed into dural venous sinuses (notably superior sagittal sinus) via arachnoid granulations.",
+        "This completely reverses ventricular CSF flow from the fourth ventricle upward and erroneously routes CSF reabsorption into high-pressure arterial blood.",
+        "The interventricular foramina connect the lateral ventricles to the third ventricle (not fourth to third), and the cerebral aqueduct links the third ventricle to the fourth ventricle.",
+        "This reverses the usual ventricular sequence and misplaces the aqueduct. The question asks specifically for the conventional route to dural venous sinuses; it does not claim that all CSF clearance occurs by that route."
+      ],
+      "foundation_to_review": "CSF pathway: choroid plexus → lateral ventricles → interventricular foramina → third ventricle → cerebral aqueduct → fourth ventricle → apertures → subarachnoid space → arachnoid granulations → dural venous sinuses.",
+      "common_misconception": "Swapping the positions of the interventricular foramina and cerebral aqueduct or forgetting how CSF exits the ventricles into the subarachnoid space.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-3-circulation-and-the-central-nervous-system",
+      "source_locator": "13.3 Circulation and the Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S16"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "csf_ventricles|lateral_third_aqueduct_fourth_subarachnoid_granulations|aqueduct_foramen_swap|csf_circulation_pathway",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000080",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Relate the adult vertebral termination level of the spinal cord (conus medullaris) and cauda equina to safe lumbar subarachnoid anatomy.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In an adult human, the bony vertebral column is longer than the spinal cord itself. Why is cerebrospinal fluid sampling (lumbar puncture) anatomically performed in the lower lumbar region (such as L3–L4 or L4–L5) rather than higher in the thoracic spine?",
+      "options": [
+        "The spinal cord terminates at the S5 vertebral level, leaving solid bony canal above L3 without cerebrospinal fluid",
+        "The spinal cord ends at T6 in adults, leaving the entire lower thoracic and lumbar canal completely empty of nerve roots",
+        "The spinal cord ends at the conus medullaris near L1–L2, leaving mobile cauda equina roots floating in subarachnoid CSF below L2",
+        "The spinal cord terminates at C7 in adults, and only the avascular filum terminale descends through the lumbar canal"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The adult spinal cord ends far superior to S5 (around L1–L2), and the subarachnoid space filled with CSF continues down to approximately the S2 vertebral level.",
+        "T6 is well above the adult termination level; entering the canal at thoracic levels risks direct mechanical injury to solid spinal cord tissue.",
+        "In most adults, the conus medullaris lies around L1-L2. Below it, the lumbar cistern contains CSF and cauda equina roots within the dural sac, which extends approximately to S2. This explains the anatomical rationale for lower lumbar access, but level variation and procedural risks still require clinical assessment.",
+        "C7 is not the usual adult termination level of the spinal cord. Below the conus, the filum terminale is accompanied by cauda equina nerve roots rather than being the sole structure in the canal."
+      ],
+      "foundation_to_review": "Adult spinal cord ends at L1–L2 (conus medullaris), while the dural/subarachnoid sac extends to ~S2 containing CSF and the cauda equina—providing the anatomical rationale for L3–L4/L4–L5 access.",
+      "common_misconception": "Assuming the solid spinal cord fills the entire length of the vertebral canal down to the sacrum.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "spinal_cord_levels|conus_medullaris_l1_l2_cauda_equina_lumbar_cistern|cord_fills_whole_spine_myth|lumbar_puncture_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000081",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish internal spinal cord gray/white matter organization and the functional polarity of dorsal versus ventral spinal nerve roots.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a transverse cross-section of the thoracic spinal cord, how are gray matter, white matter, and the entering/exiting nerve roots organized?",
+      "options": [
+        "White matter forms the inner H-shaped core; ventral roots carry sensory fibers and contain the sensory ganglion",
+        "Gray matter forms the outer rim; both dorsal and ventral roots carry exclusively somatic motor axons",
+        "White matter and gray matter alternate by vertebral segment; dorsal roots carry motor axons without a ganglion",
+        "Gray matter forms the inner H-shaped core surrounded by white matter; dorsal roots carry sensory fibers (with dorsal root ganglia) and ventral roots carry motor fibers"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Unlike the cerebral cortex, the spinal cord reverses tissue placement: gray matter sits centrally and myelinated white matter tracts sit peripherally; moreover, sensory ganglia belong to dorsal roots, not ventral roots.",
+        "Outer gray matter characterizes the cerebrum and cerebellum rather than the spinal cord, and dorsal and ventral roots have opposite sensory-versus-motor polarity.",
+        "Every spinal cord segment maintains inner gray matter surrounded by outer white matter funiculi, and dorsal roots are strictly afferent (sensory) with cell bodies in the dorsal root ganglion.",
+        "Spinal gray matter contains neuronal cell bodies, dendrites, synapses, axons and glia; it is not simply a collection of unmyelinated cell bodies. It forms the central H-shaped region, surrounded by white matter rich in myelinated axons. Dorsal roots carry sensory input and ventral roots carry motor output."
+      ],
+      "foundation_to_review": "Spinal cord cross-section: inner gray matter + outer white matter; dorsal root = sensory (with dorsal root ganglion), ventral root = motor, joined laterally into a mixed spinal nerve.",
+      "common_misconception": "Assuming gray matter sits on the outside of the spinal cord like the cerebral cortex, or reversing dorsal (sensory) and ventral (motor) root functions.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S15"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "spinal_cord_cross_section|inner_gray_outer_white_dorsal_sensory_ventral_motor|cerebral_outer_gray_transfer_error|spinal_nerve_roots",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000082",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical course and unique visceral distribution of the vagus nerve (cranial nerve X) compared with other cranial nerves.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Eleven of the twelve pairs of cranial nerves serve primarily structures of the head and neck. Which cranial nerve descends far beyond the head and neck to provide major parasympathetic and visceral sensory innervation to thoracic and abdominal organs?",
+      "options": [
+        "Trigeminal nerve (CN V), which distributes sensory fibers across the face and visceral branches to the lungs",
+        "Vagus nerve (CN X), which descends through the neck into the thorax and abdomen to supply the heart, lungs, and digestive tract",
+        "Facial nerve (CN VII), which innervates muscles of facial expression and descends along the esophagus to the stomach",
+        "Hypoglossal nerve (CN XII), which controls tongue musculature and supplies parasympathetic fibers to the kidneys"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The trigeminal nerve (CN V) is the primary general sensory nerve of the face and motor nerve to muscles of mastication; it does not descend into the thoracic cavity.",
+        "Named from the Latin for 'wandering,' the vagus nerve (CN X) exits the cranium via the jugular foramen, travels in the carotid sheath through the neck, and supplies extensive parasympathetic and visceral sensory innervation to the heart, airways, and most of the abdominal GI tract.",
+        "The facial nerve (CN VII) serves facial expression, anterior two-thirds tongue taste, and lacrimal/salivary glands within the head, never descending into the thorax or abdomen.",
+        "The hypoglossal nerve (CN XII) is a somatic motor nerve supplying intrinsic and extrinsic tongue muscles and does not innervate abdominal viscera."
+      ],
+      "foundation_to_review": "The vagus (CN X) extends into the thorax and abdomen and carries parasympathetic and visceral sensory fibers. Its digestive distribution does not include the entire gastrointestinal tract.",
+      "common_misconception": "Assuming all 12 cranial nerves remain strictly confined above the clavicles, or confusing the vagus nerve (CN X) with the trigeminal nerve (CN V).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_nerves|vagus_cn10_thoracic_abdominal_distribution|cranial_nerves_head_only_myth|cn_visceral_course",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000083",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three concentric wall layers (tunics) of the eyeball and their constituent anterior/posterior structures.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The wall of the eyeball consists of three concentric layers (tunics). Which sequence correctly orders these tunics from outermost to innermost along with their principal structures?",
+      "options": [
+        "Fibrous tunic (sclera and cornea) → vascular tunic (choroid, ciliary body, iris) → neural tunic (retina)",
+        "Vascular tunic (sclera and iris) → neural tunic (cornea and choroid) → fibrous tunic (retina and macula)",
+        "Neural tunic (cornea and retina) → fibrous tunic (choroid and ciliary body) → vascular tunic (sclera and pupil)",
+        "Fibrous tunic (conjunctiva and retina) → vascular tunic (sclera and lens) → neural tunic (iris and cornea)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Moving from outside to inside, the eyeball wall comprises the outer fibrous tunic (opaque white sclera and transparent anterior cornea), middle vascular tunic/uvea (choroid, ciliary body, and colored iris), and inner neural tunic (photoreceptor-bearing retina).",
+        "The sclera belongs to the outer fibrous layer rather than the vascular layer, and the cornea is part of the outer fibrous tunic rather than the neural retina.",
+        "The neural tunic (retina) is the innermost layer lining the posterior cavity rather than the outermost protective coat.",
+        "The conjunctiva is an external mucous membrane covering the eyelids and anterior sclera rather than an eyeball wall tunic, and the lens is an internal focusing structure."
+      ],
+      "foundation_to_review": "Eyeball wall from superficial to deep: fibrous tunic (sclera + cornea) → vascular tunic/uvea (choroid + ciliary body + iris) → neural tunic (retina).",
+      "common_misconception": "Placing the transparent cornea in a separate layer from the sclera or grouping the iris with the fibrous coat.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "source_locator": "14.1 Sensory Perception",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "eye_anatomy|three_tunics_fibrous_vascular_neural|cornea_sclera_separation_error|eyeball_wall_layers",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000084",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the fluid humors of the anterior and posterior segments of the eye and distinguish the fovea centralis from the optic disc.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When comparing the internal fluid chambers and posterior retinal landmarks of the eyeball, which pairing is anatomically accurate?",
+      "options": [
+        "Vitreous humor fills the chambers anterior to the lens; the optic disc holds the highest density of cones for sharp central vision",
+        "Aqueous humor fills the anterior segment in front of the lens while gel-like vitreous humor fills the posterior segment; the optic disc lacks photoreceptors while the fovea centralis provides sharpest visual acuity",
+        "Aqueous humor forms a permanent solid gel posterior to the lens; the fovea centralis marks the exit of the optic nerve creating the blind spot",
+        "Lacrimal gland fluid fills both internal ocular cavities behind the cornea; rod photoreceptors are packed exclusively within the optic disc"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This swaps both humors and retinal landmarks: watery aqueous humor occupies the space anterior to the lens, and the optic disc has zero photoreceptors.",
+        "The lens divides the eye into an anterior segment (anterior and posterior chambers filled with continuously circulating aqueous humor produced by the ciliary body) and a larger posterior segment filled with gel-like vitreous humor; on the retina, the optic disc (blind spot) is where optic nerve axons exit without photoreceptors, whereas the cone-dense fovea centralis inside the macula lutea provides sharpest central vision.",
+        "Aqueous humor is watery and continuously drained/replaced (not a permanent posterior gel), and the optic disc—not the fovea centralis—is the physiological blind spot.",
+        "Lacrimal tears lubricate the external ocular surface rather than filling the internal chambers of the eyeball, and no rods or cones exist at the optic disc."
+      ],
+      "foundation_to_review": "Lens boundary: anterior segment = circulating aqueous humor; posterior segment = gel-like vitreous body. Retinal landmarks: fovea centralis (dense cones, sharpest vision) vs. optic disc (nerve exit, no photoreceptors/blind spot).",
+      "common_misconception": "Confusing the posterior chamber (part of the anterior segment between iris and lens, containing aqueous humor) with the posterior segment (behind the lens, containing vitreous humor), or swapping optic disc and fovea.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "source_locator": "14.1 Sensory Perception",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "eye_internal_landmarks|aqueous_vitreous_segments_fovea_vs_optic_disc|posterior_chamber_vs_segment_confusion|ocular_chambers_retina",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000085",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Assign key auditory and vestibular structures accurately to the external, middle, and inner ear.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student maps the anatomical structures of the ear across its external, middle, and inner divisions. Which description accurately assigns the tympanic membrane, auditory ossicles, auditory tube, and inner-ear sensory organs?",
+      "options": [
+        "The malleus, incus, and stapes sit inside the fluid-filled inner ear, while the spiral cochlea sits inside the air-filled middle ear",
+        "The tympanic membrane divides the middle ear from the inner ear, and the semicircular canals convert airborne sound waves into auditory nerve signals",
+        "The auditory (pharyngotympanic) tube connects the external ear canal directly to the cerebellum, while the stapes attaches to the eardrum",
+        "The tympanic membrane separates the external ear from the air-filled middle ear (housing malleus, incus, stapes and opening to the nasopharynx via the auditory tube), while the inner ear houses the cochlea for hearing and the vestibule/semicircular canals for equilibrium"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps middle and inner ear contents: the three tiny ossicles bridge the air-filled middle ear cavity, while the fluid-filled cochlea resides in the inner ear inside the temporal bone.",
+        "The tympanic membrane separates the external ear from the middle ear (not middle from inner), and the semicircular canals detect rotational head movement for equilibrium rather than hearing.",
+        "The auditory tube connects the middle ear cavity to the nasopharynx to equalize air pressure across the tympanic membrane, and the malleus—not the stapes—attaches to the tympanic membrane (the stapes fits into the oval window).",
+        "Sound enters the external ear to vibrate the tympanic membrane, transmits mechanically across the air-filled middle ear via malleus → incus → stapes (with pressure equalized by the auditory tube to the nasopharynx), and enters the fluid-filled inner ear where the cochlea mediates hearing and the vestibule and semicircular canals mediate equilibrium."
+      ],
+      "foundation_to_review": "Ear divisions: external ear → tympanic membrane → middle ear (air-filled; malleus-incus-stapes; auditory tube to nasopharynx) → oval window → inner ear (fluid-filled; cochlea = hearing; vestibule + semicircular canals = equilibrium).",
+      "common_misconception": "Placing the auditory ossicles in the inner ear, attaching the stapes to the eardrum, or attributing hearing to the semicircular canals.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+      "source_locator": "14.1 Sensory Perception",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "ear_anatomy|middle_ear_ossicles_tube_inner_cochlea_vestibule|ossicles_inner_ear_or_semicircular_hearing_error|ear_subdivisions",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000086",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate cytoplasmic organelle abundance (rough ER and Golgi apparatus) with cellular specialization for protein export.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "An electron micrograph shows a pancreatic acinar cell specialized to synthesize and export large quantities of protein digestive enzymes. Which pair of organelles is most extensively developed to carry out protein synthesis, modification, and vesicular packaging for export?",
+      "options": [
+        "Smooth endoplasmic reticulum and peroxisomes",
+        "Centrioles and nuclear pore complexes",
+        "Rough endoplasmic reticulum and Golgi apparatus",
+        "Lysosomes and keratin intermediate filaments"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Smooth ER specializes in lipid/steroid synthesis, carbohydrate metabolism, and calcium storage rather than ribosome-driven protein translation, and peroxisomes detoxify hydrogen peroxide and oxidize fatty acids.",
+        "Centrioles organize mitotic spindle microtubules during cell division, and nuclear pores regulate nucleocytoplasmic transport rather than packaging secretory vesicles.",
+        "Ribosomes studding the rough endoplasmic reticulum synthesize proteins destined for export, and the adjacent Golgi apparatus modifies, sorts, and packages those proteins into secretory vesicles for exocytosis.",
+        "Lysosomes degrade intracellular wastes and worn-out organelles, while intermediate filaments provide mechanical cytoskeletal strength rather than synthesizing exported proteins."
+      ],
+      "foundation_to_review": "Cells specialized for protein export (e.g., pancreatic acinar cells, plasma cells) exhibit abundant rough ER and prominent Golgi apparatus; steroid-secreting cells instead show abundant smooth ER.",
+      "common_misconception": "Confusing rough ER (protein export synthesis) with smooth ER (lipid/steroid synthesis) when interpreting secretory cell ultrastructure.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cell_histology|rough_er_golgi_protein_export_specialization|smooth_vs_rough_er_secretion_confusion|acinar_electron_micrograph",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000087",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish endocrine from exocrine glands and contrast merocrine with holocrine modes of exocrine secretion.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Histology classifies glandular epithelia by both delivery route and release mechanism. Which comparison accurately contrasts endocrine glands, merocrine exocrine glands, and holocrine exocrine glands?",
+      "options": [
+        "Endocrine glands secrete through epithelial ducts onto body surfaces; merocrine glands rupture whole cells; holocrine glands release watery sweat via exocytosis",
+        "Endocrine glands are ductless and secrete into interstitial fluid and blood; merocrine glands release products via exocytosis keeping cells intact; holocrine glands (such as sebaceous glands) rupture entire cells to release secretions",
+        "Endocrine glands occur exclusively as unicellular goblet cells; merocrine glands lack plasma membranes; holocrine glands secrete directly into venous capillaries",
+        "All exocrine glands lack ducts and use blood transport; merocrine and holocrine glands differ solely by whether their ducts are simple or branched"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This inverts all three categories: endocrine glands are ductless, merocrine glands preserve intact cells via exocytosis, and holocrine glands rupture whole cells.",
+        "Endocrine glands lose their surface connection during development and release hormones into interstitial fluid/capillaries; exocrine glands retain ducts (or secrete onto surfaces directly), with merocrine glands (most sweat and salivary glands) using exocytosis without cell loss and holocrine glands (sebaceous oil glands) shedding ruptured whole cells replaced by basal stem cells.",
+        "Goblet cells are unicellular exocrine mucous glands (not endocrine), merocrine cells maintain intact membranes during exocytosis, and holocrine glands empty into hair follicles/ducts rather than capillaries.",
+        "Exocrine glands use ducts or direct surface release (not bloodstream hormone transport), and merocrine versus holocrine refers to cellular release mechanism rather than duct branching shape."
+      ],
+      "foundation_to_review": "Gland classification: endocrine (ductless → blood) vs. exocrine (ducts/surfaces); exocrine release modes include merocrine (exocytosis, intact cell), apocrine (apical portion pinched off), and holocrine (entire cell ruptures).",
+      "common_misconception": "Reversing merocrine and holocrine release mechanisms or classifying mucus-secreting goblet cells as endocrine glands.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "source_locator": "4.2 Epithelial Tissue",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "glandular_epithelium|endocrine_ductless_merocrine_exocytosis_holocrine_rupture|merocrine_holocrine_reversal|sebaceous_sweat_histology",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000088",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the structural and functional roles of tight junctions, desmosomes, and gap junctions in epithelial sheets.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Intestinal epithelial cells must prevent digestive enzymes from leaking between cells, resist mechanical stretching, and coordinate ion signaling with neighbors. Which pairing correctly assigns the three primary intercellular junctions to these functions?",
+      "options": [
+        "Tight junctions seal the paracellular space against leakage; desmosomes provide strong mechanical anchoring; gap junctions form channels for direct ion and small-molecule exchange",
+        "Gap junctions seal the apical paracellular space; tight junctions form open cytoplasmic pores; desmosomes secrete digestive mucus into the lumen",
+        "Desmosomes block water passage between cells; tight junctions link cells exclusively to the basement membrane; gap junctions prevent all electrical coupling",
+        "Tight junctions, desmosomes, and gap junctions are collagen fiber bundles inside the extracellular matrix rather than lateral membrane junctions"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Tight-junction proteins create a selective barrier between adjacent cells. Desmosomes anchor intermediate-filament networks through membrane adhesion complexes, resisting mechanical stress. Gap-junction channels permit regulated exchange of ions and small molecules. These junctions do not fuse the cells into one continuous cell.",
+        "This swaps tight junctions and gap junctions, and goblet cells—not desmosomes—secrete luminal mucus.",
+        "Hemidesmosomes (not tight junctions) anchor basal epithelial membranes to the basement membrane, and gap junctions enable—rather than prevent—rapid electrical and chemical coupling.",
+        "All three are specialized transmembrane protein complexes joining lateral membranes of adjacent cells, not extracellular matrix collagen fibers."
+      ],
+      "foundation_to_review": "Epithelial cell junctions: tight junctions (paracellular seal), anchoring junctions/desmosomes (mechanical tensile integrity; hemidesmosomes attach to basal lamina), and gap junctions (intercellular ion/metabolic channels).",
+      "common_misconception": "Confusing tight junctions (impermeable barrier seals) with gap junctions (open communicating channels) or desmosomes (mechanical spot-welds).",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "source_locator": "4.2 Epithelial Tissue",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "epithelial_junctions|tight_seal_desmosome_anchor_gap_channel|tight_vs_gap_junction_swap|intestinal_barrier_histology",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000089",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast loose areolar, dense regular, and dense irregular connective tissue proper by collagen orientation and anatomical location.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The reticular dermis of the skin must resist pulling forces from many unpredictable directions, whereas a tendon resists heavy pull along a single axis. Which pairing correctly matches connective tissue proper subtypes to their collagen architecture and sites?",
+      "options": [
+        "Dense regular connective tissue lines the skin dermis with random fibers; loose areolar tissue forms the Achilles tendon with parallel bundles",
+        "Loose areolar tissue consists exclusively of parallel collagen cables with minimal ground substance; dense irregular tissue lines alveolar air sacs",
+        "Dense irregular tissue consists strictly of tightly packed adipocytes; dense regular tissue cushions capillaries beneath mucosal epithelia",
+        "Dense regular tissue has parallel collagen bundles for uniaxial pull (tendons/ligaments); dense irregular tissue has interwoven multidirectional collagen (dermis/organ capsules); loose areolar tissue has open fibers and abundant ground substance supporting epithelia"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps dense regular and dense irregular/areolar sites: parallel fibers of dense regular tissue suit tendons rather than multidirectional skin tension, and loose areolar tissue lacks the tensile strength needed for the Achilles tendon.",
+        "Loose areolar tissue has widely spaced fibers and abundant fluid ground substance (not tightly packed parallel cables), and alveolar walls are lined by simple squamous epithelium rather than dense irregular connective tissue.",
+        "Adipocytes dominate adipose tissue rather than dense irregular connective tissue, and loose areolar tissue—not dense regular tissue—forms the vascular lamina propria supporting mucosal epithelia.",
+        "Fiber geometry matches mechanical demand: parallel tightly packed collagen in dense regular connective tissue maximizes unidirectional strength in tendons/ligaments; interwoven multidirectional collagen in dense irregular connective tissue resists multi-axis tension in the dermis and organ capsules; loose areolar tissue provides vascularized cushioning beneath epithelia."
+      ],
+      "foundation_to_review": "Connective tissue proper: loose areolar (open mesh, abundant ground substance, lamina propria), dense regular (parallel collagen, tendons/ligaments), dense irregular (interwoven multidirectional collagen, dermis/fibrous capsules).",
+      "common_misconception": "Assuming both tendons and the dermis share parallel dense regular collagen bundles because both are strong collagen-rich tissues.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "connective_tissue_proper|dense_regular_irregular_loose_areolar_match|dermis_dense_regular_error|collagen_orientation_sites",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000090",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the histological criteria classifying blood as a fluid connective tissue and recognize mature white adipocyte morphology.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Histologically, both blood and white adipose tissue belong to the connective tissue family despite looking very different from fibrous ligaments. Which description accurately characterizes both tissues under routine microscopy?",
+      "options": [
+        "Blood is classified as an epithelial sheet with no extracellular matrix; white adipocytes contain thick mineralized lamellae around central nuclei",
+        "Mature circulating erythrocytes retain multilobed nuclei for rapid mitosis; platelets are complete nucleated leukocytes",
+        "Blood has a liquid extracellular matrix (plasma) suspending anucleate biconcave erythrocytes, nucleated leukocytes, and platelets; white adipose cells each contain a single large lipid droplet flattening the nucleus peripherally",
+        "Blood plasma consists primarily of insoluble parallel collagen fibers secreted by red blood cells; white adipocytes consist solely of contractile myofibrils"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Blood arises embryologically from mesenchyme and has an abundant fluid extracellular matrix (plasma), making it a fluid connective tissue rather than epithelium; adipocytes store lipid rather than calcified lamellae.",
+        "Erythroblasts expel their nuclei during maturation. Enucleated reticulocytes normally enter blood and complete maturation there. Mature erythrocytes cannot divide; platelets are cytoplasmic fragments of megakaryocytes.",
+        "Blood contains formed elements suspended in plasma: erythrocytes, leukocytes and platelet fragments. White adipocytes have a dominant lipid droplet and a peripheral nucleus; routine processing commonly removes the lipid, leaving an apparently empty space. Circulating blood cells should not be called mesenchymal cells.",
+        "Circulating blood plasma contains soluble proteins (fibrinogen converts to insoluble fibrin fibers only during clotting), and adipocytes store energy/cushion organs rather than contracting with myofibrils."
+      ],
+      "foundation_to_review": "Specialized connective tissues include fluid connective tissue (blood: plasma matrix + RBCs, WBCs, platelets) and adipose tissue (white unilocular signet-ring adipocytes vs. thermogenic brown multilocular adipocytes).",
+      "common_misconception": "Questioning why blood is a connective tissue (missing that plasma is its extracellular matrix) or assuming mature human RBCs still contain a nucleus.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "specialized_connective_tissue|blood_fluid_matrix_white_adipocyte_signet_ring|blood_not_connective_or_nucleated_rbc_myth|blood_adipose_histology",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000091",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the structural components of a compact bone osteon (Haversian system) and its vascular/nutritional pathways.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A compact-bone preparation shows osteons. Which description correctly identifies their lamellae, central canals and osteocyte connections, and the canals linking the vascular network?",
+      "options": [
+        "Branching striated myofibrils connected by intercalated discs and surrounded by endomysium",
+        "Concentric lamellae surround a central canal; osteocytes occupy lacunae connected by canaliculi; perforating canals connect central canals with other vascular channels",
+        "Unorganized elastic fibers floating in liquid ground substance without blood vessels or canals",
+        "Honeycomb trabeculae lacking central canals and lined exclusively by simple ciliated columnar epithelium"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Branching striated fibers with intercalated discs characterize cardiac muscle tissue rather than compact bone.",
+        "Each compact bone osteon consists of concentric rings of calcified matrix (lamellae) encircling a longitudinal central (Haversian) canal carrying blood vessels and nerves; osteocytes inside small cavities (lacunae) extend cytoplasmic processes through tiny radiating canaliculi to exchange nutrients with the central canal, while transverse perforating (Volkmann) canals link adjacent central canals to the periosteum and medullary cavity.",
+        "Compact bone is rigid, mineralized, and richly vascularized via its Haversian and Volkmann canal network rather than avascular like cartilage.",
+        "Trabeculae lacking central canals describe spongy (cancellous) bone rather than compact bone osteons, and bone cavities are lined by endosteum rather than ciliated columnar epithelium."
+      ],
+      "foundation_to_review": "Compact bone unit = osteon (central/Haversian canal + concentric lamellae + osteocytes in lacunae + radiating canaliculi), connected transversely by perforating (Volkmann) canals.",
+      "common_misconception": "Thinking mineralized compact bone is dead/avascular or confusing longitudinal central canals with transverse perforating canals.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "source_locator": "6.3 Bone Structure",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "bone_histology|osteon_lamellae_central_volkmann_canaliculi|compact_bone_avascular_myth|ground_compact_bone_slide",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000092",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate osteoblasts, osteocytes, and osteoclasts and explain how spongy (trabecular) bone differs histologically from compact bone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Bone is continuously remodeled by specialized cells and arranged into compact and spongy architectures. Which statement accurately assigns the roles of bone cells and explains how osteocytes inside spongy bone trabeculae receive nourishment?",
+      "options": [
+        "Osteoblasts synthesize organic osteoid, osteocytes maintain surrounding matrix in lacunae, and multinucleated osteoclasts resorb bone; spongy bone trabeculae lack central-canal osteons and nourish osteocytes via canaliculi opening to adjacent marrow spaces",
+        "Osteoclasts synthesize new calcified bone lamellae, whereas osteoblasts dissolve aged bone matrix; spongy bone relies on denser Haversian central canals than compact bone",
+        "Osteocytes are multinucleated macrophages that tunnel through bone, whereas osteoclasts secrete cartilage matrix; spongy bone lacks lacunae and canaliculi entirely",
+        "Osteogenic stem cells directly resorb mineralized matrix, whereas osteoblasts float inside blood plasma; spongy bone contains solid impermeable sheets without marrow spaces"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Osteoblasts secrete osteoid, osteocytes maintain bone tissue, and osteoclasts resorb matrix. Typical thin trabeculae lack central-canal osteons; nutrients diffuse from nearby marrow capillaries through tissue fluid and the lacunocanalicular network. Canaliculi do not join directly to capillary lumens.",
+        "This swaps osteoblast (building) and osteoclast (resorbing) functions, and spongy trabeculae are thin enough that they do not contain typical Haversian central canals.",
+        "Multinucleated bone-resorbing cells derived from the monocyte/macrophage lineage are osteoclasts (not osteocytes), and spongy trabeculae definitely contain osteocytes inside lacunae linked by canaliculi.",
+        "Osteogenic cells divide to produce osteoblasts (not to resorb bone), osteoblasts line bone surfaces rather than floating in plasma, and spongy bone is defined by open marrow-filled spaces between trabeculae."
+      ],
+      "foundation_to_review": "Bone cells: osteogenic (stem) → osteoblast (builds osteoid) → osteocyte (maintains matrix in lacunae); osteoclast (multinucleated resorber). Spongy bone = thin trabeculae without central canals, nourished from marrow spaces via canaliculi.",
+      "common_misconception": "Reversing osteoblasts and osteoclasts or assuming spongy bone is built from miniature Haversian osteons.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure",
+      "source_locator": "6.3 Bone Structure",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "bone_cells_spongy_histology|osteoblast_osteocyte_osteoclast_trabecular_nutrition|blast_clast_reversal|spongy_vs_compact_histology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000093",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain how cartilage microscopic architecture (lacunae, perichondrium, avascularity) accounts for its slow repair compared with bone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Unlike skeletal bone fractures, which typically mount a brisk vascular healing response, injuries to mature hyaline cartilage heal very slowly and often incompletely. Which histological feature of mature cartilage directly explains this limitation?",
+      "options": [
+        "Mature cartilage contains dense internal Haversian blood canals that clot permanently after minor stretch",
+        "Chondrocytes divide uncontrollably inside blood plasma without any extracellular matrix to bridge gaps",
+        "A thick vascular periosteum wraps every articular cartilage surface and blocks nutrient entry into the joint",
+        "Mature cartilage is avascular, so nutrients reach chondrocytes by diffusion through matrix and direct vascular access for repair is limited"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Haversian vascular canals exist in compact bone, not in mature cartilage.",
+        "Chondrocytes occupy discrete matrix chambers (lacunae) inside a firm hydrated proteoglycan-collagen matrix and have very limited mitotic capacity in adults.",
+        "Articular hyaline cartilage inside synovial joints specifically lacks a perichondrium (and periosteum covers bone, not cartilage), receiving nutrients by diffusion from synovial fluid.",
+        "Avascularity limits direct vascular delivery and contributes to poor repair. Nutrients diffuse through the matrix, from surrounding tissues or synovial fluid at articular surfaces. Matrix properties and limited cell responses also matter; lack of nerves alone does not explain healing capacity."
+      ],
+      "foundation_to_review": "Cartilage histology: chondrocytes in lacunae embedded in firm avascular, aneural matrix; nourished by diffusion from perichondrium (absent on articular cartilage and fibrocartilage) or synovial fluid.",
+      "common_misconception": "Assuming cartilage has an internal blood supply like bone or that articular cartilage is covered by perichondrium.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cartilage_histology|avascular_chondrocytes_lacunae_slow_diffusion_repair|cartilage_vascular_repair_myth|bone_vs_cartilage_healing",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000094",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match continuous, fenestrated, and sinusoidal capillary histology to organ-specific permeability demands.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Microscopic capillary walls adapt to the exchange needs of their host organs. Which classification accurately pairs the three capillary histological subtypes with their endothelial permeability features and representative organs?",
+      "options": [
+        "Sinusoidal capillaries have tight uninterrupted junctions forming the blood-brain barrier; continuous capillaries have wide gaps passing whole cells in red bone marrow",
+        "Fenestrated capillaries lack a basement membrane completely to block renal filtration; sinusoidal capillaries have tight seals restricting plasma proteins in the liver",
+        "Continuous capillaries (uninterrupted endothelium, tight junctions) limit leakage in muscle and CNS; fenestrated capillaries (endothelial pores) speed exchange in renal glomeruli, endocrine glands, and small intestine; sinusoidal capillaries (wide gaps, incomplete basement membrane) pass large proteins and cells in liver, spleen, and red bone marrow",
+        "All three capillary types contain thick smooth muscle tunica media and internal flap valves, differing only in vessel diameter"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This inverts the least permeable and most permeable capillary subtypes: continuous capillaries (not sinusoidal) form the selective blood-brain barrier, while wide-gap sinusoidal capillaries allow newly formed blood cells to enter circulation in red bone marrow.",
+        "Fenestrated capillaries retain an intact basement membrane beneath their endothelial pores to allow rapid filtration in renal glomeruli, and liver sinusoids are maximally permeable to exchange large plasma proteins rather than tightly sealed.",
+        "Continuous capillaries have an unbroken endothelial lining, but permeability varies by organ: CNS endothelium has specialized barrier junctions. Fenestrated capillaries have endothelial pores, and discontinuous sinusoids have larger gaps. These are structural categories, not a uniform permeability ranking for every substance.",
+        "Capillaries lack the muscular tunica media and valves of larger vessels. Endothelium forms the wall, with basal-lamina structure varying by subtype; associated pericytes can also be present."
+      ],
+      "foundation_to_review": "Capillary permeability gradient: continuous (tightest; muscle, CNS) → fenestrated (pores; kidney, gut, endocrine) → sinusoidal (widest gaps, incomplete basement membrane; liver, spleen, red bone marrow).",
+      "common_misconception": "Assuming all capillaries share identical single-style porosity or confusing fenestrated glomerular capillaries with discontinuous liver sinusoids.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "source_locator": "20.1 Structure and Function of Blood Vessels",
+      "source_ids": [
+        "S1",
+        "S13",
+        "B4-S20"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cardiovascular_histology|continuous_fenestrated_sinusoidal_capillaries|sinusoidal_bbb_inversion|capillary_permeability_organs",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000095",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate the histological hallmarks of the thymus, lymph node, and spleen on stained tissue sections.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During a Unit X histology practical exam, a student must distinguish three unlabeled slides: thymus, lymph node, and spleen. Which triad of microscopic landmarks uniquely identifies each lymphoid organ?",
+      "options": [
+        "Thymus: subcapsular lymph sinuses and cortical germinal centers; lymph node: concentric Hassall corpuscles; spleen: afferent lymphatic valves",
+        "Thymus: lobules with cortex, medulla, and concentric thymic (Hassall) corpuscles lacking B-cell germinal centers; lymph node: subcapsular sinuses and cortical lymphoid follicles; spleen: white pulp around central arterioles and blood-filled red pulp sinusoids",
+        "Thymus: blood-filled red pulp sinusoids around central arterioles; lymph node: dense concentric bone lamellae; spleen: concentric Hassall corpuscles without blood vessels",
+        "Thymus, lymph node, and spleen share identical lobulated cortex-and-medulla histology with Hassall corpuscles and red pulp in all three"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Subcapsular sinuses and cortical germinal centers belong to lymph nodes (not the thymus), Hassall corpuscles belong exclusively to the thymic medulla, and the spleen has no afferent lymphatic vessels.",
+        "Each encapsulated lymphoid organ has diagnostic microscopy cues: the thymus shows incomplete lobules with dark cortex, paler medulla containing swirling epithelial thymic (Hassall) corpuscles, and no lymphoid follicles/germinal centers; lymph nodes display subcapsular and medullary lymph sinuses plus cortical B-cell follicles; the spleen displays lymphocyte-rich white pulp cuffing central arterioles surrounded by erythrocyte-rich red pulp.",
+        "Red pulp and central arterioles uniquely identify the spleen (not the thymus), bone lamellae do not exist in lymph nodes, and the spleen is richly vascularized without Hassall corpuscles.",
+        "Although all three are encapsulated lymphoid organs rich in lymphocytes, their internal architecture differs markedly according to whether they mature T cells (thymus), filter lymph (lymph node), or filter blood (spleen)."
+      ],
+      "foundation_to_review": "Lymphoid histology cues: Thymus = lobules + Hassall corpuscles + no germinal centers; Lymph node = subcapsular sinus + cortical follicles + medullary cords; Spleen = white pulp (central arterioles) + red pulp (venous sinusoids/cords).",
+      "common_misconception": "Looking for B-cell germinal centers inside the thymus or confusing lymph-node sinuses with splenic red pulp.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S13"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lymphoid_histology|thymus_hassall_lymph_node_sinus_spleen_pulp|germinal_centers_in_thymus_myth|three_lymphoid_slides",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 95,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000096",
+    "remaining_outcomes": [
+      "All ten unit headings have only sampled draft coverage; full official outcome coverage has not been established.",
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Unit I depth pass: cranial and facial bones, vertebral column regional curvatures and features, thoracic cage, upper/lower limb bones, major skeletal muscle groups and actions",
+      "Unit II depth pass: oral cavity, salivary glands, teeth/tongue, liver lobes and ligaments, peritoneum/omenta, anal canal",
+      "Unit III depth pass: nephron gross-to-microscopic cortex/medulla distribution, renal vascular branching, internal/external urethral sphincters",
+      "Unit IV depth pass: systemic venous drainage (azygos, dural sinuses, lower-limb superficial/deep veins), fetal vs postnatal vascular remnants, carotid/limb arterial pulses",
+      "Unit V depth pass: larynx intrinsic muscles/vocal folds, pleural recesses (costodiaphragmatic), bronchopulmonary segments, phrenic nerve and diaphragm openings",
+      "Unit VI depth pass: testicular tunics and descent, penile erectile bodies, ovarian follicle stages, pelvic floor/perineum, mammary gland anatomy",
+      "Unit VII depth pass: hypothalamo-hypophyseal portal system vs tract, thyroid blood supply and recurrent laryngeal nerve relation, adrenal cortical zones",
+      "Unit VIII depth pass: cranial nerves I to XII individual modalities and foramina, spinal nerve plexuses (brachial, lumbar, sacral), autonomic sympathetic vs parasympathetic gross layout, basal nuclei and limbic system",
+      "Units IX and X depth pass: stratified/transitional epithelial subtypes, histological differences between elastic vs muscular arteries and veins, skeletal muscle sarcomere bands"
+    ],
+    "blocked_items": [
+      {
+        "id": "LOCAL-UHS-006__Q000071",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000072",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000073",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000074",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000075",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000076",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000077",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000078",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000079",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000080",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000081",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000082",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000083",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000084",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000085",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000086",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000087",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000088",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000089",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000090",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000091",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000092",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000093",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000094",
+        "reasons": [
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000095",
+        "reasons": [
+          "missing_lesson_mapping",
+          "official_outcome_unverified",
+          "source_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,787 @@
+{
+  "mapping_complete": true,
+  "academic_sufficiency_verified": false,
+  "outcomes": [
+    {
+      "outcome_id": "O1",
+      "description": "Classify viruses by structure, nucleic acid strand type/number, diseases caused, and host range.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 1.1",
+      "mcqs": 13,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 6,
+        "Medium": 4,
+        "Hard": 3
+      }
+    },
+    {
+      "outcome_id": "O2",
+      "description": "Identify the causative agent (HIV), modes of transmission, and clinical symptoms of AIDS.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 1.2",
+      "mcqs": 13,
+      "exercises": 3,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 7,
+        "Hard": 2
+      }
+    },
+    {
+      "outcome_id": "O3",
+      "description": "Outline cellular respiration of proteins and fats and correlate these pathways with glucose respiration.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 2.1",
+      "mcqs": 25,
+      "exercises": 5,
+      "difficulty": {
+        "Easy": 7,
+        "Medium": 12,
+        "Hard": 6
+      }
+    },
+    {
+      "outcome_id": "O4",
+      "description": "Define and classify biological molecules.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.1",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O5",
+      "description": "Discuss the biological importance of biological molecules.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.2",
+      "mcqs": 1,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1
+      }
+    },
+    {
+      "outcome_id": "O6",
+      "description": "Describe biologically important properties of water: polarity, hydrolysis, specific heat, solvent and reagent roles, density, cohesion, and ionization.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.3",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O7",
+      "description": "Discuss carbohydrates including monosaccharides (glucose), oligosaccharides (sucrose/cane sugar, lactose), and polysaccharides (starches, cellulose, glycogen).",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.4",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Medium": 3,
+        "Easy": 1
+      }
+    },
+    {
+      "outcome_id": "O8",
+      "description": "Describe proteins, including amino acids and levels of protein structure.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.5",
+      "mcqs": 4,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 2,
+        "Hard": 1,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O9",
+      "description": "Describe lipids including phospholipids, triglycerides (acylglycerols), alcohols, and esters.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.6",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3
+      }
+    },
+    {
+      "outcome_id": "O10",
+      "description": "Give an account of the structure and function of ribonucleic acid (RNA).",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.7",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2
+      }
+    },
+    {
+      "outcome_id": "O11",
+      "description": "Discuss conjugated molecules such as glycolipids and glycoproteins.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.8",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O12",
+      "description": "Explain the Watson and Crick double-helical model of DNA structure.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.9",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O13",
+      "description": "Define a gene as a DNA nucleotide sequence that codes for the formation of a polypeptide.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 3.10",
+      "mcqs": 1,
+      "exercises": 1,
+      "difficulty": {
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O14",
+      "description": "Compare the structure of a typical animal cell and a typical plant cell.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 4.1",
+      "mcqs": 5,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O15",
+      "description": "Compare and contrast the structure of prokaryotic cells with eukaryotic cells.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 4.2",
+      "mcqs": 6,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 2,
+        "Hard": 2
+      }
+    },
+    {
+      "outcome_id": "O16",
+      "description": "Outline the structure and function of key cytoplasmic organelles: nucleus, endoplasmic reticulum, Golgi apparatus, and mitochondria.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 4.3",
+      "mcqs": 7,
+      "exercises": 3,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O17",
+      "description": "Describe the structure, chemical composition, and function of chromosomes.",
+      "locator": "PDF page 5 (printed page 3), Biology outcome 4.4",
+      "mcqs": 7,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O18",
+      "description": "Recognize receptors as biological transducers sensitive to specific stimuli.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.1",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O19",
+      "description": "Explain the structure of a typical neuron including cell body, dendrites, axon, and myelin sheath.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.2",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O20",
+      "description": "Define nerve impulse.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.3",
+      "mcqs": 7,
+      "exercises": 3,
+      "difficulty": {
+        "Medium": 4,
+        "Hard": 2,
+        "Easy": 1
+      }
+    },
+    {
+      "outcome_id": "O21",
+      "description": "Classify reflexes.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.4",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Medium": 1,
+        "Easy": 1
+      }
+    },
+    {
+      "outcome_id": "O22",
+      "description": "Briefly explain the functions of the components of a reflex arc.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.5",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O23",
+      "description": "Discuss the main parts of the human brain (brain stem components, midbrain, cerebellum, cerebrum).",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.6",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2
+      }
+    },
+    {
+      "outcome_id": "O24",
+      "description": "Describe the functions of each major part of the human brain.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.7",
+      "mcqs": 5,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O25",
+      "description": "Describe the distinguishing characteristics of enzymes.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 6.1",
+      "mcqs": 6,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O26",
+      "description": "Explain the mechanism of enzyme action.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 6.2",
+      "mcqs": 5,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 1,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O27",
+      "description": "Describe the effects of temperature, pH, and concentration on the rate of enzyme reactions.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 6.3",
+      "mcqs": 8,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 4,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O28",
+      "description": "Describe enzyme inhibitors and how they affect catalysis.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 6.4",
+      "mcqs": 7,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O29",
+      "description": "Explain the origin of life according to the concept of evolution.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 7.1",
+      "mcqs": 9,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 5,
+        "Medium": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O30",
+      "description": "Describe Lamarck's theory of inheritance of acquired characters.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 7.2",
+      "mcqs": 7,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 2,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O31",
+      "description": "Explain Darwin's theory of natural selection.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 7.3",
+      "mcqs": 9,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 5,
+        "Hard": 2
+      }
+    },
+    {
+      "outcome_id": "O32",
+      "description": "Describe the functions of the parts of the human male and female reproductive systems and their regulating hormones.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 8.1",
+      "mcqs": 9,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 5,
+        "Medium": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O33",
+      "description": "Describe the human menstrual cycle, emphasizing the roles of pituitary and ovarian hormones.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 8.2",
+      "mcqs": 10,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 6,
+        "Medium": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O34",
+      "description": "List common sexually transmitted diseases along with their causative agents and main symptoms.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 8.3",
+      "mcqs": 7,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 4
+      }
+    },
+    {
+      "outcome_id": "O35",
+      "description": "Describe cartilage, muscle, and bone.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 9.1",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O36",
+      "description": "Explain the main characteristics and functions of cartilage and bone.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 9.2",
+      "mcqs": 7,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O37",
+      "description": "Compare the structural and functional characteristics of smooth, cardiac, and skeletal muscles.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 9.3",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O38",
+      "description": "Explain the ultrastructure of skeletal muscles.",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 9.4",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O39",
+      "description": "Briefly describe the process of skeletal muscle contraction.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 9.5",
+      "mcqs": 6,
+      "exercises": 2,
+      "difficulty": {
+        "Hard": 3,
+        "Easy": 1,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O40",
+      "description": "Classify human joints.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 9.6",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3
+      }
+    },
+    {
+      "outcome_id": "O41",
+      "description": "Define arthritis.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 9.7",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O42",
+      "description": "Associate patterns of inheritance with Mendel's laws.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.1",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 4
+      }
+    },
+    {
+      "outcome_id": "O43",
+      "description": "Explain the law of independent assortment using a suitable dihybrid cross example.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.2",
+      "mcqs": 5,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O44",
+      "description": "Describe the concepts of gene linkage and crossing over.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.3",
+      "mcqs": 3,
+      "exercises": 2,
+      "difficulty": {
+        "Medium": 2,
+        "Easy": 1
+      }
+    },
+    {
+      "outcome_id": "O45",
+      "description": "Explain how gene linkage counters independent assortment and how crossing over modifies progeny ratios.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.4",
+      "mcqs": 5,
+      "exercises": 3,
+      "difficulty": {
+        "Medium": 3,
+        "Hard": 2
+      }
+    },
+    {
+      "outcome_id": "O46",
+      "description": "Describe the concept of sex-linkage.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.5",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O47",
+      "description": "Briefly describe the inheritance of sex-linked traits.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.6",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Medium": 2,
+        "Hard": 1,
+        "Easy": 1
+      }
+    },
+    {
+      "outcome_id": "O48",
+      "description": "Analyze the X-linked recessive inheritance of hemophilia.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 10.7",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Medium": 3,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O49",
+      "description": "Discuss the general structure of the human heart.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 11.1",
+      "mcqs": 7,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O50",
+      "description": "Describe the cardiac cycle and phases of the heartbeat.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 11.2",
+      "mcqs": 7,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 4,
+        "Medium": 2,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O51",
+      "description": "List the structural differences and functions of arteries, veins, and capillaries.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 11.3",
+      "mcqs": 6,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 2,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O52",
+      "description": "Describe the lymphatic system including lymph nodes, vessels, and lymphoid organs.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 11.4",
+      "mcqs": 6,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O53",
+      "description": "Define and discuss the functions and importance of specific (adaptive) defense mechanisms.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 12.1",
+      "mcqs": 26,
+      "exercises": 5,
+      "difficulty": {
+        "Easy": 15,
+        "Medium": 9,
+        "Hard": 2
+      }
+    },
+    {
+      "outcome_id": "O54",
+      "description": "Discuss the functions of the main parts of the human respiratory system.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 13.1",
+      "mcqs": 9,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 6,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O55",
+      "description": "Discuss the process of gas exchange in human lungs.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 13.2",
+      "mcqs": 10,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 3,
+        "Hard": 3,
+        "Medium": 4
+      }
+    },
+    {
+      "outcome_id": "O56",
+      "description": "Discuss the effects of smoking on the human respiratory system.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 13.3",
+      "mcqs": 8,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 4,
+        "Hard": 3,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O57",
+      "description": "Describe the parts of the human digestive system.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 14.1",
+      "mcqs": 10,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 7,
+        "Medium": 3
+      }
+    },
+    {
+      "outcome_id": "O58",
+      "description": "Explain the functions of the main parts of the digestive system including associated structures and glands.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 14.2",
+      "mcqs": 16,
+      "exercises": 4,
+      "difficulty": {
+        "Easy": 8,
+        "Medium": 7,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O59",
+      "description": "Explain the organs of the human urinary system and relate kidney structure to its function.",
+      "locator": "PDF page 7 (printed page 5), Biology outcome 15.1",
+      "mcqs": 4,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 4
+      }
+    },
+    {
+      "outcome_id": "O60",
+      "description": "Explain glomerular filtration, selective reabsorption, and tubular secretion in kidney functioning.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.2",
+      "mcqs": 5,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 1,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O61",
+      "description": "Justify the role of kidneys in both excretion and osmoregulation.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.3",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O62",
+      "description": "Compare the functions of the two major capillary beds in the kidney: glomerular capillaries and peritubular capillaries.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.4",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Medium": 1,
+        "Hard": 2
+      }
+    },
+    {
+      "outcome_id": "O63",
+      "description": "Explain the causes and treatments of kidney stones.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.5",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O64",
+      "description": "Outline the causes of kidney failure.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.6",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 2
+      }
+    },
+    {
+      "outcome_id": "O65",
+      "description": "Describe thermoregulation and explain its physiological necessity.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.7",
+      "mcqs": 3,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 2,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O66",
+      "description": "List the major nitrogenous compounds excreted during excretion.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 15.8",
+      "mcqs": 2,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 1,
+        "Medium": 1
+      }
+    },
+    {
+      "outcome_id": "O67",
+      "description": "Describe how biotechnologists combat health problems by producing vaccines.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 16.1",
+      "mcqs": 8,
+      "exercises": 1,
+      "difficulty": {
+        "Easy": 3,
+        "Medium": 5
+      }
+    },
+    {
+      "outcome_id": "O68",
+      "description": "State the role of biotechnology in disease diagnosis, including DNA/RNA probes and monoclonal antibodies.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 16.2",
+      "mcqs": 9,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 6,
+        "Medium": 2,
+        "Hard": 1
+      }
+    },
+    {
+      "outcome_id": "O69",
+      "description": "Describe biotechnological products obtained for use in disease treatment.",
+      "locator": "PDF page 8 (printed page 6), Biology outcome 16.3",
+      "mcqs": 9,
+      "exercises": 2,
+      "difficulty": {
+        "Easy": 3,
+        "Hard": 1,
+        "Medium": 5
+      }
+    }
+  ],
+  "difficulty": {
+    "Easy": 200,
+    "Medium": 162,
+    "Hard": 51
+  }
+}

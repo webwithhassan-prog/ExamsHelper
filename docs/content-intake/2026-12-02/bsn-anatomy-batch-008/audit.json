@@ -1,0 +1,426 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "179f10a381ee65a411113fe563ec62c9e10f56f9839394f93e50706f093d15b0",
+  "item_count": 25,
+  "edited_items": 11,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000175",
+      "field": "stem",
+      "before": "Unlike spinal nerves, which are all mixed sensory and motor nerves, cranial nerves vary by functional modality. Which group consists exclusively of the three purely special-sensory cranial nerves?",
+      "after": "In the standard functional classification of cranial nerves, which group consists of the three purely special-sensory nerves?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000178",
+      "field": "options",
+      "before": [
+        "CN IX moves the sternocleidomastoid and trapezius; CN XI moves the tongue; CN XII supplies parotid gland secretion",
+        "CN IX moves the extraocular muscles; CN XI carries smell from the nose; CN XII supplies muscles of mastication",
+        "CN XI carries taste from the posterior one-third of the tongue; CN XII innervates the trapezius; CN IX supplies only the diaphragm",
+        "CN IX (glossopharyngeal) serves posterior one-third tongue taste/pharyngeal sensation and parotid salivation; CN XI (accessory) innervates sternocleidomastoid and trapezius; CN XII (hypoglossal) innervates intrinsic and extrinsic tongue muscles"
+      ],
+      "after": [
+        "CN IX moves the sternocleidomastoid and trapezius; CN XI moves the tongue; CN XII supplies parotid gland secretion",
+        "CN IX moves the extraocular muscles; CN XI carries smell from the nose; CN XII supplies muscles of mastication",
+        "CN XI carries taste from the posterior one-third of the tongue; CN XII innervates the trapezius; CN IX supplies only the diaphragm",
+        "CN IX (glossopharyngeal) serves posterior one-third tongue taste/pharyngeal sensation and parotid salivation; CN XI (accessory) innervates sternocleidomastoid and trapezius; CN XII (hypoglossal) innervates intrinsic and extrinsic tongue muscles (except palatoglossus, supplied through the vagus nerve)"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000180",
+      "field": "options",
+      "before": [
+        "Posterior rami form all four plexuses to supply the limbs, while thoracic anterior rami fuse completely into the vagus nerve",
+        "Dorsal sensory roots alone form the plexuses, while thoracic ventral roots terminate inside the sympathetic chain without reaching muscle",
+        "Anterior (ventral) rami form the cervical, brachial, lumbar, and sacral plexuses, whereas thoracic anterior rami T2 to T12 retain simple segmental organization as intercostal (and subcostal) nerves traveling directly along the ribs",
+        "Both anterior and posterior rami of every spinal segment from C1 through Co1 fuse into a single unbroken peripheral plexus"
+      ],
+      "after": [
+        "Posterior rami form all four plexuses to supply the limbs, while thoracic anterior rami fuse completely into the vagus nerve",
+        "Dorsal sensory roots alone form the plexuses, while thoracic ventral roots terminate inside the sympathetic chain without reaching muscle",
+        "Anterior rami form the major cervical and limb plexuses; most thoracic anterior rami retain a segmental course as intercostal or subcostal nerves",
+        "Both anterior and posterior rami of every spinal segment from C1 through Co1 fuse into a single unbroken peripheral plexus"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000180",
+      "field": "option_explanations",
+      "before": [
+        "Posterior (dorsal) rami remain segmental to serve the deep back muscles and overlying dorsal skin—never forming the limb plexuses—and thoracic nerves do not fuse into the cranial vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Only anterior (ventral) rami participate in the four major nerve plexuses (cervical, brachial, lumbar, sacral) supplying the neck, diaphragm, and limbs; in the thoracic cage, anterior rami T2 through T12 bypass plexus formation and course segmentally around the body wall as intercostal nerves (T2–T11) and the subcostal nerve (T12).",
+        "Posterior rami never enter plexuses, and T2–T12 anterior rami remain cleanly segmented rather than joining a thoracic plexus."
+      ],
+      "after": [
+        "Posterior rami supply deep back muscles and dorsal skin rather than the major limb plexuses. Thoracic spinal nerves do not become the vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Only anterior (ventral) rami participate in the four major nerve plexuses (cervical, brachial, lumbar, sacral) supplying the neck, diaphragm, and limbs; in the thoracic cage, anterior rami T2 through T12 bypass plexus formation and course segmentally around the body wall as intercostal nerves (T2–T11) and the subcostal nerve (T12).",
+        "Posterior rami never enter plexuses, and T2–T12 anterior rami remain cleanly segmented rather than joining a thoracic plexus."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000180",
+      "field": "option_explanations",
+      "before": [
+        "Posterior rami supply deep back muscles and dorsal skin rather than the major limb plexuses. Thoracic spinal nerves do not become the vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Only anterior (ventral) rami participate in the four major nerve plexuses (cervical, brachial, lumbar, sacral) supplying the neck, diaphragm, and limbs; in the thoracic cage, anterior rami T2 through T12 bypass plexus formation and course segmentally around the body wall as intercostal nerves (T2–T11) and the subcostal nerve (T12).",
+        "Posterior rami never enter plexuses, and T2–T12 anterior rami remain cleanly segmented rather than joining a thoracic plexus."
+      ],
+      "after": [
+        "Posterior rami supply deep back muscles and dorsal skin rather than the major limb plexuses. Thoracic spinal nerves do not become the vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Major limb plexuses arise from anterior rami. Most thoracic rami follow the body wall; T1 contributes to the brachial plexus and T12 can contribute to the lumbar plexus. Avoid treating the segmental pattern as an absolute absence of communications.",
+        "Posterior rami never enter plexuses, and T2–T12 anterior rami remain cleanly segmented rather than joining a thoracic plexus."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000180",
+      "field": "option_explanations",
+      "before": [
+        "Posterior rami supply deep back muscles and dorsal skin rather than the major limb plexuses. Thoracic spinal nerves do not become the vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Major limb plexuses arise from anterior rami. Most thoracic rami follow the body wall; T1 contributes to the brachial plexus and T12 can contribute to the lumbar plexus. Avoid treating the segmental pattern as an absolute absence of communications.",
+        "Posterior rami never enter plexuses, and T2–T12 anterior rami remain cleanly segmented rather than joining a thoracic plexus."
+      ],
+      "after": [
+        "Posterior rami supply deep back muscles and dorsal skin rather than the major limb plexuses. Thoracic spinal nerves do not become the vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Major limb plexuses arise from anterior rami. Most thoracic rami follow the body wall; T1 contributes to the brachial plexus and T12 can contribute to the lumbar plexus. Avoid treating the segmental pattern as an absolute absence of communications.",
+        "The major plexuses do not form one continuous network involving every anterior and posterior ramus."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000180",
+      "field": "foundation_to_review",
+      "before": "Spinal nerve rami: posterior rami = segmental deep back muscles/skin; anterior rami = four plexuses (cervical, brachial, lumbar, sacral) EXCEPT T2–T12, which run segmentally as intercostal and subcostal nerves.",
+      "after": "Major cervical and limb plexuses use anterior rami. Most thoracic anterior rami remain segmental, with contributions and communications at transition levels."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000182",
+      "field": "option_explanations",
+      "before": [
+        "This swaps both the parent plexuses and the anterior/posterior thigh compartments of the femoral and sciatic nerves.",
+        "The obturator nerve arises from the lumbar plexus to supply medial thigh adductors (not the lateral calf), and the brachial plexus serves the upper limb rather than the thigh.",
+        "The femoral nerve innervates the anterior—not posterior—thigh, and the cervical plexus supplies the neck and diaphragm rather than the lower limb.",
+        "The lumbar plexus (L1–L4) gives rise anteriorly to the femoral nerve (anterior thigh/quadriceps) and medially to the obturator nerve (medial thigh adductors), while the sacral plexus (L4–S4) gives rise posteriorly to the massive sciatic nerve (supplying the posterior hamstrings and splitting above the knee into the tibial and common fibular nerves for the leg and foot)."
+      ],
+      "after": [
+        "This swaps both the parent plexuses and the anterior/posterior thigh compartments of the femoral and sciatic nerves.",
+        "The obturator nerve arises from the lumbar plexus to supply medial thigh adductors (not the lateral calf), and the brachial plexus serves the upper limb rather than the thigh.",
+        "The femoral nerve innervates the anterior—not posterior—thigh, and the cervical plexus supplies the neck and diaphragm rather than the lower limb.",
+        "Femoral and obturator nerves arise from the lumbar plexus and chiefly serve anterior and medial thigh compartments. The sciatic nerve arises from the sacral plexus and supplies the posterior thigh; its division into tibial and common fibular components occurs at a variable level, commonly near the upper popliteal fossa."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000184",
+      "field": "options",
+      "before": [
+        "Sympathetic pathways have very long preganglionic axons synapsing inside the target organ wall with zero branching, whereas parasympathetic pathways synapse in a vertebral chain with massive divergence",
+        "Neither division uses peripheral ganglia; sympathetic axons are unmyelinated from the spinal cord to the heart, whereas parasympathetic axons rely on blood hormones only",
+        "Sympathetic pathways have short preganglionic axons synapsing close to the vertebral column (paravertebral chain or prevertebral ganglia) with extensive branching onto long postganglionic fibers, whereas parasympathetic pathways have long preganglionic axons synapsing in terminal/intramural ganglia near or within the target organ with short postganglionic fibers",
+        "Both sympathetic and parasympathetic pathways synapse inside the dorsal root ganglia adjacent to the spinal cord before projecting equal-length axons to viscera"
+      ],
+      "after": [
+        "Sympathetic pathways have very long preganglionic axons synapsing inside the target organ wall with zero branching, whereas parasympathetic pathways synapse in a vertebral chain with massive divergence",
+        "Neither division uses peripheral ganglia; sympathetic axons are unmyelinated from the spinal cord to the heart, whereas parasympathetic axons rely on blood hormones only",
+        "Sympathetic pathways typically have relatively short preganglionic axons synapsing close to the vertebral column (paravertebral chain or prevertebral ganglia) with extensive branching onto long postganglionic fibers, whereas parasympathetic pathways typically have relatively long preganglionic axons synapsing in terminal/intramural ganglia near or within the target organ with short postganglionic fibers",
+        "Both sympathetic and parasympathetic pathways synapse inside the dorsal root ganglia adjacent to the spinal cord before projecting equal-length axons to viscera"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000184",
+      "field": "option_explanations",
+      "before": [
+        "This swaps the ganglionic positions, axon lengths, and divergence ratios of the sympathetic and parasympathetic divisions.",
+        "Both divisions rely on a two-neuron peripheral chain synapsing inside autonomic ganglia (with the adrenal medulla being the unique sympathetic neuroendocrine exception).",
+        "Because sympathetic ganglia sit close to the spine (paravertebral sympathetic chain and anterior prevertebral ganglia such as celiac and mesenteric), preganglionic sympathetic fibers are short and diverge extensively onto many long postganglionic neurons for widespread coordinated activation; conversely, parasympathetic ganglia (terminal/intramural ganglia) lie close to or inside the target organ wall, yielding long preganglionic axons, minimal divergence, and short postganglionic axons suited to localized organ regulation.",
+        "Dorsal root ganglia house unipolar somatic/visceral sensory neuron cell bodies with zero synapses—not autonomic motor ganglia."
+      ],
+      "after": [
+        "This swaps the ganglionic positions, axon lengths, and divergence ratios of the sympathetic and parasympathetic divisions.",
+        "Both divisions rely on a two-neuron peripheral chain synapsing inside autonomic ganglia (with the adrenal medulla being the unique sympathetic neuroendocrine exception).",
+        "Sympathetic ganglia generally lie nearer the spinal column, whereas parasympathetic ganglia lie near their target organs. Relative axon lengths and divergence differ between pathways; the short/long pattern is a teaching generalization, not a rule for every fiber.",
+        "Dorsal root ganglia house unipolar somatic/visceral sensory neuron cell bodies with zero synapses—not autonomic motor ganglia."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000184",
+      "field": "foundation_to_review",
+      "before": "Sympathetic = short preganglionic → paravertebral/prevertebral ganglia (near spine) → long postganglionic (high divergence). Parasympathetic = long preganglionic → terminal/intramural ganglia (near/in organ) → short postganglionic (localized).",
+      "after": "Typical pattern: sympathetic short preganglionic and longer postganglionic fibers; parasympathetic longer preganglionic and shorter postganglionic fibers. Individual pathways vary."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000185",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the one-neuron somatic architecture and two-neuron autonomic ganglionic chain.",
+        "Somatic lower motor neurons sit in the ventral horn (or cranial nuclei) and extend one continuous myelinated axon straight to skeletal muscle; autonomic efferents route through a two-neuron series (preganglionic + postganglionic neuron in an autonomic ganglion) to visceral effectors; and the enteric nervous system (myenteric and submucosal plexuses embedded inside the GI wall) acts as a specialized PNS subdivision capable of local digestive reflexes modulated by sympathetic and parasympathetic inputs.",
+        "The enteric nervous system is embedded peripherally within the muscular and submucosal layers of the digestive tract wall—not inside the cerebral cortex.",
+        "Only somatic motor neurons innervate skeletal muscle; autonomic and enteric pathways innervate smooth muscle, cardiac muscle, and secretory glands."
+      ],
+      "after": [
+        "This reverses the one-neuron somatic architecture and two-neuron autonomic ganglionic chain.",
+        "Somatic lower motor neurons sit in the ventral horn (or cranial nuclei) and extend one continuous myelinated axon straight to skeletal muscle; autonomic efferents route through a two-neuron series (preganglionic + postganglionic neuron in an autonomic ganglion) to visceral effectors; and the enteric nervous system (myenteric and submucosal plexuses embedded inside the GI wall) acts as a specialized PNS subdivision capable of local digestive reflexes modulated by sympathetic and parasympathetic inputs. The adrenal medulla is an exception to the ordinary two-neuron autonomic pathway: preganglionic fibers contact chromaffin cells.",
+        "The enteric nervous system is embedded peripherally within the muscular and submucosal layers of the digestive tract wall—not inside the cerebral cortex.",
+        "Only somatic motor neurons innervate skeletal muscle; autonomic and enteric pathways innervate smooth muscle, cardiac muscle, and secretory glands."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000185",
+      "field": "options",
+      "before": [
+        "Somatic motor pathways require two sequential neurons synapsing in a chain ganglion to move skeletal muscle, whereas autonomic pathways use a single unbranched neuron directly to cardiac muscle",
+        "Somatic motor pathways use a single heavily myelinated motor neuron from the CNS directly to skeletal muscle, autonomic pathways use a two-neuron peripheral chain to smooth/cardiac muscle and glands, and the enteric nervous system forms intrinsic nerve plexuses within the GI wall coordinating local digestive activity",
+        "The enteric nervous system resides inside the cerebral cortex and controls voluntary chewing through the facial nerve",
+        "Somatic, autonomic, and enteric pathways all terminate exclusively on multinucleated skeletal muscle fibers via neuromuscular junctions"
+      ],
+      "after": [
+        "Somatic motor pathways require two sequential neurons synapsing in a chain ganglion to move skeletal muscle, whereas autonomic pathways use a single unbranched neuron directly to cardiac muscle",
+        "Somatic motor pathways use a single heavily myelinated motor neuron from the CNS directly to skeletal muscle, typical autonomic pathways use a two-neuron peripheral chain to smooth/cardiac muscle and glands, and the enteric nervous system forms intrinsic nerve plexuses within the GI wall coordinating local digestive activity",
+        "The enteric nervous system resides inside the cerebral cortex and controls voluntary chewing through the facial nerve",
+        "Somatic, autonomic, and enteric pathways all terminate exclusively on multinucleated skeletal muscle fibers via neuromuscular junctions"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000185",
+      "field": "option_explanations",
+      "before": [
+        "This reverses the one-neuron somatic architecture and two-neuron autonomic ganglionic chain.",
+        "Somatic lower motor neurons sit in the ventral horn (or cranial nuclei) and extend one continuous myelinated axon straight to skeletal muscle; autonomic efferents route through a two-neuron series (preganglionic + postganglionic neuron in an autonomic ganglion) to visceral effectors; and the enteric nervous system (myenteric and submucosal plexuses embedded inside the GI wall) acts as a specialized PNS subdivision capable of local digestive reflexes modulated by sympathetic and parasympathetic inputs. The adrenal medulla is an exception to the ordinary two-neuron autonomic pathway: preganglionic fibers contact chromaffin cells.",
+        "The enteric nervous system is embedded peripherally within the muscular and submucosal layers of the digestive tract wall—not inside the cerebral cortex.",
+        "Only somatic motor neurons innervate skeletal muscle; autonomic and enteric pathways innervate smooth muscle, cardiac muscle, and secretory glands."
+      ],
+      "after": [
+        "This reverses the one-neuron somatic architecture and two-neuron autonomic ganglionic chain.",
+        "Somatic lower motor neurons sit in the ventral horn (or cranial nuclei) and extend one continuous myelinated axon straight to skeletal muscle; autonomic efferents route through a two-neuron series (preganglionic + postganglionic neuron in an autonomic ganglion) to visceral effectors; and the enteric nervous system (myenteric and submucosal plexuses embedded inside the GI wall) acts as a specialized PNS subdivision capable of local digestive reflexes modulated by sympathetic and parasympathetic inputs. The adrenal medulla is an exception to the ordinary two-neuron autonomic pathway: preganglionic fibers contact chromaffin cells.",
+        "The enteric nervous system is embedded peripherally within the muscular and submucosal layers of the digestive tract wall—not inside the cerebral cortex.",
+        "Somatic motor output targets skeletal muscle. Autonomic output targets visceral effectors; enteric circuits chiefly regulate local gut muscle, secretion and blood flow, not cardiac muscle directly."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000186",
+      "field": "options",
+      "before": [
+        "Keratinized stratified squamous: living nucleated dome cells lining the urinary bladder; transitional epithelium: dead keratin scales forming skin epidermis",
+        "Nonkeratinized stratified squamous: dead waterproof keratin layer lining pulmonary alveoli; keratinized stratified squamous: single flattened cell layer lining blood capillaries",
+        "Transitional epithelium: dry flaky surface layers covering the palms of the hands; nonkeratinized stratified squamous: rigid ciliated cells lining the trachea",
+        "Keratinized stratified squamous: dead keratin-packed surface cells resisting dry abrasion (skin epidermis); nonkeratinized stratified squamous: living nucleated surface cells resisting moist abrasion (oral cavity, esophagus, vagina); transitional epithelium: stretchable dome-to-flat apical cells lining the urinary tract"
+      ],
+      "after": [
+        "Keratinized stratified squamous: living nucleated dome cells lining the urinary bladder; transitional epithelium: dead keratin scales forming skin epidermis",
+        "Nonkeratinized stratified squamous: dead waterproof keratin layer lining pulmonary alveoli; keratinized stratified squamous: single flattened cell layer lining blood capillaries",
+        "Transitional epithelium: dry flaky surface layers covering the palms of the hands; nonkeratinized stratified squamous: rigid ciliated cells lining the trachea",
+        "Keratinized stratified squamous: dead keratin-packed surface cells resisting dry abrasion (skin epidermis); nonkeratinized stratified squamous: living nucleated surface cells resisting moist abrasion (lining mucosa of the oral cavity, esophagus, vagina); transitional epithelium: stretchable dome-to-flat apical cells lining the urinary tract"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000186",
+      "field": "option_explanations",
+      "before": [
+        "This swaps keratinized stratified squamous epithelium (skin) and transitional epithelium (urinary bladder).",
+        "Pulmonary alveoli and blood capillaries are lined by simple squamous epithelium (single layer for diffusion), not multi-layered stratified epithelium.",
+        "Palms of the hands are covered by thick keratinized stratified squamous skin, and the trachea is lined by pseudostratified ciliated columnar epithelium.",
+        "Each multi-layered epithelium matches its mechanical environment: dry skin epidermis stacks dead keratin-filled squamous cells to resist friction and water loss; moist high-friction tracts (mouth, esophagus, vagina) retain living nucleated apical squamous cells; and transitional epithelium (urothelium) in the ureters, bladder, and proximal urethra shifts from thick dome-shaped cells when relaxed to flattened sheets when distended."
+      ],
+      "after": [
+        "This swaps keratinized stratified squamous epithelium (skin) and transitional epithelium (urinary bladder).",
+        "Pulmonary alveoli and blood capillaries are lined by simple squamous epithelium (single layer for diffusion), not multi-layered stratified epithelium.",
+        "Palms of the hands are covered by thick keratinized stratified squamous skin, and the trachea is lined by pseudostratified ciliated columnar epithelium.",
+        "Each multi-layered epithelium matches its mechanical environment: dry skin epidermis stacks dead keratin-filled squamous cells to resist friction and water loss; moist high-friction tracts (lining oral mucosa, esophagus, vagina) retain living nucleated apical squamous cells; and transitional epithelium (urothelium) in the ureters, bladder, and proximal urethra shifts from thick dome-shaped cells when relaxed to flattened sheets when distended."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000186",
+      "field": "foundation_to_review",
+      "before": "Stratified epithelial subtypes: keratinized stratified squamous (dry epidermis), nonkeratinized stratified squamous (moist oral cavity, esophagus, vagina), and transitional/urothelium (distensible ureters, urinary bladder, proximal urethra).",
+      "after": "Nonkeratinized stratified squamous epithelium covers lining oral mucosa, esophagus and vagina; oral masticatory mucosa can be keratinized. Urothelium is characteristic of renal pelvis, ureters and bladder, not the entire urinary tract."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000189",
+      "field": "options",
+      "before": [
+        "Elastic arteries consist solely of endothelium without smooth muscle, whereas muscular arteries are reinforced by hyaline cartilage plates",
+        "Elastic arteries near the heart contain abundant concentric elastic lamellae to stretch during systolic surge and recoil during diastole, whereas distal muscular arteries (~0.1 to 10 mm) have a thicker smooth-muscle-dominated tunica media (bounded by internal and external elastic membranes) to actively vasoconstrict and distribute regional blood flow",
+        "Muscular arteries sit directly at the aortic root to bounce back ventricular pressure, whereas elastic arteries sit inside the fingertips to halt capillary bleeding",
+        "Both elastic and muscular arteries have identical ratios of elastic fibers to smooth muscle, differing only in whether they carry oxygenated or deoxygenated blood"
+      ],
+      "after": [
+        "Elastic arteries consist solely of endothelium without smooth muscle, whereas muscular arteries are reinforced by hyaline cartilage plates",
+        "Elastic arteries have abundant elastic lamellae for pulsatile stretch and recoil; muscular arteries have a greater relative smooth-muscle contribution for regional flow regulation",
+        "Muscular arteries sit directly at the aortic root to bounce back ventricular pressure, whereas elastic arteries sit inside the fingertips to halt capillary bleeding",
+        "Both elastic and muscular arteries have identical ratios of elastic fibers to smooth muscle, differing only in whether they carry oxygenated or deoxygenated blood"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000189",
+      "field": "option_explanations",
+      "before": [
+        "A single endothelial layer defines a capillary (not the aorta), and blood vessels never contain hyaline cartilage plates.",
+        "Large elastic (conducting) arteries closest to the heart (aorta, pulmonary trunk, brachiocephalic, common carotid, subclavian) pack abundant elastic fibers/lamellae into their tunica media to absorb high pulsatile pressure surges and recoil smoothly during diastole; farther from the heart, muscular (distributing) arteries shift to dense concentric smooth muscle with prominent internal and external elastic membranes, trading stretch for active vasoconstriction to steer blood to specific organs.",
+        "This swaps the proximal and distal positions and roles of elastic and muscular arteries.",
+        "Elastic-to-smooth-muscle proportions shift markedly along the arterial tree as pressure pulses dampen and regional flow-distribution demands increase."
+      ],
+      "after": [
+        "A single endothelial layer defines a capillary (not the aorta), and blood vessels never contain hyaline cartilage plates.",
+        "Elastic and muscular describe relative wall composition. Both contain muscle and elastic tissue; elastic lamellae dominate conducting vessels, while smooth muscle is more prominent in distributing vessels. Distinct elastic membranes vary with vessel size.",
+        "This swaps the proximal and distal positions and roles of elastic and muscular arteries.",
+        "Elastic-to-smooth-muscle proportions shift markedly along the arterial tree as pressure pulses dampen and regional flow-distribution demands increase."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000190",
+      "field": "options",
+      "before": [
+        "Arterioles lack smooth muscle completely, so capillary flow is controlled strictly by bicuspid endothelial valves inside the capillaries",
+        "Arterioles have the thickest elastic lamellae in the body, while precapillary sphincters are voluntary skeletal muscles controlled by somatic motor nerves",
+        "Capillaries actively constrict their own thick tunica media to raise systemic blood pressure without input from upstream arterioles",
+        "Arterioles retain greatly thinned three-tunic walls (often 1 to 2 smooth muscle layers) serving as the primary site of vascular resistance and flow distribution, while smooth-muscle precapillary sphincters at metarteriole-capillary junctions locally open or restrict perfusion through true capillaries"
+      ],
+      "after": [
+        "Arterioles lack smooth muscle completely, so capillary flow is controlled strictly by bicuspid endothelial valves inside the capillaries",
+        "Arterioles have the thickest elastic lamellae in the body, while precapillary sphincters are voluntary skeletal muscles controlled by somatic motor nerves",
+        "Capillaries actively constrict their own thick tunica media to raise systemic blood pressure without input from upstream arterioles",
+        "Arteriolar smooth muscle adjusts resistance and tissue inflow; in the classic capillary-bed model, precapillary sphincters regulate entry into individual branches"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000190",
+      "field": "option_explanations",
+      "before": [
+        "Arterioles specifically retain active vascular smooth muscle (which makes them the chief resistance vessels), and capillaries lack internal flap valves.",
+        "Thick elastic lamellae belong to large proximal elastic arteries like the aorta, and precapillary sphincters are involuntary smooth muscle rings regulated by local metabolic/chemical signals rather than voluntary skeletal muscle.",
+        "True capillaries have NO tunica media (zero smooth muscle) and cannot generate primary systemic vasoconstriction.",
+        "Despite having tiny lumens and thin walls (intact endothelium plus 1–2 layers of smooth muscle and thin externa), arterioles exert the largest collective impact on systemic vascular resistance via vasoconstriction/vasodilation, and local smooth-muscle precapillary sphincters at the start of true capillaries fine-tune perfusion across individual capillary beds."
+      ],
+      "after": [
+        "Arterioles specifically retain active vascular smooth muscle (which makes them the chief resistance vessels), and capillaries lack internal flap valves.",
+        "Thick elastic lamellae belong to large proximal elastic arteries like the aorta, and precapillary sphincters are involuntary smooth muscle rings regulated by local metabolic/chemical signals rather than voluntary skeletal muscle.",
+        "True capillaries have NO tunica media (zero smooth muscle) and cannot generate primary systemic vasoconstriction.",
+        "Arterioles are key resistance vessels. The metarteriole and discrete sphincter arrangement is a simplified model and is not universal across organs; microvascular organization varies."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000190",
+      "field": "foundation_to_review",
+      "before": "Microvascular control: Arterioles (resistance vessels; thin 3-tunic wall with 1–2 smooth muscle layers → primary drop in blood pressure & flow distribution) → metarteriole + smooth-muscle precapillary sphincters → true capillaries (endothelium + basement membrane only).",
+      "after": "Arteriolar muscle regulates resistance. Capillaries lack a conventional muscular tunica media; associated pericytes and local control vary by tissue. Do not assume every capillary bed has identical metarterioles and sphincters."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "field": "options",
+      "before": [
+        "Thick outer vessel walls cannot be adequately nourished by diffusion from luminal blood alone, so vasa vasorum in the tunica externa supply them; histologically, arteries show a wavy endothelium with tunica media thickest, whereas veins show a smooth endothelium (no internal elastic membrane) with collagenous tunica externa thickest",
+        "Vasa vasorum are exclusively lymphatic valves inside capillaries; histologically, veins have the thickest tunica media and prominent internal/external elastic membranes",
+        "Luminal blood inside the aorta contains zero oxygen, requiring vasa vasorum to deliver air; histologically, arteries lack a tunica externa altogether",
+        "Vasa vasorum are sensory nerves innervating smooth muscle; histologically, both arteries and veins show identical smooth endothelium and identical tunic proportions"
+      ],
+      "after": [
+        "Vasa vasorum supply outer regions beyond effective luminal diffusion; large arteries have a substantial media, while large veins typically have a prominent adventitia",
+        "Vasa vasorum are exclusively lymphatic valves inside capillaries; histologically, veins have the thickest tunica media and prominent internal/external elastic membranes",
+        "Luminal blood inside the aorta contains zero oxygen, requiring vasa vasorum to deliver air; histologically, arteries lack a tunica externa altogether",
+        "Vasa vasorum are sensory nerves innervating smooth muscle; histologically, both arteries and veins show identical smooth endothelium and identical tunic proportions"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "field": "option_explanations",
+      "before": [
+        "In large vessels, high-pressure flow/wall thickness in arteries and low-oxygen venous blood in veins prevent luminal diffusion from sustaining outer wall cells, so vasa vasorum ('vessels of the vessels') within the tunica externa nourish the outer layers; microscopically, partial smooth-muscle tone and an internal elastic membrane give arteries a wavy tunica intima and thickest tunica media, whereas veins show a smooth intima lacking elastic membranes and a collagen-rich tunica externa as their thickest layer.",
+        "Vasa vasorum are tiny blood vessels supplying large-vessel walls (not capillary valves), and veins have a thinner tunica media and lack internal/external elastic membranes compared with large arteries.",
+        "Aortic blood is richly oxygenated—the barrier is wall thickness and rapid flow preventing deep diffusion—and arteries definitely possess a collagenous tunica externa.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ],
+      "after": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are tiny blood vessels supplying large-vessel walls (not capillary valves), and veins have a thinner tunica media and lack internal/external elastic membranes compared with large arteries.",
+        "Aortic blood is richly oxygenated—the barrier is wall thickness and rapid flow preventing deep diffusion—and arteries definitely possess a collagenous tunica externa.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "field": "option_explanations",
+      "before": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are tiny blood vessels supplying large-vessel walls (not capillary valves), and veins have a thinner tunica media and lack internal/external elastic membranes compared with large arteries.",
+        "Aortic blood is richly oxygenated—the barrier is wall thickness and rapid flow preventing deep diffusion—and arteries definitely possess a collagenous tunica externa.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ],
+      "after": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are blood vessels, not lymphatic valves. Large veins generally have a less developed media than comparable arteries; elastic tissue is not categorically absent.",
+        "Aortic blood is richly oxygenated—the barrier is wall thickness and rapid flow preventing deep diffusion—and arteries definitely possess a collagenous tunica externa.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "field": "option_explanations",
+      "before": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are blood vessels, not lymphatic valves. Large veins generally have a less developed media than comparable arteries; elastic tissue is not categorically absent.",
+        "Aortic blood is richly oxygenated—the barrier is wall thickness and rapid flow preventing deep diffusion—and arteries definitely possess a collagenous tunica externa.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ],
+      "after": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are blood vessels, not lymphatic valves. Large veins generally have a less developed media than comparable arteries; elastic tissue is not categorically absent.",
+        "The aorta carries oxygenated blood, but diffusion from its lumen alone cannot nourish all outer wall regions. It has an adventitia.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "field": "option_explanations",
+      "before": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are blood vessels, not lymphatic valves. Large veins generally have a less developed media than comparable arteries; elastic tissue is not categorically absent.",
+        "The aorta carries oxygenated blood, but diffusion from its lumen alone cannot nourish all outer wall regions. It has an adventitia.",
+        "The tiny autonomic nerves supplying vessel walls are called nervi vasorum (not vasa vasorum), and arterial versus venous walls show unmistakable histological differences in endothelium appearance and dominant tunic."
+      ],
+      "after": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are blood vessels, not lymphatic valves. Large veins generally have a less developed media than comparable arteries; elastic tissue is not categorically absent.",
+        "The aorta carries oxygenated blood, but diffusion from its lumen alone cannot nourish all outer wall regions. It has an adventitia.",
+        "Nervi vasorum are nerves; vasa vasorum are vessels. Tunic proportions differ, but endothelial waviness alone is not a reliable universal discriminator."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "field": "foundation_to_review",
+      "before": "Large-vessel wall nutrition = vasa vasorum in tunica externa (accompanied by nervi vasorum). Artery slide cues: wavy endothelium, internal/external elastic membranes, tunica media thickest. Vein slide cues: smooth endothelium, no elastic membranes, tunica externa thickest.",
+      "after": "Vasa vasorum nourish outer large-vessel walls. Compare media and adventitia; avoid absolute rules about intimal waviness or absence of elastic tissue in veins."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000195",
+      "field": "source_url",
+      "before": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "after": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-8-smooth-muscle"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000195",
+      "field": "source_locator",
+      "before": "Section 10.2 Skeletal Muscle",
+      "after": "Section 10.8 Smooth Muscle"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000195",
+      "field": "source_ids",
+      "before": [
+        "S1",
+        "S21"
+      ],
+      "after": [
+        "S1",
+        "B8-S23"
+      ]
+    }
+  ],
+  "mapped_count": 6,
+  "combined_count": 195,
+  "combined_missing_mapping_count": 137,
+  "exact_existing_stem_duplicates": [],
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0
+}

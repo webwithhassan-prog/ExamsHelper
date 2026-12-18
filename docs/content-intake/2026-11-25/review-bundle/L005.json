@@ -1,0 +1,804 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L005",
+  "unit_number": 5,
+  "title": "Unit 5: Coordination and Control (Nervous System)",
+  "outcome_ids": [
+    "O18",
+    "O19",
+    "O20",
+    "O21",
+    "O22",
+    "O23",
+    "O24"
+  ],
+  "prerequisites": [
+    "Phospholipid bilayer structure, membrane transport proteins (leak channels, gated ion channels, active transport pumps), and ATP hydrolysis.",
+    "Ion concentration gradients, diffusion, and basic electrical concepts (voltage/potential difference in millivolts, resistance, and insulation).",
+    "Roles of rough endoplasmic reticulum, ribosomes, Golgi apparatus, and mitochondria in metabolically active cells (Unit 4)."
+  ],
+  "objectives": [
+    "Explain how sensory receptors act as biological transducers sensitive to specific adequate stimuli, and explain how stimulus intensity is encoded via action-potential frequency and recruitment (O18).",
+    "Describe the microscopic anatomy and functional roles of a typical neuron's cell body, dendrites, axon, and myelin sheath, distinguishing PNS Schwann cells from CNS oligodendrocytes (O19).",
+    "Define nerve impulse, explain the ionic basis of resting and action potentials, distinguish absolute from relative refractory periods, and contrast continuous versus saltatory propagation and synaptic transmission (O20).",
+    "Classify reflexes across origin, effector type, synapse count, and integration level, and trace the five sequential components of a reflex arc (O21, O22).",
+    "Identify the main anatomical divisions of the human brain—clearly separating the brainstem (midbrain, pons, medulla oblongata) from the cerebellum and cerebrum—and correlate each major part with its physiological functions (O23, O24)."
+  ],
+  "notes_markdown": "# Unit 5: Coordination and Control (Nervous System)\n\n## 1. Receptors as Biological Transducers (Outcome O18)\n\nA **sensory receptor** is a specialized sensory neuron ending or specialized epithelial cell that detects an internal or external environmental change (**stimulus**) and converts that stimulus energy into an electrical signal—a process called **sensory transduction**. Because receptors convert one form of energy (mechanical force, chemical binding, photons, heat) into electrochemical membrane voltage changes, they function as **biological transducers**.\n\n### Specificity (Adequate Stimulus) & Classification\nEach receptor type has the lowest activation threshold for one particular energy form, known as its **adequate stimulus**:\n\n| Receptor Class | Stimulus Energy Transduced | Representative Human Examples |\n|---|---|---|\n| **Mechanoreceptors** | Physical deformation (pressure, touch, stretch, vibration, sound waves) | **Pacinian corpuscles** (deep pressure/vibration), **Meissner's corpuscles** (light touch), cochlear hair cells (hearing), arterial baroreceptors (blood pressure), muscle spindles (stretch) |\n| **Chemoreceptors** | Binding of dissolved or airborne chemical molecules | Olfactory epithelium (smell), taste buds (gustation), carotid/aortic bodies and medullary chemoreceptors (blood $\\text{O}_2$, $\\text{CO}_2$, $\\text{H}^+$) |\n| **Photoreceptors** | Electromagnetic light energy (photons) | Retinal **rods** (dim/scotopic light) and **cones** (color/high-acuity photopic vision) |\n| **Thermoreceptors** | Changes in temperature (heat/cold) | Free nerve endings in skin and hypothalamic temperature-sensitive neurons |\n| **Nociceptors** | Potentially damaging mechanical, thermal, or chemical stimuli (pain) | Free nerve endings in skin, joints, periosteum, and visceral walls |\n\n### How Transduction & Intensity Coding Work\n1. **Receptor (Generator) Potential:** When an adequate stimulus acts on a receptor, stimulus-gated ion channels open (or close, as in vertebrate photoreceptors), producing a **graded local potential** whose amplitude scales with stimulus strength.\n2. **Encoding Stimulus Intensity:** In a sensory nerve ending, sufficient depolarization at its trigger zone initiates **action potentials**. Separate receptor cells instead alter transmitter release onto downstream neurons; rods and cones use graded responses and hyperpolarize in light. Because action potentials obey the **all-or-none law** (identical amplitude regardless of stimulus strength), the nervous system encodes stronger stimuli in two ways:\n   - **Frequency coding (rate coding):** Higher firing frequency of action potentials along a single sensory axon.\n   - **Population coding (recruitment):** Activating a larger number of neighboring sensory receptors simultaneously.\n3. **Sensory Adaptation:** Some receptors (**phasic receptors**, e.g., Pacinian corpuscles and olfactory receptors) rapidly decrease firing during a constant, unchanging stimulus so the brain notices *changes* rather than background noise (e.g., forgetting the feel of your watch on your wrist). Other receptors (**tonic receptors**, e.g., nociceptors and muscle spindles) adapt slowly or minimally because continuous awareness of tissue damage or body posture is vital for survival.\n\n---\n\n## 2. Structure of a Typical Neuron (Outcome O19)\n\nThe **neuron** is the structural and functional signaling unit of the nervous system, supported metabolically and structurally by non-excitable **neuroglia (glial cells)**. A typical multipolar motor neuron has four major regions:\n\n1. **Cell Body (Soma / Perikaryon):** Contains the large euchromatic nucleus, prominent nucleolus, mitochondria, Golgi apparatus, and dense clusters of rough endoplasmic reticulum and free ribosomes called **Nissl bodies (Nissl granules)**—essential for high-rate synthesis of neurotransmitter enzymes and membrane proteins. Most mature neurons remain post-mitotic ($G_0$).\n2. **Dendrites:** Short, heavily branched extensions radiating from the soma that provide a massive receptive surface area. They receive incoming signals from receptors or presynaptic neurons and conduct **graded potentials toward the cell body**.\n3. **Axon (Nerve Fiber):** A single elongated cylindrical process arising from the cone-shaped **axon hillock** (whose **initial segment / trigger zone** is packed with voltage-gated $\\text{Na}^+$ channels to initiate action potentials). The axon conducts action potentials **away from the cell body** toward branched **axon terminals (synaptic knobs / boutons)** containing neurotransmitter vesicles. Its cytoplasm is **axoplasm**, its plasma membrane is **axolemma**, and it lacks Nissl bodies (relying on microtubule-based axonal transport from the soma).\n4. **Myelin Sheath & Nodes of Ranvier:** Many long axons are wrapped in a lipid-rich insulating **myelin sheath** interrupted every ~$0.2\\text{–}1.5\\text{ mm}$ by bare gaps called **Nodes of Ranvier**, where voltage-gated $\\text{Na}^+$ and $\\text{K}^+$ channels cluster at high density.\n   - **Peripheral Nervous System (PNS):** Formed by **Schwann cells**. One Schwann cell wraps around a *single* internodal segment of *one* axon. Its outermost nucleated cytoplasmic rim forms the **neurilemma**, which provides a guidance tunnel aiding peripheral nerve regeneration after injury.\n   - **Central Nervous System (CNS):** Formed by **oligodendrocytes**. One oligodendrocyte extends processes to myelinate segments of *multiple* adjacent axons simultaneously and lacks a neurilemma (contributing to limited CNS axonal regeneration).\n\n### Functional Classification of Neurons\n- **Sensory (Afferent) Neurons:** Conduct impulses from peripheral receptors **into** the CNS (typically **pseudounipolar** in spinal dorsal root ganglia).\n- **Interneurons (Relay / Association Neurons):** In the spinal circuits discussed here, located **within the CNS** (typically **multipolar**); integrate sensory inputs and coordinate motor outputs.\n- **Motor (Efferent) Neurons:** Conduct impulses **out of** the CNS to effectors—muscles or glands (**multipolar**).\n\n---\n\n## 3. Nerve Impulse and Its Propagation (Outcome O20)\n\nA **nerve impulse** is a self-propagating wave of electrochemical depolarization and repolarization—an **action potential (AP)**—traveling along the axolemma of a neuron.\n\n### A. Resting Membrane Potential (RMP $\\approx -70\\text{ mV}$)\nIn an unstimulated neuron, the inside of the axolemma is electrically negative relative to the outside (typically **$-70\\text{ mV}$**). Three mechanisms maintain this polarized resting state:\n1. **$\\text{Na}^+/\\text{K}^+$ ATPase Pump:** Actively pumps **$3\\text{ Na}^+$ out** and **$2\\text{ K}^+$ in** per ATP hydrolyzed. This maintains high extracellular $[\\text{Na}^+]$ (~145 mM outside vs. ~12 mM inside) and high intracellular $[\\text{K}^+]$ (~140 mM inside vs. ~4 mM outside) while contributing a small direct electrogenic negativity.\n2. **Differential Resting Permeability (Major Immediate Driver of $-70\\text{ mV}$):** At rest, the axolemma possesses far more open **$\\text{K}^+$ leak channels** than $\\text{Na}^+$ leak channels. Consequently, $\\text{K}^+$ diffuses outward down its concentration gradient, leaving net negative charge inside until electrical attraction balances chemical diffusion (pulling RMP close to $E_{\\text{K}} \\approx -90\\text{ mV}$, slightly offset by minor inward $\\text{Na}^+$ leak).\n3. **Impermeant Intracellular Anions:** Large negatively charged cytoplasmic proteins and organic phosphates cannot cross the membrane and remain trapped inside.\n\n### B. Phases of an Action Potential\n| Phase | Membrane Potential | Dominant Ion Channel Event | Net Ion Movement |\n|---|---|---|---|\n| **1. Resting State** | $\\approx -70\\text{ mV}$ | Voltage-gated $\\text{Na}^+$ and $\\text{K}^+$ channels closed; $\\text{K}^+$ leak channels dominate | Slight resting leak balanced by $\\text{Na}^+/\\text{K}^+$ pump |\n| **2. Threshold & Depolarization** | $-55\\text{ mV} \\to +30\\text{ to }+40\\text{ mV}$ | Voltage-gated $\\text{Na}^+$ activation gates snap open (positive feedback loop) | Rapid **$\\text{Na}^+$ influx** into axoplasm |\n| **3. Repolarization** | $+30\\text{ mV} \\to -70\\text{ mV}$ | Voltage-gated $\\text{Na}^+$ **inactivation gates** close; delayed voltage-gated $\\text{K}^+$ channels open | Rapid **$\\text{K}^+$ efflux** out of axoplasm |\n| **4. Hyperpolarization (Undershoot)** | $-70\\text{ mV} \\to -80\\text{ to }-90\\text{ mV}$ | Voltage-gated $\\text{K}^+$ channels close slowly (persistent high $\\text{K}^+$ permeability) | Brief excess **$\\text{K}^+$ efflux** |\n| **5. Recovery to Rest** | $-80\\text{ mV} \\to -70\\text{ mV}$ | Voltage-gated $\\text{K}^+$ channels finish closing; resting leak + $\\text{Na}^+/\\text{K}^+$ pump stabilize baseline | Baseline ionic gradients maintained long-term |\n\n- **All-or-None Law:** Subthreshold depolarizations (failing to reach ~$-55\\text{ mV}$) die out locally without firing an AP. Once threshold is crossed, the AP fires at full, fixed amplitude (~$100\\text{ mV}$ swing from $-70\\text{ mV}$ to $+30\\text{ mV}$) regardless of how far above threshold the stimulus goes.\n- **Important Mechanistic Point:** Rapid **repolarization** is driven by **passive $\\text{K}^+$ efflux through voltage-gated $\\text{K}^+$ channels**, *not* by the $\\text{Na}^+/\\text{K}^+$ ATPase pump! Even if the pump is poisoned briefly, an axon can still fire hundreds of action potentials before ionic concentration gradients eventually run down.\n\n### C. Refractory Periods & Unidirectional Propagation\n- **Absolute Refractory Period:** Spans depolarization and most of repolarization while voltage-gated $\\text{Na}^+$ channels are open or locked in their **inactivated** state. **No stimulus of any strength** can trigger another AP. *Two critical functions:* (1) enforces **one-way (unidirectional) propagation** because the membrane segment just behind the impulse cannot re-fire backward; (2) sets a hard **maximum firing frequency** ($f_{\\max} = 1 / t_{\\text{ARP}}$).\n- **Relative Refractory Period:** Occurs during late repolarization and hyperpolarization when most $\\text{Na}^+$ channels have reset to closed (activatable) but the membrane is hyperpolarized with elevated $\\text{K}^+$ conductance. A **stronger-than-normal (suprathreshold)** stimulus can elicit a new AP.\n\n### D. Continuous vs. Saltatory Conduction & Conduction Speed\n- **Continuous Conduction (Unmyelinated Axons):** Inward $\\text{Na}^+$ current spreads passively to the immediately adjacent membrane patch, depolarizing it to threshold step-by-step along the entire axon length. Slow (~$0.5\\text{–}2\\text{ m/s}$).\n- **Saltatory Conduction (Myelinated Axons):** Lipid myelin acts as electrical insulation, raising membrane resistance and lowering capacitance so current leakage across internodes is reduced. Depolarizing current shoots rapidly down the axoplasm from one **Node of Ranvier** to the next, regenerating the AP only at nodes (*saltare* = \"to leap\"). Up to ~$100\\text{–}120\\text{ m/s}$ and far more **ATP-efficient** because fewer $\\text{Na}^+$ and $\\text{K}^+$ ions cross per centimeter of axon.\n- **Axon Diameter Factor:** Wider axons have lower internal electrical resistance ($R_i$), conducting impulses faster than narrow axons of the same myelination status.\n\n### E. Chemical Synaptic Transmission (Impulse Transfer Between Neurons)\nWhen an AP reaches the presynaptic axon terminal: (1) depolarization opens **voltage-gated $\\text{Ca}^{2+}$ channels**; (2) $\\text{Ca}^{2+}$ influx triggers exocytosis of **neurotransmitter** (e.g., acetylcholine, glutamate, GABA) from synaptic vesicles into the **synaptic cleft**; (3) neurotransmitter binds postsynaptic receptors, which can act directly as ion channels or indirectly through signaling pathways; excitation increases the likelihood of firing, while inhibition reduces it through hyperpolarization or shunting; (4) signaling terminates rapidly via enzymatic breakdown (e.g., **acetylcholinesterase**), presynaptic reuptake, or diffusion. At a typical chemical synapse, release from the presynaptic terminal acts on postsynaptic receptors, producing the usual forward transmission. Presynaptic receptors also exist.\n\n---\n\n## 4. Classification of Reflexes & Reflex Arc Components (Outcomes O21, O22)\n\nA **reflex** is a rapid, involuntary, predictable (stereotyped) motor or glandular response to a specific stimulus, executed along a dedicated neural circuit called a **reflex arc**.\n\n### A. Classification of Reflexes (Outcome O21)\n| Classification Axis | Category 1 | Category 2 |\n|---|---|---|\n| **By Origin / Learning** | **Inborn (Unconditioned / Innate):** Genetically programmed, present without prior learning (e.g., patellar knee-jerk, withdrawal from heat, pupillary light reflex, infant sucking) | **Acquired (Conditioned / Learned):** Developed through associative learning (e.g., Pavlovian salivation to a bell previously paired with food) |\n| **By Effector System** | **Somatic Reflexes:** Activate **skeletal muscles** (e.g., stretch/patellar reflex, flexor withdrawal reflex) | **Autonomic (Visceral) Reflexes:** Activate **smooth muscle, cardiac muscle, or glands** (e.g., pupillary constriction, salivation, blood-pressure baroreflex, peristalsis) |\n| **By Number of Central Synapses** | **Monosynaptic:** Single central synapse directly between sensory and motor neuron—**no interneuron** (e.g., patellar tendon stretch reflex) | **Polysynaptic:** Two or more central synapses involving **interneurons** (e.g., flexor withdrawal reflex from a hot pan, crossed-extensor reflex) |\n| **By CNS Integration Site** | **Spinal Reflexes:** Integrated within **spinal cord gray matter** (e.g., knee-jerk, withdrawal) | **Cranial Reflexes:** Integrated within the **brainstem** (e.g., corneal blink reflex, pupillary light reflex, gag reflex) |\n\n### B. Five Sequential Components of a Reflex Arc (Outcome O22)\n```mermaid\nflowchart LR\n  R[\"1. Receptor: Transduces stimulus e.g. heat/stretch\"] --> SN[\"2. Sensory Afferent Neuron: Enters spinal cord via Dorsal Root; soma in Dorsal Root Ganglion\"]\n  SN --> IC[\"3. Integration Center: Gray matter of Spinal Cord or Brainstem — 1 synapse or Interneurons\"]\n  IC --> MN[\"4. Motor Efferent Neuron: Soma in Ventral Horn; exits via Ventral Root\"]\n  MN --> EF[\"5. Effector: Skeletal muscle, smooth muscle, cardiac muscle, or gland executes response\"]\n```\n\n1. **Receptor:** Detects the specific stimulus and generates a receptor potential / sensory APs.\n2. **Sensory (Afferent) Neuron:** Transmits impulses from the receptor to the CNS. In spinal reflexes, its cell body lies in the **dorsal root ganglion (DRG)** and its axon enters the spinal cord via the **dorsal root**.\n3. **Integration Center (CNS):** One or more synapses in spinal cord gray matter (or brainstem). In **polysynaptic reflexes** (e.g., pulling your hand from a hot stove), **interneurons** relay signals to excite flexor motor neurons while simultaneously inhibiting antagonist extensor motor neurons (**reciprocal inhibition**) and sending collateral signals up to the brain.\n4. **Motor (Efferent) Neuron:** For somatic spinal reflexes, its soma resides in the **ventral horn** of spinal gray matter and its axon exits via the **ventral root** to reach the effector.\n5. **Effector:** The muscle or gland that produces the protective or homeostatic response.\n\n*Why you CAN withdraw your hand before consciously feeling pain:* The spinal withdrawal reflex involves a short local circuit (receptor $\\to$ spinal cord $\\to$ arm flexors), whereas conscious pain requires impulses to travel up ascending spinal tracts through the thalamus to the cerebral somatosensory cortex (longer distance, slower unmyelinated/thinly myelinated pain pathways, and additional synaptic delays).\n\n---\n\n## 5. Human Brain: Main Anatomical Parts & Functions (Outcomes O23, O24)\n\nThe human brain (~$1.3\\text{–}1.4\\text{ kg}$ in adults) is protected by the cranium, three connective-tissue **meninges** (*dura mater*, *arachnoid mater*, *pia mater*), and shock-absorbing **cerebrospinal fluid (CSF)** circulating in the ventricles and subarachnoid space.\n\n### Anatomical Hierarchy: Forebrain, Midbrain, Hindbrain vs. Brainstem\nDo not confuse **hindbrain** with **brainstem**:\n- **Forebrain (Prosencephalon):** **Cerebrum** + **Diencephalon** (**thalamus** and **hypothalamus**).\n- **Midbrain (Mesencephalon):** Uppermost brainstem segment.\n- **Hindbrain (Rhombencephalon):** **Pons** + **Medulla oblongata** + **Cerebellum**.\n- **Brainstem:** **Midbrain + Pons + Medulla oblongata** *(excludes the cerebellum!)*.\n\n### Major Brain Parts and Their Core Functions\n| Brain Region | Major Substructures | Primary Physiological Functions (O24) |\n|---|---|---|\n| **Cerebrum** *(Forebrain)* | Two hemispheres linked by **corpus callosum**; outer folded gray **cerebral cortex** (gyri/sulci) divided into **4 lobes** + deep **basal nuclei** & **limbic system** (hippocampus, amygdala) | **Conscious thought, intelligence, memory, language, voluntary motor commands, and sensory perception:**<br>- *Frontal lobe:* Voluntary motor control (primary motor cortex), executive planning, personality, **Broca's area** (speech production).<br>- *Parietal lobe:* Touch, pressure, pain, temperature, proprioception (primary somatosensory cortex), spatial awareness.<br>- *Temporal lobe:* Hearing (auditory cortex), **Wernicke's area** (language comprehension), memory consolidation (with **hippocampus**).<br>- *Occipital lobe:* Vision (primary visual cortex).<br>- *Limbic system:* Emotion/fear (**amygdala**) and long-term memory consolidation (**hippocampus**). |\n| **Diencephalon** *(Forebrain)* | **Thalamus** & **Hypothalamus** | - **Thalamus:** Principal sensory relay and filtering gateway routing sensory pathways (all major modalities *except initial olfactory projection*) to the cerebral cortex.<br>- **Hypothalamus:** Master homeostatic center regulating body temperature (**thermoregulation**), water balance/thirst (**osmoregulation**), hunger/satiety, circadian rhythm, autonomic output, and **pituitary hormone secretion**. |\n| **Midbrain** *(Brainstem — Top)* | **Corpora quadrigemina** (superior & inferior colliculi), cerebral peduncles, **substantia nigra**, reticular formation | Visual orienting reflexes (**superior colliculi** — tracking moving objects), auditory startle/orienting reflexes (**inferior colliculi** — turning head toward sudden sound), motor tract relay, dopaminergic movement regulation (**substantia nigra**), arousal/wakefulness. |\n| **Pons** *(Brainstem — Middle)* | Transverse bridge fibers, **pneumotaxic & apneustic centers** | Relays motor/sensory information between cerebrum and cerebellum; smooths and modulates **breathing rhythm** (transition between inspiration and expiration); regulates sleep-wake cycles. |\n| **Medulla Oblongata** *(Brainstem — Base)* | **Cardiovascular center**, **medullary respiratory rhythmicity center**, reflex nuclei, **pyramidal decussation** | Essential involuntary life-support centers: regulates **heart rate**, **blood pressure (vasomotor tone)**, and basic **breathing rhythm**; coordinates protective visceral reflexes (**swallowing, coughing, sneezing, vomiting**). Pyramidal decussation crosses motor tracts so each cerebral hemisphere controls the opposite (**contralateral**) side of the body. |\n| **Cerebellum** *(Hindbrain — NOT Brainstem)* | Two deeply folded hemispheres (*arbor vitae* white matter inside) | Coordinates **balance, posture, muscle tone, smooth precision of voluntary movements**, and **motor learning** (riding a bike, playing an instrument) by comparing cortical intent against proprioceptive/vestibular feedback. Does *not* initiate movement; damage causes **ataxia** (clumsy uncoordinated gait, intention tremor), NOT paralysis. |\n\n---\n\n## 6. Worked Examples\n\n### Worked Example 1: Conduction Velocity, Signal Latency, and Maximum Action Potential Frequency\n**Problem:** A sensory signal must travel **$1.0\\text{ m}$** from the foot to the lower spinal cord in a human adult. (a) Calculate the travel time (in milliseconds) along a heavily myelinated sensory axon conducting at **$100\\text{ m/s}$** versus an unmyelinated C-fiber pain axon conducting at **$1.0\\text{ m/s}$**, and explain the physiological significance of this gap. (b) If an axon has an **absolute refractory period of $2.0\\text{ ms}$**, calculate its maximum theoretical action potential firing frequency (in Hz).\n\n**Step-by-Step Solution:**\n1. **Travel time ($t = d / v$):**\n   - Myelinated axon: $t_{\\text{myelinated}} = \\frac{1.0\\text{ m}}{100\\text{ m/s}} = 0.010\\text{ s} = \\mathbf{10\\text{ ms}}$.\n   - Unmyelinated C-fiber: $t_{\\text{unmyelinated}} = \\frac{1.0\\text{ m}}{1.0\\text{ m/s}} = 1.0\\text{ s} = \\mathbf{1,000\\text{ ms}}$.\n   - **Ratio check:** $\\frac{1000\\text{ ms}}{10\\text{ ms}} = 100\\times$ faster along the myelinated axon via **saltatory conduction**.\n   - **Physiological meaning:** This speed gap explains why stubbing your toe produces an immediate, sharp localized jolt (fast myelinated A$\\delta$ fibers) followed roughly a second later by a slow, throbbing dull ache (unmyelinated C-fibers).\n2. **Maximum firing frequency ($f_{\\max} = 1 / t_{\\text{ARP}}$):**\n   - Convert units: $t_{\\text{ARP}} = 2.0\\text{ ms} = 2.0 \\times 10^{-3}\\text{ s}$.\n   - $$f_{\\max} = \\frac{1}{2.0 \\times 10^{-3}\\text{ s}} = \\mathbf{500\\text{ AP/s (500 Hz)}}$$\n   - **Independent check:** $500\\text{ impulses/s} \\times 0.002\\text{ s/impulse} = 1.0\\text{ s}$. Exact! Because no stimulus can re-trigger $\\text{Na}^+$ channels during the absolute refractory period, the neuron physically cannot fire faster than $500\\text{ Hz}$.\n\n### Worked Example 2: Neurological Localization (Spinal Reflex Arc vs. Brain Lesions)\n**Problem:** Analyze the anatomical site of impairment in two educational neurobiology scenarios:\n- **Case A:** After a thoracic spinal cord injury above the lumbar region, a patient cannot voluntarily move their right foot and cannot consciously feel a pinprick on that foot—yet tapping the right patellar tendon still produces a brisk involuntary knee-jerk reflex.\n- **Case B:** A second patient has normal muscle strength (no paralysis) and intact speech comprehension, but exhibits a wide-based staggering gait, overshoots objects when reaching (intention tremor), and struggles to maintain upright balance with eyes open.\n\n**Step-by-Step Solution:**\n1. **Case A analysis:** The patellar knee-jerk reflex is a **monosynaptic spinal reflex** whose entire 5-component arc (muscle spindle $\\to$ sensory neuron $\\to$ lumbar spinal gray-matter synapse $\\to$ motor neuron $\\to$ quadriceps muscle) is completed locally inside the lumbar spinal cord **below** the thoracic injury. Because the spinal arc is intact, the reflex persists. Voluntary movement (descending corticospinal tract) and conscious pain sensation (ascending spinothalamic tract) are lost because the thoracic lesion interrupted communication between the lumbar cord and the **cerebrum**.\n2. **Case B analysis:** Normal muscle strength rules out primary motor cortex / spinal motor neuron paralysis. Intact comprehension rules out Wernicke's area. Staggering gait, balance impairment, and intention tremor (**ataxia**) specifically localize dysfunction to the **cerebellum**, which coordinates precision, posture, and equilibrium without initiating voluntary motor commands.\n\n---\n\n## 7. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"A stronger stimulus produces a taller (higher-voltage) action potential.\"\n   - **Why it is wrong:** Action potentials obey the **all-or-none law**—once threshold (~$-55\\text{ mV}$) is reached, every AP peaks at the same voltage (~$+30\\text{ mV}$). Stronger stimuli are encoded by **higher AP firing frequency** and **recruiting more receptors**.\n2. **Misconception:** \"The $\\text{Na}^+/\\text{K}^+$ ATPase pump causes the rapid repolarization phase of an action potential.\"\n   - **Why it is wrong:** Rapid repolarization (taking $<1\\text{ ms}$) is driven by **passive $\\text{K}^+$ efflux through voltage-gated $\\text{K}^+$ channels** (while voltage-gated $\\text{Na}^+$ channels inactivate). The $\\text{Na}^+/\\text{K}^+$ pump operates continuously in the background to maintain long-term concentration gradients.\n3. **Misconception:** \"The cerebellum is part of the brainstem.\"\n   - **Why it is wrong:** The **brainstem** consists strictly of the **midbrain, pons, and medulla oblongata**. The **cerebellum** belongs to the **hindbrain** (along with pons and medulla), *not* the brainstem.\n4. **Misconception:** \"Every spinal reflex arc requires an interneuron.\"\n   - **Why it is wrong:** Polysynaptic reflexes (like flexor withdrawal) use interneurons, but **monosynaptic stretch reflexes** (like the patellar knee-jerk reflex) connect the sensory neuron directly onto the motor neuron with **zero interneurons**.\n5. **Misconception:** \"Schwann cells myelinate axons in both the brain and peripheral nerves.\"\n   - **Why it is wrong:** **Schwann cells** myelinate **PNS** axons (1 cell per single axon segment), whereas **oligodendrocytes** myelinate **CNS** axons (1 cell myelinating segments of multiple axons).\n6. **Misconception:** \"Damage to the cerebellum causes paralysis.\"\n   - **Why it is wrong:** Voluntary movement originates in the **primary motor cortex** of the cerebrum's frontal lobe. Cerebellar lesions impair coordination and balance (**ataxia**), while muscle strength remains intact.\n\n### Precision notes for revision\n- Voltage values shown are illustrative and vary across neurons. All-or-none amplitude comparisons assume the same axon under comparable conditions.\n- The spinal reflex diagram illustrates a somatic pathway to skeletal muscle. Typical autonomic efferent pathways include preganglionic and postganglionic neurons.\n- Monosynaptic patellar classification refers to its direct excitatory branch; reciprocal inhibition uses interneurons.\n- Refractoriness prevents immediate re-excitation behind a propagating impulse. Artificial stimulation in the middle of an axon can initiate propagation in both directions.\n- Pacinian corpuscles adapt rapidly: compare initial responses to pressure changes, rather than implying sustained firing throughout constant pressure.\n",
+  "practice_markdown": "## L005-E001\nA Pacinian corpuscle in fingertip skin is subjected to a gentle pressure step and, after recovery, a firmer pressure step; compare the initial responses before adaptation. (a) Explain why the Pacinian corpuscle is classified as a biological transducer. (b) Compare the receptor potential amplitude, individual action potential amplitude, and action potential firing frequency between the gentle press and the firm press.\n\n### Solution\n(a) The Pacinian corpuscle transduces mechanical pressure/deformation into an electrical voltage change (graded receptor potential) by opening mechanosensitive ion channels. (b) During the firm press compared with the gentle press: receptor potential amplitude is larger (graded); individual action potential amplitude is identical (all-or-none law); and action potential firing frequency is higher (rate coding, accompanied by recruitment of additional neighboring corpuscles).\n\n### Marking\n- Explains mechanical-to-electrical energy transduction accurately (1 marks)\n- Correctly predicts larger graded receptor potential during firm press (1 marks)\n- Correctly predicts unchanged AP amplitude via all-or-none law (1 marks)\n- Correctly predicts increased AP frequency (rate coding) (1 marks)\n\n## L005-E002\n(a) State two structural differences between myelination in the PNS versus the CNS. (b) A nerve impulse travels 0.80 m down a myelinated axon (80 m/s) and an unmyelinated axon (2.0 m/s). Calculate both travel times in milliseconds. (c) If an axon has an absolute refractory period of 2.5 ms, calculate its maximum theoretical firing frequency in Hz.\n\n### Solution\n(a) PNS axons are myelinated by Schwann cells (one cell wraps one internodal segment of one axon and has an outer nucleated neurilemma supporting regeneration); CNS axons are myelinated by oligodendrocytes (one cell wraps segments of multiple axons and lacks a neurilemma). (b) Myelinated time = 0.80 m / 80 m/s = 0.010 s = 10 ms; Unmyelinated time = 0.80 m / 2.0 m/s = 0.40 s = 400 ms (40x slower). (c) f_max = 1 / (2.5 x 10^-3 s) = 400 Hz (check: 400 x 0.0025 = 1.0 s).\n\n### Marking\n- States two valid PNS vs. CNS myelination differences (cell type, 1:1 vs. 1:many, neurilemma) (2 marks)\n- Computes exact travel times: 10 ms (myelinated) and 400 ms (unmyelinated) (2 marks)\n- Computes exact maximum firing frequency = 400 Hz (1 marks)\n\n## L005-E003\nTetrodotoxin (TTX, from pufferfish) selectively blocks voltage-gated Na+ channels, whereas ouabain selectively inhibits the Na+/K+ ATPase pump. Compare the immediate effect of TTX versus ouabain on an isolated squid giant axon's ability to fire action potentials over the first few seconds.\n\n### Solution\nTTX immediately abolishes action potential generation because depolarization depends directly on rapid Na+ influx through voltage-gated Na+ channels. By contrast, ouabain does NOT immediately halt firing over the first few seconds: because transmembrane Na+ and K+ concentration gradients are already established and each AP transfers only a minute fraction of total ions, the axon can continue firing for a time before gradients deteriorate; the time course depends on firing rate and experimental conditions.\n\n### Marking\n- Correctly predicts immediate abolition of APs with TTX due to blocked Na+ influx (2 marks)\n- Correctly predicts continued short-term AP firing with ouabain until ionic gradients slowly run down (2 marks)\n\n## L005-E004\nContrast the patellar (knee-jerk) reflex and the hand-withdrawal reflex from a hot pan across synapse count and CNS integration, trace the five sequential components of the withdrawal reflex arc (specifying dorsal vs. ventral roots), and explain why the hand can pull back before conscious pain is felt.\n\n### Solution\nThe excitatory muscle-spindle-to-quadriceps branch of the patellar reflex is monosynaptic (1 central synapse, no interneuron); reciprocal inhibition of antagonists involves interneurons; hot-pan withdrawal reflex is polysynaptic (2+ central synapses using interneurons for flexor activation and antagonist inhibition). Both are inborn somatic spinal reflexes. Withdrawal arc: 1. Skin thermoreceptors/nociceptors -> 2. Sensory neuron (soma in dorsal root ganglion, enters spinal cord via dorsal root) -> 3. Spinal gray-matter interneuron -> 4. Motor neuron (soma in ventral horn, exits via ventral root) -> 5. Arm flexor muscles (effector). Withdrawal can occur before conscious pain because the local spinal arc is short with few synapses, whereas conscious pain must ascend spinal tracts through the thalamus to the cerebral somatosensory cortex.\n\n### Marking\n- Contrasts monosynaptic (patellar, no interneuron) vs. polysynaptic (withdrawal, interneurons) (1 marks)\n- Lists all 5 reflex-arc components in exact order including dorsal root/DRG and ventral horn/root (3 marks)\n- Explains faster local spinal loop vs. longer ascending cortical pain pathway (1 marks)\n\n## L005-E005\n(a) List the exact components of the brainstem versus the hindbrain. (b) Identify the primary brain region affected in each of four scenarios: (i) loss of thermoregulation and thirst control; (ii) complete loss of vision despite intact eyes and optic nerves; (iii) abrupt cessation of involuntary breathing rhythm and blood-pressure control; (iv) staggering gait and intention tremor without muscle paralysis.\n\n### Solution\n(a) Brainstem = midbrain + pons + medulla oblongata. Hindbrain = pons + medulla oblongata + cerebellum. (b) (i) Hypothalamus (diencephalon); (ii) Occipital lobe of cerebrum (primary visual cortex); (iii) Medulla oblongata; (iv) Cerebellum.\n\n### Marking\n- Accurately distinguishes brainstem (midbrain, pons, medulla) from hindbrain (pons, medulla, cerebellum) (2 marks)\n- Identifies all four affected regions accurately (1 mark each) (4 marks)",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 5: Coordination & Control (Nervous System)\n\n- **Receptors = Transducers:** Convert specific adequate stimulus energy into graded **receptor potentials**. Types: mechanoreceptors (Pacinian/Meissner), chemoreceptors, photoreceptors (rods/cones), thermoreceptors, nociceptors. Intensity coded by **AP frequency + receptor recruitment** (NEVER AP height).\n- **Neuron Anatomy:** **Soma** (nucleus + **Nissl bodies** = RER/ribosomes), **dendrites** (input, graded potentials toward soma), **axon hillock** (trigger zone), **axon** (output AP away from soma, no Nissl bodies), **myelin** (**Schwann cells** in PNS = 1 segment + neurilemma; **oligodendrocytes** in CNS = multiple axons), **Nodes of Ranvier** (dense voltage-gated $\\text{Na}^+/\\text{K}^+$ channels).\n- **Nerve Impulse (Action Potential):**\n  - **RMP ($\\approx -70\\text{ mV}$):** $\\text{Na}^+/\\text{K}^+$ pump ($3\\text{ Na}^+$ out / $2\\text{ K}^+$ in per ATP) + high resting $\\text{K}^+$ leak permeability + trapped intracellular anions.\n  - **Threshold ($\\approx -55\\text{ mV}$):** All-or-none law.\n  - **Depolarization ($\\to +30\\text{ mV}$):** Voltage-gated $\\text{Na}^+$ channels open $\\implies \\text{Na}^+$ influx.\n  - **Repolarization:** $\\text{Na}^+$ channels **inactivate** + voltage-gated $\\text{K}^+$ channels open $\\implies \\text{K}^+$ efflux (NOT the pump!).\n  - **Hyperpolarization ($\\approx -80\\text{ mV}$):** Slow closure of voltage-gated $\\text{K}^+$ channels.\n  - **Absolute refractory period:** $\\text{Na}^+$ channels open/inactivated $\\to$ **one-way propagation** & sets $f_{\\max} = 1 / t_{\\text{ARP}}$. **Relative refractory:** requires suprathreshold stimulus.\n  - **Saltatory conduction** (myelinated, node-to-node) is much faster and more ATP-efficient than **continuous conduction** (unmyelinated).\n- **Reflexes & Reflex Arc:**\n  - Axes: Inborn vs. Conditioned; Somatic vs. Autonomic; **Monosynaptic** (patellar knee-jerk, NO interneuron) vs. **Polysynaptic** (withdrawal, has interneurons); Spinal vs. Cranial.\n  - Path: **Receptor $\\to$ Sensory neuron (DRG, dorsal root) $\\to$ CNS integration center $\\to$ Motor neuron (ventral horn, ventral root) $\\to$ Effector**.\n- **Human Brain:**\n  - **Brainstem = Midbrain + Pons + Medulla oblongata** (NO cerebellum!). **Hindbrain = Pons + Medulla + Cerebellum**.\n  - **Cerebrum:** Frontal (motor, Broca's, planning), Parietal (somatosensory), Temporal (hearing, Wernicke's), Occipital (vision); **Corpus callosum** connects hemispheres; **Hippocampus** (memory), **Amygdala** (fear/emotion).\n  - **Thalamus:** Sensory relay (except initial olfaction). **Hypothalamus:** Thermoregulation, thirst/osmoregulation, hunger, pituitary link.\n  - **Midbrain:** Superior (visual) & inferior (auditory) colliculi, substantia nigra.\n  - **Pons:** Cerebrum-cerebellum bridge, pneumotaxic/apneustic breathing smoothing.\n  - **Medulla oblongata:** Heart rate, blood pressure, basic breathing rhythm, swallowing/coughing/vomiting, pyramidal decussation.\n  - **Cerebellum:** Posture, balance, fine motor coordination, motor learning (damage $\\to$ **ataxia**, NOT paralysis).",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. All-or-None Law aur Stimulus Intensity (Aam Ghalti):**\nJab stimulus threshold ($-55\\text{ mV}$) par pohanch jata hai toh action potential hamesha poori height ($+30\\text{ mV}$) tak jata hai—chahe touch halka ho ya tez. Dimagh ko tez aur halke dabao ka farq action potential ki **oonchai (amplitude)** se nahi, balkay us ki **frequency** (aik second mein kitne impulses aaye) aur kitne receptors activate hue, is se pata chalta hai.\n\n**2. Repolarization aur Refractory Period:**\nDepolarization mein **$\\text{Na}^+$ andar** aata hai, aur repolarization mein **$\\text{K}^+$ bahar** jata hai (voltage-gated $\\text{K}^+$ channels se)—yeh kaam $\\text{Na}^+/\\text{K}^+$ pump nahi karta, pump sirf lambay arse ke liye ion gradients barqarar rakhta hai. **Absolute refractory period** mein $\\text{Na}^+$ channels inactive hote hain, is liye nerve impulse peeche ki taraf wapas nahi ja sakta aur hamesha aik hi simt (unidirectional) chalta hai.\n\n**3. Brainstem vs. Hindbrain aur Cerebellum ka Kirdar:**\n- **Brainstem** mein sirf teen hisse hain: **Midbrain + Pons + Medulla oblongata** (Cerebellum is mein shamil NAHI).\n- **Cerebellum** harkat shuru nahi karta (woh Cerebrum ka Frontal lobe karta hai), balkay harkat ko smooth aur balanced banata hai—is liye cerebellum ki chot se **paralysis nahi**, balkay **ataxia** (ladkhadahat aur tawazun ki kharabi) hoti hai.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Transducer:** Aik energy ki shakal ko doosri (electrical signal) mein badalne wala aala/cell\n- **Saltatory conduction:** Myelin wale axon par nerve impulse ka aik Node of Ranvier se agle node par chhalang lagana\n- **Refractory period:** Woh mukhtasar waqfa jab neuron dobara fire nahi kar sakta (ya sirf tez stimulus par fire kare)\n- **Reflex arc:** Ghair-iradi fori radd-e-amal (reflex) ka mukammal asabi raasta\n- **Ataxia:** Cerebellum ki kharabi ki wajah se jism ke tawazun aur harkat mein bay-rabti",
+  "flashcards": [
+    {
+      "q": "Why are sensory receptors called biological transducers, and what is an adequate stimulus?",
+      "a": "They convert environmental stimulus energy (mechanical, chemical, light, thermal) into electrical receptor potentials. An adequate stimulus is the specific energy modality to which a receptor has the lowest activation threshold."
+    },
+    {
+      "q": "Because action potentials follow the all-or-none law, how does the nervous system distinguish a firm touch from a gentle touch?",
+      "a": "By increasing action potential firing frequency (rate coding) along sensory axons and recruiting a greater number of neighboring sensory receptors (population coding)—never by increasing AP amplitude."
+    },
+    {
+      "q": "What are Nissl bodies in a neuron, where are they found, and where are they absent?",
+      "a": "Nissl bodies are dense clumps of rough ER and ribosomes responsible for high protein synthesis; they are abundant in the cell body (soma) and proximal dendrites, and absent from the axon."
+    },
+    {
+      "q": "Contrast myelination in the PNS versus the CNS.",
+      "a": "In the PNS, each Schwann cell myelinates one internodal segment of a single axon and forms a neurilemma aiding regeneration. In the CNS, one oligodendrocyte myelinates segments of multiple axons and lacks a neurilemma."
+    },
+    {
+      "q": "What three factors maintain a neuron's resting membrane potential near -70 mV?",
+      "a": "1. Differential resting permeability (far more open K+ leak channels than Na+ leak channels); 2. Na+/K+ ATPase pump (3 Na+ out, 2 K+ in per ATP); 3. Impermeant negatively charged intracellular proteins and organic phosphates."
+    },
+    {
+      "q": "Which specific ion channel events drive depolarization versus repolarization during an action potential?",
+      "a": "Depolarization is driven by rapid Na+ influx through opening voltage-gated Na+ channels; repolarization is driven by voltage-gated Na+ channel inactivation combined with passive K+ efflux through opening voltage-gated K+ channels."
+    },
+    {
+      "q": "Why does an action potential normally propagate in only one direction along an axon?",
+      "a": "The membrane segment immediately behind the advancing impulse is in its absolute refractory period (voltage-gated Na+ channels inactivated), preventing backward re-excitation."
+    },
+    {
+      "q": "How do you compute a neuron's maximum theoretical firing frequency from its absolute refractory period?",
+      "a": "f_max = 1 / t_ARP (for example, an absolute refractory period of 2.0 ms = 0.002 s gives f_max = 500 Hz)."
+    },
+    {
+      "q": "Why is saltatory conduction along myelinated axons both faster and more energy-efficient than continuous conduction?",
+      "a": "Myelin insulates internodes so local current leaps rapidly from one Node of Ranvier to the next, and action potentials regenerate only at nodes—reducing total Na+/K+ movement and lowering ATP demand on the Na+/K+ pump."
+    },
+    {
+      "q": "What is the exact role of Ca2+ ions at a chemical synapse?",
+      "a": "Action-potential arrival opens voltage-gated Ca2+ channels at the presynaptic terminal; Ca2+ influx triggers fusion (exocytosis) of neurotransmitter-filled synaptic vesicles with the presynaptic membrane."
+    },
+    {
+      "q": "Distinguish a monosynaptic reflex from a polysynaptic reflex with one classic human example of each.",
+      "a": "Monosynaptic: 1 central synapse directly between sensory and motor neuron with NO interneuron (patellar knee-jerk reflex). Polysynaptic: 2+ central synapses involving interneurons (flexor withdrawal reflex from a hot object). This describes the direct excitatory patellar branch; its reciprocal inhibitory pathway uses interneurons."
+    },
+    {
+      "q": "List the five sequential components of a spinal reflex arc, specifying dorsal versus ventral root entry/exit.",
+      "a": "1. Receptor -> 2. Sensory (afferent) neuron (soma in dorsal root ganglion, enters via dorsal root) -> 3. Spinal gray-matter integration center -> 4. Motor (efferent) neuron (soma in ventral horn, exits via ventral root) -> 5. Effector."
+    },
+    {
+      "q": "Distinguish the exact anatomical components of the brainstem versus the hindbrain.",
+      "a": "Brainstem = Midbrain + Pons + Medulla oblongata (excludes cerebellum). Hindbrain = Pons + Medulla oblongata + Cerebellum."
+    },
+    {
+      "q": "State the primary functions of the four lobes of the cerebral cortex.",
+      "a": "Frontal: voluntary motor control, executive planning, Broca's speech production; Parietal: somatosensation (touch, pain, temperature); Temporal: hearing, Wernicke's language comprehension, memory; Occipital: vision."
+    },
+    {
+      "q": "Contrast the core functions of the thalamus, hypothalamus, medulla oblongata, and cerebellum.",
+      "a": "Thalamus: sensory relay (except initial olfaction); Hypothalamus: homeostasis (thermoregulation, osmoregulation, hunger, pituitary control); Medulla: vital autonomic rhythms (heart rate, BP, basic breathing, swallowing/coughing); Cerebellum: balance, posture, smooth motor coordination (damage -> ataxia, not paralysis)."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L005-E001",
+      "outcome_ids": [
+        "O18",
+        "O20"
+      ],
+      "prompt": "A Pacinian corpuscle in fingertip skin is subjected to a gentle pressure step and, after recovery, a firmer pressure step; compare the initial responses before adaptation. (a) Explain why the Pacinian corpuscle is classified as a biological transducer. (b) Compare the receptor potential amplitude, individual action potential amplitude, and action potential firing frequency between the gentle press and the firm press.",
+      "solution_markdown": "(a) The Pacinian corpuscle transduces mechanical pressure/deformation into an electrical voltage change (graded receptor potential) by opening mechanosensitive ion channels. (b) During the firm press compared with the gentle press: receptor potential amplitude is larger (graded); individual action potential amplitude is identical (all-or-none law); and action potential firing frequency is higher (rate coding, accompanied by recruitment of additional neighboring corpuscles).",
+      "rubric": [
+        {
+          "criterion": "Explains mechanical-to-electrical energy transduction accurately",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly predicts larger graded receptor potential during firm press",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly predicts unchanged AP amplitude via all-or-none law",
+          "marks": 1
+        },
+        {
+          "criterion": "Correctly predicts increased AP frequency (rate coding)",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L005-E002",
+      "outcome_ids": [
+        "O19",
+        "O20"
+      ],
+      "prompt": "(a) State two structural differences between myelination in the PNS versus the CNS. (b) A nerve impulse travels 0.80 m down a myelinated axon (80 m/s) and an unmyelinated axon (2.0 m/s). Calculate both travel times in milliseconds. (c) If an axon has an absolute refractory period of 2.5 ms, calculate its maximum theoretical firing frequency in Hz.",
+      "solution_markdown": "(a) PNS axons are myelinated by Schwann cells (one cell wraps one internodal segment of one axon and has an outer nucleated neurilemma supporting regeneration); CNS axons are myelinated by oligodendrocytes (one cell wraps segments of multiple axons and lacks a neurilemma). (b) Myelinated time = 0.80 m / 80 m/s = 0.010 s = 10 ms; Unmyelinated time = 0.80 m / 2.0 m/s = 0.40 s = 400 ms (40x slower). (c) f_max = 1 / (2.5 x 10^-3 s) = 400 Hz (check: 400 x 0.0025 = 1.0 s).",
+      "rubric": [
+        {
+          "criterion": "States two valid PNS vs. CNS myelination differences (cell type, 1:1 vs. 1:many, neurilemma)",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes exact travel times: 10 ms (myelinated) and 400 ms (unmyelinated)",
+          "marks": 2
+        },
+        {
+          "criterion": "Computes exact maximum firing frequency = 400 Hz",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L005-E003",
+      "outcome_ids": [
+        "O20"
+      ],
+      "prompt": "Tetrodotoxin (TTX, from pufferfish) selectively blocks voltage-gated Na+ channels, whereas ouabain selectively inhibits the Na+/K+ ATPase pump. Compare the immediate effect of TTX versus ouabain on an isolated squid giant axon's ability to fire action potentials over the first few seconds.",
+      "solution_markdown": "TTX immediately abolishes action potential generation because depolarization depends directly on rapid Na+ influx through voltage-gated Na+ channels. By contrast, ouabain does NOT immediately halt firing over the first few seconds: because transmembrane Na+ and K+ concentration gradients are already established and each AP transfers only a minute fraction of total ions, the axon can continue firing for a time before gradients deteriorate; the time course depends on firing rate and experimental conditions.",
+      "rubric": [
+        {
+          "criterion": "Correctly predicts immediate abolition of APs with TTX due to blocked Na+ influx",
+          "marks": 2
+        },
+        {
+          "criterion": "Correctly predicts continued short-term AP firing with ouabain until ionic gradients slowly run down",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L005-E004",
+      "outcome_ids": [
+        "O21",
+        "O22"
+      ],
+      "prompt": "Contrast the patellar (knee-jerk) reflex and the hand-withdrawal reflex from a hot pan across synapse count and CNS integration, trace the five sequential components of the withdrawal reflex arc (specifying dorsal vs. ventral roots), and explain why the hand can pull back before conscious pain is felt.",
+      "solution_markdown": "The excitatory muscle-spindle-to-quadriceps branch of the patellar reflex is monosynaptic (1 central synapse, no interneuron); reciprocal inhibition of antagonists involves interneurons; hot-pan withdrawal reflex is polysynaptic (2+ central synapses using interneurons for flexor activation and antagonist inhibition). Both are inborn somatic spinal reflexes. Withdrawal arc: 1. Skin thermoreceptors/nociceptors -> 2. Sensory neuron (soma in dorsal root ganglion, enters spinal cord via dorsal root) -> 3. Spinal gray-matter interneuron -> 4. Motor neuron (soma in ventral horn, exits via ventral root) -> 5. Arm flexor muscles (effector). Withdrawal can occur before conscious pain because the local spinal arc is short with few synapses, whereas conscious pain must ascend spinal tracts through the thalamus to the cerebral somatosensory cortex.",
+      "rubric": [
+        {
+          "criterion": "Contrasts monosynaptic (patellar, no interneuron) vs. polysynaptic (withdrawal, interneurons)",
+          "marks": 1
+        },
+        {
+          "criterion": "Lists all 5 reflex-arc components in exact order including dorsal root/DRG and ventral horn/root",
+          "marks": 3
+        },
+        {
+          "criterion": "Explains faster local spinal loop vs. longer ascending cortical pain pathway",
+          "marks": 1
+        }
+      ]
+    },
+    {
+      "id": "L005-E005",
+      "outcome_ids": [
+        "O23",
+        "O24"
+      ],
+      "prompt": "(a) List the exact components of the brainstem versus the hindbrain. (b) Identify the primary brain region affected in each of four scenarios: (i) loss of thermoregulation and thirst control; (ii) complete loss of vision despite intact eyes and optic nerves; (iii) abrupt cessation of involuntary breathing rhythm and blood-pressure control; (iv) staggering gait and intention tremor without muscle paralysis.",
+      "solution_markdown": "(a) Brainstem = midbrain + pons + medulla oblongata. Hindbrain = pons + medulla oblongata + cerebellum. (b) (i) Hypothalamus (diencephalon); (ii) Occipital lobe of cerebrum (primary visual cortex); (iii) Medulla oblongata; (iv) Cerebellum.",
+      "rubric": [
+        {
+          "criterion": "Accurately distinguishes brainstem (midbrain, pons, medulla) from hindbrain (pons, medulla, cerebellum)",
+          "marks": 2
+        },
+        {
+          "criterion": "Identifies all four affected regions accurately (1 mark each)",
+          "marks": 4
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L005-Q001",
+      "outcome_ids": [
+        "O18"
+      ],
+      "stem": "Why are sensory receptors such as Pacinian corpuscles and retinal rods classified as biological transducers?",
+      "option_a": "They directly contract skeletal muscle fibers without involving motor neurons",
+      "option_b": "They convert a specific form of stimulus energy (such as mechanical pressure or light) into an electrical membrane potential change",
+      "option_c": "They synthesize myelin sheaths around peripheral sensory axons",
+      "option_d": "They convert ATP directly into glucose inside the cerebral cortex",
+      "correct_option": "B",
+      "explanation": "B is correct because sensory transduction is the conversion of stimulus energy (mechanical, chemical, photonic, thermal) into an electrochemical signal (graded receptor potential). A describes effectors, not sensory receptors. C describes Schwann cells. D is biochemically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L005-Q002",
+      "outcome_ids": [
+        "O18"
+      ],
+      "stem": "When the pressure applied to a fingertip Pacinian corpuscle doubles (above threshold), how does the sensory neuron signal this stronger intensity to the central nervous system?",
+      "option_a": "By doubling the voltage peak of each action potential from +30 mV to +60 mV",
+      "option_b": "By switching the direction of impulse conduction from axon to dendrites",
+      "option_c": "By converting from saltatory conduction to continuous conduction",
+      "option_d": "By increasing the frequency of action potentials fired per second (and recruiting additional neighboring receptors), while individual AP amplitude stays constant",
+      "correct_option": "D",
+      "explanation": "D is correct: because action potentials obey the all-or-none law with a fixed peak amplitude, stimulus intensity is encoded by higher AP firing frequency (rate coding) and recruitment of more receptors (population coding). A violates the all-or-none law. B and C do not encode intensity.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q003",
+      "outcome_ids": [
+        "O18"
+      ],
+      "stem": "After putting on a wristwatch, a person soon stops noticing its steady pressure on the wrist, whereas stepping on a sharp thorn causes persistent pain until the thorn is removed. Which receptor property explains this contrast?",
+      "option_a": "Tactile mechanoreceptors adapt rapidly (phasic) to constant stimuli, whereas pain nociceptors adapt slowly or minimally (tonic) to warn of ongoing tissue damage",
+      "option_b": "Nociceptors are myelinated by oligodendrocytes inside the skin, whereas touch receptors lack plasma membranes",
+      "option_c": "Touch receptors are chemoreceptors, whereas nociceptors are photoreceptors",
+      "option_d": "Pain signals bypass the spinal cord completely and travel through blood plasma",
+      "correct_option": "A",
+      "explanation": "A is correct: phasic mechanoreceptors rapidly undergo sensory adaptation to ignore unchanging background pressure, while tonic nociceptors maintain firing so ongoing tissue injury is not ignored. B, C, and D are factually false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q004",
+      "outcome_ids": [
+        "O19"
+      ],
+      "stem": "Which structural component of a typical multipolar neuron consists of dense rough endoplasmic reticulum and ribosomes for vigorous protein synthesis, and where is it located?",
+      "option_a": "Nodes of Ranvier; located along the myelinated axon",
+      "option_b": "Synaptic vesicles; located exclusively inside the myelin sheath",
+      "option_c": "Nissl bodies; located in the cell body (soma) and proximal dendrites, and absent from the axon",
+      "option_d": "Neurilemma; located exclusively inside the nucleus",
+      "correct_option": "C",
+      "explanation": "C is correct: Nissl bodies (chromophilic substance) are clusters of RER and free ribosomes concentrated in the soma and base of dendrites (absent in the axon/axon hillock). A refers to unmyelinated axonal gaps. B misplaces synaptic vesicles (found in axon terminals). D misplaces the neurilemma (outer Schwann cell layer in PNS).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q005",
+      "outcome_ids": [
+        "O19"
+      ],
+      "stem": "Which statement accurately contrasts myelination by Schwann cells in the PNS with myelination by oligodendrocytes in the CNS?",
+      "option_a": "One Schwann cell wraps a single internodal segment of one PNS axon (forming a neurilemma), whereas one oligodendrocyte extends processes to myelinate segments of multiple CNS axons",
+      "option_b": "Schwann cells myelinate brain and spinal cord tracts, whereas oligodendrocytes myelinate peripheral sciatic nerves",
+      "option_c": "Oligodendrocytes wrap a thick cellulose wall around dendrites, whereas Schwann cells wrap chitin around axons",
+      "option_d": "Neither Schwann cells nor oligodendrocytes leave unmyelinated Nodes of Ranvier along axons",
+      "correct_option": "A",
+      "explanation": "A is correct: Schwann cells operate 1:1 per internode in the PNS (retaining a neurilemma that aids regeneration), whereas oligodendrocytes myelinate multiple CNS axons simultaneously and lack a neurilemma. B reverses PNS and CNS. C invents carbohydrate walls. D is wrong because both produce Nodes of Ranvier.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q006",
+      "outcome_ids": [
+        "O19"
+      ],
+      "stem": "In a typical multipolar motor neuron, which region serves as the primary trigger zone where summated graded potentials initiate an action potential?",
+      "option_a": "The nucleolus inside the soma",
+      "option_b": "The axon hillock / initial segment, which has a very high density of voltage-gated Na+ channels",
+      "option_c": "The outer lipid layer of the myelin sheath",
+      "option_d": "The postsynaptic membrane of the target skeletal muscle fiber",
+      "correct_option": "B",
+      "explanation": "B is correct: the axon hillock and adjacent initial segment contain a dense concentration of voltage-gated Na+ channels (giving the lowest firing threshold), integrating excitatory and inhibitory inputs to launch APs down the axon. A, C, and D are not the neuronal trigger zone.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q007",
+      "outcome_ids": [
+        "O19"
+      ],
+      "stem": "What is the functional significance of the Nodes of Ranvier along a myelinated axon?",
+      "option_a": "They are sites where ribosomes translate neurotransmitter enzymes directly inside the axon",
+      "option_b": "They block all ion movement so action potentials can skip the entire axon without using Na+",
+      "option_c": "They serve as attachment sites for muscle sarcomeres",
+      "option_d": "They are exposed unmyelinated gaps packed with voltage-gated Na+ and K+ channels where the action potential is regenerated during saltatory conduction",
+      "correct_option": "D",
+      "explanation": "D is correct: because myelin insulates internodes, voltage-gated Na+ and K+ channels concentrate at Nodes of Ranvier so depolarizing current regenerates the action potential cleanly from node to node. A, B, and C are biologically inaccurate.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L005-Q008",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "Why is the resting membrane potential of a typical neuron (approximately -70 mV) much closer to the potassium equilibrium potential (-90 mV) than to the sodium equilibrium potential (+60 mV)?",
+      "option_a": "Because intracellular fluid contains higher Na+ concentration than extracellular fluid",
+      "option_b": "Because voltage-gated Na+ channels remain permanently open during the resting state",
+      "option_c": "Because at rest the axolemma has far greater permeability to K+ (many open K+ leak channels) than to Na+",
+      "option_d": "Because the Na+/K+ ATPase pump transports 3 K+ out for every 2 Na+ pumped in",
+      "correct_option": "C",
+      "explanation": "C is correct: resting membrane potential is pulled toward the equilibrium potential of whichever ion has the highest membrane permeability; because resting K+ leak conductance greatly exceeds Na+ leak conductance, RMP sits near -70 mV. A reverses normal gradients. B is false (voltage-gated Na+ channels are closed at rest). D reverses Na+/K+ pump stoichiometry (3 Na+ out, 2 K+ in).",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q009",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "Which combination of ion-channel changes directly drives the rapid REPOLARIZATION phase (falling from +30 mV back toward -70 mV) of a neuronal action potential?",
+      "option_a": "Active pumping of 3 Na+ out and 2 K+ in by the Na+/K+ ATPase pump alone",
+      "option_b": "Inactivation of voltage-gated Na+ channels accompanied by opening of voltage-gated K+ channels, allowing rapid K+ efflux",
+      "option_c": "Opening of voltage-gated Na+ channels allowing further Na+ influx into the axoplasm",
+      "option_d": "Massive Ca2+ efflux through nuclear pore complexes",
+      "correct_option": "B",
+      "explanation": "B is correct: rapid repolarization occurs when voltage-gated Na+ inactivation gates shut off Na+ entry while delayed voltage-gated K+ channels open, allowing passive K+ efflux down its electrochemical gradient. A is a classic misconception (the pump maintains long-term gradients, not millisecond repolarization). C causes depolarization. D is nonsensical.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L005-Q010",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "What is the molecular state of voltage-gated Na+ channels during the ABSOLUTE refractory period, and what functional property does this enforce along an axon?",
+      "option_a": "Voltage-gated Na+ channels are either open or inactivated (cannot be reopened by any stimulus), enforcing unidirectional propagation and capping maximum firing frequency",
+      "option_b": "Voltage-gated Na+ channels are all closed and ready to open at -55 mV, allowing bidirectional back-propagation",
+      "option_c": "Voltage-gated Na+ channels are permanently destroyed and must be resynthesized in the soma before the next impulse",
+      "option_d": "Voltage-gated Na+ channels reverse polarity to pump K+ inward using ATP",
+      "correct_option": "A",
+      "explanation": "A is correct: while Na+ channels are open or locked in their inactivated conformation, no stimulus regardless of intensity can trigger another AP, preventing backward spread into the just-fired region and setting an upper frequency limit. B describes resting/relative readiness, not absolute refractoriness. C and D are false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q011",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "In demyelinating disorders (such as multiple sclerosis), patches of CNS myelin degrade and expose underlying internodal membrane that has very few voltage-gated Na+ channels. What is the direct electrical consequence?",
+      "option_a": "Saltatory conduction speeds up by 500% because ions can leak freely across the entire internode",
+      "option_b": "Continuous conduction automatically converts Schwann cells into oligodendrocytes",
+      "option_c": "Current leaks across the damaged internode, dramatically slowing conduction velocity or causing conduction block",
+      "option_d": "The neuron switches from Na+-based action potentials to glucose-based impulses",
+      "correct_option": "C",
+      "explanation": "C is correct: losing myelin strips away electrical insulation so depolarizing current leaks out before reaching the next Node of Ranvier, slowing impulse velocity or causing outright conduction failure. A, B, and D contradict axonal electrophysiology.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q012",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "If extracellular Ca2+ is completely removed from the bathing fluid around a chemical synapse while the presynaptic axon still conducts normal action potentials, what happens at the synapse?",
+      "option_a": "Neurotransmitter vesicles fuse continuously and cause permanent muscle tetanus",
+      "option_b": "Acetylcholinesterase accelerates postsynaptic depolarization",
+      "option_c": "The postsynaptic membrane fires backward into the presynaptic terminal",
+      "option_d": "Action potentials still arrive, but normal calcium-dependent evoked neurotransmitter release is blocked",
+      "correct_option": "D",
+      "explanation": "D is correct: extracellular calcium entry normally couples the arriving action potential to evoked vesicle fusion. Removing it blocks this normal evoked response; this does not assert that all spontaneous vesicle release must cease. A, B and C do not describe the normal mechanism.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L005-Q013",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "During the brief hyperpolarization (undershoot) phase immediately following repolarization, the membrane potential dips temporarily to approximately -80 mV. What directly causes this undershoot?",
+      "option_a": "Sudden reopening of voltage-gated Na+ channels",
+      "option_b": "Slow closure of voltage-gated K+ channels, allowing brief excess K+ efflux beyond the -70 mV resting level",
+      "option_c": "Complete shutdown of the Na+/K+ ATPase pump",
+      "option_d": "Rapid influx of positively charged Ca2+ ions into the axon hillock",
+      "correct_option": "B",
+      "explanation": "B is correct: voltage-gated K+ channels close with a slight delay, keeping K+ permeability transiently higher than at rest so membrane potential moves closer to E_K (~-90 mV) before settling back at -70 mV. A and D would depolarize (not hyperpolarize) the membrane. C does not cause the millisecond undershoot.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L005-Q014",
+      "outcome_ids": [
+        "O20"
+      ],
+      "stem": "A peripheral myelinated axon has an absolute refractory period of 4.0 ms. What is the maximum theoretical frequency of action potentials this axon can conduct?",
+      "option_a": "250 impulses per second (250 Hz)",
+      "option_b": "40 impulses per second (40 Hz)",
+      "option_c": "400 impulses per second (400 Hz)",
+      "option_d": "1,000 impulses per second (1,000 Hz)",
+      "correct_option": "A",
+      "explanation": "A is correct: maximum firing frequency f_max = 1 / t_ARP = 1 / (4.0 x 10^-3 s) = 250 impulses/s (250 Hz; check: 250 x 0.004 s = 1.0 s). B misplaces a decimal point. C corresponds to 2.5 ms. D corresponds to 1.0 ms.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q015",
+      "outcome_ids": [
+        "O21"
+      ],
+      "stem": "How is the human patellar (knee-jerk) tendon reflex accurately classified across all four standard reflex axes?",
+      "option_a": "Conditioned, autonomic, polysynaptic, cranial reflex",
+      "option_b": "Inborn, autonomic, monosynaptic, cranial reflex",
+      "option_c": "Inborn (unconditioned), somatic, monosynaptic, spinal reflex",
+      "option_d": "Conditioned, somatic, polysynaptic, spinal reflex",
+      "correct_option": "C",
+      "explanation": "C is correct: the patellar stretch reflex is innate (inborn), activates skeletal muscle (somatic), uses a single central synapse directly from sensory to motor neuron (monosynaptic, no interneuron), and is integrated in lumbar spinal cord gray matter (spinal). A, B, and D misclassify two or more axes.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q016",
+      "outcome_ids": [
+        "O21"
+      ],
+      "stem": "Which pair of reflexes correctly matches an AUTONOMIC (visceral) reflex with a CONDITIONED (acquired) reflex?",
+      "option_a": "Autonomic: patellar knee-jerk; Conditioned: infant sucking reflex",
+      "option_b": "Autonomic: flexor withdrawal from a hot stove; Conditioned: corneal blink reflex",
+      "option_c": "Autonomic: voluntary braking at a red light; Conditioned: innate pupillary constriction in bright light",
+      "option_d": "Autonomic: pupillary constriction in bright light; Conditioned: salivating immediately upon hearing a familiar dinner bell",
+      "correct_option": "D",
+      "explanation": "D is correct: pupillary constriction uses smooth iris muscle (autonomic/visceral reflex), whereas salivating to a bell is a learned associative response requiring a previously learned association between the bell and food (conditioned reflex). A and B list somatic or innate reflexes. C gives a learned voluntary action rather than an autonomic reflex, and an innate rather than conditioned response.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q017",
+      "outcome_ids": [
+        "O22"
+      ],
+      "stem": "In a typical spinal flexor withdrawal reflex (such as pulling a hand away from a hot surface), which exact sequence traces the impulse through the five components of the reflex arc?",
+      "option_a": "Effector -> motor neuron -> spinal interneuron -> sensory neuron -> receptor",
+      "option_b": "Receptor -> sensory neuron (via dorsal root) -> spinal gray-matter interneuron -> motor neuron (via ventral root) -> skeletal muscle effector",
+      "option_c": "Receptor -> motor neuron (via ventral root) -> cerebellum -> sensory neuron (via dorsal root) -> effector",
+      "option_d": "Receptor -> sensory neuron (via ventral root) -> medulla oblongata -> motor neuron (via dorsal root) -> effector",
+      "correct_option": "B",
+      "explanation": "B is correct: sensory afferent axons enter the spinal cord through the dorsal root (soma in DRG), synapse onto spinal gray-matter interneurons, and activate ventral-horn motor neurons whose axons exit via the ventral root to contract the skeletal muscle effector. A reverses the arc. C and D swap dorsal/ventral roots and misplace integration in the cerebellum or medulla.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q018",
+      "outcome_ids": [
+        "O22"
+      ],
+      "stem": "A localized injury completely severs the VENTRAL ROOT of a lumbar spinal nerve while leaving the dorsal root intact. What is the direct functional consequence for the segment served by that nerve?",
+      "option_a": "Complete loss of sensation from that dermatome while voluntary and reflex muscle contraction remain completely normal",
+      "option_b": "Both sensory perception and motor reflexes remain unaffected",
+      "option_c": "Motor signals carried by the severed root are lost, while sensory input through the intact dorsal root can still enter the spinal cord",
+      "option_d": "Spontaneous increase in reflex speed because interneurons now connect directly to skin receptors",
+      "correct_option": "C",
+      "explanation": "C is correct: ventral roots carry efferent axons and dorsal roots carry afferent axons. The injured root loses its voluntary and reflex motor signals. Because many muscles receive overlapping contributions from multiple roots, severing one root does not necessarily cause complete paralysis of each affected muscle. A describes sensory-root damage; B and D are false.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q019",
+      "outcome_ids": [
+        "O22"
+      ],
+      "stem": "When a person accidentally touches a hot iron, why does the hand jerk away slightly BEFORE the person consciously experiences the burning pain?",
+      "option_a": "The withdrawal reflex completes rapidly along a short spinal cord circuit, whereas conscious pain requires impulses to travel up ascending spinal tracts through the thalamus to the cerebral cortex",
+      "option_b": "Pain receptors only activate after skeletal muscles finish contracting",
+      "option_c": "Sensory impulses travel to the brain through blood vessels rather than axons",
+      "option_d": "The cerebral cortex deliberately delays pain signals until the cerebellum authorizes them",
+      "correct_option": "A",
+      "explanation": "A is correct: the local spinal polysynaptic arc has far shorter axonal distance and fewer synaptic relays than the ascending spinothalamic pathway reaching the thalamus and somatosensory cortex. B, C, and D are physiologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q020",
+      "outcome_ids": [
+        "O23"
+      ],
+      "stem": "Which combination lists the EXACT three anatomical structures that make up the human brainstem?",
+      "option_a": "Cerebrum, thalamus, and hypothalamus",
+      "option_b": "Pons, medulla oblongata, and cerebellum",
+      "option_c": "Cerebellum, corpus callosum, and spinal cord",
+      "option_d": "Midbrain, pons, and medulla oblongata",
+      "correct_option": "D",
+      "explanation": "D is correct: the brainstem comprises the midbrain (superior), pons (middle), and medulla oblongata (inferior). A lists the forebrain. B lists the hindbrain (which includes the cerebellum—NOT part of the brainstem). C mixes non-brainstem structures.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q021",
+      "outcome_ids": [
+        "O23"
+      ],
+      "stem": "Which prominent white-matter commissural tract physically connects the left and right cerebral hemispheres to allow rapid interhemispheric communication?",
+      "option_a": "Arbor vitae",
+      "option_b": "Corpus callosum",
+      "option_c": "Corpora quadrigemina",
+      "option_d": "Dorsal root ganglion",
+      "correct_option": "B",
+      "explanation": "B is correct: the corpus callosum is a thick band of myelinated axons bridging the left and right cerebral hemispheres. A is the branched white matter inside the cerebellum. C refers to the visual/auditory reflex colliculi of the midbrain. D houses sensory neuron cell bodies outside the spinal cord.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q022",
+      "outcome_ids": [
+        "O24"
+      ],
+      "stem": "Which part of the brain serves as the master homeostatic integrator regulating body temperature, thirst/osmoregulation, hunger/satiety, and pituitary hormone secretion?",
+      "option_a": "Cerebellum",
+      "option_b": "Occipital lobe",
+      "option_c": "Hypothalamus",
+      "option_d": "Midbrain inferior colliculi",
+      "correct_option": "C",
+      "explanation": "C is correct: the hypothalamus (in the diencephalon) integrates autonomic and endocrine homeostasis—controlling thermoregulation, osmoregulation/thirst, appetite, circadian rhythms, and pituitary function. A coordinates balance and motor precision. B processes vision. D mediates auditory orienting reflexes.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q023",
+      "outcome_ids": [
+        "O24"
+      ],
+      "stem": "Why is severe trauma or compression affecting the MEDULLA OBLONGATA immediately life-threatening compared with localized damage to the cerebellum?",
+      "option_a": "The medulla oblongata houses the vital involuntary centers controlling basic breathing rhythm, heart rate, and blood-pressure vasomotor tone",
+      "option_b": "The medulla oblongata is the sole site of conscious visual perception and color vision",
+      "option_c": "The medulla oblongata stores all long-term declarative memories",
+      "option_d": "The medulla oblongata produces all cerebrospinal fluid and red blood cells",
+      "correct_option": "A",
+      "explanation": "A is correct: the medulla oblongata contains essential autonomic life-support nuclei (cardiovascular center and medullary respiratory rhythmicity center) plus swallowing/coughing reflexes; damage can rapidly cause respiratory and circulatory arrest. B belongs to the occipital lobe. C involves the hippocampus/cerebral cortex. D is false (choroid plexus makes CSF; bone marrow makes RBCs).",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q024",
+      "outcome_ids": [
+        "O24"
+      ],
+      "stem": "A patient retains full muscle strength (no paralysis) and normal language comprehension, but walks with an unsteady wide-based gait, loses balance easily, and develops an intention tremor when reaching for a cup. Which brain structure is most likely damaged?",
+      "option_a": "Primary motor cortex (frontal lobe)",
+      "option_b": "Wernicke's area (temporal lobe)",
+      "option_c": "Thalamus",
+      "option_d": "Cerebellum",
+      "correct_option": "D",
+      "explanation": "D is correct: the cerebellum fine-tunes posture, equilibrium, muscle tone, and smooth motor execution without initiating movement; cerebellar lesions classically cause ataxia (staggering gait, poor balance, intention tremor) without paralysis. A causes contralateral weakness/paralysis. B impairs language comprehension. C causes contralateral sensory loss.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q025",
+      "outcome_ids": [
+        "O24"
+      ],
+      "stem": "A sudden loud crash occurs behind a student, and the student reflexively turns their head and eyes toward the sound before consciously identifying what fell. Which brainstem structures specifically mediate these rapid auditory and visual orienting reflexes?",
+      "option_a": "Corpus callosum and hippocampus",
+      "option_b": "Superior colliculi (visual reflexes) and inferior colliculi (auditory reflexes) of the midbrain",
+      "option_c": "Broca's area and primary somatosensory cortex",
+      "option_d": "Medullary cardiovascular center and hypothalamus",
+      "correct_option": "B",
+      "explanation": "B is correct: the corpora quadrigemina of the midbrain consist of superior colliculi (visual tracking/orienting reflexes) and inferior colliculi (auditory orienting/startle reflexes). A handles hemispheric transfer and memory. C handles speech production and touch. D handles BP/heart rate and homeostasis.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2"
+      ]
+    },
+    {
+      "id": "L005-Q026",
+      "outcome_ids": [
+        "O24"
+      ],
+      "stem": "Which cerebral lobe and associated cortical area are matched INCORRECTLY with their primary function?",
+      "option_a": "Frontal lobe (Broca's area) — motor planning and production of spoken language",
+      "option_b": "Occipital lobe — primary visual processing",
+      "option_c": "Parietal lobe — primary visual cortex and auditory startle reflex",
+      "option_d": "Temporal lobe (Wernicke's area) — auditory processing and comprehension of spoken/written language",
+      "correct_option": "C",
+      "explanation": "C is correct (i.e., the INCORRECT match): the parietal lobe houses the primary somatosensory cortex (touch, pain, temperature, proprioception) and spatial orientation—NOT primary vision (occipital lobe) or auditory startle reflexes (midbrain inferior colliculi). A, B, and D are all accurately matched.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "PDF page 6 (printed page 4), Biology outcome 5.1; PDF page 6 (printed page 4), Biology outcome 5.2; PDF page 6 (printed page 4), Biology outcome 5.3; PDF page 6 (printed page 4), Biology outcome 5.4; PDF page 6 (printed page 4), Biology outcome 5.5; PDF page 6 (printed page 4), Biology outcome 5.6; PDF page 6 (printed page 4), Biology outcome 5.7",
+      "role": "syllabus",
+      "checked_on": "2026-11-27"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/biology-2e/pages/35-1-neurons-and-glial-cells",
+      "title": "OpenStax Biology 2e — Chapter 35: The Nervous System (Sections 35.1–35.4)",
+      "locator": "Sections 35.1 (Neurons & Glial Cells), 35.2 (How Neurons Communicate), 35.3 (Central Nervous System), 35.4 (Peripheral Nervous System)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-1-basic-structure-and-function-of-the-nervous-system",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapters 12–14 (Nervous System, Reflexes, Sensory Receptors, and Brain Anatomy)",
+      "locator": "Chapters 12 (Action Potentials), 13 (Brain & Spinal Reflex Arcs), and 14 (Sensory Perception & Transduction)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "ED1",
+      "url": "https://openstax.org/books/biology-2e/pages/35-2-how-neurons-communicate",
+      "title": "OpenStax - How Neurons Communicate",
+      "locator": "How Neurons Communicate",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED2",
+      "url": "https://openstax.org/books/biology-2e/pages/36-1-sensory-processes",
+      "title": "OpenStax - Sensory Processes",
+      "locator": "Sensory Processes",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    },
+    {
+      "id": "ED3",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-3-motor-responses",
+      "title": "OpenStax - Motor Responses",
+      "locator": "Motor Responses",
+      "role": "teaching_reference",
+      "checked_on": "2026-11-26"
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 5 (Outcomes 5.1–5.7) inside S3 require direct full-PDF inspection.",
+    "External teaching references T1 and T2 were not live-browsed in this turn (checked_on is null); verify URLs and section titles during editorial review.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor.",
+    "Editorial review on 2026-11-26 corrected selected claims; all remaining explanations, distractors, localization cases and Roman Urdu still require academic review."
+  ],
+  "publication_status": "review_required"
+}

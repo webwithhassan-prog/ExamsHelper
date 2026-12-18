@@ -1,0 +1,10 @@
+"""Safe test entry point. Uses temporary in-memory fixtures, never production data."""
+import unittest
+from test_content_integrity import ContentIntegrityTests
+from test_security_integrity import SecurityIntegrityTests
+from test_learning_features import LearningFeatureTests, BackupRecoveryTests
+from test_curriculum_gaps import CurriculumGapTests
+from test_tutor_quality import TutorQualityTests
+
+if __name__ == "__main__":
+    unittest.main()

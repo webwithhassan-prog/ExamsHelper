@@ -1,0 +1,2703 @@
+{
+  "revision": "depth-2026-11-28",
+  "unique_authored_lessons": 15,
+  "changes": {
+    "units_added": 0,
+    "questions_added": 0,
+    "draft_units_added": 0,
+    "foundations": {
+      "lessons_enriched": 124,
+      "questions_added": 124,
+      "skipped_unparseable_cards": 0
+    }
+  },
+  "backup": "D:\\Exam_helper\\backups\\before-depth-20261127T223303425378Z.sqlite",
+  "tracks": [
+    {
+      "track_id": 1,
+      "title": "FBISE HSSC Medical Group",
+      "courses": [
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-1",
+          "title": "Urdu (approved alternative where eligible) — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-2",
+          "title": "English — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-3",
+          "title": "Translation of Holy Quran / Ethics — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-4",
+          "title": "Islamiat / Religious Education — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-5",
+          "title": "Physics — Part 1",
+          "published_lessons": 7,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-6",
+          "title": "Chemistry — Part 1",
+          "published_lessons": 8,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-1-7",
+          "title": "Biology — Part 1",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-1",
+          "title": "Urdu (approved alternative where eligible) — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-2",
+          "title": "English — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-3",
+          "title": "Translation of Holy Quran / Ethics — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-4",
+          "title": "Pakistan Studies — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-5",
+          "title": "Physics — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-6",
+          "title": "Chemistry — Part 2",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_MEDICAL_2024",
+          "code": "LOCAL-FBISE-1-2-7",
+          "title": "Biology — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 2,
+      "title": "FBISE HSSC Engineering / Computer Science",
+      "courses": [
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-1",
+          "title": "Urdu (approved alternative where eligible) — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-2",
+          "title": "English — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-3",
+          "title": "Translation of Holy Quran / Ethics — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-4",
+          "title": "Islamiat / Religious Education — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-5",
+          "title": "Physics — Part 1",
+          "published_lessons": 7,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-6",
+          "title": "Chemistry — Part 1",
+          "published_lessons": 8,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-1-7",
+          "title": "Mathematics — Part 1",
+          "published_lessons": 6,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-1",
+          "title": "Urdu (approved alternative where eligible) — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-2",
+          "title": "English — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-3",
+          "title": "Translation of Holy Quran / Ethics — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-4",
+          "title": "Pakistan Studies — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-5",
+          "title": "Physics — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-6",
+          "title": "Chemistry — Part 2",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_ENGINEERING_2024",
+          "code": "LOCAL-FBISE-2-2-7",
+          "title": "Mathematics — Part 2",
+          "published_lessons": 7,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-1",
+          "title": "Urdu (approved alternative where eligible) — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-2",
+          "title": "English — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-3",
+          "title": "Translation of Holy Quran / Ethics — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-4",
+          "title": "Islamiat / Religious Education — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-5",
+          "title": "Physics (elective option) — Part 1",
+          "published_lessons": 7,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-6",
+          "title": "Mathematics (elective option) — Part 1",
+          "published_lessons": 6,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-7",
+          "title": "Economics (elective option) — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-8",
+          "title": "Computer Science & Entrepreneurship (elective option) — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-1-9",
+          "title": "Statistics (elective option) — Part 1",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-1",
+          "title": "Urdu (approved alternative where eligible) — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-2",
+          "title": "English — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-3",
+          "title": "Translation of Holy Quran / Ethics — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-4",
+          "title": "Pakistan Studies — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-5",
+          "title": "Physics (elective option) — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-6",
+          "title": "Mathematics (elective option) — Part 2",
+          "published_lessons": 7,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-7",
+          "title": "Economics (elective option) — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-8",
+          "title": "Computer Science & Entrepreneurship (elective option) — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_HSSC_CS_2024",
+          "code": "LOCAL-FBISE-2-2-9",
+          "title": "Statistics (elective option) — Part 2",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 3,
+      "title": "FBISE SSC Science",
+      "courses": [
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-1",
+          "title": "Urdu (approved alternative where eligible) — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-2",
+          "title": "English — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-3",
+          "title": "Translation of Holy Quran / Ethics — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-4",
+          "title": "Islamiat / Religious Education — Part 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-5",
+          "title": "Mathematics — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-6",
+          "title": "Physics — Part 1",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-7",
+          "title": "Chemistry — Part 1",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-8",
+          "title": "Biology (choose Biology or Computer Science) — Part 1",
+          "published_lessons": 6,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-1",
+          "title": "Urdu (approved alternative where eligible) — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-2",
+          "title": "English — Part 2",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-3",
+          "title": "Translation of Holy Quran / Ethics — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-4",
+          "title": "Pakistan Studies — Part 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-5",
+          "title": "Mathematics — Part 2",
+          "published_lessons": 6,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-6",
+          "title": "Physics — Part 2",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-7",
+          "title": "Chemistry — Part 2",
+          "published_lessons": 6,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-8",
+          "title": "Biology (choose Biology or Computer Science) — Part 2",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-1-9",
+          "title": "Computer Science & Entrepreneurship (choose Biology or Computer Science) — Part 1",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FBISE_SSC_SCIENCE_2024",
+          "code": "LOCAL-FBISE-3-2-9",
+          "title": "Computer Science & Entrepreneurship (choose Biology or Computer Science) — Part 2",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 4,
+      "title": "PMDC MDCAT 2026 — 2025 syllabus retained",
+      "courses": [
+        {
+          "curriculum": "PMDC_MDCAT_2025",
+          "code": "LOCAL-MDCAT-BIO",
+          "title": "Biology",
+          "published_lessons": 11,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2025",
+          "code": "LOCAL-MDCAT-CHEM",
+          "title": "Chemistry",
+          "published_lessons": 9,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2025",
+          "code": "LOCAL-MDCAT-PHYS",
+          "title": "Physics",
+          "published_lessons": 11,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2025",
+          "code": "LOCAL-MDCAT-ENG",
+          "title": "English",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2025",
+          "code": "LOCAL-MDCAT-LOGIC",
+          "title": "Logical Reasoning",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2026",
+          "code": "LOCAL-MDCAT-BIO",
+          "title": "Biology",
+          "published_lessons": 11,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2026",
+          "code": "LOCAL-MDCAT-CHEM",
+          "title": "Chemistry",
+          "published_lessons": 9,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2026",
+          "code": "LOCAL-MDCAT-PHYS",
+          "title": "Physics",
+          "published_lessons": 11,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2026",
+          "code": "LOCAL-MDCAT-ENG",
+          "title": "English",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PMDC_MDCAT_2026",
+          "code": "LOCAL-MDCAT-LOGIC",
+          "title": "Logical Reasoning",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 5,
+      "title": "Engineering entry tests — NET / ECAT",
+      "courses": [
+        {
+          "curriculum": "NUST_NET_ENGINEERING_2026_11",
+          "code": "LOCAL-NET-MATH",
+          "title": "Mathematics (50%)",
+          "published_lessons": 14,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "NUST_NET_ENGINEERING_2026_11",
+          "code": "LOCAL-NET-PHYS",
+          "title": "Physics (30%)",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "NUST_NET_ENGINEERING_2026_11",
+          "code": "LOCAL-NET-ENG",
+          "title": "English (20%)",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_ENGINEERING_2026",
+          "code": "LOCAL-ECAT-ENGINEERING-ENGLISH",
+          "title": "English (10 questions)",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_ENGINEERING_2026",
+          "code": "LOCAL-ECAT-ENGINEERING-MATH",
+          "title": "Mathematics (30 questions)",
+          "published_lessons": 14,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_ENGINEERING_2026",
+          "code": "LOCAL-ECAT-ENGINEERING-PHYSICS",
+          "title": "Physics (30 questions)",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_ENGINEERING_2026",
+          "code": "LOCAL-ECAT-ENGINEERING-CHEMISTRY",
+          "title": "Chemistry (30 questions)",
+          "published_lessons": 9,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_COMPUTING_2026",
+          "code": "LOCAL-ECAT-COMPUTING-ENGLISH",
+          "title": "English (10 questions)",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_COMPUTING_2026",
+          "code": "LOCAL-ECAT-COMPUTING-MATH",
+          "title": "Mathematics (30 questions)",
+          "published_lessons": 14,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_COMPUTING_2026",
+          "code": "LOCAL-ECAT-COMPUTING-PHYSICS",
+          "title": "Physics (30 questions)",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_COMPUTING_2026",
+          "code": "LOCAL-ECAT-COMPUTING-COMPUTER-SCIENCE",
+          "title": "Computer Science (30 questions)",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_STATISTICS_2026",
+          "code": "LOCAL-ECAT-STATISTICS-ENGLISH",
+          "title": "English (10 questions)",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_STATISTICS_2026",
+          "code": "LOCAL-ECAT-STATISTICS-MATH",
+          "title": "Mathematics (30 questions)",
+          "published_lessons": 14,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_STATISTICS_2026",
+          "code": "LOCAL-ECAT-STATISTICS-PHYSICS",
+          "title": "Physics (30 questions)",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_STATISTICS_2026",
+          "code": "LOCAL-ECAT-STATISTICS-STATISTICS",
+          "title": "Statistics (30 questions)",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MEDICAL_2026",
+          "code": "LOCAL-ECAT-MEDICAL-ENGLISH",
+          "title": "English (10 questions)",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MEDICAL_2026",
+          "code": "LOCAL-ECAT-MEDICAL-BIOLOGY",
+          "title": "Biology (30 questions)",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MEDICAL_2026",
+          "code": "LOCAL-ECAT-MEDICAL-PHYSICS",
+          "title": "Physics (30 questions)",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MEDICAL_2026",
+          "code": "LOCAL-ECAT-MEDICAL-CHEMISTRY",
+          "title": "Chemistry (30 questions)",
+          "published_lessons": 9,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MATH_STATS_CS_2026",
+          "code": "LOCAL-ECAT-MATH_STATS_CS-ENGLISH",
+          "title": "English (10 questions)",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MATH_STATS_CS_2026",
+          "code": "LOCAL-ECAT-MATH_STATS_CS-MATH",
+          "title": "Mathematics (30 questions)",
+          "published_lessons": 14,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MATH_STATS_CS_2026",
+          "code": "LOCAL-ECAT-MATH_STATS_CS-STATISTICS",
+          "title": "Statistics (30 questions)",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UET_ECAT_MATH_STATS_CS_2026",
+          "code": "LOCAL-ECAT-MATH_STATS_CS-COMPUTER-SCIENCE",
+          "title": "Computer Science (30 questions)",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 6,
+      "title": "BS Nursing",
+      "courses": [
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-001",
+          "title": "Arts and Humanities",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-002",
+          "title": "Natural Sciences",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-003",
+          "title": "Functional English",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-004",
+          "title": "Ideology and Constitution of Pakistan",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-005",
+          "title": "Quantitative Reasoning I",
+          "published_lessons": 5,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-006",
+          "title": "Basic Anatomy",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-007",
+          "title": "Fundamental of Nursing I",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-008",
+          "title": "Fundamental of Nursing I Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-009",
+          "title": "Clinical Training",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-010",
+          "title": "Social Sciences",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-011",
+          "title": "Expository Writing",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-012",
+          "title": "Quantitative Reasoning II",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-013",
+          "title": "Islamic Studies",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-014",
+          "title": "Basic Biochemistry",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-015",
+          "title": "Basic Physiology",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-016",
+          "title": "Fundamental of Nursing II",
+          "published_lessons": 2,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-017",
+          "title": "Fundamental of Nursing II Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-018",
+          "title": "Clinical Training",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-019",
+          "title": "General Pathology / Pathophysiology I",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-020",
+          "title": "ICT (Computer Sciences)",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-021",
+          "title": "Civics and Community Engagement",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-022",
+          "title": "Entrepreneurship",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-023",
+          "title": "Adult Health Nursing I",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-024",
+          "title": "Adult Health Nursing I Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-025",
+          "title": "Health Assessment I",
+          "published_lessons": 2,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-026",
+          "title": "Health Assessment I Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-027",
+          "title": "Pharmacology I",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-028",
+          "title": "Microbiology",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-029",
+          "title": "English Proficiency Course 1",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-030",
+          "title": "Clinical Training",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-031",
+          "title": "Special Pathology / Pathophysiology II",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-032",
+          "title": "Adult Health Nursing II",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-033",
+          "title": "Adult Health Nursing II Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-034",
+          "title": "Health Assessment II",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-035",
+          "title": "Health Assessment II Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-036",
+          "title": "Pharmacology II",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-037",
+          "title": "Developmental Psychology",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-038",
+          "title": "English Proficiency Course 2",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-039",
+          "title": "Clinical Training",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-040",
+          "title": "Pediatric Health Nursing I",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-041",
+          "title": "Pediatric Health Nursing I Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-042",
+          "title": "Community Health Nursing I",
+          "published_lessons": 1,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-043",
+          "title": "Community Health Nursing I Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-044",
+          "title": "Reproductive Health",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-045",
+          "title": "Reproductive Health Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-046",
+          "title": "Teaching / Learning: Principles / Practices",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-047",
+          "title": "Nursing Ethics",
+          "published_lessons": 1,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-048",
+          "title": "English Proficiency Course 3",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-049",
+          "title": "Pediatric Health Nursing II",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-050",
+          "title": "Pediatric Health Nursing II Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-051",
+          "title": "Mental Health Nursing",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-052",
+          "title": "Mental Health Nursing Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-053",
+          "title": "Epidemiology",
+          "published_lessons": 2,
+          "expansion_lessons": 2,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-054",
+          "title": "Nursing Theories & Models",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-055",
+          "title": "Leadership / Management in Nursing",
+          "published_lessons": 1,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-056",
+          "title": "Applied Nutrition",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-057",
+          "title": "English Proficiency Course 4",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-058",
+          "title": "Nursing Research",
+          "published_lessons": 2,
+          "expansion_lessons": 2,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-059",
+          "title": "Critical Nursing Care",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-060",
+          "title": "Critical Nursing Care Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-061",
+          "title": "Diagnostic Procedures",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-062",
+          "title": "English Proficiency Course 5",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-063",
+          "title": "Internship / Field Experience",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-064",
+          "title": "Community Health Nursing II",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-065",
+          "title": "Community Health Nursing II Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-066",
+          "title": "Oncology and Palliative Care Nursing",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-067",
+          "title": "Oncology and Palliative Care Nursing Clinical",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-068",
+          "title": "English Proficiency Course 6",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-069",
+          "title": "Arabic Language Course",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-070",
+          "title": "Capstone Project",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-1",
+          "title": "PERLS 1",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-1",
+          "title": "COMPASS 1",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-2",
+          "title": "PERLS 2",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-2",
+          "title": "COMPASS 2",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-3",
+          "title": "PERLS 3",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-3",
+          "title": "COMPASS 3",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-4",
+          "title": "PERLS 4",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-4",
+          "title": "COMPASS 4",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-5",
+          "title": "PERLS 5",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-5",
+          "title": "COMPASS 5",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-6",
+          "title": "PERLS 6",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-6",
+          "title": "COMPASS 6",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-7",
+          "title": "PERLS 7",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-7",
+          "title": "COMPASS 7",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-PERLS-8",
+          "title": "PERLS 8",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "UHS_BSN_COMPASS_2025",
+          "code": "LOCAL-UHS-COMPASS-8",
+          "title": "COMPASS 8",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 7,
+      "title": "BS Computer Science",
+      "courses": [
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GENG-101",
+          "title": "Functional English",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GE-167",
+          "title": "Discrete Structures",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GE-169",
+          "title": "Applied Physics",
+          "published_lessons": 10,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "MS-251",
+          "title": "Probability & Statistics",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GE-160A",
+          "title": "Applications of Information and Communication Technologies",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "MD-001",
+          "title": "Math Deficiency I (where required)",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-112",
+          "title": "Programming Fundamentals",
+          "published_lessons": 9,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "MD-002",
+          "title": "Math Deficiency II (where required)",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-112L",
+          "title": "Programming Fundamentals Lab",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-110",
+          "title": "Digital Logic Design",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-110L",
+          "title": "Digital Logic Design Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "MS-252",
+          "title": "Linear Algebra",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GENG-201",
+          "title": "Expository Writing",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GISL-101",
+          "title": "Islamic Studies",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GPST-201",
+          "title": "Pakistan Studies",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-211",
+          "title": "Object Oriented Programming",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-211-L",
+          "title": "Object Oriented Programming Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-215",
+          "title": "Database Systems",
+          "published_lessons": 10,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-215-L",
+          "title": "Database Systems Lab",
+          "published_lessons": 3,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-210N",
+          "title": "Computer Organization & Assembly Language",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GE-162",
+          "title": "Calculus & Analytical Geometry",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "GE-192",
+          "title": "Introduction to Management",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "HQ-003N",
+          "title": "Fehm-e-Quran I (Fall 2025 onward)",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-212",
+          "title": "Software Engineering",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-213",
+          "title": "Data Structures",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-213L",
+          "title": "Data Structures Lab",
+          "published_lessons": 2,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-214",
+          "title": "Computer Networks",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-312",
+          "title": "Information Security",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "DC-220",
+          "title": "Advanced Database Management Systems",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "HQ-004N",
+          "title": "Fehm-e-Quran II (Fall 2025 onward)",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-310",
+          "title": "Artificial Intelligence",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-310L",
+          "title": "Artificial Intelligence Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "CC-313",
+          "title": "Analysis of Algorithms",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "DC-320",
+          "title": "Theory of Automata and Formal Languages",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "DC-321",
+          "title": "Human Computer Interaction",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "DC-321L",
+          "title": "Human Computer Interaction Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "DC-322",
+          "title": "Computer Architecture",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "DC-322L",
+          "title": "Computer Architecture Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "EC-330",
+          "title": "Web Technologies",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "EC-330L",
+          "title": "Web Technologies Lab",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "HQ-005",
+          "title": "Tarjuma-e-Quran",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-6-I1",
+          "title": "Interdisciplinary slot 1 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-6-I2",
+          "title": "Interdisciplinary slot 2 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-6-M1",
+          "title": "Major slot 1 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-6-M2",
+          "title": "Major slot 2 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-6-M3",
+          "title": "Major slot 3 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "HQ-006",
+          "title": "Tarjuma-e-Quran",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-7-INT",
+          "title": "Fieldwork / Internship",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-7-M1",
+          "title": "Major slot 1 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-7-M2",
+          "title": "Major slot 2 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-7-M3",
+          "title": "Major slot 3 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-7-M4",
+          "title": "Major slot 4 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "HQ-007",
+          "title": "Tarjuma-e-Quran",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-8-CAP",
+          "title": "Capstone Project",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-8-M1",
+          "title": "Major slot 1 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-8-M2",
+          "title": "Major slot 2 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-8-M3",
+          "title": "Major slot 3 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "LOCAL-PU-8-M4",
+          "title": "Major slot 4 — college selection required",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "PU_BSCS_SNAPSHOT_2026_11",
+          "code": "HQ-008",
+          "title": "Tarjuma-e-Quran",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1019",
+          "title": "Understanding of Sirat-Un-Nabi PBUH (non-credit)",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "MT1003",
+          "title": "Calculus and Analytical Geometry",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CL1000",
+          "title": "Introduction to Information and Communication Technology",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS1002",
+          "title": "Programming Fundamentals",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1012",
+          "title": "Functional English",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1013",
+          "title": "Ideology and Constitution of Pakistan",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1007",
+          "title": "Islamic Studies / Ethics",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1015",
+          "title": "Pakistan Studies",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "MTxxxx-I",
+          "title": "Qualitative Reasoning I (source wording)",
+          "published_lessons": 5,
+          "expansion_lessons": 2,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "NSxxxx",
+          "title": "Natural Science Elective",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS1004",
+          "title": "Object Oriented Programming",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1014",
+          "title": "Expository Writing",
+          "published_lessons": 4,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1021",
+          "title": "Understanding of Holy Quran I",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS1022",
+          "title": "Understanding of Holy Quran II",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "MTxxxx-II",
+          "title": "Qualitative Reasoning II (source wording)",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "EE1005",
+          "title": "Digital Logic Design",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS2001",
+          "title": "Data Structures",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "MG4011",
+          "title": "Entrepreneurship",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "AHX21",
+          "title": "Arts and Humanities Elective I",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SSX31",
+          "title": "Social Science Elective I",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "MT1004",
+          "title": "Linear Algebra",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "EE2003",
+          "title": "Computer Organization and Assembly Language",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS2006",
+          "title": "Operating Systems",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS3004",
+          "title": "Software Design and Analysis",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS3005",
+          "title": "Theory of Automata",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "SS2043",
+          "title": "Civics and Community Engagement",
+          "published_lessons": 2,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX01",
+          "title": "CS Elective I",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS3001",
+          "title": "Computer Networks",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS2009",
+          "title": "Design and Analysis of Algorithms",
+          "published_lessons": 5,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "LOCAL-FAST-IDS1",
+          "title": "Interdisciplinary Elective I",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "AI2002",
+          "title": "Artificial Intelligence",
+          "published_lessons": 4,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX02",
+          "title": "CS Elective II",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX03",
+          "title": "CS Elective III",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS2005",
+          "title": "Database Systems",
+          "published_lessons": 10,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS3009",
+          "title": "Software Engineering",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS3002",
+          "title": "Information Security",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX04",
+          "title": "CS Elective IV",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX05",
+          "title": "CS Elective V",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "LOCAL-FAST-IDS2",
+          "title": "Interdisciplinary Elective II",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS4091",
+          "title": "Final Year Project I",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS4075",
+          "title": "Cloud Computing",
+          "published_lessons": 3,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "LOCAL-FAST-CS6",
+          "title": "CS Elective VI",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX07",
+          "title": "CS Elective VII",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CSX08",
+          "title": "CS Elective VIII",
+          "published_lessons": 0,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS4092",
+          "title": "Final Year Project II",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "LOCAL-FAST-CERT",
+          "title": "Professional Certification",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "FAST_BSCS_TENTATIVE_2026_11",
+          "code": "CS2019",
+          "title": "Computing Internship (semester flexible)",
+          "published_lessons": 1,
+          "expansion_lessons": 0,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    },
+    {
+      "track_id": 8,
+      "title": "PNC nursing foundations",
+      "courses": [
+        {
+          "curriculum": "LOCAL_PNC_FOUNDATIONS_2026",
+          "code": "LOCAL-PNC-SCIENCE",
+          "title": "Biological foundations — supplementary",
+          "published_lessons": 1,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "LOCAL_PNC_FOUNDATIONS_2026",
+          "code": "LOCAL-PNC-EVIDENCE",
+          "title": "Evidence and quantitative reasoning — supplementary",
+          "published_lessons": 1,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "LOCAL_PNC_FOUNDATIONS_2026",
+          "code": "LOCAL-PNC-COMMS",
+          "title": "Reading and professional communication — supplementary",
+          "published_lessons": 1,
+          "expansion_lessons": 1,
+          "expansion_drafts": 0,
+          "remaining": "Full outcome and assessment depth review still required"
+        },
+        {
+          "curriculum": "LOCAL_PNC_FOUNDATIONS_2026",
+          "code": "LOCAL-PNC-SAFETY",
+          "title": "Patient safety cases — review pending",
+          "published_lessons": 0,
+          "expansion_lessons": 1,
+          "expansion_drafts": 1,
+          "remaining": "Full outcome and assessment depth review still required"
+        }
+      ]
+    }
+  ],
+  "scope": "Supplementary lessons, not complete official outcome coverage. Clinical cases remain drafts."
+}

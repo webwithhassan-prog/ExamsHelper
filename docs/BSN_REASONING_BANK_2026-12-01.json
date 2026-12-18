@@ -1,0 +1,1447 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "items": [
+    {
+      "id": "anatomy-01",
+      "section": "anatomy",
+      "objective": "Use patient-relative direction",
+      "difficulty": "Easy",
+      "stem": "A learner faces a person in anatomical position. The person’s right hand is on which side of the learner’s visual field?",
+      "options": [
+        "Neither side until the person lies down",
+        "The learner’s left",
+        "The learner’s right",
+        "Always the side nearest the door"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The reference does not depend on lying down.",
+        "Right and left belong to the person being described; facing them reverses the viewer’s sides.",
+        "This substitutes the observer’s viewpoint for the person’s anatomical side.",
+        "Room landmarks do not define anatomical right or left."
+      ],
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "anatomy-02",
+      "section": "anatomy",
+      "objective": "Distinguish body planes",
+      "difficulty": "Medium",
+      "stem": "An image separates a model into anterior and posterior portions. Which plane is represented?",
+      "options": [
+        "Frontal",
+        "Transverse",
+        "Midsagittal",
+        "Parasagittal"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "A frontal or coronal plane separates front from back.",
+        "A transverse plane separates superior from inferior portions.",
+        "This separates equal right and left halves.",
+        "This is a sagittal cut away from the midline, not a front/back division."
+      ],
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "anatomy-03",
+      "section": "anatomy",
+      "objective": "Apply proximal and distal",
+      "difficulty": "Easy",
+      "stem": "Relative to the wrist, how is the elbow described along the upper limb?",
+      "options": [
+        "Proximal",
+        "Distal",
+        "Superficial",
+        "Contralateral"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The elbow is nearer the limb’s attachment to the trunk.",
+        "Distal means farther from the attachment, reversing this relationship.",
+        "This compares depth from the body surface, not location along a limb.",
+        "That refers to the opposite side of the body."
+      ],
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "anatomy-04",
+      "section": "anatomy",
+      "objective": "Separate position from movement",
+      "difficulty": "Medium",
+      "stem": "A person turns their palm downward. Which statement about standard anatomical terminology remains correct?",
+      "options": [
+        "Anterior and posterior exchange meanings for the whole body",
+        "The person’s right becomes left",
+        "Proximal now means closer to the floor",
+        "Descriptions still refer to the standard anatomical position"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "A local movement does not reverse global directional definitions.",
+        "Rotation does not change the person’s side identity.",
+        "Proximal refers to attachment, not gravity.",
+        "Changing a pose does not redefine the anatomical reference system."
+      ],
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "anatomy-05",
+      "section": "anatomy",
+      "objective": "Combine directional relations",
+      "difficulty": "Hard",
+      "stem": "Mark X is nearer the midline and nearer the surface than mark Y. Which pair describes X relative to Y?",
+      "options": [
+        "Lateral and deep",
+        "Medial and deep",
+        "Lateral and superficial",
+        "Medial and superficial"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Both relations are reversed.",
+        "The midline relation is right, but the depth relation is reversed.",
+        "The depth relation is right, but the midline relation is reversed.",
+        "These independently describe position toward the midline and toward the surface."
+      ],
+      "lesson_title": "Anatomical position, planes and directional terms",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "physiology-01",
+      "section": "physiology",
+      "objective": "Identify feedback direction",
+      "difficulty": "Easy",
+      "stem": "In a model, a rise in variable X triggers a response that lowers X toward its reference range. What type of feedback is shown?",
+      "options": [
+        "No feedback because X changed",
+        "Irreversible equilibrium",
+        "Negative feedback",
+        "Positive feedback"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "A changing variable is compatible with active regulation.",
+        "The model describes a regulatory response, not an irreversible equilibrium.",
+        "The response opposes the initial deviation.",
+        "Positive feedback reinforces the initiating change instead."
+      ],
+      "lesson_title": "Homeostasis and feedback",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "physiology-02",
+      "section": "physiology",
+      "objective": "Identify loop components",
+      "difficulty": "Medium",
+      "stem": "A teaching device measures temperature, compares it with a target, then activates a fan. Which component performs the comparison?",
+      "options": [
+        "Sensor",
+        "Effector",
+        "Disturbance",
+        "Control center"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The sensor supplies the measurement rather than deciding the response in this model.",
+        "The fan carries out the response.",
+        "A disturbance changes the regulated variable; it does not compare values.",
+        "Comparison and response selection belong to the controller."
+      ],
+      "lesson_title": "Homeostasis and feedback",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "physiology-03",
+      "section": "physiology",
+      "objective": "Interpret a dynamic range",
+      "difficulty": "Medium",
+      "stem": "A regulated variable fluctuates slightly around its reference value. What is the most defensible conclusion from this alone?",
+      "options": [
+        "The feedback loop has certainly failed",
+        "All sensors have stopped working",
+        "The variable must be controlled by positive feedback",
+        "Small fluctuation can coexist with regulation"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Variation alone does not establish failure.",
+        "No sensor test is provided.",
+        "The trace alone does not establish that mechanism.",
+        "Homeostasis is dynamic; a single perfectly constant number is not required."
+      ],
+      "lesson_title": "Homeostasis and feedback",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "physiology-04",
+      "section": "physiology",
+      "objective": "Reason about a broken signal",
+      "difficulty": "Hard",
+      "stem": "In a simplified feedback model, the sensor reports the reference value regardless of the actual value. Why might a disturbance go uncorrected?",
+      "options": [
+        "Negative feedback never uses sensors",
+        "The controller receives no accurate deviation signal",
+        "The reference value automatically changes to the actual value",
+        "Every effector must also be physically damaged"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "A measurement or signal is part of the stated feedback loop.",
+        "A misleading input can prevent the appropriate response even if the effector works.",
+        "The model gives no such target update.",
+        "Sensor failure does not prove effector damage."
+      ],
+      "lesson_title": "Homeostasis and feedback",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "physiology-05",
+      "section": "physiology",
+      "objective": "Distinguish amplification from restoration",
+      "difficulty": "Medium",
+      "stem": "In a classroom loop, more X causes a response that produces still more X until an external stopping event. Which description fits?",
+      "options": [
+        "No causal connection",
+        "A stable value guaranteed at every moment",
+        "Amplifying positive feedback",
+        "Restoring negative feedback"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The question explicitly specifies the causal chain.",
+        "Amplification does not guarantee stability.",
+        "The response reinforces the initiating change; the stopping event limits it.",
+        "The response does not oppose the increase."
+      ],
+      "lesson_title": "Homeostasis and feedback",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "biochemistry-01",
+      "section": "biochemistry",
+      "objective": "Distinguish catalyst and reactant",
+      "difficulty": "Easy",
+      "stem": "In a simplified enzyme reaction, which statement explains why a small enzyme amount can support repeated reaction cycles?",
+      "options": [
+        "The enzyme becomes the product permanently",
+        "The enzyme supplies all reactant atoms",
+        "Each cycle eliminates the need for substrate",
+        "The catalyst is regenerated after each successful cycle"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "That would consume it rather than enable repeated catalysis.",
+        "The substrates supply the product’s atoms in this model.",
+        "Catalysis still requires reactants.",
+        "Catalysis does not consume one enzyme molecule for every product molecule."
+      ],
+      "lesson_title": "Enzymes and metabolic pathways",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "biochemistry-02",
+      "section": "biochemistry",
+      "objective": "Interpret saturation cautiously",
+      "difficulty": "Medium",
+      "stem": "With fixed enzyme amount and controlled conditions, increasing substrate eventually produces little further increase in initial rate. What best explains a simple saturation curve?",
+      "options": [
+        "The graph proves temperature is irrelevant",
+        "Available catalytic capacity is approached",
+        "No enzyme molecules are present",
+        "All substrate molecules have become enzymes"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Temperature was controlled, not shown to have no effect.",
+        "At high substrate, enzyme availability limits the rate in the model.",
+        "The rising earlier rates contradict this explanation.",
+        "Substrate does not convert into catalyst as a consequence of saturation."
+      ],
+      "lesson_title": "Enzymes and metabolic pathways",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "biochemistry-03",
+      "section": "biochemistry",
+      "objective": "Separate sequence and shape",
+      "difficulty": "Medium",
+      "stem": "A teaching experiment changes protein folding without breaking peptide bonds. Which feature may change while the amino-acid sequence remains intact?",
+      "options": [
+        "Three-dimensional conformation",
+        "The order of amino acids must reverse",
+        "Every peptide bond must disappear",
+        "The molecule must become a carbohydrate"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Folding can change without changing residue order.",
+        "No sequence-reversal process is described.",
+        "That contradicts the stated condition.",
+        "A folding change does not change the polymer’s chemical class."
+      ],
+      "lesson_title": "Enzymes and metabolic pathways",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "biochemistry-04",
+      "section": "biochemistry",
+      "objective": "Use controlled comparisons",
+      "difficulty": "Hard",
+      "stem": "Two enzyme-rate samples differ in both pH and temperature. A rate difference is observed. What can be attributed to pH alone?",
+      "options": [
+        "A permanent sequence mutation",
+        "No isolated pH effect can be established from this comparison",
+        "The entire difference necessarily",
+        "Exactly half the difference"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Activity measurements do not establish a change in sequence.",
+        "Both factors changed, so the comparison confounds their contributions.",
+        "Temperature is an alternative contributor.",
+        "There is no basis for splitting effects equally."
+      ],
+      "lesson_title": "Enzymes and metabolic pathways",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "biochemistry-05",
+      "section": "biochemistry",
+      "objective": "Trace pathway consequences",
+      "difficulty": "Medium",
+      "stem": "In the simplified pathway A → B → C, only conversion of B to C is blocked, and A continues to supply B. What immediate pattern is expected before other regulation intervenes?",
+      "options": [
+        "B vanishes because A still forms it",
+        "C production must increase",
+        "A becomes C without a reaction",
+        "B tends to accumulate and C production falls"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Continued formation does not explain disappearance.",
+        "Its only stated production step is blocked.",
+        "No bypass is specified.",
+        "Input into B continues while its specified output is blocked."
+      ],
+      "lesson_title": "Enzymes and metabolic pathways",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/2-5-organic-compounds-essential-to-human-functioning",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "microbiology-01",
+      "section": "microbiology",
+      "objective": "Apply standard precautions",
+      "difficulty": "Easy",
+      "stem": "In a supervised teaching case, no infectious diagnosis is recorded. Which principle still applies?",
+      "options": [
+        "Wait for laboratory confirmation before any precautions",
+        "Use identical PPE for every task regardless of exposure",
+        "Treat an empty diagnosis field as proof of no organisms",
+        "Use standard precautions according to the care-related exposure risk"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This misses risks before confirmation.",
+        "Risk assessment guides task-appropriate protection.",
+        "Missing documentation is not microbiological evidence.",
+        "Absence of a recorded diagnosis does not remove routine infection-prevention duties."
+      ],
+      "lesson_title": "Interrupting transmission in care",
+      "source_url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "microbiology-02",
+      "section": "microbiology",
+      "objective": "Distinguish glove use and hand hygiene",
+      "difficulty": "Medium",
+      "stem": "A learner says gloves completely replace hand hygiene. Which correction best addresses the misconception?",
+      "options": [
+        "Glove use does not remove indicated hand-hygiene steps",
+        "Gloves sterilize the wearer’s hands",
+        "Hand hygiene is needed only when a tear is visible",
+        "The same gloves should be kept for every person"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Gloves and hand hygiene serve complementary roles under the protocol.",
+        "Wearing gloves does not sterilize skin.",
+        "Visible damage is not the only relevant risk.",
+        "That can transfer contamination between encounters."
+      ],
+      "lesson_title": "Interrupting transmission in care",
+      "source_url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "microbiology-03",
+      "section": "microbiology",
+      "objective": "Recognize indirect transmission",
+      "difficulty": "Medium",
+      "stem": "In a simulation, contaminated shared equipment is moved between care spaces without appropriate cleaning. Which link is most directly illustrated?",
+      "options": [
+        "Genetic inheritance between patients",
+        "A guaranteed airborne route",
+        "Proof that every exposed person becomes infected",
+        "An environmental object can convey contamination"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The scenario concerns transfer via equipment, not inherited traits.",
+        "No airborne mechanism is described.",
+        "Exposure does not establish an infection outcome in every person.",
+        "The shared item can connect otherwise separate encounters."
+      ],
+      "lesson_title": "Interrupting transmission in care",
+      "source_url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "microbiology-04",
+      "section": "microbiology",
+      "objective": "Identify an exposure-based PPE decision",
+      "difficulty": "Medium",
+      "stem": "Which information is most useful before choosing PPE for a simulated task?",
+      "options": [
+        "Only the time of day",
+        "Whether the documentation form has enough blank lines",
+        "The anticipated exposure and task-specific precautions",
+        "Only the learner’s favorite glove color"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Time alone does not define the task risk.",
+        "Form layout does not determine protective equipment.",
+        "Protection should correspond to likely contact, splash or other relevant exposure.",
+        "Color preference does not characterize exposure."
+      ],
+      "lesson_title": "Interrupting transmission in care",
+      "source_url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "microbiology-05",
+      "section": "microbiology",
+      "objective": "Evaluate process evidence",
+      "difficulty": "Hard",
+      "stem": "A teaching audit finds equipment-cleaning documentation completed in every observed encounter. Which conclusion is justified?",
+      "options": [
+        "No future infection can occur",
+        "All transmission routes have been eliminated",
+        "Documentation completion was high in the observed sample",
+        "Every item was proven sterile"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The audit does not predict all future outcomes.",
+        "Only one documented process was observed.",
+        "The measured process is documented completion in those encounters.",
+        "A completed form is not a sterility test."
+      ],
+      "lesson_title": "Interrupting transmission in care",
+      "source_url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-research-01",
+      "section": "nursing-research",
+      "objective": "Distinguish assignment and sampling",
+      "difficulty": "Medium",
+      "stem": "A fictional classroom trial randomly assigns volunteers to two study methods. What does random assignment directly address?",
+      "options": [
+        "Allocation to comparison groups",
+        "Making volunteers a random population sample",
+        "Guaranteeing no participant drops out",
+        "Guaranteeing the treatment works"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "It addresses how enrolled participants enter groups, not who volunteers.",
+        "Recruitment and group assignment are separate steps.",
+        "Random assignment does not prevent attrition.",
+        "An allocation method does not determine the result."
+      ],
+      "lesson_title": "Research questions, bias and participant protection",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-research-02",
+      "section": "nursing-research",
+      "objective": "Recognize selection bias",
+      "difficulty": "Medium",
+      "stem": "A satisfaction survey is answered only by people who chose to return an optional form. What limitation deserves attention?",
+      "options": [
+        "A large response count removes all bias",
+        "Responders may differ from nonresponders",
+        "The mean must equal zero",
+        "Every response is necessarily dishonest"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "More observations can still come from a systematically selected group.",
+        "Self-selection can distort the group represented by the answers.",
+        "No arithmetic result follows from voluntary response alone.",
+        "Selection bias does not imply dishonesty."
+      ],
+      "lesson_title": "Research questions, bias and participant protection",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-research-03",
+      "section": "nursing-research",
+      "objective": "Separate consent from a signature",
+      "difficulty": "Easy",
+      "stem": "Which statement best describes informed consent in an educational discussion of research ethics?",
+      "options": [
+        "Signing requires every participant to receive the experimental intervention",
+        "A signature alone does not establish understanding and voluntary agreement",
+        "Only a written mark matters",
+        "Consent considerations become irrelevant after recruitment"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Consent does not determine assignment to the intervention rather than a comparison group.",
+        "Understanding and voluntariness need more than evidence of a signature.",
+        "A signature is part of documentation, not the entire consent process.",
+        "Participation still requires attention to the applicable consent framework."
+      ],
+      "lesson_title": "Research questions, bias and participant protection",
+      "source_url": "https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-research-04",
+      "section": "nursing-research",
+      "objective": "Interpret association",
+      "difficulty": "Hard",
+      "stem": "Learners who use a revision app score higher in an observational study. Which statement is most defensible?",
+      "options": [
+        "The app is proven to cause all score gains",
+        "The app can have no effect",
+        "Random allocation must have occurred",
+        "Use and scores are associated; motivation could confound the relationship"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "An observational association alone does not isolate causality.",
+        "Failure to prove causation is not proof of no effect.",
+        "The study is described as observational.",
+        "Self-selected users may differ before using the app."
+      ],
+      "lesson_title": "Research questions, bias and participant protection",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-research-05",
+      "section": "nursing-research",
+      "objective": "Identify a measurable question",
+      "difficulty": "Easy",
+      "stem": "Which fictional education question most clearly specifies a comparison and an outcome?",
+      "options": [
+        "Is education good?",
+        "Which method feels modern forever?",
+        "Can all learners become perfect?",
+        "Does spaced practice versus one-session practice change a predefined quiz score after two weeks?"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The population, comparison and outcome are undefined.",
+        "The outcome and time frame are not operationally defined.",
+        "Perfection is undefined and no usable comparison is specified.",
+        "The methods, outcome and assessment time are stated."
+      ],
+      "lesson_title": "Research questions, bias and participant protection",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-4-experimental-design-and-ethics",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "epidemiology-01",
+      "section": "epidemiology",
+      "objective": "Calculate a defined cumulative incidence",
+      "difficulty": "Medium",
+      "stem": "In an invented closed cohort, 12 new cases occur among 240 initially disease-free people over one year, with complete follow-up. What is the one-year incidence proportion?",
+      "options": [
+        "20%",
+        "12%",
+        "240%",
+        "5%"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This does not follow from dividing 12 by 240.",
+        "The case count is not already a percentage.",
+        "The population size is not the event fraction.",
+        "12/240=0.05. The stated denominator consists of people initially at risk."
+      ],
+      "lesson_title": "Incidence, prevalence and study design",
+      "source_url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "epidemiology-02",
+      "section": "epidemiology",
+      "objective": "Calculate point prevalence",
+      "difficulty": "Medium",
+      "stem": "At a specified survey date, 18 of 300 people have the defined condition. What is its point prevalence in this sample?",
+      "options": [
+        "6 cases per person-year",
+        "6%",
+        "18%",
+        "16.7%"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "No person-time follow-up is supplied.",
+        "18/300=0.06 at the stated point in time.",
+        "Eighteen is the count, not the percentage of 300.",
+        "This approximates an unrelated inverse calculation, not cases divided by population."
+      ],
+      "lesson_title": "Incidence, prevalence and study design",
+      "source_url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "epidemiology-03",
+      "section": "epidemiology",
+      "objective": "Distinguish prevalence from incidence",
+      "difficulty": "Hard",
+      "stem": "If new-case occurrence stays similar but people live longer with a chronic condition, what may happen to prevalence, other things equal?",
+      "options": [
+        "It must fall to zero",
+        "It must equal the annual number of new cases",
+        "It becomes a measurement of randomization",
+        "It may rise because cases remain in the population longer"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Longer duration does not eliminate existing cases.",
+        "Prevalence and new-case counts are different measures.",
+        "Duration and prevalence do not describe allocation.",
+        "Duration affects how many existing cases are present."
+      ],
+      "lesson_title": "Incidence, prevalence and study design",
+      "source_url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "epidemiology-04",
+      "section": "epidemiology",
+      "objective": "Interpret person-time rates",
+      "difficulty": "Medium",
+      "stem": "A fictional cohort records 9 new events during 450 person-years of observation. What rate is reported per 100 person-years?",
+      "options": [
+        "50 events per 100 person-years",
+        "450 events per year for every individual",
+        "2 events per 100 person-years",
+        "9% prevalence"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the relevant ratio.",
+        "Person-time is aggregate observation, not an individual event count.",
+        "9/450 × 100 = 2; retain the person-time unit.",
+        "Neither a cross-sectional population nor prevalence is supplied."
+      ],
+      "lesson_title": "Incidence, prevalence and study design",
+      "source_url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "epidemiology-05",
+      "section": "epidemiology",
+      "objective": "Compare groups with denominators",
+      "difficulty": "Medium",
+      "stem": "In a classroom dataset, group A has 10 events among 50 people and group B has 12 among 120, with comparable definitions and follow-up. Which group has the higher event proportion?",
+      "options": [
+        "A: 20% versus B: 10%",
+        "B because 12 exceeds 10",
+        "They are equal because both counts have two digits",
+        "Neither can ever be compared using proportions"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Dividing each count by its own denominator reverses the impression from raw counts.",
+        "Counts alone ignore different group sizes.",
+        "Digit length has no epidemiological meaning.",
+        "The stated comparable definitions permit this descriptive calculation."
+      ],
+      "lesson_title": "Incidence, prevalence and study design",
+      "source_url": "https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nutrition-01",
+      "section": "nutrition",
+      "objective": "Read serving information",
+      "difficulty": "Easy",
+      "stem": "A fictional food label lists 6 g protein per serving. A portion contains two servings. How much protein does that portion contain?",
+      "options": [
+        "12 g",
+        "3 g",
+        "6 g",
+        "8 g"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Multiply the per-serving amount by the number of servings.",
+        "Dividing by two uses the wrong direction of conversion.",
+        "This counts only one serving.",
+        "Adding the serving count to grams mixes unlike quantities."
+      ],
+      "lesson_title": "Nutrition assessment and person-centered support",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nutrition-02",
+      "section": "nutrition",
+      "objective": "Distinguish pattern from one food",
+      "difficulty": "Medium",
+      "stem": "Why does one food’s vitamin content alone not establish that an entire diet is balanced?",
+      "options": [
+        "Foods can contain only one nutrient",
+        "Vitamins alone determine all energy needs",
+        "Food quantities never affect intake",
+        "Overall intake involves multiple nutrients, amounts and food choices"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Foods can supply multiple constituents.",
+        "Energy and nutrient needs involve more than vitamins.",
+        "Amounts directly affect total intake.",
+        "One favorable measurement cannot characterize the whole dietary pattern."
+      ],
+      "lesson_title": "Nutrition assessment and person-centered support",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nutrition-03",
+      "section": "nutrition",
+      "objective": "Compare equal quantities",
+      "difficulty": "Medium",
+      "stem": "Two fictional labels list sodium per serving, but serving sizes differ. What should be standardized for a fair concentration comparison?",
+      "options": [
+        "Assume every serving weighs 100 g",
+        "Compare sodium per the same food mass",
+        "Compare only the larger printed number",
+        "Ignore the serving-size information"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The question explicitly says serving sizes differ.",
+        "A common denominator separates composition from serving-size choice.",
+        "The portions may differ substantially.",
+        "That discards the denominator needed for interpretation."
+      ],
+      "lesson_title": "Nutrition assessment and person-centered support",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nutrition-04",
+      "section": "nutrition",
+      "objective": "Recognize limited dietary evidence",
+      "difficulty": "Medium",
+      "stem": "A one-day fictional food diary shows low intake of one food group. What is a cautious interpretation?",
+      "options": [
+        "It proves a specific deficiency disease",
+        "It proves the person never eats that group",
+        "It proves all reported intake is invalid",
+        "It describes that day and may not represent usual intake"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "A diary alone is not a disease diagnosis.",
+        "A single day cannot establish never.",
+        "Limited representativeness is not the same as complete invalidity.",
+        "Day-to-day variation limits inference about the longer-term pattern."
+      ],
+      "lesson_title": "Nutrition assessment and person-centered support",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nutrition-05",
+      "section": "nutrition",
+      "objective": "Calculate a standardized label value",
+      "difficulty": "Hard",
+      "stem": "A fictional 40 g serving contains 120 mg sodium. What is the equivalent sodium amount per 100 g of the same food?",
+      "options": [
+        "48 mg",
+        "120 mg",
+        "300 g",
+        "300 mg"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "120 × 0.4 scales downward instead of from 40 g to 100 g.",
+        "The mass basis changed, so retaining the same amount is incorrect.",
+        "The numeric scaling is right but the unit is wrong by a factor of 1000.",
+        "120/40 × 100 = 300 mg; this is label arithmetic, not a dietary prescription."
+      ],
+      "lesson_title": "Nutrition assessment and person-centered support",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-fundamentals-1-01",
+      "section": "nursing-fundamentals-1",
+      "objective": "Use an open invitation",
+      "difficulty": "Easy",
+      "stem": "In a supervised communication simulation, which opening most directly invites the person’s own concern?",
+      "options": [
+        "What would you most like us to understand about your concern?",
+        "You are not worried, are you?",
+        "Everyone has the same concern",
+        "There is no need to discuss concerns"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "It invites the person’s perspective without supplying an answer.",
+        "This leads toward a preferred response.",
+        "This assumes sameness before listening.",
+        "This closes communication."
+      ],
+      "lesson_title": "Therapeutic communication and factual documentation",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-fundamentals-1-02",
+      "section": "nursing-fundamentals-1",
+      "objective": "Separate fact and judgment",
+      "difficulty": "Medium",
+      "stem": "Which note best preserves the facts of a simulation where a person said, “I want more information,” at 09:00?",
+      "options": [
+        "All questions were answered satisfactorily",
+        "Person refused every possible treatment",
+        "09:00: person stated, “I want more information.”",
+        "Person is deliberately obstructive"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The scenario does not establish this outcome.",
+        "A request for information is not a blanket refusal.",
+        "This attributes the words and time without adding an interpretation.",
+        "That is an unsupported judgment."
+      ],
+      "lesson_title": "Therapeutic communication and factual documentation",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-fundamentals-1-03",
+      "section": "nursing-fundamentals-1",
+      "objective": "Check understanding",
+      "difficulty": "Medium",
+      "stem": "After explaining a fictional appointment plan, which response gives the best evidence of the learner’s understanding?",
+      "options": [
+        "They explain the plan in their own words accurately",
+        "They nod once",
+        "The educator finishes speaking",
+        "The leaflet is long"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "This reveals their interpretation of the instructions.",
+        "A nod alone does not show what was understood.",
+        "Completion by the speaker is not comprehension by the listener.",
+        "Length does not demonstrate understanding."
+      ],
+      "lesson_title": "Therapeutic communication and factual documentation",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-fundamentals-1-04",
+      "section": "nursing-fundamentals-1",
+      "objective": "Acknowledge uncertainty",
+      "difficulty": "Medium",
+      "stem": "A student is asked a question beyond their knowledge in a simulation. Which response is most appropriate?",
+      "options": [
+        "Invent a confident answer",
+        "Promise an outcome controlled by another team",
+        "Record that the question was never asked",
+        "State the uncertainty and seek the appropriate supervisor’s guidance"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Confidence does not make unsupported information accurate.",
+        "The student cannot guarantee that outcome.",
+        "This would misrepresent the interaction.",
+        "This preserves accuracy and the student’s role limits."
+      ],
+      "lesson_title": "Therapeutic communication and factual documentation",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-fundamentals-1-05",
+      "section": "nursing-fundamentals-1",
+      "objective": "Close the communication loop",
+      "difficulty": "Hard",
+      "stem": "A message requesting supervisor review is sent, but no response is received. Which interpretation is best supported?",
+      "options": [
+        "No review request was sent",
+        "The requested review has certainly happened",
+        "Further escalation is unnecessary",
+        "Receipt and the agreed next action remain unconfirmed"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The scenario explicitly says that a request was sent.",
+        "Completion cannot be inferred without a response or other evidence.",
+        "No acknowledgment does not establish resolution.",
+        "Sending alone does not demonstrate that the concern reached someone responsible."
+      ],
+      "lesson_title": "Therapeutic communication and factual documentation",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "health-assessment-1-01",
+      "section": "health-assessment-1",
+      "objective": "Recognize units",
+      "difficulty": "Easy",
+      "stem": "A simulation record contains “temperature 37” without a unit. What is the documentation problem?",
+      "options": [
+        "The number must be incorrect",
+        "It establishes a diagnosis by itself",
+        "It means exactly 37 Fahrenheit by default",
+        "The measurement scale is unspecified"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Missing units do not prove the numeric reading is wrong.",
+        "The incomplete entry cannot do that.",
+        "The scale cannot safely be invented.",
+        "A number needs the appropriate unit and context to be interpreted."
+      ],
+      "lesson_title": "Measurement quality and vital-sign trends",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "health-assessment-1-02",
+      "section": "health-assessment-1",
+      "objective": "Distinguish precision and accuracy",
+      "difficulty": "Medium",
+      "stem": "A classroom scale repeatedly reads 2 kg above a certified test mass. How is this pattern described?",
+      "options": [
+        "Proof of perfect accuracy",
+        "Completely random error only",
+        "Proof the test mass changed each time",
+        "Consistent readings with systematic bias"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The known discrepancy contradicts that claim.",
+        "The repeated same-direction offset suggests a systematic component.",
+        "No change in the standard is described.",
+        "Repeatability can coexist with a constant measurement error."
+      ],
+      "lesson_title": "Measurement quality and vital-sign trends",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "health-assessment-1-03",
+      "section": "health-assessment-1",
+      "objective": "Interpret a trend with context",
+      "difficulty": "Medium",
+      "stem": "Two simulated measurements differ, but different devices and methods were used. What should be considered before treating the difference as a physiological trend?",
+      "options": [
+        "Both values should be averaged automatically",
+        "Method and device comparability",
+        "Only the larger number matters",
+        "A difference proves deterioration"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Averaging does not resolve systematic incompatibility.",
+        "Measurement differences can contribute to the observed change.",
+        "Discarding context does not establish a valid trend.",
+        "The scenario provides neither sufficient clinical context nor comparable measurement."
+      ],
+      "lesson_title": "Measurement quality and vital-sign trends",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "health-assessment-1-04",
+      "section": "health-assessment-1",
+      "objective": "Separate reported and observed information",
+      "difficulty": "Easy",
+      "stem": "Which entry is explicitly a person-reported symptom rather than an instrument reading?",
+      "options": [
+        "Scale display reads 60 kg",
+        "Thermometer display reads 36.8°C",
+        "Clock shows 10:15",
+        "Person states they feel nauseated"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This is an instrument reading.",
+        "This is a measured value with a unit.",
+        "This is an observed clock reading.",
+        "The source is the person’s account."
+      ],
+      "lesson_title": "Measurement quality and vital-sign trends",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "health-assessment-1-05",
+      "section": "health-assessment-1",
+      "objective": "Avoid invented baseline information",
+      "difficulty": "Hard",
+      "stem": "A case describes a new measurement but gives no previous value. Which comparison can legitimately be made?",
+      "options": [
+        "State the value doubled",
+        "Record zero as the prior measurement",
+        "No personal baseline change can be calculated from the supplied facts",
+        "Assume the earlier value was the textbook average"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "No earlier value supports that ratio.",
+        "Missing data are not zero.",
+        "A within-person change requires the earlier comparable value.",
+        "A population reference is not the person’s measured baseline."
+      ],
+      "lesson_title": "Measurement quality and vital-sign trends",
+      "source_url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "pharmacology-1-01",
+      "section": "pharmacology-1",
+      "objective": "Clarify an ambiguous order",
+      "difficulty": "Medium",
+      "stem": "In a supervised medication simulation, the written dose unit is unclear. What is the appropriate learning response?",
+      "options": [
+        "Copy another person’s order",
+        "Omit the unit in the documentation too",
+        "Seek clarification through the approved supervisory process before proceeding",
+        "Choose the most familiar unit"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "An unrelated order cannot resolve this one.",
+        "Propagating ambiguity does not correct it.",
+        "An unclear unit must be resolved; the exercise does not authorize guessing a dose.",
+        "Familiarity is not evidence of the intended order."
+      ],
+      "lesson_title": "Medicine verification and reconciliation",
+      "source_url": "https://www.who.int/initiatives/medication-without-harm",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "pharmacology-1-02",
+      "section": "pharmacology-1",
+      "objective": "Reconcile conflicting medicine lists",
+      "difficulty": "Hard",
+      "stem": "Two fictional medicine lists disagree after a transfer. What should reconciliation aim to produce?",
+      "options": [
+        "A clarified, accurate current list with discrepancies resolved appropriately",
+        "A list containing every item from both without checking",
+        "A list based only on handwriting neatness",
+        "Deletion of all historical information"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Reconciliation investigates differences rather than silently choosing one list.",
+        "Combining blindly can retain unintended duplicates or discontinued entries.",
+        "Presentation does not establish accuracy.",
+        "Relevant history may be needed to resolve discrepancies."
+      ],
+      "lesson_title": "Medicine verification and reconciliation",
+      "source_url": "https://www.who.int/initiatives/medication-without-harm",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "pharmacology-1-03",
+      "section": "pharmacology-1",
+      "objective": "Distinguish mass units",
+      "difficulty": "Easy",
+      "stem": "For unit-conversion practice only, how many milligrams equal 0.25 g?",
+      "options": [
+        "0.00025 mg",
+        "25 mg",
+        "250 g",
+        "250 mg"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "That divides when converting to a smaller unit.",
+        "This is too small by a factor of ten.",
+        "The requested unit is milligrams, not grams.",
+        "1 g=1000 mg, so 0.25×1000=250; this does not establish an appropriate medicine dose."
+      ],
+      "lesson_title": "Medicine verification and reconciliation",
+      "source_url": "https://www.who.int/initiatives/medication-without-harm",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "pharmacology-1-04",
+      "section": "pharmacology-1",
+      "objective": "Distinguish missing allergy information",
+      "difficulty": "Medium",
+      "stem": "A fictional chart has an empty allergy field. What does that field establish by itself?",
+      "options": [
+        "The person has no allergies",
+        "The person is allergic to every medicine",
+        "No verification is needed",
+        "Allergy status is not documented there"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Absence of documentation does not prove absence.",
+        "Missing information does not establish universal allergy.",
+        "The missing field does not remove the need for the approved verification process.",
+        "A blank entry is missing information, not a verified negative history."
+      ],
+      "lesson_title": "Medicine verification and reconciliation",
+      "source_url": "https://www.who.int/initiatives/medication-without-harm",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "pharmacology-1-05",
+      "section": "pharmacology-1",
+      "objective": "Interpret a near miss",
+      "difficulty": "Medium",
+      "stem": "An incorrect item is identified before administration in a supervised case. What is the useful safety-learning response?",
+      "options": [
+        "Hide it because no dose was given",
+        "Conclude the system can never fail",
+        "Assume the next identical event will also be caught",
+        "Follow the reporting process and examine how the error arose"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Concealment loses a learning opportunity.",
+        "One successful interception does not prove universal protection.",
+        "That is an unsupported prediction.",
+        "A prevented error can reveal system weaknesses even without resulting harm."
+      ],
+      "lesson_title": "Medicine verification and reconciliation",
+      "source_url": "https://www.who.int/initiatives/medication-without-harm",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-ethics-01",
+      "section": "nursing-ethics",
+      "objective": "Recognize confidentiality boundaries",
+      "difficulty": "Medium",
+      "stem": "A student wants to discuss a real case in an informal public chat. Which principle is most relevant?",
+      "options": [
+        "Use approved educational channels and appropriately protected information",
+        "Removing the name always guarantees anonymity",
+        "Any interesting case may be shared publicly",
+        "A private intention makes every platform appropriate"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Educational interest does not remove confidentiality obligations.",
+        "Other details can identify someone.",
+        "Interest does not authorize disclosure.",
+        "Intention does not establish the platform’s approval or privacy."
+      ],
+      "lesson_title": "Consent, confidentiality and professional boundaries",
+      "source_url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-ethics-02",
+      "section": "nursing-ethics",
+      "objective": "Distinguish choice from coercion",
+      "difficulty": "Medium",
+      "stem": "In an ethics exercise, a person is told they must agree or the student will become angry. What concern does this raise?",
+      "options": [
+        "A substitute for explaining the proposal",
+        "Pressure undermining voluntary choice",
+        "Evidence of fully voluntary consent",
+        "Proof the person understood every consequence"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Pressure cannot replace information.",
+        "Threatening a personal reaction is not a neutral consent discussion.",
+        "The described pressure argues against that conclusion.",
+        "A threat reveals nothing about understanding."
+      ],
+      "lesson_title": "Consent, confidentiality and professional boundaries",
+      "source_url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-ethics-03",
+      "section": "nursing-ethics",
+      "objective": "Respect professional limits",
+      "difficulty": "Easy",
+      "stem": "A student is asked to perform a task outside their authorized training in a classroom scenario. Which response best respects professional boundaries?",
+      "options": [
+        "Explain the limit and obtain appropriate supervision or referral",
+        "Proceed secretly to gain confidence",
+        "Claim qualifications they do not hold",
+        "Ask another untrained student to do it instead"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Recognizing limits supports accountable practice.",
+        "Secrecy does not provide competence or authorization.",
+        "Misrepresenting qualifications defeats accountability.",
+        "Transferring the task does not resolve the training gap."
+      ],
+      "lesson_title": "Consent, confidentiality and professional boundaries",
+      "source_url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-ethics-04",
+      "section": "nursing-ethics",
+      "objective": "Handle a documentation correction",
+      "difficulty": "Medium",
+      "stem": "A learner notices an incorrect statement in a simulation record. What should the correction preserve?",
+      "options": [
+        "An accurate record and the approved correction trail",
+        "The appearance that no error ever occurred",
+        "An invented explanation of events",
+        "A second person’s signature without permission"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Corrections should be accountable rather than conceal the original error.",
+        "Concealment conflicts with transparent correction.",
+        "A correction must not introduce unsupported facts.",
+        "Attribution cannot be fabricated."
+      ],
+      "lesson_title": "Consent, confidentiality and professional boundaries",
+      "source_url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "nursing-ethics-05",
+      "section": "nursing-ethics",
+      "objective": "Distinguish fairness from identical treatment",
+      "difficulty": "Hard",
+      "stem": "An educational consent explanation is adapted into a language the listener understands. Why can this support fairness rather than violate it?",
+      "options": [
+        "Fairness requires everyone to receive an incomprehensible script",
+        "Translation removes the need to check understanding",
+        "Language preference proves incapacity",
+        "Equitable access can require different communication support"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Uniformity does not ensure meaningful access.",
+        "Understanding still needs attention.",
+        "A communication need is not by itself proof of incapacity.",
+        "Identical wording is not equal understanding when language needs differ."
+      ],
+      "lesson_title": "Consent, confidentiality and professional boundaries",
+      "source_url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+      "publication_status": "review_required",
+      "independent_review_completed": false
+    },
+    {
+      "id": "reasoning-2-01",
+      "section": "reasoning-2",
+      "objective": "Compare percentage points and percent change",
+      "difficulty": "Medium",
+      "stem": "In invented class data, non-submission falls from 25% to 15%. What is the relative decrease from the initial rate?",
+      "options": [
+        "40%",
+        "10%",
+        "60%",
+        "150%"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The 10-percentage-point fall divided by the 25% baseline gives 0.40.",
+        "Ten is the percentage-point decrease, not the relative decrease.",
+        "This is the final rate as a fraction of the initial rate, not the decrease.",
+        "The comparison does not yield this value."
+      ],
+      "lesson_title": "Evidence workshop: denominators, absolute change and relative change",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "reasoning-2-02",
+      "section": "reasoning-2",
+      "objective": "Use eligible denominators",
+      "difficulty": "Medium",
+      "stem": "Of 80 eligible fictional records, 60 are complete, 10 incomplete and 10 unavailable. What is completeness among all eligible records?",
+      "options": [
+        "100%",
+        "75%",
+        "85.7%",
+        "60%"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Not every eligible record is complete.",
+        "60/80=75%; unavailable records remain in the stated all-eligible denominator.",
+        "60/70 uses available records only, answering a different question.",
+        "The count is not already a percentage of 80."
+      ],
+      "lesson_title": "Evidence workshop: denominators, absolute change and relative change",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "reasoning-2-03",
+      "section": "reasoning-2",
+      "objective": "Interpret the median",
+      "difficulty": "Easy",
+      "stem": "For the five values 2, 3, 4, 5 and 100, what is the median?",
+      "options": [
+        "4",
+        "22.8",
+        "100",
+        "2"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The middle value in the ordered list is 4.",
+        "That is the arithmetic mean, strongly affected by 100.",
+        "The maximum is not the median.",
+        "The minimum is not the median."
+      ],
+      "lesson_title": "Evidence workshop: denominators, absolute change and relative change",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "reasoning-2-04",
+      "section": "reasoning-2",
+      "objective": "Distinguish counts from rates",
+      "difficulty": "Hard",
+      "stem": "Class A doubles from 20 to 40 learners while missed submissions rise from 2 to 3. What happens to the missed-submission proportion?",
+      "options": [
+        "It falls from 10% to 7.5%",
+        "It rises because 3 exceeds 2",
+        "It stays at 10%",
+        "It becomes 50%"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The denominator grew faster than the numerator.",
+        "That compares counts rather than proportions.",
+        "Three of forty is not one tenth.",
+        "Neither period has half its learners missing submissions."
+      ],
+      "lesson_title": "Evidence workshop: denominators, absolute change and relative change",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+      "publication_status": "published",
+      "independent_review_completed": false
+    },
+    {
+      "id": "reasoning-2-05",
+      "section": "reasoning-2",
+      "objective": "Recognize undefined relative change",
+      "difficulty": "Medium",
+      "stem": "A fictional event count rises from zero to four. What is the usual percentage increase relative to the zero baseline?",
+      "options": [
+        "4%",
+        "100%",
+        "0%",
+        "Undefined using the usual formula"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Four is the absolute count increase, not a percentage of zero.",
+        "Doubling a nonzero baseline differs from starting at zero.",
+        "The count did change; zero is not the resulting percentage.",
+        "The formula divides by the baseline, which is zero; report the absolute change instead."
+      ],
+      "lesson_title": "Evidence workshop: denominators, absolute change and relative change",
+      "source_url": "https://openstax.org/books/introductory-statistics-2e/pages/1-3-frequency-frequency-tables-and-levels-of-measurement",
+      "publication_status": "published",
+      "independent_review_completed": false
+    }
+  ]
+}

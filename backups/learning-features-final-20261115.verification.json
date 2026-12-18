@@ -1,0 +1,30 @@
+{
+  "verified_at": "2026-11-15T18:12:56.694736+00:00",
+  "source": "D:\\Exam_helper\\backend\\prepvault.db",
+  "backup": "D:\\Exam_helper\\backups\\learning-features-final-20261115.db",
+  "sha256": "ae7d3b435553aefd36bc673a771344502e0aa6641c7c1a78ceeba993a4cab78f",
+  "restore_integrity": "ok",
+  "all_table_contents_match": true,
+  "tables": {
+    "academic_categories": 6,
+    "academic_reviews": 0,
+    "bookmarked_items": 24,
+    "class_challenge_participants": 26,
+    "class_challenge_rooms": 26,
+    "enrollments": 65,
+    "exam_attempts": 0,
+    "gamification_profiles": 3,
+    "learning_plans": 0,
+    "mcq_questions": 45464,
+    "mistake_notebook_items": 6,
+    "outcome_manifests": 0,
+    "payments": 65,
+    "program_tracks": 8,
+    "question_reviews": 0,
+    "student_progress": 24,
+    "study_units": 2324,
+    "subjects": 542,
+    "users": 70,
+    "verified_xp_events": 0
+  }
+}

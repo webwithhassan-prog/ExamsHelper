@@ -1,0 +1,403 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-surface-light text-slate-900 dark:bg-surface-dark dark:text-slate-100 transition-colors duration-200 antialiased font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  /* INPUT ACCESSIBILITY & ANTI-PIRACY OVERRIDE:
+     Always allow typing, text-selection, cut, and paste inside form controls */
+  input, textarea, select, [contenteditable="true"] {
+    user-select: text !important;
+    -webkit-user-select: text !important;
+    -moz-user-select: text !important;
+    -ms-user-select: text !important;
+  }
+}
+
+/* =========================================================
+   1-CLICK PRINTABLE REVISION SHEET STYLESHEET
+   Prints clean A4 summary: 5 Key Points, Master Tables,
+   Roman Urdu summary, Sticky Notes. Hides all app chrome.
+   ========================================================= */
+@media print {
+  header,
+  aside,
+  nav,
+  .no-print,
+  button,
+  input,
+  select,
+  textarea,
+  .bottom-nav,
+  footer,
+  #prepvault-watermark-grid,
+  .focus-chill-widget {
+    display: none !important;
+  }
+
+  html, body {
+    display: block !important;
+    visibility: visible !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-page-break {
+    page-break-before: always;
+    break-before: always;
+  }
+
+  .no-break {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .academic-prose {
+    font-size: 10.5pt !important;
+    line-height: 1.5 !important;
+    color: #0f172a !important;
+  }
+}
+
+/* Smooth custom scrollbars for Reader and MCQ Drawer */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Watermark backdrop grid styling */
+.watermark-pattern {
+  background-size: 280px 140px;
+}
+
+/* =========================================================
+   EDITORIAL-GRADE ACADEMIC PROSE TYPOGRAPHY (.academic-prose)
+   ========================================================= */
+.academic-prose {
+  font-size: 1.0625rem; /* 17px base */
+  line-height: 1.8;
+  letter-spacing: -0.01em;
+  color: #1E293B;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.dark .academic-prose {
+  color: #E2E8F0;
+}
+
+.academic-prose.font-compact {
+  font-size: 0.9375rem; /* 15px */
+  line-height: 1.7;
+}
+
+.academic-prose.font-comfort {
+  font-size: 1.0625rem; /* 17px */
+  line-height: 1.8;
+}
+
+.academic-prose.font-large {
+  font-size: 1.1875rem; /* 19px */
+  line-height: 1.85;
+}
+
+/* Headings */
+.academic-prose h1,
+.academic-prose h2,
+.academic-prose h3,
+.academic-prose h4 {
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  font-weight: 800;
+  color: #0F172A;
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.35;
+}
+
+.dark .academic-prose h1,
+.dark .academic-prose h2,
+.dark .academic-prose h3,
+.dark .academic-prose h4 {
+  color: #F8FAFC;
+}
+
+.academic-prose h1 {
+  font-size: 1.75rem;
+  letter-spacing: -0.02em;
+}
+
+.academic-prose h2 {
+  font-size: 1.375rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(226, 232, 240, 0.9);
+  letter-spacing: -0.015em;
+}
+
+.dark .academic-prose h2 {
+  border-bottom-color: rgba(51, 65, 85, 0.7);
+}
+
+.academic-prose h3 {
+  font-size: 1.15rem;
+  margin-top: 1.5rem;
+}
+
+.academic-prose p {
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.academic-prose strong {
+  font-weight: 700;
+  color: #0F172A;
+}
+
+.dark .academic-prose strong {
+  color: #F8FAFC;
+}
+
+/* High-yield and solved past paper tables */
+.academic-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  border: 1px solid #E2E8F0;
+}
+
+.dark .academic-prose table {
+  border-color: #334155;
+}
+
+.academic-prose th {
+  background-color: #F1F5F9;
+  color: #0F172A;
+  font-weight: 700;
+  font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #CBD5E1;
+  border-right: 1px solid #E2E8F0;
+}
+
+.academic-prose th:last-child {
+  border-right: none;
+}
+
+.dark .academic-prose th {
+  background-color: rgba(30, 41, 59, 0.9);
+  color: #F8FAFC;
+  border-bottom-color: #334155;
+  border-right-color: #334155;
+}
+
+.academic-prose td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #E2E8F0;
+  border-right: 1px solid #F1F5F9;
+}
+
+.academic-prose td:last-child {
+  border-right: none;
+}
+
+.dark .academic-prose td {
+  border-bottom-color: #1E293B;
+  border-right-color: #1E293B;
+}
+
+.academic-prose tr:nth-child(even) {
+  background-color: rgba(248, 250, 252, 0.7);
+}
+
+.dark .academic-prose tr:nth-child(even) {
+  background-color: rgba(30, 41, 59, 0.4);
+}
+
+.academic-prose tr:hover {
+  background-color: rgba(238, 242, 255, 0.4);
+}
+
+.dark .academic-prose tr:hover {
+  background-color: rgba(79, 70, 229, 0.1);
+}
+
+/* Blockquotes / High-Yield Callout Boxes */
+.academic-prose blockquote {
+  border-left: 4px solid #4F46E5;
+  background-color: rgba(238, 242, 255, 0.6);
+  padding: 1rem 1.25rem;
+  border-radius: 0 0.75rem 0.75rem 0;
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  font-weight: 500;
+  color: #312E81;
+}
+
+.dark .academic-prose blockquote {
+  background-color: rgba(49, 46, 129, 0.3);
+  color: #C7D2FE;
+  border-left-color: #6366F1;
+}
+
+/* Code Blocks and Inline Code */
+.academic-prose pre {
+  background-color: #0F172A;
+  color: #F1F5F9;
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  overflow-x: auto;
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid #1E293B;
+}
+
+.academic-prose code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.875em;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.35rem;
+  background-color: rgba(226, 232, 240, 0.75);
+  color: #0F172A;
+}
+
+.dark .academic-prose code {
+  background-color: rgba(30, 41, 59, 0.8);
+  color: #E2E8F0;
+}
+
+.academic-prose pre code {
+  padding: 0;
+  background-color: transparent;
+  color: inherit;
+}
+
+/* Lists */
+.academic-prose ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.academic-prose ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.academic-prose li {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
+}
+
+/* =========================================================
+   3D FLASHCARD & PERSPECTIVE UTILITIES
+   ========================================================= */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* =========================================================
+   LIQUID SHIMMER KEYFRAMES & PROGRESS BARS
+   ========================================================= */
+@keyframes shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+.shimmer-bar {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer-bar::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
+  animation: shimmer 2.2s infinite ease-in-out;
+}
+
+/* =========================================================
+   TACTILE CARD HOVER GLOW
+   ========================================================= */
+.card-interactive {
+  transition: all 300ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-interactive:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 25px -5px rgba(79, 70, 229, 0.1), 0 8px 10px -6px rgba(79, 70, 229, 0.1);
+  border-color: rgba(99, 102, 241, 0.45);
+}
+
+.card-interactive:active {
+  transform: scale(0.99);
+}
+
+/* =========================================================
+   SCROLLBAR UTILITIES (Zero Ugly Windows Scrollbars)
+   ========================================================= */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

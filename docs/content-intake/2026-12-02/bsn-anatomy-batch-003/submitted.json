@@ -1,0 +1,1104 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 3,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000045",
+    "next_id": "LOCAL-UHS-006__Q000071"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior turn search snippets exposed Units IV, V, and VI headings for Basic Anatomy; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S12",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Blood Vessels, Lymphatic System, Respiratory System, and Reproductive System Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Authoritative standard anatomy textbook mapped for Units IV, V, and VI foundation drafts; specific chapter/section locators were not live-opened in this turn and require verification during editorial review."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000046",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three major arteries arising directly from the aortic arch in proximal-to-distal anatomical order.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In typical human anatomy, which sequence lists the three major arteries arising directly from the superior convexity of the aortic arch in proximal-to-distal (right-to-left) order?",
+      "options": [
+        "Right subclavian artery → right common carotid artery → left brachiocephalic trunk",
+        "Brachiocephalic trunk → left common carotid artery → left subclavian artery",
+        "Left subclavian artery → left common carotid artery → brachiocephalic trunk",
+        "Right coronary artery → brachiocephalic trunk → left internal jugular artery"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "In typical anatomy, there is no left brachiocephalic artery; instead, the single brachiocephalic trunk sits on the right and bifurcates into the right common carotid and right subclavian arteries.",
+        "Moving proximally to distally along the aortic arch, the three direct branches are the brachiocephalic trunk (supplying the right head/neck and right upper limb), the left common carotid artery, and the left subclavian artery.",
+        "This reverses the proximal-to-distal branching sequence from left to right rather than right to left.",
+        "Coronary arteries branch from the ascending aorta just above the aortic valve (not the aortic arch), and the internal jugular is a vein rather than an artery."
+      ],
+      "foundation_to_review": "Aortic arch branches (right to left): brachiocephalic trunk (dividing into right common carotid + right subclavian), left common carotid artery, and left subclavian artery.",
+      "common_misconception": "Assuming the aortic arch is bilaterally symmetrical with paired right and left brachiocephalic arteries.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "systemic_arteries|aortic_arch_three_branches_order|bilateral_brachiocephalic_symmetry_myth|arch_branching",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000047",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical origin of the coronary arteries and the primary venous outflow channel of the myocardium.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Although oxygenated blood fills the left ventricular lumen during every heartbeat, the thick myocardium requires its own dedicated coronary circulation. Where do the right and left coronary arteries originate, and into which cardiac chamber does the coronary sinus empty?",
+      "options": [
+        "Originate from the descending thoracic aorta; coronary sinus empties into the left atrium",
+        "Originate from the pulmonary trunk; coronary sinus empties into the right ventricle",
+        "Originate from the brachiocephalic trunk; coronary sinus empties into the superior vena cava",
+        "Originate from the base of the ascending aorta just superior to the aortic valve; coronary sinus empties into the right atrium"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The descending thoracic aorta supplies posterior thoracic wall structures and organs distally, and draining deoxygenated myocardial venous blood into the left atrium would contaminate systemic arterial blood.",
+        "The pulmonary trunk carries deoxygenated blood toward the lungs rather than oxygenated blood to the myocardium, and venous return enters atria rather than directly into ventricles.",
+        "The brachiocephalic trunk supplies the right head, neck, and right upper limb rather than the myocardium, and the coronary sinus opens directly into the right atrium rather than into the superior vena cava.",
+        "The right and left coronary arteries arise from the aortic sinuses at the very base of the ascending aorta immediately above the aortic semilunar valve, and most cardiac veins converge into the posterior coronary sinus, which opens directly into the right atrium."
+      ],
+      "foundation_to_review": "Coronary arterial inflow begins at the root of the ascending aorta just above the aortic valve cusps; myocardial venous outflow drains predominantly via the coronary sinus into the right atrium.",
+      "common_misconception": "Assuming the myocardium absorbs enough oxygen directly from blood inside the ventricular chambers or that coronary arteries arise from the aortic arch.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "coronary_circulation|ascending_aorta_origin_coronary_sinus_right_atrium|direct_chamber_oxygenation_myth|myocardial_vessels",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000048",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three unpaired anterior visceral branches of the abdominal aorta supplying the gastrointestinal tract.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Three major unpaired midline arteries arise from the anterior surface of the abdominal aorta to supply the abdominal digestive organs. Which list names these three trunks in superior-to-inferior order?",
+      "options": [
+        "Celiac trunk → superior mesenteric artery → inferior mesenteric artery",
+        "Renal artery → celiac trunk → common iliac artery",
+        "Superior mesenteric artery → gonadal artery → celiac trunk",
+        "Common hepatic artery → splenic artery → inferior phrenic artery"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "From superior to inferior, the three unpaired anterior GI trunks of the abdominal aorta are the celiac trunk (foregut organs), superior mesenteric artery (midgut), and inferior mesenteric artery (hindgut).",
+        "Renal arteries are paired lateral branches supplying the kidneys, and common iliac arteries are the paired terminal bifurcation of the abdominal aorta rather than unpaired anterior GI trunks.",
+        "Gonadal arteries are paired lateral branches, and the celiac trunk arises superior to—not inferior to—the superior mesenteric artery.",
+        "The common hepatic and splenic arteries are secondary branches of the celiac trunk rather than direct midline aortic trunks, and inferior phrenic arteries are paired vessels supplying the diaphragm."
+      ],
+      "foundation_to_review": "Abdominal aorta branches divide into unpaired anterior visceral trunks (celiac, SMA, IMA), paired lateral visceral branches (adrenal, renal, gonadal), and terminal common iliac arteries.",
+      "common_misconception": "Grouping paired lateral renal arteries with the unpaired anterior mesenteric trunks or confusing celiac sub-branches with primary aortic origins.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "abdominal_aorta|unpaired_anterior_trunks_celiac_sma_ima|paired_renal_inclusion_error|digestive_arterial_supply",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000049",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the venous pathway of the hepatic portal system and distinguish it from direct systemic venous return.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Venous blood draining nutrient-absorbing capillaries of the small intestine does not empty directly into the inferior vena cava. Which sequential vascular route delivers this blood through the liver and onward to the right atrium?",
+      "options": [
+        "Superior mesenteric vein → inferior vena cava → hepatic artery → hepatic sinusoids → right atrium",
+        "Hepatic veins → hepatic portal vein → splenic vein → inferior vena cava → right atrium",
+        "Superior mesenteric vein → hepatic portal vein → hepatic sinusoids → hepatic veins → inferior vena cava",
+        "Celiac trunk → hepatic portal vein → central veins → pulmonary veins → right atrium"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Intestinal venous blood bypasses the inferior vena cava initially and never flows retrograde into the hepatic artery.",
+        "This reverses hepatic portal direction: the hepatic portal vein carries blood into the liver, while the hepatic veins carry processed blood out of the liver into the inferior vena cava.",
+        "Venous blood from the small intestine (via the superior mesenteric vein) joins the splenic vein to form the hepatic portal vein, passes through a second capillary bed (hepatic sinusoids) for metabolic processing and detoxification, and exits via hepatic veins into the inferior vena cava.",
+        "The celiac trunk is an arterial vessel, and pulmonary veins drain oxygenated blood from the lungs into the left atrium rather than into the right atrium."
+      ],
+      "foundation_to_review": "A portal system connects two capillary beds in series via a portal vein: GI/splenic capillaries → hepatic portal vein → hepatic sinusoids → hepatic veins → inferior vena cava.",
+      "common_misconception": "Confusing the hepatic portal vein (venous inflow to liver) with the hepatic veins (venous outflow from liver to IVC) or assuming intestinal veins empty straight into the IVC.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "hepatic_portal_system|mesenteric_portal_sinusoids_hepatic_vein_ivc|portal_vs_hepatic_vein_reversal|intestinal_venous_drainage",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000050",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the wall anatomy and luminal features of systemic muscular arteries versus companion veins.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a transverse histological cross-section containing a companion medium-sized limb artery and vein side by side, which combination of structural traits reliably identifies the vein?",
+      "options": [
+        "Thick muscular tunica media, narrow rounded patent lumen, and absence of internal valves",
+        "Thinner tunica media, wider often collapsed lumen, relatively thick tunica externa, and presence of internal semilunar valves",
+        "Single layer of endothelial cells with no tunica media or tunica externa",
+        "Thick internal elastic lamina surrounded exclusively by voluntary skeletal muscle"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "A thick muscular tunica media, smaller circular open lumen, and absence of valves are classic hallmarks of a high-pressure systemic muscular artery, not a vein.",
+        "Because systemic veins operate under much lower pressure than arteries, they have a thinner tunica media, a wider lumen that often appears flattened in fixed sections, a proportionally thicker collagenous tunica externa, and endothelial-lined valves in the limbs to prevent retrograde flow.",
+        "A wall made of only endothelium plus basement membrane describes a capillary, not a medium-sized companion vein.",
+        "Blood vessels contain involuntary smooth muscle rather than voluntary skeletal muscle, and a prominent internal elastic lamina is characteristic of muscular arteries."
+      ],
+      "foundation_to_review": "Arteries (high pressure) feature thick smooth-muscle tunica media and rounded patent lumens; veins (low pressure) feature thin tunica media, larger lumens, prominent tunica externa, and valves in the extremities.",
+      "common_misconception": "Assuming arteries and veins have identical wall thickness or thinking arteries also contain flap valves along the limbs.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "blood_vessel_structure|vein_thin_media_wide_lumen_valves|artery_vein_wall_inversion|companion_vessel_cross_section",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000051",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the superficial venous anatomy of the anterior cubital fossa relevant to foundational venipuncture landmarks.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When learning superficial upper-limb venous landmarks on an anatomical model of the anterior elbow (cubital fossa), which superficial vein typically runs obliquely across the fossa to connect the lateral cephalic vein with the medial basilic vein?",
+      "options": [
+        "Median cubital vein",
+        "Deep brachial vein",
+        "Great saphenous vein",
+        "External jugular vein"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The median cubital vein bridges the lateral cephalic vein and the medial basilic vein across the superficial fascia of the anterior cubital fossa, making it a primary anatomical landmark taught before peripheral blood-sampling skills.",
+        "Brachial veins are paired deep veins traveling alongside the brachial artery deep to the bicipital aponeurosis, not the superficial bridging vein of the cubital fossa.",
+        "The great saphenous vein is the longest superficial vein of the lower limb (medial leg and thigh), not the upper limb.",
+        "The external jugular vein is a superficial vein descending across the lateral neck, not the anterior elbow."
+      ],
+      "foundation_to_review": "Superficial upper-limb venous pattern: cephalic vein (lateral) and basilic vein (medial) linked across the anterior cubital fossa by the median cubital vein.",
+      "common_misconception": "Confusing the superficial median cubital vein with the deep brachial artery/veins or swapping the medial basilic and lateral cephalic positions.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "upper_limb_veins|median_cubital_connects_cephalic_basilic|deep_brachial_confusion|cubital_fossa_landmark",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000052",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the asymmetric body drainage territories and venous entry sites of the right lymphatic duct and thoracic duct.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Lymphatic drainage back into the bloodstream is anatomically asymmetric. Which body regions drain into the right lymphatic duct, and where does the much larger thoracic duct empty lymph into the venous circulation?",
+      "options": [
+        "Right lymphatic duct drains the entire right half of the body including the right leg; thoracic duct empties into the right subclavian artery",
+        "Right lymphatic duct drains both lower limbs via the cisterna chyli; thoracic duct empties into the inferior vena cava",
+        "Right lymphatic duct drains the left upper limb and left thorax; thoracic duct empties into the left femoral vein",
+        "Right lymphatic duct drains only the right head/neck, right upper limb, and right thorax; thoracic duct empties at the junction of the left internal jugular and left subclavian veins"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The right lower limb does NOT drain into the right lymphatic duct (both lower limbs drain into the thoracic duct), and lymphatic ducts empty into low-pressure veins rather than high-pressure arteries.",
+        "The cisterna chyli is the inferior sac-like origin of the thoracic duct (not the right lymphatic duct), and the thoracic duct ascends to the neck rather than emptying into the inferior vena cava.",
+        "This swaps the right and left upper-body drainage sides and misplaces venous return into the lower-limb femoral vein.",
+        "The right lymphatic duct drains only the right upper quadrant of the body (right side of head/neck, right arm, right thorax) into the right venous angle, whereas the thoracic duct collects lymph from both lower limbs, abdomen/pelvis, and the left upper body and empties at the junction of the left internal jugular and left subclavian veins."
+      ],
+      "foundation_to_review": "Lymphatic drainage is asymmetric: right lymphatic duct = right upper quadrant only (~25%); thoracic duct (starting at cisterna chyli) = everything inferior to diaphragm + left upper quadrant (~75%), emptying at the left venous angle.",
+      "common_misconception": "Assuming the right lymphatic duct drains the entire right half of the body symmetrically with the thoracic duct draining the left half.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "lymphatic_ducts|right_quadrant_vs_thoracic_duct_asymmetry|symmetric_left_right_lymph_myth|venous_angle_return",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000053",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish primary lymphoid organs (lymphocyte maturation) from secondary lymphoid organs (antigen encounter).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Lymphoid organs are divided into primary organs where lymphocytes originate and mature into immunocompetent cells, and secondary organs where mature lymphocytes encounter antigens. Which pair represents the two primary lymphoid organs?",
+      "options": [
+        "Spleen and axillary lymph nodes",
+        "Palatine tonsils and Peyer patches",
+        "Red bone marrow and thymus",
+        "Liver and vermiform appendix"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The spleen and lymph nodes are encapsulated secondary lymphoid organs where mature lymphocytes monitor blood and lymph for antigens.",
+        "Tonsils and Peyer patches are unencapsulated mucosa-associated lymphoid tissue (MALT), classified as secondary lymphoid structures.",
+        "Both B and T lymphocytes arise from hematopoietic stem cells in red bone marrow; B cells complete maturation in red bone marrow while T-cell precursors migrate to the thymus to mature, making red bone marrow and thymus the two primary lymphoid organs.",
+        "The adult liver is a metabolic/digestive organ (hematopoietic mainly in fetal life) and the appendix contains secondary mucosa-associated lymphoid follicles."
+      ],
+      "foundation_to_review": "Primary lymphoid organs = red bone marrow (B-cell maturation) + thymus (T-cell maturation). Secondary lymphoid organs = lymph nodes, spleen, tonsils, and MALT.",
+      "common_misconception": "Classifying the spleen or lymph nodes as primary lymphoid organs because they are large or clinically prominent during infections.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lymphoid_organs|primary_bone_marrow_thymus_vs_secondary|spleen_primary_organ_error|lymphocyte_maturation_sites",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000054",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the structural basis of lymph filtration through a lymph node and contrast lymph nodes with the spleen.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "How does the vessel architecture of a typical lymph node slow lymph flow to enhance immune surveillance, and what fluid does the spleen filter in contrast to lymph nodes?",
+      "options": [
+        "A single afferent vessel enters the hilum and branches into many efferent vessels; the spleen filters lymph",
+        "Multiple afferent lymphatic vessels enter the convex surface while fewer efferent vessels exit at the hilum; the spleen filters blood",
+        "Lymph enters via muscular arteries and exits via pulmonary veins; the spleen filters cerebrospinal fluid",
+        "Lymph flows bidirectionally through valveless sinuses; the spleen filters interstitial tissue fluid directly from the skin"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This reverses both vessel count and entry site: having fewer exits than entries—not more exits—creates the bottleneck that slows flow, and the spleen filters circulating blood rather than lymph.",
+        "Having multiple afferent lymphatic vessels entering the convex capsule and only one or two efferent vessels exiting the indented hilum slows lymph flow through internal sinuses so macrophages and lymphocytes can clear pathogens; unlike lymph nodes, the spleen lacks afferent lymphatics and filters blood.",
+        "Lymphatic vessels are distinct from systemic arteries and pulmonary veins, and the spleen does not filter cerebrospinal fluid.",
+        "Internal lymphatic valves keep flow unidirectional through a lymph node, and the spleen filters systemic blood via the splenic artery rather than draining skin interstitial fluid directly."
+      ],
+      "foundation_to_review": "Lymph nodes filter lymph (multiple afferent vessels in at convex border → slowed flow through sinuses → fewer efferent vessels out at hilum); the spleen filters blood (white pulp for immune surveillance, red pulp for removing aged RBCs).",
+      "common_misconception": "Assuming the spleen filters lymph like a giant lymph node or thinking lymph enters a lymph node at the hilum.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lymph_node_spleen|afferent_outnumber_efferent_spleen_filters_blood|spleen_filters_lymph_myth|node_architecture",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000055",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the anatomical role of the nasal conchae and meatuses in conditioning inspired air.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three curved scroll-like bony shelves (superior, middle, and inferior nasal conchae) project medially from the lateral walls of each nasal cavity. What is the primary functional effect of these conchae and the underlying meatuses during quiet nasal inhalation?",
+      "options": [
+        "Increasing mucosal surface area and creating turbulent airflow to warm, humidify, and trap inhaled particulates against mucus",
+        "Creating a smooth, wide laminar tube that accelerates cold dry air straight into the alveoli without contact",
+        "Serving as the primary gas-exchange barrier where oxygen diffuses directly into facial veins",
+        "Vibrating rapidly during expiration to produce speech pitch independent of the larynx"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "By swirling inspired air across richly vascularized, mucus-coated epithelium, the conchae and meatuses maximize contact time to warm and humidify air while deflecting dust and microbes into the mucus blanket.",
+        "Conchae intentionally disrupt smooth laminar flow into gentle eddies rather than bypassing mucosal conditioning.",
+        "The nasal cavity belongs strictly to the conducting zone; external gas exchange occurs across the thin respiratory membrane in the alveoli.",
+        "Voice phonation occurs via vibration of the true vocal folds inside the larynx, although nasal passages contribute to resonance."
+      ],
+      "foundation_to_review": "Nasal conchae (superior and middle from the ethmoid bone; inferior as a separate facial bone) expand vascular mucosal surface area and create turbulence to warm, moisten, and clean inspired air.",
+      "common_misconception": "Thinking nasal conchae are obstructions that impair breathing rather than aerodynamic air-conditioning baffles.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "upper_respiratory_anatomy|nasal_conchae_turbulence_air_conditioning|laminar_acceleration_error|lateral_nasal_wall",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000056",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the four skull bones containing paired paranasal sinuses and their drainage communication with the nasal cavity.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Paranasal sinuses are air-filled cavities lined by respiratory mucosa that lighten the skull, add resonance to the voice, and drain mucus into the nasal cavity. Which four skull bones house the paired paranasal sinuses?",
+      "options": [
+        "Frontal, temporal, parietal, and occipital bones",
+        "Mandible, zygomatic, nasal, and palatine bones",
+        "Frontal, ethmoid, sphenoid, and maxillary bones",
+        "Maxillary, occipital, temporal, and vomer bones"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Parietal and occipital bones do not contain paranasal sinuses, and mastoid air cells inside the temporal bone communicate with the middle ear cavity rather than forming a paranasal sinus.",
+        "The mandible, zygomatic, nasal, and palatine bones do not house the four paired paranasal sinuses.",
+        "The four paired paranasal sinuses are named for the bones that enclose them—frontal, ethmoid (air cells), sphenoid, and maxillary (the largest)—and all communicate with the nasal cavity.",
+        "The occipital bone, temporal bone, and vomer (posterior nasal septum) do not house paranasal sinuses."
+      ],
+      "foundation_to_review": "The four paired paranasal sinuses reside in the frontal, ethmoid, sphenoid, and maxillary bones, all opening into the nasal cavity.",
+      "common_misconception": "Including the temporal bone's mastoid air cells or the mandible among the paranasal sinuses.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "paranasal_sinuses|frontal_ethmoid_sphenoid_maxillary_bones|mastoid_temporal_inclusion_error|skull_air_cavities",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000057",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate the nasopharynx from the oropharynx and laryngopharynx by function, openings, and epithelial lining.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "How does the nasopharynx differ structurally and functionally from the inferiorly located oropharynx and laryngopharynx?",
+      "options": [
+        "The nasopharynx conducts both swallowed food and air and is lined by thick stratified squamous epithelium",
+        "The nasopharynx contains the true vocal folds and is surrounded by the cricoid cartilage",
+        "The nasopharynx opens directly into the esophagus and houses the lingual tonsil",
+        "The nasopharynx conducts air only, is lined by pseudostratified ciliated columnar epithelium, and receives the openings of the auditory (Eustachian) tubes"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Conducting both food and air across abrasion-resistant stratified squamous epithelium describes the oropharynx and laryngopharynx, not the nasopharynx.",
+        "The vocal folds and cricoid cartilage belong to the larynx rather than the superiorly placed nasopharynx.",
+        "The laryngopharynx—not the nasopharynx—opens directly into the esophagus, and the lingual tonsil sits at the base of the tongue in the oropharynx.",
+        "Because the soft palate elevates to seal it off during swallowing, the nasopharynx acts purely as an airway; it retains respiratory pseudostratified ciliated columnar epithelium and houses the pharyngeal tonsil and auditory tube openings."
+      ],
+      "foundation_to_review": "Nasopharynx = airway only (respiratory epithelium, auditory tubes, pharyngeal tonsil); oropharynx and laryngopharynx = shared air/food conduits (protective nonkeratinized stratified squamous epithelium).",
+      "common_misconception": "Assuming all three subdivisions of the pharynx carry food and share the same epithelial lining.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pharynx_subdivisions|nasopharynx_air_only_auditory_tubes|uniform_pharyngeal_epithelium_myth|pharynx_comparison",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000058",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the major laryngeal cartilages by complete-ring architecture and cartilage tissue subtype.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Among the cartilages forming the skeleton of the larynx, which cartilage forms the ONLY complete 360-degree ring encircling the airway, and which unpaired cartilage is composed of flexible elastic cartilage to fold over the glottis during swallowing?",
+      "options": [
+        "Thyroid cartilage forms the complete ring; cricoid cartilage is elastic cartilage",
+        "Cricoid cartilage forms the complete ring; epiglottis is elastic cartilage",
+        "Epiglottis forms the complete ring; arytenoid cartilage is elastic cartilage",
+        "Arytenoid cartilage forms the complete ring; thyroid cartilage is elastic cartilage"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The large shield-shaped thyroid cartilage is open posteriorly (not a complete ring), and the cricoid cartilage is made of hyaline cartilage rather than elastic cartilage.",
+        "The signet-ring-shaped cricoid cartilage (hyaline) sits immediately inferior to the thyroid cartilage as the sole complete circumferential ring of the airway, while the leaf-shaped epiglottis is made of elastic cartilage that deflects over the laryngeal inlet during swallowing and springs back open.",
+        "The epiglottis is a flexible flap rather than a circumferential ring, and the paired arytenoid cartilages anchor the posterior vocal folds.",
+        "Arytenoid cartilages are small paired pyramidal cartilages sitting atop the posterior cricoid lamina, and the thyroid cartilage is hyaline cartilage."
+      ],
+      "foundation_to_review": "Unpaired laryngeal cartilages: thyroid (largest shield, hyaline), cricoid (only complete ring, hyaline), and epiglottis (flexible protective flap, elastic cartilage).",
+      "common_misconception": "Assuming the prominent thyroid cartilage encircles the neck completely or that all laryngeal cartilages are hyaline.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "laryngeal_cartilages|cricoid_complete_ring_epiglottis_elastic|thyroid_complete_ring_myth|larynx_framework",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000059",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the functional advantage of the open posterior gap and trachealis muscle in tracheal C-shaped cartilage rings.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "The trachea is reinforced by 16 to 20 C-shaped hyaline cartilage rings whose open ends face posteriorly and are bridged by the smooth trachealis muscle. Why is this posterior gap anatomically advantageous?",
+      "options": [
+        "It allows the posterior sternum to press directly against the tracheal lumen during inspiration",
+        "It permits direct diffusion of inhaled oxygen from the trachea into the spinal cord",
+        "It allows the immediately posterior esophagus to expand anteriorly when a food bolus is swallowed while maintaining anterior-lateral airway patency",
+        "It enables the trachea to collapse completely shut between every resting breath"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The sternum lies anterior to the trachea, not posterior to it.",
+        "The trachea is a conducting airway lined by thick respiratory mucosa and does not exchange oxygen directly with the spinal cord.",
+        "The rigid anterior and lateral hyaline C-rings prevent tracheal collapse during negative inspiratory pressure, while the flexible posterior trachealis wall accommodates anterior bulging of the adjacent esophagus during swallowing (and can constrict during coughing to accelerate airflow).",
+        "Complete collapse between breaths would obstruct ventilation; the hyaline C-rings specifically prevent airway collapse."
+      ],
+      "foundation_to_review": "Tracheal C-rings (open posteriorly, bridged by trachealis smooth muscle) balance two needs: rigid airway patency and posterior room for the esophagus to expand during swallowing.",
+      "common_misconception": "Assuming tracheal rings are closed 360-degree circles like the cricoid cartilage or placing the open gap anteriorly.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "tracheal_anatomy|c_rings_posterior_trachealis_esophagus_expansion|closed_tracheal_rings_myth|trachea_esophagus_relation",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000060",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Relate the anatomical asymmetry of the right and left main bronchi at the carina to aspirated foreign-body pathways.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "At the internal ridge called the carina, the trachea bifurcates into the right and left main (primary) bronchi. Why does an accidentally aspirated small object more commonly lodge in the right main bronchus than in the left?",
+      "options": [
+        "The right main bronchus is wider, shorter, and descends at a steeper, more vertical angle than the left main bronchus",
+        "The left main bronchus is sealed by a muscular sphincter during swallowing",
+        "The right main bronchus has no cartilage support, allowing objects to widen it effortlessly",
+        "The carina directs all inspired air exclusively into the right lung before crossing into the left lung"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Because the heart and aortic arch displace the left main bronchus more horizontally, the right main bronchus is wider, shorter, and more vertically aligned with the trachea—creating a straighter path for aspirated material.",
+        "Neither main bronchus possesses a swallowing sphincter; protection against aspiration occurs superiorly at the epiglottis and vocal folds of the larynx.",
+        "Both right and left main bronchi are supported by hyaline cartilage rings/plates to remain patent.",
+        "The carina splits inspired air bilaterally into both lungs simultaneously; air does not cross from the right lung into the left lung."
+      ],
+      "foundation_to_review": "At the carina (~sternal angle), the right main bronchus is wider, shorter, and more vertical than the left, predisposing the right bronchial tree to aspirated objects.",
+      "common_misconception": "Assuming the right and left main bronchi branch symmetrically at identical angles or attributing aspiration bias to lung lobe count alone.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "bronchial_bifurcation|right_main_bronchus_wider_shorter_vertical|symmetric_bronchi_assumption|aspiration_anatomy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000061",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the pulmonary circulation (gas exchange) from the bronchial arterial supply (lung tissue nutrition).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The lungs receive a dual arterial blood supply. Which vessels deliver systemic oxygenated blood specifically to nourish the conducting bronchial walls, lung stroma, and visceral pleura rather than participating primarily in alveolar gas exchange?",
+      "options": [
+        "Pulmonary arteries arising from the right ventricle",
+        "Pulmonary veins draining into the left atrium",
+        "Internal jugular veins descending through the mediastinum",
+        "Bronchial arteries branching from the descending thoracic aorta"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Pulmonary arteries carry low-oxygen venous blood from the right ventricle to alveolar capillaries specifically for external gas exchange, not systemic oxygen delivery to airway tissue.",
+        "Pulmonary veins carry newly oxygenated blood away from the alveoli back to the left atrium rather than serving as the systemic arterial supply to the bronchial tree.",
+        "Internal jugular veins drain deoxygenated venous blood from the head and neck into the brachiocephalic veins and do not supply the lungs.",
+        "Bronchial arteries are systemic branches arising from the thoracic aorta that deliver oxygen and nutrients to the living cells of the bronchi, pulmonary connective tissue, and visceral pleura."
+      ],
+      "foundation_to_review": "Dual lung blood supply: pulmonary circulation (right ventricle → alveolar capillaries → left atrium) performs gas exchange; bronchial circulation (bronchial arteries from thoracic aorta) nourishes lung parenchyma and airway walls.",
+      "common_misconception": "Assuming pulmonary arteries nourish the cells of the lungs or forgetting that the lungs require systemic arterial blood from the aorta.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pulmonary_blood_supply|bronchial_arteries_nourish_lung_tissue|pulmonary_artery_nourishment_myth|dual_lung_circulation",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000062",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical roles of the dartos and cremaster muscles in maintaining scrotal temperature for spermatogenesis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Viable sperm production requires the testes to remain roughly 2 to 3 degrees Celsius cooler than core abdominal temperature. Which two muscles regulate testicular position and scrotal surface area in response to ambient temperature changes?",
+      "options": [
+        "Detrusor smooth muscle and external urethral sphincter",
+        "Dartos smooth muscle (wrinkling scrotal skin) and cremaster skeletal muscle (elevating the testes)",
+        "Rectus abdominis and external intercostal muscles",
+        "Internal anal sphincter and bulbospongiosus smooth muscle"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The detrusor muscle and external urethral sphincter control urinary bladder emptying and continence rather than scrotal thermoregulation.",
+        "In cold conditions, contraction of the subcutaneous dartos smooth muscle wrinkles the scrotal skin to reduce heat loss, while contraction of the cremaster skeletal muscle elevates the testes closer to the warm pelvic floor; both relax in warm conditions.",
+        "Rectus abdominis and external intercostals act on the trunk and rib cage during posture and breathing, not on testicular elevation.",
+        "The internal anal sphincter regulates defecation, and the bulbospongiosus is a perineal skeletal (not smooth) muscle involved in ejaculation and voiding completion."
+      ],
+      "foundation_to_review": "Scrotal thermoregulation pairs subcutaneous dartos smooth muscle (skin wrinkling/surface area) with cremaster skeletal muscle (elevating/lowering the testes relative to the body wall).",
+      "common_misconception": "Assuming the testes sit outside the abdomen solely for space reasons or confusing the smooth dartos muscle with the skeletal cremaster muscle.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "male_reproductive_scrotum|dartos_cremaster_thermoregulation|muscle_type_function_confusion|testicular_temperature",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000063",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the complete sequential ductal pathway of sperm from production in the testis to exit via the urethra.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Trace mature sperm from their site of initial synthesis inside the testis to their passage out of the body during ejaculation. Which sequence orders the major anatomical ducts accurately?",
+      "options": [
+        "Epididymis → seminiferous tubules → ejaculatory duct → ductus deferens → urethra",
+        "Seminiferous tubules → ureter → ductus deferens → epididymis → urethra",
+        "Seminiferous tubules → epididymis → ductus (vas) deferens → ejaculatory duct → urethra",
+        "Seminal vesicles → epididymis → seminiferous tubules → ductus deferens → urethra"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Sperm are synthesized inside the seminiferous tubules first and then move to the epididymis for maturation and storage, not the reverse; likewise, the ductus deferens precedes the ejaculatory duct.",
+        "The ureter is strictly a urinary duct transporting urine from the kidney to the bladder and never carries sperm.",
+        "Sperm form in the seminiferous tubules (passing through rete testis and efferent ductules), mature and are stored in the epididymis, ascend via the ductus (vas) deferens, enter the ejaculatory duct inside the prostate, and exit through the urethra.",
+        "Seminal vesicles are accessory glands that secrete fluid into the ejaculatory duct; they do not produce or store sperm."
+      ],
+      "foundation_to_review": "Male sperm pathway: seminiferous tubules → (rete testis/efferent ductules) → epididymis → ductus deferens → ejaculatory duct → prostatic/membranous/spongy urethra.",
+      "common_misconception": "Believing the seminal vesicles store sperm (due to the word 'vesicle') or placing the epididymis after the ductus deferens.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "male_reproductive_ducts|seminiferous_epididymis_deferens_ejaculatory_urethra|seminal_vesicle_sperm_storage_myth|sperm_pathway_order",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000064",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical structures enclosed within the spermatic cord traversing the inguinal canal.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Each testis is suspended in the scrotum by a spermatic cord that traverses the inguinal canal through the anterior abdominal wall. Which list contains ONLY structures normally enclosed within the spermatic cord?",
+      "options": [
+        "Ureter, internal iliac artery, and ejaculatory duct",
+        "Prostatic urethra, seminal vesicle duct, and bulbourethral gland",
+        "Epididymis, scrotal septum, and external urethral sphincter",
+        "Ductus (vas) deferens, testicular artery, pampiniform venous plexus, autonomic nerves, and lymphatics"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The ureter travels retroperitoneally into the posterior bladder, the internal iliac artery remains within the pelvis, and the ejaculatory duct lies inside the prostate; none enter the inguinal canal.",
+        "The prostatic urethra, seminal vesicle ducts, and bulbourethral glands lie deep within the pelvic floor and perineum rather than in the spermatic cord.",
+        "The epididymis sits on the posterior border of the testis inside the scrotum rather than ascending inside the cord, and the external urethral sphincter surrounds the membranous urethra.",
+        "The spermatic cord bundles the ductus deferens with its supporting neurovascular supply—the testicular artery, heat-exchanging pampiniform venous plexus, lymphatics, and nerves—wrapped in fascial layers and cremaster fibers."
+      ],
+      "foundation_to_review": "The spermatic cord transmits the ductus deferens, testicular artery, pampiniform venous plexus (countercurrent cooling), lymphatics, and nerves through the inguinal canal.",
+      "common_misconception": "Confusing the ductus deferens with the ureter or placing pelvic glands inside the spermatic cord.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "spermatic_cord|deferens_testicular_artery_pampiniform_plexus|ureter_in_spermatic_cord_error|inguinal_canal_contents",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000065",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Locate the three male accessory reproductive glands relative to the urinary bladder and urethra.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Which anatomical relationship accurately matches each male accessory reproductive gland with its pelvic position?",
+      "options": [
+        "Seminal vesicles: posterior to the bladder base; prostate: inferior to the bladder encircling the proximal urethra; bulbourethral glands: inferior to the prostate flanking the membranous urethra",
+        "Seminal vesicles: inside the scrotum; prostate: superior to the bladder dome; bulbourethral glands: attached to the kidneys",
+        "Prostate: paired glands lateral to the testes; seminal vesicles: single midline gland encircling the bladder neck; bulbourethral glands: posterior to the rectum",
+        "Bulbourethral glands: superior to the bladder base; prostate: posterior to the rectum; seminal vesicles: encircling the spongy penile urethra"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The paired seminal vesicles sit on the posterior surface of the bladder base (joining the vas deferens), the single chestnut-sized prostate sits immediately beneath the bladder neck encircling the prostatic urethra (anterior to the rectum), and the small paired bulbourethral (Cowper) glands lie inferior to the prostate near the membranous urethra.",
+        "None of the accessory glands sit inside the scrotum or on the kidneys, and the prostate lies inferior—not superior—to the urinary bladder.",
+        "This swaps gland multiplicity and position: the prostate is a single midline gland below the bladder, whereas the seminal vesicles are paired.",
+        "The prostate lies anterior (not posterior) to the rectum, and the bulbourethral glands lie inferior to the prostate rather than superior to the bladder."
+      ],
+      "foundation_to_review": "Male accessory glands (superior to inferior): paired seminal vesicles (posterior bladder) → single prostate (inferior to bladder, anterior to rectum, surrounding prostatic urethra) → paired bulbourethral glands (inferior to prostate).",
+      "common_misconception": "Placing the prostate superior to the bladder or thinking the seminal vesicles lie inside the scrotum.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "male_accessory_glands|seminal_vesicles_prostate_bulbourethral_positions|prostate_superior_to_bladder_error|pelvic_gland_topography",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000066",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical segments of the uterine (fallopian) tube, its non-fused relation to the ovary, and the usual site of fertilization.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When tracing an ovulated secondary oocyte from the ovarian surface toward the uterine cavity, which anatomical description of the uterine (fallopian) tube is accurate?",
+      "options": [
+        "The tube fuses directly into the ovarian cortex at the isthmus, and fertilization normally occurs in the cervix",
+        "Finger-like fimbriae on the funnel-shaped infundibulum sweep the oocyte into the tube, and fertilization typically occurs in the widened ampulla",
+        "The narrow intramural segment hangs freely over the ovary, and fertilization normally occurs inside the ovarian follicle",
+        "Smooth peritoneal cords push the oocyte directly through the uterine fundus without passing through a lumen"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The uterine tube is NOT directly fused to the ovary (it opens into the peritoneal cavity), the isthmus is the narrow medial portion near the uterus, and fertilization does not normally occur in the cervix.",
+        "At the lateral end, ciliated fimbriae on the funnel-shaped infundibulum drape over the ovary to sweep the released oocyte into the tubal lumen; the oocyte then enters the longest, widest segment—the ampulla—which is the typical anatomical site of fertilization.",
+        "The intramural (uterine) segment is the most medial part piercing the uterine wall, not the lateral end overhanging the ovary.",
+        "The oocyte travels inside the hollow ciliated lumen of the uterine tube (infundibulum → ampulla → isthmus → intramural segment) into the uterine cavity."
+      ],
+      "foundation_to_review": "Uterine tube segments from lateral to medial: infundibulum (with fimbriae, open near ovary) → ampulla (typical fertilization site) → isthmus → intramural segment entering uterus.",
+      "common_misconception": "Picturing the fallopian tube as solidly sealed onto the ovary or believing fertilization normally occurs inside the uterine cavity.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "female_uterine_tube|fimbriae_infundibulum_ampulla_fertilization|tube_fused_to_ovary_myth|oocyte_transport_segments",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000067",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three histological wall layers of the uterus and distinguish the functionalis from the basalis layer of the endometrium.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The wall of the uterus comprises three distinct anatomical layers. Which description correctly matches the thick muscular middle layer and the specific inner mucosal sublayer shed during menstruation?",
+      "options": [
+        "Perimetrium (middle muscular layer); stratum basalis of the endometrium (shed monthly)",
+        "Endometrium (middle muscular layer); perimetrium (shed monthly)",
+        "Myometrium (middle smooth muscle layer); stratum functionalis of the endometrium (shed monthly and regenerated from the deeper stratum basalis)",
+        "Myometrium (outermost serous layer); stratum basalis of the myometrium (shed monthly)"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The perimetrium is the thin outer serous covering (visceral peritoneum), not the muscular layer, and the deeper stratum basalis remains intact to regenerate a new lining after menstruation.",
+        "The endometrium is the innermost mucosal lining rather than the muscular wall, and the outer perimetrium is never shed during menstruation.",
+        "From outer to inner, the uterine wall consists of perimetrium (serosa), myometrium (thick smooth muscle responsible for labor contractions), and endometrium (mucosa); the superficial endometrial stratum functionalis sheds cyclically while the permanent stratum basalis regenerates it.",
+        "The myometrium is the thick middle smooth muscle layer rather than the outer serosa, and the myometrium does not have a shed stratum basalis."
+      ],
+      "foundation_to_review": "Uterine wall (outer to inner): perimetrium (serosa) → myometrium (smooth muscle) → endometrium (stratum basalis + cyclically shed stratum functionalis).",
+      "common_misconception": "Thinking the entire endometrium (including stratum basalis) sheds during menstruation or swapping perimetrium and endometrium.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "uterine_wall_layers|myometrium_smooth_muscle_endometrium_functionalis|entire_endometrium_shed_myth|uterus_histology_layers",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000068",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the pelvic anatomical relations of the uterus and locate the rectouterine pouch (pouch of Douglas).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In a sagittal section of the female pelvis, the uterus typically rests in an anteverted, anteflexed position. Which two organs lie directly anterior/inferior and directly posterior to the uterus, and what is the deep peritoneal recess located posterior to the uterus?",
+      "options": [
+        "Urinary bladder lies anterior/inferior and rectum lies posterior; the posterior peritoneal recess is the rectouterine pouch (pouch of Douglas)",
+        "Rectum lies anterior/inferior and urinary bladder lies posterior; the posterior peritoneal recess is the vesicouterine pouch",
+        "Sigmoid colon lies anterior to the pubic symphysis and urethra lies posterior to the rectum; the recess is the renal sinus",
+        "Vagina lies superior to the uterine fundus and urinary bladder lies posterior to the sacrum; the recess is the pleural cavity"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "In the female pelvis, the urinary bladder sits anteriorly behind the pubic symphysis beneath the anteverted uterine body, while the rectum sits posteriorly; peritoneum reflecting from the posterior uterus and upper vagina onto the anterior rectum forms the deep rectouterine pouch (pouch of Douglas), the lowest point of the peritoneal cavity.",
+        "This reverses anterior and posterior pelvic organs; the shallower vesicouterine pouch lies anteriorly between the bladder and uterus, not posteriorly.",
+        "The urinary bladder—not the sigmoid colon—lies immediately behind the pubic symphysis, and the renal sinus is inside the kidney.",
+        "The vagina extends inferiorly from the cervix rather than superiorly above the fundus, and the pleural cavity is in the thorax."
+      ],
+      "foundation_to_review": "Female midsagittal pelvic order (anterior to posterior): pubic symphysis → urinary bladder → uterus/vagina → rectouterine pouch (pouch of Douglas) → rectum → sacrum.",
+      "common_misconception": "Confusing the anterior vesicouterine pouch with the deeper posterior rectouterine pouch (pouch of Douglas).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "female_pelvis_relations|bladder_anterior_rectum_posterior_rectouterine_pouch|vesicouterine_vs_rectouterine_swap|sagittal_pelvic_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000069",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the anatomical attachments and neurovascular role of the major uterine and ovarian ligaments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Several peritoneal folds and fibrous ligaments stabilize the uterus and ovaries within the pelvic cavity. Which ligament anchors the ovary laterally to the pelvic wall and transmits the ovarian artery and vein directly to the ovary?",
+      "options": [
+        "Round ligament of the uterus",
+        "Ovarian (utero-ovarian) ligament",
+        "Uterosacral ligament",
+        "Suspensory ligament of the ovary"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The round ligament extends from the lateral uterine horn anteriorly through the inguinal canal to terminate in the labia majora, helping maintain uterine anteversion rather than carrying the main ovarian vessels.",
+        "The ovarian (utero-ovarian) ligament anchors the medial pole of the ovary to the lateral wall of the uterus near the tubal junction; it does not attach the ovary to the lateral pelvic wall or carry the primary ovarian artery from the abdominal aorta.",
+        "Uterosacral ligaments anchor the cervix posteriorly to the sacrum and do not suspend the ovaries or carry ovarian vessels.",
+        "The suspensory (infundibulopelvic) ligament is a peritoneal fold extending from the lateral pelvic wall to the ovary that specifically houses the ovarian artery, ovarian vein, nerves, and lymphatics."
+      ],
+      "foundation_to_review": "Key female pelvic ligaments: broad ligament (peritoneal drape), suspensory ligament of ovary (lateral pelvic wall to ovary; carries ovarian vessels), ovarian ligament (medial ovary to uterus), round ligament (uterus through inguinal canal to labia majora), and cardinal/uterosacral ligaments (cervical support).",
+      "common_misconception": "Confusing the medial ovarian ligament (ovary-to-uterus) with the lateral suspensory ligament of the ovary (pelvic wall-to-ovary, containing ovarian vessels).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "female_pelvic_ligaments|suspensory_ligament_carries_ovarian_vessels|ovarian_vs_suspensory_ligament_confusion|uterine_ovarian_supports",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000070",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical boundaries, midline anterior-to-posterior landmarks, and lubricating glands of the female vestibule.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When reviewing surface anatomy of the female external genitalia (vulva) prior to clinical skills training, which statement accurately describes the boundaries and glandular openings of the vestibule?",
+      "options": [
+        "The vestibule is enclosed by the labia majora directly, and the uterine cervix opens anteriorly to the clitoris",
+        "The vestibule lies posterior to the anus and receives secretions from the paired seminal vesicles",
+        "The vestibule is the recessed space bounded laterally by the labia minora, housing the external urethral orifice anterior to the vaginal orifice, with greater vestibular (Bartholin) glands opening posterolaterally",
+        "The vestibule contains a single shared urogenital opening through which both urine and menstrual blood exit"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The vestibule is directly framed by the inner labia minora (with labia majora lying more laterally), and the cervix sits internally at the superior end of the vagina rather than anterior to the clitoris.",
+        "The vestibule sits anterior—not posterior—to the perineal body and anus, and seminal vesicles are exclusively male accessory glands.",
+        "Bounded laterally by the hairless labia minora, the vestibule contains distinct midline openings from anterior to posterior—clitoris at the anterior junction, external urethral orifice, and vaginal orifice—along with ducts of the mucus-secreting greater vestibular (Bartholin) glands opening posterolateral to the vaginal orifice.",
+        "Unlike the male spongy urethra, the female urinary and reproductive tracts remain completely separate externally, opening through two distinct orifices within the vestibule."
+      ],
+      "foundation_to_review": "Female vestibule (bounded by labia minora): anterior-to-posterior midline structures are clitoris → external urethral orifice → vaginal orifice, lubricated by greater vestibular (Bartholin) glands opening posterolaterally.",
+      "common_misconception": "Confusing labia majora and labia minora as direct boundaries of the vestibule or assuming females share a single external urogenital orifice.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S12"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "female_external_genitalia|vestibule_labia_minora_bartholin_glands|shared_female_urogenital_orifice_myth|vulvar_surface_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 70,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000071",
+    "remaining_outcomes": [
+      "Unit VII: Gross anatomy of endocrine glands (pituitary, pineal, thyroid, parathyroid, adrenal glands, endocrine pancreas)",
+      "Unit VIII: Gross anatomy of central/peripheral nervous system (cerebrum, cerebellum, brainstem, meninges, ventricles/CSF, spinal cord, cranial/spinal nerves) and sensory organs (eye, ear)",
+      "Unit IX: Cell ultrastructure, glandular epithelia, loose/dense/adipose/blood connective tissue histology",
+      "Unit X: Specialized histology of compact/spongy bone, cartilage, muscle types, elastic/muscular arteries, capillaries, veins, and lymphoid organs"
+    ],
+    "blocked_items": []
+  }
+}

@@ -1,0 +1,1000 @@
+### 1. Source Verification and Batch 5 Scope Note
+
+**Subject being authored:** Semester 1 — **Basic Anatomy** (`LOCAL-UHS-006`, section `anatomy`), Batch 5 (`LOCAL-UHS-006__Q000096` to `LOCAL-UHS-006__Q000120`).
+
+**Unit coverage in Batch 5 (25 complete MCQs — Unit I Regional Musculoskeletal Depth Pass):**
+
+* **Skull and Cranial Base (`Q000096`–`Q000099`, 4 items):** Major cranial sutures, infant fontanelles, mandible/temporomandibular articulation, and key cranial base foramina (jugular foramen, carotid canal, optic canal, cribriform plate).
+* **Vertebral Column and Thoracic Cage (`Q000100`–`Q000105`, 6 items):** Regional vertebral counts and primary versus secondary curvatures, atlas (C1) versus axis (C2), regional vertebral identification hallmarks, intervertebral disc anatomy, sternal angle landmark for rib counting, and true/false/floating rib classification.
+* **Upper Limb and Pectoral Girdle Bones (`Q000106`–`Q000109`, 4 items):** Clavicle as sole axial-appendicular upper-limb strut, humeral landmarks and nerve relations, radius versus ulna elbow/wrist roles, and carpal tunnel borders and median nerve contents.
+* **Lower Limb and Pelvic Girdle Bones (`Q000110`–`Q000113`, 4 items):** Coxal bone fusion and pelvic sex differences, femur proximal/distal landmarks, tibia versus fibula weight-bearing and ankle malleoli, and talus/calcaneus tarsal roles.
+* **Major Skeletal Muscle Groups and Landmarks (`Q000114`–`Q000120`, 7 items):** Agonist/antagonist/synergist/fixator roles, sternocleidomastoid bilateral versus unilateral actions, primary muscles of quiet and forced ventilation, rotator cuff dynamic stabilization, deltoid intramuscular anatomical boundaries, ventrogluteal landmark triangle, and quadriceps femoris versus hamstring compartments.
+
+**Source-verification status for Batch 5:**
+
+* No web searches or PDF downloads were executed in this turn. Official UHS and PNMC documents (`S1`, `S2`, `S3`) and the standard anatomy textbook reference (`S14`: *OpenStax Anatomy and Physiology 2e* chapters on The Axial Skeleton, The Appendicular Skeleton, and The Muscular System) are marked `verification_status: "unverified"` with `locator: null` and `verified_on: null`.
+* All 25 items remain `publication_status: "review_required"` drafts flagged with `official_outcome_unverified` and `source_unverified` pending direct UHS PDF outcome verification and independent nursing-educator review.
+
+---
+
+### 2. Editorial Review Batch 5 JSON (`LOCAL-UHS-006` — Basic Anatomy)
+
+```json
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 5,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000095",
+    "next_id": "LOCAL-UHS-006__Q000121"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior turn search snippets confirmed Unit I (General Anatomy including bone, cartilage, joint, and muscle) in Basic Anatomy; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S14",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Axial Skeleton, Appendicular Skeleton, and Muscular System Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Authoritative standard anatomy textbook mapped for Unit I regional musculoskeletal drafts; specific chapter/section locators were not live-opened in this turn and require verification during editorial review."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000096",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match each major cranial suture to the specific skull bones it unites.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "On an adult skull model, four major interlocking fibrous sutures unite the bones of the cranial vault. Which pairing accurately matches a cranial suture with the bones it joins?",
+      "options": [
+        "Sagittal suture joins the frontal bone to the two parietal bones",
+        "Lambdoid suture joins the occipital bone to the two parietal bones",
+        "Coronal suture joins the temporal bone to the adjacent occipital bone",
+        "Squamous suture joins the right and left parietal bones at the midline"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The coronal suture—not the sagittal suture—unites the anterior frontal bone with the paired parietal bones across the top of the skull.",
+        "The inverted-V-shaped lambdoid suture runs posteriorly across the cranial vault, uniting the posterior occipital bone with the right and left parietal bones.",
+        "The coronal suture runs transversely between the frontal and parietal bones rather than laterally between the temporal and occipital bones.",
+        "The midline joint uniting the right and left parietal bones is the sagittal suture, whereas the squamous suture arches laterally between each parietal and temporal bone."
+      ],
+      "foundation_to_review": "Major cranial sutures: coronal (frontal + parietals), sagittal (right + left parietals), lambdoid (occipital + parietals), and squamous (temporal + parietal).",
+      "common_misconception": "Reversing the coronal and sagittal sutures or mistaking the lateral squamous suture for the midline sagittal suture.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skull_sutures|lambdoid_occipital_parietal_match|coronal_sagittal_squamous_swap|adult_cranial_vault",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000097",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the shape, bone borders, and developmental role of the newborn anterior and posterior fontanelles.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When comparing the two midline fibrous fontanelles on a newborn skull model, which anatomical contrast between the anterior and posterior fontanelles is accurate?",
+      "options": [
+        "The posterior fontanelle is larger, diamond-shaped, and closes later in toddlerhood",
+        "Both fontanelles remain permanently unossified to permit cerebrospinal fluid drainage",
+        "The anterior fontanelle lies between occipital and temporal bones to anchor neck muscles",
+        "The anterior fontanelle is larger, diamond-shaped at the frontal-parietal junction, and ossifies later than the smaller triangular posterior fontanelle"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps the two fontanelles: the posterior fontanelle is the smaller triangular soft spot that typically closes early in infancy, while the anterior fontanelle is larger and closes later.",
+        "Fontanelles are temporary dense fibrous membranes that ossify into sutures during infancy and early childhood; they do not serve as permanent CSF drainage ports.",
+        "The anterior fontanelle sits anteriorly at the junction of the frontal and parietal bones rather than posteriorly near the temporal bones.",
+        "Fontanelles permit slight cranial bone overlap during birth and accommodate rapid postnatal brain growth; the diamond-shaped anterior fontanelle (frontal-parietal junction) is the largest and closes later than the triangular posterior fontanelle (parietal-occipital junction)."
+      ],
+      "foundation_to_review": "Newborn fontanelles are fibrous regions enabling cranial molding at birth and early brain expansion: anterior fontanelle (large, diamond-shaped, frontal-parietal, closes later) vs. posterior fontanelle (small, triangular, parietal-occipital, closes earlier).",
+      "common_misconception": "Reversing the shapes and closure order of the anterior and posterior fontanelles or thinking fontanelles are holes directly into the brain parenchyma.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "skull_fontanelles|anterior_diamond_larger_later_vs_posterior_triangular|fontanelle_size_closure_swap|newborn_cranium",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000098",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the mandible as the sole freely movable skull bone and name its cranial articulating partner.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Among the 22 bones forming the adult cranium and facial skeleton, which bone forms the ONLY freely movable synovial joint of the skull, and with which cranial bone does its condylar process articulate?",
+      "options": [
+        "Mandible articulating with the mandibular fossa of the temporal bone",
+        "Maxilla articulating with the orbital plate of the frontal bone",
+        "Zygomatic bone articulating with the greater wing of the sphenoid bone",
+        "Vomer articulating with the perpendicular plate of the ethmoid bone"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Aside from the tiny middle-ear ossicles, the mandible is the only freely movable skull bone; its condylar process articulates with the mandibular fossa of the temporal bone to form the temporomandibular joint (TMJ).",
+        "The paired maxillae fuse solidly with adjacent facial and cranial bones via immovable sutures to form the upper jaw.",
+        "The zygomatic (cheek) bone unites immovably via sutures with the frontal, maxillary, temporal, and sphenoid bones.",
+        "The vomer and ethmoid perpendicular plate unite immovably to form the bony nasal septum rather than a movable synovial joint."
+      ],
+      "foundation_to_review": "All adult skull joints are immovable sutures except the paired temporomandibular joints (TMJ), where the mandibular condyle articulates with the temporal bone.",
+      "common_misconception": "Assuming the upper jaw (maxilla) moves during chewing or pairing the mandible with the zygomatic bone instead of the temporal bone.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "facial_skeleton|mandible_temporal_tmj_only_movable_skull_bone|maxilla_or_zygomatic_tmj_error|skull_articulations",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000099",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate major cranial base foramina with the specific blood vessels and cranial nerves traversing them.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "When tracing major vessels and nerves through the floor of the cranial cavity on a skull base model, which pairing accurately matches a cranial opening with its bone location and transmitted structures?",
+      "options": [
+        "Optic canal in the occipital bone transmits the facial nerve and external jugular vein",
+        "Carotid canal in the ethmoid bone transmits the olfactory fibers and vertebral artery",
+        "Jugular foramen between temporal and occipital bones transmits the internal jugular vein and cranial nerves IX, X, and XI",
+        "Cribriform plate foramina in the sphenoid bone transmit the optic nerve and internal carotid artery"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The optic canal pierces the sphenoid bone (not occipital) and transmits the optic nerve (CN II) and ophthalmic artery rather than the facial nerve.",
+        "The carotid canal tunnels through the petrous part of the temporal bone (not ethmoid) to transmit the internal carotid artery.",
+        "Located in the posterior cranial fossa between the temporal and occipital bones, the jugular foramen allows the majority of cerebral venous blood (internal jugular vein) plus the glossopharyngeal (IX), vagus (X), and accessory (XI) nerves to exit the skull.",
+        "The cribriform plate belongs to the ethmoid bone in the anterior cranial fossa and transmits olfactory nerve (CN I) filaments rather than CN II or the internal carotid artery."
+      ],
+      "foundation_to_review": "Key cranial base passages: cribriform plate (ethmoid → CN I), optic canal (sphenoid → CN II + ophthalmic artery), carotid canal (temporal → internal carotid artery), and jugular foramen (temporal/occipital → internal jugular vein + CN IX, X, XI).",
+      "common_misconception": "Assuming the internal carotid artery and internal jugular vein pass through the same cranial foramen or misplacing the ethmoid and sphenoid openings.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_base_foramina|jugular_foramen_ijv_cn9_10_11|carotid_jugular_shared_foramen_error|skull_floor_passages",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000100",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Recall regional adult vertebral counts and distinguish primary fetal spinal curvatures from secondary postnatal curvatures.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "An adult vertebral column comprises 24 movable presacral vertebrae plus fused sacral and coccygeal segments, arranged in four sagittal curves. Which summary accurately states both the presacral counts and the two secondary curvatures that develop postnatally?",
+      "options": [
+        "5 cervical, 12 thoracic, 7 lumbar; thoracic and sacral curves develop postnatally",
+        "7 cervical, 10 thoracic, 7 lumbar; cervical and thoracic curves develop postnatally",
+        "7 cervical, 12 thoracic, 5 lumbar; cervical and lumbar curves develop postnatally as an infant lifts the head and begins walking",
+        "8 cervical, 12 thoracic, 4 lumbar; thoracic and lumbar curves are both present unchanged since fetal life"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This swaps cervical and lumbar counts (7 cervical and 5 lumbar, not 5 and 7), and the thoracic and sacrococcygeal curves are primary curvatures retained from fetal flexion.",
+        "Humans have 12 thoracic vertebrae (matching 12 rib pairs) and 5 lumbar vertebrae, and the thoracic curve is a primary fetal curvature rather than a secondary postnatal one.",
+        "The movable column consists of 7 cervical, 12 thoracic, and 5 lumbar vertebrae; the anteriorly convex cervical curve develops as an infant holds up the head, and the anteriorly convex lumbar curve develops as the child stands and walks.",
+        "Although there are 8 pairs of cervical spinal nerves, there are only 7 cervical vertebrae (and 5 lumbar vertebrae), and the lumbar curve develops postnatally."
+      ],
+      "foundation_to_review": "Vertebral counts: 7C, 12T, 5L (+ 5 fused sacral, ~4 fused coccygeal). Primary curves (fetal C-shape) = thoracic and sacrococcygeal; secondary curves (postnatal) = cervical and lumbar.",
+      "common_misconception": "Thinking there are 8 cervical vertebrae because there are 8 pairs of cervical spinal nerves, or reversing primary and secondary spinal curves.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "vertebral_column|7c_12t_5l_secondary_cervical_lumbar_curves|eight_cervical_vertebrae_myth|spinal_curvatures",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000101",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the unique structural features and primary head movements of the atlas (C1) and axis (C2).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The first two cervical vertebrae are highly modified to support and move the skull. Which comparison accurately contrasts the atlas (C1) and the axis (C2)?",
+      "options": [
+        "The atlas (C1) lacks a vertebral body and spinous process and supports nodding at the atlanto-occipital joint, whereas the axis (C2) bears the superiorly projecting dens for side-to-side head rotation",
+        "The atlas (C1) bears a prominent superior dens for rotation, whereas the axis (C2) is a simple ring lacking both a body and a spinous process",
+        "Both C1 and C2 fuse solidly to the occipital bone in adulthood, restricting head movement strictly to the C3–C4 intervertebral disc",
+        "The atlas (C1) articulates directly with the first pair of ribs, whereas the axis (C2) carries the largest weight-bearing body in the entire spine"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "C1 (atlas) is a bony ring without a body or spinous process whose superior articular facets cradle the occipital condyles (enabling flexion/extension nodding), while C2 (axis) projects its tooth-like dens (odontoid process) upward into C1 as a vertical pivot for rotating the head side to side.",
+        "This swaps the structural hallmarks of C1 and C2: the dens belongs to C2 (axis), while the bodyless ring architecture belongs to C1 (atlas).",
+        "Neither C1 nor C2 fuses to the occipital bone; the atlanto-occipital and atlanto-axial synovial joints provide a large share of cranial mobility.",
+        "Cervical vertebrae do not articulate with ribs (which attach to thoracic vertebrae), and the largest weight-bearing bodies belong to lumbar vertebrae."
+      ],
+      "foundation_to_review": "C1 (atlas) = ring lacking body/spinous process, cradles skull for 'yes' nodding; C2 (axis) = bears dens (odontoid process) acting as pivot for 'no' rotation.",
+      "common_misconception": "Assigning the dens (odontoid process) to C1 (atlas) instead of C2 (axis) or swapping nodding and rotation joints.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cervical_vertebrae|atlas_c1_ring_nodding_axis_c2_dens_rotation|c1_c2_dens_swap|craniocervical_junction",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000102",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify isolated typical cervical, thoracic, and lumbar vertebrae using diagnostic bony landmarks.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During an anatomy spotter practical, a student inspects an isolated typical vertebra that exhibits a heart-shaped body bearing costal demifacets, additional facets on its transverse processes, and a long spinous process sloping sharply inferiorly. Which spinal region does this vertebra represent, and what distinguishes cervical and lumbar vertebrae from it?",
+      "options": [
+        "Lumbar vertebra; cervical vertebrae have costal facets while thoracic vertebrae have transverse foramina",
+        "Cervical vertebra; thoracic vertebrae have massive kidney-shaped bodies while lumbar vertebrae have bifid spinous processes",
+        "Sacral vertebra; thoracic vertebrae lack spinous processes while cervical vertebrae articulate with false ribs",
+        "Thoracic vertebra; cervical vertebrae uniquely possess transverse foramina while lumbar vertebrae feature massive kidney-shaped bodies and short blunt horizontal spinous processes"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Lumbar vertebrae lack costal facets because they do not articulate with ribs, and transverse foramina are exclusively cervical rather than thoracic.",
+        "Costal facets for ribs never occur on typical cervical vertebrae, and massive kidney-shaped weight-bearing bodies are the hallmark of lumbar vertebrae.",
+        "Sacral vertebrae fuse into a single triangular bone rather than existing as isolated typical vertebrae with costal demifacets.",
+        "Costal facets on the body and transverse processes (for rib heads and tubercles) combined with a long downward-sloping spinous process uniquely identify a thoracic vertebra; by contrast, cervical vertebrae have transverse foramina (for vertebral vessels) and lumbar vertebrae have massive kidney-shaped bodies and stout horizontal spinous processes."
+      ],
+      "foundation_to_review": "Regional vertebral spotter hallmarks: Cervical = transverse foramina (+ often bifid spinous process); Thoracic = costal facets + long downward-sloping spinous process; Lumbar = massive kidney-shaped body + short blunt horizontal spinous process.",
+      "common_misconception": "Confusing transverse foramina (cervical only) with costal facets (thoracic only) or identifying lumbar vertebrae solely by spinous process length.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "vertebral_regional_id|thoracic_costal_facets_vs_cervical_foramina_lumbar_body|transverse_foramen_costal_facet_confusion|isolated_vertebra_spotter",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000103",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the two-part anatomy of an intervertebral disc and explain the structural mechanism of disc herniation.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Each intervertebral disc between adjacent vertebral bodies from C2 to the sacrum absorbs axial shock while allowing spinal flexibility. Which anatomical description explains the two structural parts of the disc and what happens during a posterolateral disc herniation?",
+      "options": [
+        "An outer elastic ligament surrounds a calcified bony core; herniation fractures the spinous process posteriorly",
+        "An outer fibrocartilaginous annulus fibrosus encircles a hydrated gel-like nucleus pulposus; weakening of the annulus allows the nucleus pulposus to protrude and compress an adjacent spinal nerve root",
+        "An outer synovial capsule encloses liquid bone marrow; herniation causes the vertebral body to dissolve into the spinal canal",
+        "An outer nucleus pulposus wraps an inner fibrous annulus fibrosus; herniation pulls the spinal cord anteriorly away from the intervertebral foramen"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Intervertebral discs contain no calcified bony core, and disc herniation involves soft-tissue protrusion into the vertebral canal or intervertebral foramen rather than spinous process fracture.",
+        "Concentric rings of tough fibrocartilage (annulus fibrosus) contain the compressible, water-rich central gel (nucleus pulposus); if tears weaken the posterior/posterolateral annulus, the nucleus pulposus can bulge outward toward the intervertebral foramen and compress a nearby spinal nerve root.",
+        "Intervertebral joints are cartilaginous symphyses (not synovial capsules) and contain neither synovial fluid nor bone marrow.",
+        "This inverts the inner and outer layers: the nucleus pulposus is the central core, while the annulus fibrosus forms the outer concentric ring."
+      ],
+      "foundation_to_review": "Intervertebral disc = outer concentric fibrocartilage ring (annulus fibrosus) + inner hydrated gel core (nucleus pulposus); posterolateral bulging can impinge on exiting spinal nerve roots.",
+      "common_misconception": "Reversing annulus fibrosus and nucleus pulposus or assuming a 'slipped disc' means the entire disc slides completely out from between two vertebrae.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "intervertebral_disc|annulus_fibrosus_nucleus_pulposus_herniation|annulus_nucleus_layer_reversal|nerve_root_compression_anatomy",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000104",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Use the sternal angle (manubriosternal joint) as the primary anterior thoracic landmark for rib and intercostal space counting.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Before learning cardiac auscultation in later courses, nursing students locate the horizontal bony ridge formed where the manubrium meets the body of the sternum (the sternal angle). Which costal cartilage articulates directly at the lateral edges of this landmark?",
+      "options": [
+        "Second costal cartilage (marking the 2nd rib and the 2nd intercostal space directly below it)",
+        "First costal cartilage (marking the 1st rib immediately superior to the clavicle)",
+        "Fifth costal cartilage (marking the cardiac apex directly behind the xiphoid process)",
+        "Seventh costal cartilage (marking the inferior costal margin of the rib cage)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The palpable sternal angle (angle of Louis) lies precisely in line with the 2nd costal cartilage, allowing clinicians to reliably identify the 2nd rib and count downward to locate lower ribs and intercostal spaces.",
+        "The 1st costal cartilage attaches higher along the lateral border of the manubrium largely hidden behind the clavicle, making it difficult to palpate reliably.",
+        "The 5th costal cartilage attaches lower along the sternal body (and the 5th intercostal space lies lateral at the midclavicular line, not at the sternal angle).",
+        "The 7th costal cartilage attaches inferiorly near the xiphisternal junction rather than at the superior manubriosternal joint."
+      ],
+      "foundation_to_review": "Sternum parts (superior to inferior): manubrium → sternal angle (level of 2nd costal cartilage and T4–T5 disc/tracheal carina) → body → xiphoid process.",
+      "common_misconception": "Assuming the palpable ridge at the sternal angle aligns with the 1st rib instead of the 2nd rib.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "sternum_landmarks|sternal_angle_second_costal_cartilage|first_rib_sternal_angle_error|rib_counting_basis",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000105",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Classify the 12 pairs of human ribs into true, false (vertebrochondral), and floating (vertebral) ribs based on anterior attachment.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "All 12 pairs of ribs articulate posteriorly with the thoracic vertebrae, but they differ in their anterior attachments. Which statement accurately classifies the three groups of ribs?",
+      "options": [
+        "Ribs 1–5 are true ribs, ribs 6–10 are floating ribs, and ribs 11–12 attach directly to the xiphoid process",
+        "Ribs 1–10 attach directly to the sternum by individual cartilages, and ribs 11–12 have no anterior or posterior bony attachments",
+        "Ribs 1–7 are true ribs attaching directly to the sternum via individual costal cartilages; ribs 8–10 attach indirectly via rib 7 cartilage; ribs 11–12 are floating ribs ending freely in abdominal musculature",
+        "Ribs 1–7 are false ribs fusing to the clavicle, ribs 8–10 are true ribs reaching the manubrium, and ribs 11–12 fuse posteriorly to the lumbar vertebrae"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "True ribs extend down to pair 7 (not pair 5), ribs 8–10 are vertebrochondral false ribs rather than floating ribs, and ribs 11–12 never reach the xiphoid process.",
+        "Ribs 8–10 attach indirectly rather than individually to the sternum, and floating ribs 11–12 STILL articulate posteriorly with thoracic vertebrae T11 and T12.",
+        "Pairs 1–7 (true/vertebrosternal) join the sternum via their own costal cartilages; pairs 8–10 (false/vertebrochondral) merge into the costal cartilage of rib 7 to form the costal margin; pairs 11–12 (false/floating) articulate posteriorly with T11–T12 but have no anterior sternal attachment.",
+        "Ribs do not fuse to the clavicle or lumbar vertebrae; all 12 pairs articulate posteriorly with thoracic vertebrae T1–T12."
+      ],
+      "foundation_to_review": "12 rib pairs (all attach posteriorly to T1–T12): 1–7 true (direct costal cartilage to sternum), 8–10 false/vertebrochondral (indirect via rib 7 cartilage), 11–12 floating/vertebral (no anterior sternal attachment).",
+      "common_misconception": "Thinking 'floating ribs' float freely in muscle without attaching to the thoracic spine posteriorly.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "thoracic_cage_ribs|true_1_7_false_8_10_floating_11_12|floating_ribs_no_spine_attachment_myth|rib_classification",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000106",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the structural strut function of the clavicle as the sole bony link between the upper limb and the axial skeleton.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Unlike the pelvic girdle, which fuses tightly to the sacrum posteriorly and meets anteriorly at the pubic symphysis, the pectoral girdle attaches to the axial skeleton at only ONE bony joint on each side. Which joint forms this sole bony link, and what biomechanical consequence follows during a fall onto an outstretched hand?",
+      "options": [
+        "Scapulothoracic joint; impact forces bypass the clavicle entirely and fracture the posterior ribs",
+        "Acromioclavicular joint; the scapula anchors directly to the thoracic spinous processes to block shoulder drop",
+        "Glenohumeral joint; impact energy passes straight from the humeral head into the sternum without crossing the girdle",
+        "Sternoclavicular joint; the slender S-shaped clavicle acts as the sole bony strut holding the shoulder laterally and transmits impact forces, predisposing it to fracture"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The scapula glides over the posterior rib cage on muscular planes without a true bony scapulothoracic joint.",
+        "The acromioclavicular joint connects the clavicle to the scapula (both appendicular bones), not to the axial skeleton, and the scapula has no bony attachment to vertebral spinous processes.",
+        "The glenohumeral joint joins the humerus to the scapula rather than directly to the sternum.",
+        "The sternoclavicular joint (between the medial clavicle and sternal manubrium) is the sole bony attachment of the entire upper limb to the axial trunk; because the clavicle struts the shoulder laterally and funnels compressive impact from an outstretched arm toward the sternum, it fractures frequently."
+      ],
+      "foundation_to_review": "The pectoral girdle (clavicle + scapula) sacrifices rigid axial attachment for mobility: the sternoclavicular joint is the only bony bridge linking the upper limb to the axial skeleton.",
+      "common_misconception": "Assuming the scapula articulates directly by bone with the ribs or thoracic vertebrae.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "pectoral_girdle|sternoclavicular_sole_axial_link_clavicle_strut|scapula_bony_rib_attachment_myth|upper_limb_impact_transmission",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000107",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate specific humeral bony landmarks with the three major upper-limb peripheral nerves running directly adjacent to them.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Three major peripheral nerves course closely against specific bony landmarks of the humerus, placing each nerve at risk if that region is injured. Which pairing correctly aligns the humeral landmark with its closely adjacent nerve?",
+      "options": [
+        "Surgical neck: ulnar nerve; midshaft radial groove: axillary nerve; medial epicondyle: radial nerve",
+        "Surgical neck: axillary nerve; midshaft radial groove: radial nerve; posterior medial epicondyle: ulnar nerve",
+        "Anatomical neck: sciatic nerve; deltoid tuberosity: median nerve; lateral epicondyle: phrenic nerve",
+        "Greater tubercle: median nerve; coronoid fossa: axillary nerve; humeral head: tibial nerve"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This scrambles all three nerve-landmark relationships along the humerus.",
+        "Moving proximally to distally along the humerus, the axillary nerve wraps around the surgical neck, the radial nerve spirals through the posterior midshaft radial (spiral) groove, and the ulnar nerve passes superficially behind the medial epicondyle.",
+        "The sciatic nerve belongs to the lower limb and the phrenic nerve descends through the thorax to the diaphragm rather than along the lateral epicondyle.",
+        "The tibial nerve belongs to the lower limb, and the axillary nerve sits proximally at the surgical neck rather than distally at the elbow's coronoid fossa."
+      ],
+      "foundation_to_review": "Humeral bone-nerve landmarks (proximal to distal): surgical neck (axillary nerve) → midshaft radial groove (radial nerve) → posterior medial epicondyle (ulnar nerve).",
+      "common_misconception": "Confusing the surgical neck with the anatomical neck or associating the 'funny bone' (medial epicondyle) with the radial nerve instead of the ulnar nerve.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "humerus_landmarks|surgical_neck_axillary_groove_radial_medial_epicondyle_ulnar|humerus_nerve_site_scramble|upper_limb_nerve_relations",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000108",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the medial-lateral positions and primary elbow versus wrist articular roles of the radius and ulna.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In standard anatomical position, the forearm contains two parallel long bones—the radius and ulna—with complementary proximal and distal widths. Which statement accurately describes their positions and major joint roles?",
+      "options": [
+        "The ulna lies laterally on the thumb side and forms the sole wrist joint, while the radius forms the olecranon of the elbow",
+        "Both bones have identical narrow shafts and contribute equally to the trochlear hinge at the elbow and the radiocarpal joint",
+        "The radius lies laterally on the thumb side and expands distally to form the main wrist articulation, whereas the ulna lies medially and expands proximally via the olecranon to form the main elbow hinge",
+        "The radius fuses solidly to the humeral trochlea proximally, whereas the ulna rotates around the thumb during wrist flexion"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This swaps both medial-lateral placement and joint dominance: the radius is lateral (thumb side) and dominates the wrist, while the ulna is medial and forms the olecranon.",
+        "The two forearm bones are inversely tapered: the ulna is broad proximally and slender distally, whereas the radius is slender proximally and broad distally.",
+        "In anatomical position, the lateral radius has a small proximal head (pivoting during pronation/supination) and a wide distal end articulating directly with proximal carpals at the wrist, whereas the medial ulna has a large C-shaped trochlear notch and olecranon dominating the elbow hinge.",
+        "Neither forearm bone fuses to the humerus; the elbow is a freely movable synovial hinge joint and the radius—not the ulna—rotates around the ulna during pronation/supination."
+      ],
+      "foundation_to_review": "Forearm inverse taper: Ulna = medial, wide proximally (olecranon/trochlear notch → main elbow hinge), narrow distally; Radius = lateral (thumb side), narrow head proximally, wide distally (→ main radiocarpal wrist joint).",
+      "common_misconception": "Assuming the ulna forms the main wrist joint or swapping which forearm bone sits on the thumb side in anatomical position.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "forearm_bones|radius_lateral_wrist_ulna_medial_elbow_olecranon|radius_ulna_position_joint_swap|elbow_wrist_articulation",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000109",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the bony and ligamentous boundaries of the carpal tunnel and the specific nerve vulnerable to compression inside it.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "At the anterior wrist, the concave arch of the eight carpal bones is bridged anteriorly by a dense fibrous band called the flexor retinaculum (transverse carpal ligament) to create the carpal tunnel. Which structures pass through this narrow tunnel?",
+      "options": [
+        "Digital flexor tendons and the median nerve",
+        "Digital extensor tendons and the radial nerve",
+        "Biceps brachii tendon and the axillary nerve",
+        "Ulnar artery, radial artery, and the ulnar nerve exclusively"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The carpal tunnel houses the tendons of the finger and thumb flexors along with the median nerve; swelling inside this rigid osteofibrous canal compresses the median nerve (carpal tunnel syndrome).",
+        "Extensor tendons and superficial radial nerve branches pass across the posterior (dorsal) aspect of the wrist outside the anterior carpal tunnel.",
+        "The biceps brachii tendon inserts proximally near the elbow on the radial tuberosity, and the axillary nerve terminates at the shoulder.",
+        "The radial artery lies laterally at the wrist pulse site and the ulnar nerve and artery pass superficially through a separate medial canal (Guyon canal) rather than inside the carpal tunnel."
+      ],
+      "foundation_to_review": "Carpal tunnel = posterior concave carpal bones + anterior flexor retinaculum, transmitting extrinsic finger/thumb flexor tendons and the median nerve.",
+      "common_misconception": "Assuming the ulnar nerve or radial artery passes through the carpal tunnel alongside the median nerve.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "wrist_carpal_tunnel|flexor_retinaculum_flexor_tendons_median_nerve|ulnar_radial_in_carpal_tunnel_error|anterior_wrist_anatomy",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000110",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three fused bones forming each coxal bone at the acetabulum and recognize key anatomical adaptations of the female pelvis.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Each adult coxal (hip) bone results from the fusion of three developmental bones meeting inside the deep hip socket (acetabulum). Which triad correctly names those three fused bones and identifies a classic structural adaptation of the adult female pelvis compared with the male pelvis?",
+      "options": [
+        "Sacrum, coccyx, and ilium; narrower subpubic angle less than 70 degrees",
+        "Ilium, femur, and pubis; heavier thicker bones with a narrow heart-shaped pelvic inlet",
+        "Ischium, sacrum, and pubis; deeper narrower pelvic cavity with closely spaced ischial spines",
+        "Ilium, ischium, and pubis; broader shallower pelvis with a wider pelvic outlet and a subpubic angle greater than 90 degrees"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The sacrum and coccyx belong to the axial vertebral column rather than fusing into the coxal bone, and a narrow subpubic angle less than 70–80 degrees characterizes the male pelvis.",
+        "The femur is the separate thigh bone articulating into the acetabulum rather than fusing into the coxal bone, and a narrow heart-shaped inlet characterizes the male pelvis.",
+        "The sacrum articulates with the ilium at the sacroiliac joint rather than forming part of the coxal bone, and closely spaced ischial spines belong to the narrower male pelvis.",
+        "The superior ilium, posteroinferior ischium, and anterior pubis fuse at the acetabulum to form each coxal bone; in adaptation to childbearing, the adult female pelvis is generally lighter, broader, and shallower with a wider oval pelvic inlet/outlet and a subpubic angle greater than 90 degrees."
+      ],
+      "foundation_to_review": "Coxal (hip) bone = fused ilium + ischium + pubis meeting at the acetabulum. Female vs. male pelvis: broader/shallower, wider inlet/outlet, subpubic angle greater than 90 degrees vs. narrower/deeper male pelvis.",
+      "common_misconception": "Including the sacrum as one of the three bones fused inside the coxal bone or reversing the male and female subpubic angles.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pelvic_girdle|ilium_ischium_pubis_acetabulum_female_subpubic_angle|sacrum_in_coxal_bone_error|pelvic_sex_dimorphism",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000111",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the distinctive proximal and distal bony landmarks of the femur and contrast trochanters with humeral tubercles.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The femur is the longest and strongest bone in the human body. Which set of bony landmarks belongs exclusively to the femur rather than the humerus?",
+      "options": [
+        "Greater and lesser tubercles, deltoid tuberosity, and capitulum",
+        "Greater and lesser trochanters, linea aspera, and fovea capitis",
+        "Olecranon, coronoid process, and radial tuberosity",
+        "Acromion, coracoid process, and glenoid cavity"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Greater and lesser tubercles, the deltoid tuberosity, and the distal capitulum are all landmarks of the humerus in the upper arm.",
+        "The massive greater and lesser trochanters (sites for gluteal and iliopsoas muscles), the posterior shaft ridge called the linea aspera, and the fovea capitis (pit on the femoral head for the ligament of the head of the femur) are diagnostic landmarks of the femur.",
+        "The olecranon and coronoid process belong to the ulna, and the radial tuberosity belongs to the radius.",
+        "The acromion, coracoid process, and glenoid cavity are landmarks of the scapula."
+      ],
+      "foundation_to_review": "Trochanters exist ONLY on the femur (greater trochanter laterally, lesser trochanter posteromedially), distinguishing proximal femur landmarks from the smaller tubercles of the humerus.",
+      "common_misconception": "Confusing femoral trochanters with humeral tubercles during bone landmark identification.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "femur_landmarks|trochanters_linea_aspera_fovea_capitis|trochanter_vs_tubercle_confusion|lower_limb_osteology",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000112",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the anatomical positions, weight-bearing functions, and knee/ankle joint contributions of the tibia and fibula.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When comparing the two bones of the anatomical leg (between knee and ankle), which statement accurately contrasts the tibia and the fibula?",
+      "options": [
+        "The tibia is the medial weight-bearing bone articulating with the femur and forming the medial malleolus, whereas the lateral fibula does not articulate with the femur and forms the lateral malleolus",
+        "The fibula is the medial weight-bearing shinbone supporting the femoral condyles, whereas the tibia floats laterally without reaching the ankle joint",
+        "Both the tibia and fibula bear equal vertical body weight across the knee joint and fuse distally into a single central malleolus",
+        "The tibia articulates solely with the patella at the knee, whereas the fibula carries body weight straight from the femoral head to the heel"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The sturdy medial tibia carries almost all body weight from the femoral condyles down to the talus and projects distally as the medial malleolus, whereas the slender lateral fibula articulates proximally with the tibia (NOT the femur), provides muscle attachment surfaces, and stabilizes the lateral ankle via the lateral malleolus.",
+        "This swaps the medial-lateral positions and weight-bearing roles of the tibia and fibula.",
+        "The fibula does not enter the knee joint or bear primary axial weight, and the two bones remain separate distally to form distinct medial and lateral ankle malleoli.",
+        "The tibial condyles articulate directly with the femoral condyles at the knee joint, while the patella glides on the anterior femur rather than sitting as the sole tibial partner."
+      ],
+      "foundation_to_review": "Leg bones: Tibia = medial, primary weight-bearer, forms knee joint with femur and medial malleolus at ankle; Fibula = lateral, non-weight-bearing strut, excluded from knee joint, forms lateral malleolus at ankle.",
+      "common_misconception": "Assuming the fibula articulates directly with the femur inside the knee joint or bears half of standing body weight.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "leg_bones|tibia_medial_weight_bearing_fibula_lateral_no_knee|fibula_in_knee_joint_myth|ankle_malleoli_comparison",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000113",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the talus and calcaneus as the primary posterior tarsal bones governing ankle articulation and weight transfer to the heel.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Of the seven tarsal bones in the posterior foot, which bone articulates directly superiorly with the tibia and fibula to form the ankle joint, and which largest tarsal bone forms the heel and receives the calcaneal (Achilles) tendon?",
+      "options": [
+        "Navicular forms the ankle joint; cuboid forms the heel",
+        "Calcaneus forms the ankle joint directly with the tibia; talus forms the inferior heel",
+        "Talus articulates with the tibia and fibula at the ankle joint; calcaneus forms the heel and anchors the calcaneal tendon",
+        "Medial cuneiform articulates with the fibula; first metatarsal anchors the calcaneal tendon"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The navicular and cuboid are midfoot tarsals located anterior to the talus and calcaneus rather than forming the ankle mortise or heel.",
+        "This swaps the superior-inferior stacking of the two rearfoot tarsals: the talus rests atop the calcaneus to articulate with the tibia and fibula.",
+        "Body weight passes from the tibia onto the superiorly positioned talus inside the ankle mortise (talocrural joint), and then distributes posteriorly into the large underlying calcaneus (heel bone, attachment site of the Achilles tendon) and anteriorly through the longitudinal foot arches.",
+        "The cuneiforms and metatarsals lie distally in the midfoot and forefoot, away from the ankle mortise and calcaneal tendon."
+      ],
+      "foundation_to_review": "Posterior tarsals: talus (superior, articulates with tibia and fibula at talocrural ankle joint) resting on the calcaneus (largest tarsal, forms heel, receives Achilles tendon).",
+      "common_misconception": "Assuming the tibia rests directly on the calcaneus (heel bone) rather than through the intervening talus.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "foot_tarsals|talus_ankle_mortise_calcaneus_heel_achilles|tibia_direct_to_calcaneus_error|rearfoot_weight_transfer",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000114",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Assign agonist (prime mover), antagonist, synergist, and fixator roles accurately during a coordinated joint movement.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "When a patient actively flexes the elbow to lift a cup of water, multiple muscles coordinate around the upper limb. Which pairing accurately classifies the functional roles of the participating skeletal muscles during elbow flexion?",
+      "options": [
+        "Triceps brachii is the agonist (prime mover); brachialis is the antagonist",
+        "Biceps brachii is the fixator; scapular stabilizers are the prime movers of elbow flexion",
+        "Brachioradialis is the antagonist; triceps brachii is the synergist assisting elbow flexion",
+        "Brachialis and biceps brachii act as agonists (prime movers); triceps brachii acts as the antagonist; scapular muscles act as fixators"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps agonist and antagonist: the posterior triceps brachii extends the elbow and therefore opposes (antagonizes) flexion.",
+        "Biceps brachii crosses the anterior elbow to generate flexion torque rather than merely immobilizing the scapula, while scapular muscles act as proximal fixators.",
+        "Brachioradialis assists flexion as a synergist (not an antagonist), while triceps brachii opposes flexion as the antagonist.",
+        "Muscle roles are action-specific: during elbow flexion, anterior flexors (brachialis and biceps brachii) serve as agonists, the opposing posterior triceps brachii serves as the antagonist controlling smooth motion, brachioradialis assists as a synergist, and shoulder-girdle muscles stabilize the scapula as fixators."
+      ],
+      "foundation_to_review": "Functional muscle groups are defined relative to a specific action: agonist (prime mover), antagonist (opposes/reverses movement), synergist (assists/refines), and fixator (stabilizes origin).",
+      "common_misconception": "Thinking a muscle is permanently labeled 'agonist' or 'antagonist' regardless of which direction a joint is moving.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "muscle_functional_roles|elbow_flexion_agonist_antagonist_fixator|permanent_agonist_label_myth|coordinated_joint_action",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000115",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Predict bilateral versus unilateral neck movements produced by the sternocleidomastoid muscle from its anatomical attachments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Each sternocleidomastoid muscle ascends obliquely from the sternum and medial clavicle to insert posteriorly on the mastoid process of the temporal bone. What head movement occurs when ONLY the right sternocleidomastoid contracts?",
+      "options": [
+        "The head extends directly backward while the chin rotates to the right side",
+        "The neck laterally flexes toward the right shoulder while the face and chin rotate toward the opposite (left) side",
+        "The neck laterally flexes toward the left shoulder while the face and chin rotate toward the right side",
+        "The head remains centered in the midline with strict forward cervical flexion only"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Posterior neck extensors such as splenius capitis and upper trapezius extend the head backward, and unilateral right SCM turns the chin left rather than right.",
+        "Pulling the right mastoid process downward and forward toward the right sternoclavicular region tilts the right ear toward the right shoulder (ipsilateral lateral flexion) and swings the chin away toward the opposite (left) side (contralateral rotation).",
+        "This reverses both lateral flexion and rotation directions relative to the line of pull on the right mastoid process.",
+        "Strict midline forward flexion of the neck requires bilateral contraction of both right and left sternocleidomastoid muscles together."
+      ],
+      "foundation_to_review": "Sternocleidomastoid (sternum/clavicle → mastoid process): bilateral contraction flexes the neck; unilateral contraction produces ipsilateral lateral flexion plus contralateral head rotation.",
+      "common_misconception": "Assuming the right sternocleidomastoid turns the face to the right side rather than to the opposite (left) side.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "neck_muscles|sternocleidomastoid_unilateral_contralateral_rotation|ipsilateral_rotation_assumption|scm_line_of_pull",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000116",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the primary skeletal muscles driving quiet inspiration from the muscles recruited during forced expiration.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During quiet resting breathing, thoracic cavity volume expands actively on inspiration and recoils largely passively on expiration. Which muscle pairing accurately matches quiet inspiration with forced expiration?",
+      "options": [
+        "Quiet inspiration: rectus abdominis and internal intercostals; forced expiration: diaphragm flattening downward",
+        "Quiet inspiration: pelvic floor and gluteus maximus; forced expiration: external intercostals lifting the ribs",
+        "Quiet inspiration: diaphragm (flattening inferiorly) and external intercostals (elevating ribs); forced expiration: internal intercostals and abdominal wall muscles",
+        "Quiet inspiration: smooth muscle in the visceral pleura; forced expiration: relaxation of the phrenic nerve without skeletal muscles"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses inspiratory and expiratory muscles: abdominal muscles and internal intercostals depress ribs and compress viscera during forced expiration, whereas diaphragm flattening expands thoracic volume for inspiration.",
+        "Pelvic floor and gluteal muscles are not primary quiet inspiratory muscles, and external intercostals elevate the rib cage during inspiration rather than expiration.",
+        "Contraction of the dome-shaped diaphragm (innervated by the phrenic nerve) flattens it inferiorly while external intercostals elevate the rib cage to enlarge thoracic volume during quiet inspiration; during forced expiration (such as coughing), internal intercostals pull ribs downward and abdominal muscles compress abdominal viscera upward.",
+        "Ventilation is driven by voluntary/autonomically paced skeletal muscles of the chest wall and diaphragm, not by smooth muscle inside the serous pleura."
+      ],
+      "foundation_to_review": "Quiet inspiration = diaphragm (primary, ~75%) + external intercostals; quiet expiration = passive elastic recoil; forced expiration = internal intercostals + abdominal wall muscles (rectus, obliques, transversus).",
+      "common_misconception": "Thinking the diaphragm domes upward when it contracts during inhalation, or reversing external and internal intercostal roles.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "respiratory_muscles|diaphragm_external_intercostals_vs_internal_abdominals|diaphragm_domes_up_on_contraction_myth|ventilation_musculature",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000117",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the four rotator cuff muscles and explain how their scapular-to-humeral tendons stabilize the shoulder joint.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Four deep scapulohumeral muscles wrap their fused tendons around the anterior, superior, and posterior aspects of the glenohumeral capsule to hold the humeral head firmly against the shallow glenoid cavity. Which list names ONLY the four true rotator cuff muscles?",
+      "options": [
+        "Supraspinatus, infraspinatus, teres minor, and subscapularis",
+        "Supraspinatus, infraspinatus, teres major, and deltoid",
+        "Subscapularis, pectoralis major, latissimus dorsi, and teres minor",
+        "Deltoid, trapezius, levator scapulae, and teres major"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The four rotator cuff (SITS) muscles—supraspinatus (initiates abduction), infraspinatus and teres minor (lateral rotation), and subscapularis (medial rotation)—arise from the scapula and blend their tendons into the joint capsule to provide dynamic shoulder stabilization.",
+        "Although teres major and deltoid cross the shoulder joint, neither inserts into the glenohumeral joint capsule as part of the four-muscle rotator cuff.",
+        "Pectoralis major and latissimus dorsi are large axial-to-humeral movers rather than deep scapular rotator cuff stabilizers.",
+        "Trapezius and levator scapulae move the scapula itself rather than cuffing the humeral head, and deltoid and teres major lie outside the rotator cuff."
+      ],
+      "foundation_to_review": "Rotator cuff (SITS) = Supraspinatus, Infraspinatus, Teres minor, Subscapularis (note: teres MAJOR is excluded).",
+      "common_misconception": "Including teres major or the deltoid among the four rotator cuff muscles.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "shoulder_muscles|rotator_cuff_sits_excludes_teres_major|teres_major_in_rotator_cuff_error|glenohumeral_dynamic_stabilizers",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000118",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical borders, primary action, and neurovascular safety landmarks of the deltoid muscle.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The triangular deltoid muscle caps the lateral shoulder, extending from the lateral clavicle, acromion, and scapular spine to the deltoid tuberosity of the humerus. When learning surface anatomy for safe upper-arm intramuscular injection sites, why is the target zone centered in the middle belly below the acromion rather than immediately at the acromial border or distally on the lateral mid-arm?",
+      "options": [
+        "Injecting at the acromion pierces the brachial plexus trunks, whereas injecting distally hits the sternoclavicular joint",
+        "The deltoid contains muscle fibers only at its inferior tendinous tip, while the upper belly consists purely of adipose tissue",
+        "Injecting too high enters the carotid sheath, whereas injecting too low damages the ulnar nerve inside the cubital fossa",
+        "Injecting too high risks entering the subacromial bursa or glenohumeral joint capsule, whereas injecting too low or posteriorly risks injuring the axillary or radial nerve along the humerus"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The main brachial plexus trunks lie medially in the neck/axilla rather than directly at the lateral acromion, and the sternoclavicular joint sits anteriorly at the chest midline.",
+        "The thickest multipennate muscle belly lies in the central triangle of the deltoid below the acromion, tapering inferiorly into its insertion tendon on the deltoid tuberosity.",
+        "The carotid sheath runs inside the neck and the cubital fossa lies distally at the anterior elbow rather than on the lateral mid-arm.",
+        "Centering inside the inverted triangle roughly 2.5 to 5 cm below the lower edge of the acromion and above the axillary fold keeps the needle inside the thick central deltoid belly—below the subacromial bursa/joint capsule and safely away from the axillary nerve posteriorly/deeply and the radial nerve spiraling along the lower lateral humerus."
+      ],
+      "foundation_to_review": "Deltoid (clavicle/acromion/scapular spine → deltoid tuberosity; prime abductor beyond ~15°); safe anatomical belly sits below the acromion/subacromial bursa and above the radial/axillary nerve zones.",
+      "common_misconception": "Placing upper-arm injections too close to the bony acromion (risking shoulder joint/bursa injury) or too far down the arm (risking radial nerve injury).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "deltoid_surface_anatomy|middle_belly_below_acromion_bursa_radial_axillary_nerves|too_high_or_low_deltoid_risk|im_landmark_anatomy",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000119",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the bony landmarks, target muscle, and protected major nerve underlying the ventrogluteal anatomical site.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In nursing anatomy, the ventrogluteal region is emphasized over the posterior dorsogluteal buttock for deep intramuscular anatomy. Which triad accurately names the three bony landmarks framing the ventrogluteal triangle, the target muscle beneath it, and the large nerve avoided by using this anterior-lateral site?",
+      "options": [
+        "Ischial tuberosity, sacrum, and coccyx; targets piriformis; avoids the femoral nerve",
+        "Greater trochanter, anterior superior iliac spine (ASIS), and iliac crest; targets gluteus medius (overlying gluteus minimus); avoids the sciatic nerve and superior gluteal vessels",
+        "Pubic symphysis, tibial tuberosity, and patella; targets gluteus maximus; avoids the obturator nerve",
+        "Posterior superior iliac spine, sacral promontory, and lesser trochanter; targets rectus femoris; avoids the radial nerve"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The ischial tuberosity, sacrum, and coccyx sit posteriorly directly near the exit path of the sciatic nerve and piriformis rather than framing the lateral ventrogluteal triangle.",
+        "Placing the palm over the greater trochanter with fingers spread between the anterior superior iliac spine (ASIS) and the iliac crest outlines a thick, consistent muscle mass (gluteus medius over gluteus minimus) well anterior and lateral to the sciatic nerve and superior gluteal neurovascular bundle.",
+        "The pubic symphysis sits anteriorly at the pelvis and the tibial tuberosity sits at the knee; neither frames the lateral gluteal musculature.",
+        "Rectus femoris lies in the anterior thigh and the radial nerve belongs to the upper limb."
+      ],
+      "foundation_to_review": "Ventrogluteal anatomical triangle = greater trochanter + ASIS + iliac crest → accesses thick gluteus medius/minimus away from the posterior sciatic nerve and major gluteal blood vessels.",
+      "common_misconception": "Thinking the ventrogluteal site targets the gluteus maximus or confusing the anterior superior iliac spine (ASIS) with the posterior superior iliac spine (PSIS).",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "gluteal_anatomy|ventrogluteal_trochanter_asis_crest_gluteus_medius_sciatic|gluteus_maximus_ventrogluteal_myth|pelvic_injection_landmarks",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000120",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the muscles, distal insertions, and opposing hip/knee joint actions of the anterior quadriceps femoris and posterior hamstring compartments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student compares the anterior and posterior muscular compartments of the thigh. Which statement accurately contrasts the quadriceps femoris group with the hamstring group?",
+      "options": [
+        "All four quadriceps muscles originate on the pelvis to extend the hip, whereas the hamstrings attach to the patella to extend the knee",
+        "The quadriceps femoris (including vastus lateralis and rectus femoris) insert via the patellar ligament onto the tibial tuberosity to extend the knee, whereas the three posterior hamstrings cross both hip and knee to extend the hip and flex the knee",
+        "The hamstring group consists of four anterior vastus muscles that flex the hip, whereas the quadriceps group sits posteriorly along the linea aspera to flex the knee",
+        "Both quadriceps and hamstrings act strictly as medial thigh adductors inserting along the medial malleolus of the ankle"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Only one quadriceps muscle (rectus femoris) originates on the pelvis (flexing, not extending, the hip), while the three vastus muscles originate on the femur; hamstrings insert on the tibia/fibula posteriorly to flex—not extend—the knee.",
+        "The anterior quadriceps femoris (rectus femoris plus vastus lateralis, medialis, and intermedius) converge via the quadriceps tendon, patella, and patellar ligament onto the tibial tuberosity to powerfully extend the knee (with rectus femoris also flexing the hip), while the posterior hamstrings (biceps femoris, semitendinosus, semimembranosus) originate on the ischial tuberosity to extend the hip and flex the knee.",
+        "This reverses both anatomical compartments (anterior vs. posterior) and muscle compositions.",
+        "Medial thigh adduction is performed by the separate medial adductor compartment (adductor longus/brevis/magnus, gracilis, pectineus), and neither thigh group inserts on the ankle malleolus."
+      ],
+      "foundation_to_review": "Anterior thigh = quadriceps femoris (extend knee via patellar ligament → tibial tuberosity; rectus femoris also flexes hip; vastus lateralis forms a major lateral thigh IM landmark). Posterior thigh = hamstrings (extend hip + flex knee).",
+      "common_misconception": "Assuming all four quadriceps muscles cross the hip joint or reversing knee flexion and knee extension between hamstrings and quadriceps.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": ["S1", "S14"],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "thigh_compartments|quadriceps_extend_knee_hamstrings_extend_hip_flex_knee|all_quads_cross_hip_myth|anterior_vs_posterior_thigh",
+      "quality_flags": ["missing_lesson_mapping", "official_outcome_unverified", "source_unverified"]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 120,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000121",
+    "remaining_outcomes": [
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Unit II depth pass: oral cavity, salivary glands, teeth/tongue, liver lobes and ligaments, peritoneum/omenta, anal canal",
+      "Unit III depth pass: nephron gross-to-microscopic cortex/medulla distribution, renal vascular branching, internal/external urethral sphincters",
+      "Unit IV depth pass: systemic venous drainage (azygos, dural sinuses, lower-limb superficial/deep veins), fetal vs postnatal vascular remnants, carotid/limb arterial pulses",
+      "Unit V depth pass: larynx intrinsic muscles/vocal folds, pleural recesses (costodiaphragmatic), bronchopulmonary segments, phrenic nerve and diaphragm openings",
+      "Unit VI depth pass: testicular tunics and descent, penile erectile bodies, ovarian follicle stages, pelvic floor/perineum, mammary gland anatomy",
+      "Unit VII depth pass: hypothalamo-hypophyseal portal system vs tract, thyroid blood supply and recurrent laryngeal nerve relation, adrenal cortical zones",
+      "Unit VIII depth pass: cranial nerves I to XII individual modalities and foramina, spinal nerve plexuses (brachial, lumbar, sacral), autonomic sympathetic vs parasympathetic gross layout, basal nuclei and limbic system",
+      "Units IX and X depth pass: stratified/transitional epithelial subtypes, histological differences between elastic vs muscular arteries and veins, skeletal muscle sarcomere bands"
+    ],
+    "blocked_items": []
+  }
+}
+
+```
+
+---
+
+### 3. Progress and Checkpoint Report
+
+| Field | Value |
+| --- | --- |
+| **Current Subject** | `LOCAL-UHS-006` — Basic Anatomy (Semester 1) |
+| **Batch Authored** | Batch 5 (`actual_item_count`: 25) |
+| **IDs Produced This Batch** | `LOCAL-UHS-006__Q000096` through `LOCAL-UHS-006__Q000120` |
+| **Cumulative Drafts (`LOCAL-UHS-006`)** | 120 (`Q000001`–`Q000120`, all `review_required`) |
+| **Independently Approved Total** | 0 |
+| **Next Unused ID** | `LOCAL-UHS-006__Q000121` |
+| **Batch 5 Answer Key Distribution** | A: 6, B: 7, C: 6, D: 6 |
+| **Batch 5 Difficulty / Cognitive Mix** | Easy: 6, Medium: 14, Hard: 5 | Recall: 6, Application: 12, Reasoning: 7 |
+| **Deduplication Status** | 120/120 unique conceptual fingerprints verified across Batches 1–5 in this conversation; external/cross-subject global ledger remains unverified (`global_deduplication_verified: false`) |
+
+**Lesson Mapping Audit (Batch 5):**
+
+* **Unresolved mappings (`lesson_title: null`, flagged `missing_lesson_mapping`):** All 25 items (`Q000096`–`Q000120`). None of the three existing `LOCAL-UHS-006` app lessons (`Anatomical position, planes and directional terms`, `Tissues, organs and protective membranes`, `Tracing circulation and respiratory anatomy`) covers regional osteology (skull, spine, thorax, limbs) or gross skeletal myology. Dedicated musculoskeletal anatomy lessons are recommended in the app catalog before production mapping.
+
+**Source Gaps Remaining:**
+
+* Direct full-PDF inspection of `compasscurriculumv113062025.pdf`, `UHSNewsletter,November2025.pdf`, and the PNMC 4-Year Generic BSN PDF is still required to populate exact PDF page locators, official outcome codes, and written-exam blueprint rules (`official_exam_blueprint_verified: false`).
+* Textbook chapter/section locators for `S11`–`S14` (Batches 2–5) remain flagged `source_unverified` pending live chapter verification.
+
+**Next Planned Outcomes (Batch 6 — `LOCAL-UHS-006__Q000121` onwards):**
+
+* **Unit II, Unit III, and Unit IV depth pass:** Oral cavity/salivary glands/liver lobes/omenta/anal canal (Unit II), renal cortex-medulla nephron layout/renal arterial tree/urethral sphincters (Unit III), and systemic venous drainage/dural sinuses/fetal vascular remnants/major arterial pulse landmarks (Unit IV).

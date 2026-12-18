@@ -1,0 +1,1422 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 8,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000170",
+    "next_id": "LOCAL-UHS-006__Q000196"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Search snippets confirmed Units VIII (Nervous System), IX, and X (Histology) plus CNS/ANS scope; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not directly opened."
+    },
+    {
+      "source_id": "S6",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 4.2 Epithelial Tissue",
+      "locator": "Section 4.2 Epithelial Tissue",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator reported access; not independently rechecked in this intake. Supports keratinized versus nonkeratinized stratified squamous epithelium and distensible transitional epithelium (urothelium)."
+    },
+    {
+      "source_id": "S17",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 13.2 The Central Nervous System",
+      "locator": "Section 13.2 The Central Nervous System",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator reported access; not independently rechecked in this intake. Supports diencephalon (thalamus and hypothalamus), basal nuclei cortical-thalamic loops, limbic system, pons-cerebellum connection, and brainstem reticular formation."
+    },
+    {
+      "source_id": "S18",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 13.4 The Peripheral Nervous System",
+      "locator": "Section 13.4 The Peripheral Nervous System",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed during intake; section-level reference, not exhaustive claim verification or academic approval."
+    },
+    {
+      "source_id": "S19",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 15.1 Divisions of the Autonomic Nervous System",
+      "locator": "Section 15.1 Divisions of the Autonomic Nervous System",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed during intake; section-level reference, not exhaustive claim verification or academic approval."
+    },
+    {
+      "source_id": "S20",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 12.2 Nervous Tissue",
+      "locator": "Section 12.2 Nervous Tissue",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator reported access; not independently rechecked in this intake. Supports central versus peripheral neuroglia, contrasting oligodendrocyte and Schwann cell myelination and astrocyte support."
+    },
+    {
+      "source_id": "S21",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 10.2 Skeletal Muscle",
+      "locator": "Section 10.2 Skeletal Muscle",
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Generator reported access; not independently rechecked in this intake. Supports skeletal muscle sarcomere Z-disc boundaries, A/I/H/M band organization, sliding-filament width changes, T-tubule/SR triads, and comparison with non-striated smooth muscle."
+    },
+    {
+      "source_id": "S22",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "title": "OpenStax Anatomy and Physiology 2e - Section 20.1 Structure and Function of Blood Vessels",
+      "locator": "Section 20.1 Structure and Function of Blood Vessels",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher page accessed during intake; section-level reference, not exhaustive claim verification or academic approval."
+    },
+    {
+      "source_id": "B8-S23",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-8-smooth-muscle",
+      "title": "10.8 Smooth Muscle",
+      "locator": "10.8",
+      "verification_status": "verified",
+      "verified_on": "2026-12-02",
+      "scope_note": "Publisher section accessed; not independent academic approval."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000171",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the anatomical positions and core functional roles of the thalamus and hypothalamus within the diencephalon.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Deep inside the forebrain surrounding the third ventricle, the diencephalon consists primarily of the paired thalami and the hypothalamus. Which statement accurately contrasts these two structures?",
+      "options": [
+        "The thalamus serves as the primary relay hub routing sensory information (except direct initial olfaction) to the cerebral cortex, whereas the inferiorly placed hypothalamus regulates autonomic homeostasis and pituitary endocrine activity",
+        "The hypothalamus forms the roof of the lateral ventricles to coordinate visual reflexes, whereas the thalamus hangs below the brainstem to synthesize cerebrospinal fluid",
+        "Both the thalamus and hypothalamus lie inside the posterior cranial fossa and function exclusively to coordinate voluntary skeletal muscle posture",
+        "The thalamus links directly to the pituitary gland via the infundibulum, whereas the hypothalamus relays all spinal touch signals straight to the primary motor cortex"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The paired egg-shaped thalami flank the third ventricle as the main sorting and relay station for sensory tracts (with olfaction uniquely projecting directly to olfactory cortex before thalamic connections), while the hypothalamus sits inferior and anterior to the thalamus as the master center for autonomic regulation, body temperature, thirst, circadian rhythms, and pituitary control.",
+        "The hypothalamus sits inferior—not superior—to the thalamus and forms the floor/lower walls of the third ventricle, and choroid plexuses (not the thalamus) produce CSF.",
+        "The cerebellum—not the diencephalon—occupies the posterior cranial fossa to coordinate posture and movement.",
+        "The hypothalamus (not the thalamus) attaches to the pituitary gland via the infundibulum, and sensory touch relays go to the primary somatosensory cortex via the thalamus."
+      ],
+      "foundation_to_review": "Diencephalon core divisions: thalamus (main sensory/motor relay to cerebral cortex, except direct initial smell), hypothalamus (inferior/anterior; autonomic/homeostatic/pituitary master control), and epithalamus (pineal gland).",
+      "common_misconception": "Assuming the pituitary gland attaches directly to the thalamus or thinking olfaction must synapse in the thalamus before reaching the cerebral cortex.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "Section 13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "diencephalon_anatomy|thalamus_sensory_relay_vs_hypothalamus_homeostasis_pituitary|olfaction_thalamus_or_pituitary_thalamus_error|third_ventricle_structures",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000172",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical position, internal white-matter architecture, brainstem connections, and primary motor role of the cerebellum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "On a midsagittal brain section, a student identifies a wrinkled hindbrain structure resting posterior to the pons and medulla with a distinctive branching white-matter pattern inside. What is this internal white-matter pattern called, which brainstem region forms its main white-matter bridge, and what is the cerebellum's primary role?",
+      "options": [
+        "Corpus callosum; midbrain; conscious perception of cutaneous pain and temperature",
+        "Internal capsule; thalamus; initiation of voluntary language articulation",
+        "Arbor vitae; pons (via cerebellar peduncles); comparing intended and actual movement to coordinate balance, posture, and smooth voluntary motion",
+        "Fornix; hypothalamus; consolidation of long-term declarative memory and emotional fear"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The corpus callosum connects the right and left cerebral hemispheres superiorly, and conscious pain/temperature perception is processed in the cerebral somatosensory cortex.",
+        "The internal capsule is a cerebral white-matter projection band passing between the thalamus and basal nuclei, and expressive speech articulation involves the frontal lobe (Broca area).",
+        "Beneath its folded gray-matter folia, the cerebellum displays tree-like branching white matter called the arbor vitae; paired cerebellar peduncles (with the pons serving as the chief bridge via middle cerebellar peduncles) link it to the brainstem so it continuously compares motor commands against proprioceptive feedback to refine balance, posture, and smooth ipsilateral coordination.",
+        "The fornix is a limbic tract connected to the hippocampus for memory, not the internal white matter of the cerebellum."
+      ],
+      "foundation_to_review": "Cerebellum: posterior to pons/medulla in posterior cranial fossa; midline vermis + lateral hemispheres; outer gray folia + inner branching arbor vitae; links to brainstem via cerebellar peduncles to coordinate balance and smooth movement.",
+      "common_misconception": "Assuming the cerebellum initiates conscious voluntary movement directly rather than coordinating, timing, and error-correcting motor commands.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "Section 13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cerebellum_anatomy|arbor_vitae_pons_bridge_motor_coordination_balance|cerebellum_initiates_movement_myth|midsagittal_hindbrain",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000173",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical composition and motor-loop role of the basal nuclei alongside the interhemispheric function of the corpus callosum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a coronal section of the cerebrum, deep islands of gray matter sit lateral to the thalamus beneath a thick arched white-matter bridge connecting the two hemispheres. Which statement accurately identifies both the deep gray-matter structures and the overarching white-matter bridge?",
+      "options": [
+        "Cerebellar peduncles (deep gray nuclei storing cerebrospinal fluid) beneath the longitudinal fissure (a white-matter tract)",
+        "Basal nuclei—caudate nucleus, putamen, and globus pallidus—modulating voluntary movement via thalamus-to-cortex loops, beneath the corpus callosum (the largest commissural white-matter tract linking left and right hemispheres)",
+        "Dorsal root ganglia embedded inside the cerebral white matter beneath the falx cerebri (a myelinated axonal bridge)",
+        "Amygdaloid white-matter fibers relaying visual reflexes beneath the choroid plexus (a myelinated commissure)"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Cerebellar peduncles are white-matter tracts in the hindbrain (not cerebral gray nuclei), and the longitudinal fissure is a deep groove—not a white-matter tract—separating the hemispheres.",
+        "The basal nuclei (traditionally called basal ganglia, including caudate, putamen, and globus pallidus) are subcortical gray-matter centers that process cortical inputs and project primarily back through the thalamus to the cerebral cortex to smooth movement initiation and suppress unwanted motions, while the arched corpus callosum above them is the major commissural tract linking corresponding regions of the right and left hemispheres.",
+        "Dorsal root ganglia are peripheral sensory structures outside the spinal cord, and the falx cerebri is a fibrous dural fold rather than a bundle of axons.",
+        "The amygdala is a gray-matter limbic nucleus involved in emotion rather than a visual white-matter tract, and the choroid plexus produces CSF."
+      ],
+      "foundation_to_review": "Deep cerebral gray matter = basal nuclei (caudate, putamen, globus pallidus → cortex-basal nuclei-thalamus-cortex motor loops). Major cerebral white matter types: commissural (corpus callosum), association (within one hemisphere), and projection (internal capsule).",
+      "common_misconception": "Confusing the basal nuclei (CNS gray matter inside the cerebrum) with peripheral ganglia, or thinking the corpus callosum connects the cerebrum downward to the spinal cord.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "Section 13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cerebral_deep_structures|basal_nuclei_thalamus_loop_corpus_callosum_commissure|corpus_callosum_projection_tract_error|coronal_cerebrum_section",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000174",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the anatomical components and roles of the limbic system from the brainstem reticular formation.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Two functional brain networks span multiple anatomical borders: the limbic system encircling the medial cerebrum/diencephalon, and the reticular formation running longitudinally through the brainstem core. Which pairing accurately assigns structures and core functions to each network?",
+      "options": [
+        "Limbic system: medulla pyramids regulating heart rate; reticular formation: occipital cortex decoding color vision",
+        "Limbic system: primary motor gyrus executing finger tapping; reticular formation: olfactory bulbs detecting airborne odors",
+        "Limbic system: cerebellum and red nucleus controlling gait; reticular formation: dorsal columns conducting joint proprioception",
+        "Limbic system: cingulate gyrus, hippocampus (memory consolidation), and amygdala (emotion/fear); reticular formation: diffuse brainstem gray matter regulating wakefulness, arousal, and attention"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Medullary pyramids carry descending corticospinal motor tracts rather than forming the limbic system, and the occipital cortex processes vision rather than constituting the brainstem reticular formation.",
+        "The precentral primary motor gyrus executes voluntary movement and olfactory bulbs process smell; neither pairing matches limbic and reticular anatomy.",
+        "The cerebellum and dorsal columns mediate motor coordination and ascending sensory proprioception rather than limbic emotion/memory and brainstem arousal.",
+        "The limbic system links medial cortical and subcortical structures—including the cingulate gyrus, hippocampus (critical for consolidating new declarative memories), and amygdala (emotional processing and fear responses)—whereas the diffuse reticular formation extending across the midbrain, pons, and medulla regulates consciousness, sleep-wake cycles, and cortical alertness."
+      ],
+      "foundation_to_review": "Limbic system (hippocampus, amygdala, cingulate gyrus, fornix) = emotion, motivation, and memory; brainstem reticular formation (including reticular activating system) = arousal, attention, and sleep-wake state.",
+      "common_misconception": "Locating the reticular formation inside the cerebral cortex or confusing the hippocampus (memory) with the hypothalamus (homeostasis).",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-2-the-central-nervous-system",
+      "source_locator": "Section 13.2 The Central Nervous System",
+      "source_ids": [
+        "S1",
+        "S17"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "functional_brain_systems|limbic_hippocampus_amygdala_vs_brainstem_reticular_arousal|hippocampus_hypothalamus_confusion|brain_networks_comparison",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000175",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three purely special-sensory cranial nerves (CN I, CN II, and CN VIII) and their sensory modalities.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In the standard functional classification of cranial nerves, which group consists of the three purely special-sensory nerves?",
+      "options": [
+        "Olfactory (CN I — smell), optic (CN II — vision), and vestibulocochlear (CN VIII — hearing and equilibrium)",
+        "Optic (CN II — vision), oculomotor (CN III — eye movement), and facial (CN VII — taste)",
+        "Olfactory (CN I — smell), trigeminal (CN V — facial touch), and glossopharyngeal (CN IX — swallowing)",
+        "Vestibulocochlear (CN VIII — hearing), vagus (CN X — viscera), and hypoglossal (CN XII — tongue)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Only three cranial nerves carry purely special-sensory input without any motor fibers: CN I (olfactory, smell), CN II (optic, vision), and CN VIII (vestibulocochlear, hearing and balance).",
+        "Oculomotor (CN III) is a motor/autonomic nerve moving the eyeball and eyelid, and facial (CN VII) is a mixed nerve supplying facial expression muscles as well as taste and glands.",
+        "Both trigeminal (CN V, muscles of mastication + facial sensation) and glossopharyngeal (CN IX, pharyngeal muscle + taste/visceral sensation) are mixed sensory-and-motor nerves.",
+        "Vagus (CN X) is a mixed nerve and hypoglossal (CN XII) is a somatic motor nerve supplying tongue muscles."
+      ],
+      "foundation_to_review": "Cranial nerve modality groups: purely sensory = I, II, VIII; predominantly/purely motor = III, IV, VI, XI, XII; mixed sensory + motor = V, VII, IX, X.",
+      "common_misconception": "Assuming all cranial nerves are mixed like spinal nerves or classifying the trigeminal nerve (CN V) as purely sensory.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_nerves_sensory|purely_sensory_cn1_cn2_cn8_modalities|trigeminal_purely_sensory_myth|cn_modality_grouping",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000176",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Assign the six extraocular skeletal muscles accurately across cranial nerves III (oculomotor), IV (trochlear), and VI (abducens).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three cranial nerves coordinate movements of the six extrinsic skeletal muscles attached to each eyeball. Which pairing accurately matches each cranial nerve with its specific extraocular muscle target?",
+      "options": [
+        "Optic nerve (CN II) moves the medial rectus; trochlear nerve (CN IV) moves the lateral rectus; abducens nerve (CN VI) elevates the upper eyelid",
+        "Abducens nerve (CN VI) moves the superior oblique; trochlear nerve (CN IV) moves the inferior oblique; oculomotor nerve (CN III) moves only the lateral rectus",
+        "Abducens nerve (CN VI) innervates the lateral rectus, trochlear nerve (CN IV) innervates the superior oblique, and oculomotor nerve (CN III) innervates the remaining four extraocular muscles plus levator palpebrae superioris",
+        "Oculomotor nerve (CN III) innervates all six extraocular muscles equally, while CN IV and CN VI carry visual signals from the retina"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The optic nerve (CN II) is strictly sensory for vision and innervates zero skeletal muscles; moreover, CN IV supplies the superior oblique rather than the lateral rectus.",
+        "This scrambles the classic LR6-SO4 assignment: abducens (VI) abducts the eye via the lateral rectus, while trochlear (IV) supplies the superior oblique.",
+        "Extraocular motor innervation follows the classic anatomical rule LR6-SO4-R3: abducens (CN VI) supplies the lateral rectus, trochlear (CN IV) supplies the superior oblique (passing through its pulley-like trochlea), and oculomotor (CN III) supplies the superior rectus, inferior rectus, medial rectus, inferior oblique, and upper eyelid elevator (plus parasympathetic pupillary constriction).",
+        "CN IV and CN VI are somatic motor nerves rather than visual sensory nerves, and CN III supplies four—not all six—of the extrinsic eye muscles."
+      ],
+      "foundation_to_review": "Extraocular muscle innervation (LR6 SO4, rest CN III): Lateral Rectus = CN VI (abducens); Superior Oblique = CN IV (trochlear); Superior/Inferior/Medial Recti + Inferior Oblique + levator palpebrae superioris = CN III (oculomotor).",
+      "common_misconception": "Swapping trochlear (CN IV) and abducens (CN VI) targets or thinking the optic nerve (CN II) moves the eyeball.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cranial_nerves_eye_motor|lr6_so4_cn3_extraocular_muscles|cn4_cn6_target_swap|orbital_motor_innervation",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000177",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate the sensory and motor distributions of the trigeminal nerve (CN V) from those of the facial nerve (CN VII).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "A student reviewing cranial nerve anatomy notices that both the trigeminal nerve (CN V) and the facial nerve (CN VII) distribute extensively across the face. Which functional contrast accurately separates these two mixed cranial nerves?",
+      "options": [
+        "Facial nerve (CN VII) carries general touch and pain from facial skin and moves the jaw for chewing, whereas trigeminal nerve (CN V) moves muscles of facial expression",
+        "Trigeminal nerve (CN V) carries general sensation from facial skin/cornea/oral cavity and powers muscles of mastication, whereas facial nerve (CN VII) powers muscles of facial expression, carries taste from the anterior two-thirds of the tongue, and stimulates tear/salivary glands",
+        "Trigeminal nerve (CN V) controls exclusively eye abduction and hearing, whereas facial nerve (CN VII) controls tongue protrusion and shoulder elevation",
+        "Both CN V and CN VII share identical motor innervation to facial expression muscles and identical general cutaneous sensation across the forehead and cheek"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This completely swaps the roles of CN V and CN VII: facial skin sensation and chewing belong to the trigeminal nerve (CN V), whereas facial expression belongs to the facial nerve (CN VII).",
+        "The three divisions of the trigeminal nerve (ophthalmic V1, maxillary V2, mandibular V3) provide primary general sensation to the face, cornea, and anterior oral cavity plus motor control to mastication muscles (via V3), whereas the facial nerve (CN VII) innervates muscles of facial expression (smiling, blinking, frowning), conducts taste from the anterior two-thirds of the tongue, and supplies parasympathetic fibers to lacrimal, submandibular, and sublingual glands.",
+        "Eye abduction (CN VI), hearing (CN VIII), tongue protrusion (CN XII), and shoulder elevation (CN XI) belong to other cranial nerves.",
+        "CN V and CN VII have complementary—not duplicate—facial roles: sensation and chewing (V) versus expression, anterior tongue taste, and lacrimal/salivary secretion (VII)."
+      ],
+      "foundation_to_review": "Facial division of labor: Trigeminal (CN V) = facial sensation (V1/V2/V3) + muscles of mastication (V3). Facial (CN VII) = muscles of facial expression + taste anterior 2/3 tongue + lacrimal/submandibular/sublingual glands.",
+      "common_misconception": "Assuming the facial nerve (CN VII) carries touch and pain sensation from the skin of the face simply because of its name.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cranial_nerves_face|trigeminal_cn5_sensation_mastication_vs_facial_cn7_expression_taste|facial_nerve_carries_facial_touch_myth|cn5_vs_cn7_comparison",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000178",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Assign the primary anatomical targets of the glossopharyngeal (CN IX), accessory (CN XI), and hypoglossal (CN XII) nerves.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three lower cranial nerves exit the posterior cranial fossa to supply the pharynx, neck, and tongue. Which pairing accurately assigns the primary anatomical targets of cranial nerves IX, XI, and XII?",
+      "options": [
+        "CN IX moves the sternocleidomastoid and trapezius; CN XI moves the tongue; CN XII supplies parotid gland secretion",
+        "CN IX moves the extraocular muscles; CN XI carries smell from the nose; CN XII supplies muscles of mastication",
+        "CN XI carries taste from the posterior one-third of the tongue; CN XII innervates the trapezius; CN IX supplies only the diaphragm",
+        "CN IX (glossopharyngeal) serves posterior one-third tongue taste/pharyngeal sensation and parotid salivation; CN XI (accessory) innervates sternocleidomastoid and trapezius; CN XII (hypoglossal) innervates intrinsic and extrinsic tongue muscles (except palatoglossus, supplied through the vagus nerve)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This rotates all three lower cranial nerve targets: sternocleidomastoid and trapezius belong to CN XI, tongue musculature belongs to CN XII, and parotid secretomotor output belongs to CN IX.",
+        "Extraocular muscles (CN III/IV/VI), smell (CN I), and mastication (CN V) belong to upper cranial nerves rather than IX, XI, and XII.",
+        "Taste from the posterior one-third of the tongue travels in CN IX (not CN XI), trapezius is innervated by CN XI (not CN XII), and the diaphragm is innervated by the cervical phrenic nerve (C3–C5).",
+        "Cranial nerve IX mediates taste and general sensation from the posterior one-third of the tongue/oropharynx (afferent limb of the gag reflex) plus parotid salivation; CN XI supplies motor control to the sternocleidomastoid and trapezius muscles; and CN XII supplies motor control to the skeletal muscles shaping and moving the tongue (except palatoglossus)."
+      ],
+      "foundation_to_review": "Lower cranial nerves: CN IX (glossopharyngeal: posterior 1/3 tongue taste + pharynx + parotid), CN XI (accessory: sternocleidomastoid + trapezius), CN XII (hypoglossal: tongue musculature).",
+      "common_misconception": "Assigning tongue taste to the hypoglossal nerve (CN XII) instead of recognizing CN XII as somatic motor to tongue muscles while CN VII and CN IX carry taste.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "cranial_nerves_lower|cn9_post_tongue_parotid_cn11_scm_trapezius_cn12_tongue_motor|hypoglossal_carries_taste_myth|lower_cn_targets",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000179",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the exact four cranial nerves that carry preganglionic parasympathetic outflow from the brainstem.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Only four of the twelve pairs of cranial nerves carry preganglionic parasympathetic autonomic fibers out of the brainstem to regulate pupillary size, tear/salivary glands, and thoracic/abdominal viscera. Which set lists ALL FOUR parasympathetic-bearing cranial nerves?",
+      "options": [
+        "Oculomotor (CN III), facial (CN VII), glossopharyngeal (CN IX), and vagus (CN X)",
+        "Optic (CN II), trigeminal (CN V), vestibulocochlear (CN VIII), and hypoglossal (CN XII)",
+        "Trochlear (CN IV), trigeminal (CN V), abducens (CN VI), and accessory (CN XI)",
+        "Olfactory (CN I), oculomotor (CN III), trigeminal (CN V), and vagus (CN X)"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Cranial parasympathetic outflow travels exclusively in CN III (ciliary ganglion → pupillary constriction and lens accommodation), CN VII (pterygopalatine and submandibular ganglia → lacrimal, nasal, submandibular, and sublingual glands), CN IX (otic ganglion → parotid gland), and CN X (terminal ganglia → heart, airways, and most abdominal GI viscera).",
+        "CN II and CN VIII are purely sensory, CN XII is somatic motor, and although trigeminal (CN V) branches physically carry postganglionic fibers hijacked from VII and IX to target glands, CN V itself carries zero preganglionic parasympathetic outflow from the brainstem.",
+        "CN IV, CN VI, and CN XI are somatic motor nerves with no parasympathetic nuclei.",
+        "CN I is purely olfactory sensory and CN V does not originate preganglionic parasympathetic fibers in the brainstem."
+      ],
+      "foundation_to_review": "Cranial parasympathetic outflow (1973 mnemonic: X, IX, VII, III) = CN III (eye), CN VII (lacrimal + submandibular/sublingual), CN IX (parotid), and CN X (thoracic + abdominal viscera).",
+      "common_misconception": "Including the trigeminal nerve (CN V) among the four cranial nerves originating preganglionic parasympathetic outflow from the brainstem.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18",
+        "S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cranial_parasympathetic_outflow|cn3_cn7_cn9_cn10_preganglionic_set|trigeminal_parasympathetic_origin_error|brainstem_autonomic_nuclei",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000180",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify which spinal nerve rami form major nerve plexuses and explain why thoracic spinal nerves T2 through T12 remain segmental.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Outside the intervertebral foramina, spinal nerves split into posterior (dorsal) and anterior (ventral) rami. Which rami interweave to create the cervical, brachial, lumbar, and sacral nerve plexuses, and why is there NO major thoracic plexus along the mid-trunk?",
+      "options": [
+        "Posterior rami form all four plexuses to supply the limbs, while thoracic anterior rami fuse completely into the vagus nerve",
+        "Dorsal sensory roots alone form the plexuses, while thoracic ventral roots terminate inside the sympathetic chain without reaching muscle",
+        "Anterior rami form the major cervical and limb plexuses; most thoracic anterior rami retain a segmental course as intercostal or subcostal nerves",
+        "Both anterior and posterior rami of every spinal segment from C1 through Co1 fuse into a single unbroken peripheral plexus"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Posterior rami supply deep back muscles and dorsal skin rather than the major limb plexuses. Thoracic spinal nerves do not become the vagus nerve.",
+        "Plexuses form distal to the union of dorsal and ventral roots (from mixed anterior rami containing both sensory and motor fibers), and thoracic motor axons directly innervate intercostal and abdominal muscles.",
+        "Major limb plexuses arise from anterior rami. Most thoracic rami follow the body wall; T1 contributes to the brachial plexus and T12 can contribute to the lumbar plexus. Avoid treating the segmental pattern as an absolute absence of communications.",
+        "The major plexuses do not form one continuous network involving every anterior and posterior ramus."
+      ],
+      "foundation_to_review": "Major cervical and limb plexuses use anterior rami. Most thoracic anterior rami remain segmental, with contributions and communications at transition levels.",
+      "common_misconception": "Assuming all spinal cord regions (including the entire thoracic spine) form a major nerve plexus, or thinking posterior rami form the limb plexuses.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "spinal_nerve_plexuses|anterior_rami_four_plexuses_t2_t12_intercostal_exception|thoracic_plexus_exists_myth|rami_segmental_organization",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000181",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the five anatomical stages of the brachial plexus and explain how multisegmental fiber redistribution differentiates nerve-root from terminal-branch deficits.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "The brachial plexus reorganizes anterior rami of C5 through T1 to innervate the upper limb. Which sequence correctly orders its five proximal-to-distal anatomical stages, and what is the primary functional consequence of this neural crisscrossing?",
+      "options": [
+        "Cords → divisions → trunks → roots → branches; ensures every upper-limb muscle is controlled by only one single spinal cord level",
+        "Roots → trunks → divisions → cords → terminal branches (musculocutaneous, axillary, radial, median, ulnar); redistributes axons so most upper-limb muscles and named peripheral nerves carry fibers from multiple spinal segments",
+        "Roots → branches → cords → trunks → divisions; separates sensory axons exclusively into the ulnar nerve and motor axons exclusively into the radial nerve",
+        "Trunks → roots → ganglia → cords → posterior rami; routes upper-limb fibers directly through the cranial vault before entering the axilla"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This completely reverses the proximal-to-distal sequence and reverses the functional benefit of a plexus (plexuses blend multiple spinal segments into individual muscles rather than isolating one level per muscle).",
+        "Moving from the neck into the axilla, C5–T1 anterior rami reorganize through Roots → Trunks → Divisions → Cords → Terminal Branches (musculocutaneous, axillary, radial, median, and ulnar); because axons from several spinal segments mingle, injury to a single spinal root usually produces partial weakness across a myotome rather than complete paralysis of a multisegmentally innervated muscle.",
+        "This scrambles the anatomical stages, and all five major terminal branches of the brachial plexus are mixed sensory-and-motor nerves rather than purely sensory or purely motor.",
+        "Brachial plexus fibers exit the cervical/upper thoracic spinal cord directly toward the axilla without entering the cranial vault or posterior rami."
+      ],
+      "foundation_to_review": "Brachial plexus (C5–T1 anterior rami): Roots → Trunks → Divisions → Cords → Branches (musculocutaneous, axillary, radial, median, ulnar). Blending spinal levels gives multisegmental muscle redundancy.",
+      "common_misconception": "Assuming each named upper-limb nerve (such as radial or median) comes from only a single spinal cord segment.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "brachial_plexus_layout|roots_trunks_divisions_cords_branches_multisegmental_blending|single_segment_peripheral_nerve_myth|upper_limb_plexus",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000182",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match the femoral, obturator, and sciatic nerves to their parent lower-limb plexuses and thigh/leg muscular compartments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three major peripheral nerves emerging from the lumbar and sacral plexuses divide motor and sensory territory across the lower limb. Which pairing accurately links each nerve with its parent plexus and primary thigh compartment?",
+      "options": [
+        "Sciatic nerve (lumbar plexus → anterior quadriceps); femoral nerve (sacral plexus → posterior hamstrings)",
+        "Obturator nerve (sacral plexus → lateral calf); femoral nerve (brachial plexus → medial thigh adductors)",
+        "Femoral nerve (lumbar plexus → posterior thigh); sciatic nerve (cervical plexus → anterior thigh)",
+        "Femoral nerve (lumbar plexus → anterior thigh knee extensors); obturator nerve (lumbar plexus → medial thigh adductors); sciatic nerve (sacral plexus → posterior thigh and dividing into tibial and common fibular nerves for the leg and foot)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps both the parent plexuses and the anterior/posterior thigh compartments of the femoral and sciatic nerves.",
+        "The obturator nerve arises from the lumbar plexus to supply medial thigh adductors (not the lateral calf), and the brachial plexus serves the upper limb rather than the thigh.",
+        "The femoral nerve innervates the anterior—not posterior—thigh, and the cervical plexus supplies the neck and diaphragm rather than the lower limb.",
+        "Femoral and obturator nerves arise from the lumbar plexus and chiefly serve anterior and medial thigh compartments. The sciatic nerve arises from the sacral plexus and supplies the posterior thigh; its division into tibial and common fibular components occurs at a variable level, commonly near the upper popliteal fossa."
+      ],
+      "foundation_to_review": "Lower-limb major nerves: Lumbar plexus → femoral nerve (anterior thigh) + obturator nerve (medial adductors); Sacral plexus → sciatic nerve (posterior thigh → tibial + common fibular nerves for leg and foot).",
+      "common_misconception": "Placing the sciatic nerve in the lumbar plexus or assuming the femoral nerve supplies the entire thigh including the hamstrings.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "lumbosacral_plexus|femoral_obturator_lumbar_vs_sciatic_sacral_compartments|sciatic_in_lumbar_plexus_error|lower_limb_nerves",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000183",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical central nervous system origins of the sympathetic (thoracolumbar) and parasympathetic (craniosacral) divisions.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Anatomists classify the two divisions of the autonomic nervous system by the specific CNS regions from which their preganglionic neurons emerge. Which pairing accurately identifies the anatomical origins of the sympathetic and parasympathetic divisions?",
+      "options": [
+        "Sympathetic = thoracolumbar division (lateral gray horns of spinal segments T1 through L2); parasympathetic = craniosacral division (brainstem cranial nerve nuclei III, VII, IX, X and sacral spinal segments S2 through S4)",
+        "Sympathetic = craniosacral division (brainstem and S2 through S4); parasympathetic = thoracolumbar division (T1 through L2)",
+        "Sympathetic = cervical segments C1 through C8 exclusively; parasympathetic = thoracic segments T1 through T12 exclusively",
+        "Both sympathetic and parasympathetic preganglionic neurons arise evenly from every spinal cord segment from C1 to Co1"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Sympathetic preganglionic cell bodies reside exclusively in the lateral gray horns of thoracic and upper lumbar cord segments T1–L2 (thoracolumbar division), whereas parasympathetic preganglionic cell bodies reside in brainstem nuclei (exiting via CN III, VII, IX, and X) and sacral spinal segments S2–S4 (craniosacral division).",
+        "This directly swaps the anatomical names and spinal/cranial origins of the sympathetic and parasympathetic divisions.",
+        "Neither division originates preganglionic outflow exclusively from C1–C8, and thoracic segments T1–T12 belong to the sympathetic—not parasympathetic—division.",
+        "Preganglionic autonomic outflow is anatomically segregated into T1–L2 (sympathetic) and brainstem + S2–S4 (parasympathetic), not evenly distributed across all 31 spinal segments."
+      ],
+      "foundation_to_review": "Autonomic CNS origins: Sympathetic = Thoracolumbar (lateral gray horns of T1–L2); Parasympathetic = Craniosacral (CN III, VII, IX, X + S2–S4 pelvic splanchnic nerves).",
+      "common_misconception": "Reversing thoracolumbar and craniosacral labels or assuming cervical spinal cord segments issue preganglionic sympathetic fibers directly.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+      "source_locator": "Section 15.1 Divisions of the Autonomic Nervous System",
+      "source_ids": [
+        "S1",
+        "S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "ans_anatomical_origins|sympathetic_thoracolumbar_t1_l2_vs_parasympathetic_craniosacral|thoracolumbar_craniosacral_swap|autonomic_divisions",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000184",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the ganglionic locations, preganglionic-to-postganglionic axon lengths, and structural divergence of sympathetic versus parasympathetic pathways.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Sympathetic activation can mobilize multiple organ systems simultaneously across the body, whereas parasympathetic responses tend to be more discrete and localized. Which anatomical difference in autonomic ganglia and axon lengths underpins this contrast?",
+      "options": [
+        "Sympathetic pathways have very long preganglionic axons synapsing inside the target organ wall with zero branching, whereas parasympathetic pathways synapse in a vertebral chain with massive divergence",
+        "Neither division uses peripheral ganglia; sympathetic axons are unmyelinated from the spinal cord to the heart, whereas parasympathetic axons rely on blood hormones only",
+        "Sympathetic pathways typically have relatively short preganglionic axons synapsing close to the vertebral column (paravertebral chain or prevertebral ganglia) with extensive branching onto long postganglionic fibers, whereas parasympathetic pathways typically have relatively long preganglionic axons synapsing in terminal/intramural ganglia near or within the target organ with short postganglionic fibers",
+        "Both sympathetic and parasympathetic pathways synapse inside the dorsal root ganglia adjacent to the spinal cord before projecting equal-length axons to viscera"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This swaps the ganglionic positions, axon lengths, and divergence ratios of the sympathetic and parasympathetic divisions.",
+        "Both divisions rely on a two-neuron peripheral chain synapsing inside autonomic ganglia (with the adrenal medulla being the unique sympathetic neuroendocrine exception).",
+        "Sympathetic ganglia generally lie nearer the spinal column, whereas parasympathetic ganglia lie near their target organs. Relative axon lengths and divergence differ between pathways; the short/long pattern is a teaching generalization, not a rule for every fiber.",
+        "Dorsal root ganglia house unipolar somatic/visceral sensory neuron cell bodies with zero synapses—not autonomic motor ganglia."
+      ],
+      "foundation_to_review": "Typical pattern: sympathetic short preganglionic and longer postganglionic fibers; parasympathetic longer preganglionic and shorter postganglionic fibers. Individual pathways vary.",
+      "common_misconception": "Confusing autonomic motor ganglia (multipolar synapses) with dorsal root sensory ganglia (no synapses), or reversing preganglionic vs. postganglionic axon lengths.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18",
+        "S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "ans_ganglia_axon_length|sympathetic_short_pre_chain_vs_parasympathetic_long_pre_terminal|pre_postganglionic_length_swap|autonomic_divergence_anatomy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000185",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the somatic motor efferent pathway with the autonomic efferent pathway and identify the anatomical organization of the enteric nervous system.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When comparing efferent motor pathways leaving the central nervous system alongside the specialized neural plexuses embedded in the gastrointestinal wall, which anatomical summary is accurate?",
+      "options": [
+        "Somatic motor pathways require two sequential neurons synapsing in a chain ganglion to move skeletal muscle, whereas autonomic pathways use a single unbranched neuron directly to cardiac muscle",
+        "Somatic motor pathways use a single heavily myelinated motor neuron from the CNS directly to skeletal muscle, typical autonomic pathways use a two-neuron peripheral chain to smooth/cardiac muscle and glands, and the enteric nervous system forms intrinsic nerve plexuses within the GI wall coordinating local digestive activity",
+        "The enteric nervous system resides inside the cerebral cortex and controls voluntary chewing through the facial nerve",
+        "Somatic, autonomic, and enteric pathways all terminate exclusively on multinucleated skeletal muscle fibers via neuromuscular junctions"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "This reverses the one-neuron somatic architecture and two-neuron autonomic ganglionic chain.",
+        "Somatic lower motor neurons sit in the ventral horn (or cranial nuclei) and extend one continuous myelinated axon straight to skeletal muscle; autonomic efferents route through a two-neuron series (preganglionic + postganglionic neuron in an autonomic ganglion) to visceral effectors; and the enteric nervous system (myenteric and submucosal plexuses embedded inside the GI wall) acts as a specialized PNS subdivision capable of local digestive reflexes modulated by sympathetic and parasympathetic inputs. The adrenal medulla is an exception to the ordinary two-neuron autonomic pathway: preganglionic fibers contact chromaffin cells.",
+        "The enteric nervous system is embedded peripherally within the muscular and submucosal layers of the digestive tract wall—not inside the cerebral cortex.",
+        "Somatic motor output targets skeletal muscle. Autonomic output targets visceral effectors; enteric circuits chiefly regulate local gut muscle, secretion and blood flow, not cardiac muscle directly."
+      ],
+      "foundation_to_review": "Efferent pathways: Somatic = 1 neuron (CNS → skeletal muscle); Autonomic = 2-neuron chain via ganglion (CNS → smooth/cardiac muscle, glands); Enteric nervous system = intrinsic GI wall plexuses (myenteric & submucosal).",
+      "common_misconception": "Thinking somatic motor pathways synapse in peripheral ganglia outside the spinal cord, or forgetting that the GI tract houses an intrinsic enteric nervous system.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18",
+        "S19"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "efferent_pathways_enteric|somatic_one_neuron_ans_two_neurons_enteric_gi_plexuses|somatic_two_neuron_ganglion_error|pns_motor_comparison",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000186",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast keratinized stratified squamous, nonkeratinized stratified squamous, and transitional epithelia by microscopic surface features and anatomical sites.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Multi-layered (stratified) epithelia protect surfaces subjected to physical wear or repeated stretching. Which pairing accurately matches each stratified epithelial subtype with its distinguishing surface histology and typical anatomical location?",
+      "options": [
+        "Keratinized stratified squamous: living nucleated dome cells lining the urinary bladder; transitional epithelium: dead keratin scales forming skin epidermis",
+        "Nonkeratinized stratified squamous: dead waterproof keratin layer lining pulmonary alveoli; keratinized stratified squamous: single flattened cell layer lining blood capillaries",
+        "Transitional epithelium: dry flaky surface layers covering the palms of the hands; nonkeratinized stratified squamous: rigid ciliated cells lining the trachea",
+        "Keratinized stratified squamous: dead keratin-packed surface cells resisting dry abrasion (skin epidermis); nonkeratinized stratified squamous: living nucleated surface cells resisting moist abrasion (lining mucosa of the oral cavity, esophagus, vagina); transitional epithelium: stretchable dome-to-flat apical cells lining the urinary tract"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This swaps keratinized stratified squamous epithelium (skin) and transitional epithelium (urinary bladder).",
+        "Pulmonary alveoli and blood capillaries are lined by simple squamous epithelium (single layer for diffusion), not multi-layered stratified epithelium.",
+        "Palms of the hands are covered by thick keratinized stratified squamous skin, and the trachea is lined by pseudostratified ciliated columnar epithelium.",
+        "Each multi-layered epithelium matches its mechanical environment: dry skin epidermis stacks dead keratin-filled squamous cells to resist friction and water loss; moist high-friction tracts (lining oral mucosa, esophagus, vagina) retain living nucleated apical squamous cells; and transitional epithelium (urothelium) in the ureters, bladder, and proximal urethra shifts from thick dome-shaped cells when relaxed to flattened sheets when distended."
+      ],
+      "foundation_to_review": "Nonkeratinized stratified squamous epithelium covers lining oral mucosa, esophagus and vagina; oral masticatory mucosa can be keratinized. Urothelium is characteristic of renal pelvis, ureters and bladder, not the entire urinary tract.",
+      "common_misconception": "Assuming all stratified squamous epithelia have dead keratinized surface layers or thinking transitional epithelium is named because it changes into connective tissue.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue",
+      "source_locator": "Section 4.2 Epithelial Tissue",
+      "source_ids": [
+        "S1",
+        "S6"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "stratified_epithelia|keratinized_nonkeratinized_squamous_vs_transitional_urothelium|all_stratified_squamous_keratinized_myth|epithelial_histology_subtypes",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000187",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast central nervous system neuroglia (oligodendrocytes and astrocytes) with peripheral nervous system neuroglia (Schwann cells and satellite cells).",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Myelin sheaths insulate axons to speed impulse conduction, yet the glial cells that build myelin differ markedly between the central nervous system (CNS) and the peripheral nervous system (PNS). Which comparison accurately contrasts CNS and PNS neuroglia?",
+      "options": [
+        "In the CNS, a single oligodendrocyte extends processes to myelinate segments of multiple axons while astrocytes help maintain the blood-brain barrier; in the PNS, each myelinating Schwann cell wraps one internode segment of a single axon while satellite cells support ganglion cell bodies",
+        "In the CNS, Schwann cells myelinate spinal cord tracts; in the PNS, astrocytes myelinate the sciatic nerve and form cerebrospinal fluid",
+        "In the CNS, microglia wrap concentric lipid myelin around axons; in the PNS, ependymal cells form myelin sheaths along cranial nerves",
+        "Both oligodendrocytes and Schwann cells reside strictly inside peripheral nerves and differ solely in cell nucleus color"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "CNS myelination is performed by oligodendrocytes (each extending multiple arm-like processes to wrap myelin around segments of several adjacent axons), supported by star-shaped astrocytes (ion homeostasis and blood-brain barrier induction), microglia (CNS phagocytes), and ependymal cells (CSF-lining); in the PNS, each myelinating Schwann cell wraps completely around one segment of a single axon, while satellite cells cushion neuronal somata inside ganglia.",
+        "This swaps CNS and PNS glial compartments: Schwann cells belong exclusively to the PNS and astrocytes belong exclusively to the CNS.",
+        "Microglia are resident immune phagocytes of the CNS (not myelin builders), and ependymal cells line brain ventricles and the central spinal canal rather than myelinating peripheral nerves.",
+        "Oligodendrocytes are strictly CNS neuroglia and Schwann cells are strictly PNS neuroglia, with distinct one-to-many versus one-to-one myelination geometry."
+      ],
+      "foundation_to_review": "Neuroglia by compartment: CNS = oligodendrocytes (myelin, multiple axons), astrocytes (BBB/support), microglia (immune defense), ependymal cells (ventricles/CSF). PNS = Schwann cells (myelin, 1 segment of 1 axon), satellite cells (ganglia support).",
+      "common_misconception": "Placing Schwann cells inside the brain and spinal cord or thinking one Schwann cell myelinates multiple separate axons at once like an oligodendrocyte.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/12-2-nervous-tissue",
+      "source_locator": "Section 12.2 Nervous Tissue",
+      "source_ids": [
+        "S1",
+        "S20"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "neuroglia_histology|cns_oligodendrocyte_astrocyte_vs_pns_schwann_satellite|schwann_cells_in_cns_error|myelination_glial_comparison",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000188",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the three nested connective tissue sheaths of a peripheral nerve from individual axon outward and parallel them to skeletal muscle wrappings.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A peripheral nerve such as the median or sciatic nerve is not a single giant axon, but rather thousands of bundled axons organized by three nested connective tissue sheaths closely analogous to those of a skeletal muscle. Which sequence correctly orders these nerve wrappings from innermost (surrounding one individual axon) to outermost (enclosing the entire peripheral nerve)?",
+      "options": [
+        "Epineurium → perineurium → endoneurium",
+        "Perineurium → endoneurium → epineurium",
+        "Endoneurium → perineurium → epineurium",
+        "Pia mater → arachnoid mater → dura mater"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the nesting sequence from outermost to innermost: epineurium is the tough outer sheath enveloping the entire peripheral nerve trunk.",
+        "Perineurium wraps a bundle (fascicle) of axons rather than a single individual axon.",
+        "Directly paralleling skeletal muscle's endomysium, perimysium, and epimysium, delicate loose connective tissue (endoneurium) invests each individual axon and its Schwann cell, cellular/fibrous perineurium bundles groups of axons into fascicles (forming a blood-nerve diffusion barrier), and dense fibrous epineurium binds all fascicles and blood vessels into the complete peripheral nerve.",
+        "Pia, arachnoid, and dura mater are the CNS meninges enclosing the brain and spinal cord rather than the three connective tissue sheaths of a peripheral nerve."
+      ],
+      "foundation_to_review": "Peripheral nerve connective tissue sheaths (inner to outer): endoneurium (single axon) → perineurium (fascicle) → epineurium (whole nerve) — mirroring endomysium, perimysium, and epimysium.",
+      "common_misconception": "Confusing peripheral nerve sheaths (-neurium) with CNS meninges (pia/arachnoid/dura) or reversing the endo-/peri-/epi- prefix order.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/13-4-the-peripheral-nervous-system",
+      "source_locator": "Section 13.4 The Peripheral Nervous System",
+      "source_ids": [
+        "S1",
+        "S18"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "peripheral_nerve_sheaths|endoneurium_perineurium_epineurium_inner_to_outer|meninges_vs_nerve_sheath_confusion|nerve_cross_section_histology",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000189",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Contrast the histological tunica media composition and mechanical roles of elastic (conducting) arteries versus muscular (distributing) arteries.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "A student examines two stained arterial wall slides under the microscope: the ascending aorta and the radial artery. How does the tunica media composition of an elastic (conducting) artery differ from that of a muscular (distributing) artery, and why does that structural shift occur distally?",
+      "options": [
+        "Elastic arteries consist solely of endothelium without smooth muscle, whereas muscular arteries are reinforced by hyaline cartilage plates",
+        "Elastic arteries have abundant elastic lamellae for pulsatile stretch and recoil; muscular arteries have a greater relative smooth-muscle contribution for regional flow regulation",
+        "Muscular arteries sit directly at the aortic root to bounce back ventricular pressure, whereas elastic arteries sit inside the fingertips to halt capillary bleeding",
+        "Both elastic and muscular arteries have identical ratios of elastic fibers to smooth muscle, differing only in whether they carry oxygenated or deoxygenated blood"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "A single endothelial layer defines a capillary (not the aorta), and blood vessels never contain hyaline cartilage plates.",
+        "Elastic and muscular describe relative wall composition. Both contain muscle and elastic tissue; elastic lamellae dominate conducting vessels, while smooth muscle is more prominent in distributing vessels. Distinct elastic membranes vary with vessel size.",
+        "This swaps the proximal and distal positions and roles of elastic and muscular arteries.",
+        "Elastic-to-smooth-muscle proportions shift markedly along the arterial tree as pressure pulses dampen and regional flow-distribution demands increase."
+      ],
+      "foundation_to_review": "Arterial tree histology: Elastic/conducting arteries (proximal; abundant elastic lamellae → stretch and elastic recoil) → Muscular/distributing arteries (0.1–10 mm; thick smooth-muscle tunica media + clear internal/external elastic membranes → vasoconstriction/flow distribution).",
+      "common_misconception": "Assuming the aorta is mostly pure rigid smooth muscle or thinking all arteries share identical elastic-to-smooth-muscle ratios.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "source_locator": "Section 20.1 Structure and Function of Blood Vessels",
+      "source_ids": [
+        "S1",
+        "S22"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "arterial_histology|elastic_conducting_vs_muscular_distributing_tunica_media|uniform_arterial_wall_ratio_myth|aorta_vs_radial_microscopy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000190",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the microscopic structure and hemodynamic flow-control functions of arterioles and precapillary sphincters.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Immediately upstream of tissue capillary beds sit tiny arterioles and metarterioles. Which structural and functional description accurately explains how these microvessels regulate blood entry into capillaries?",
+      "options": [
+        "Arterioles lack smooth muscle completely, so capillary flow is controlled strictly by bicuspid endothelial valves inside the capillaries",
+        "Arterioles have the thickest elastic lamellae in the body, while precapillary sphincters are voluntary skeletal muscles controlled by somatic motor nerves",
+        "Capillaries actively constrict their own thick tunica media to raise systemic blood pressure without input from upstream arterioles",
+        "Arteriolar smooth muscle adjusts resistance and tissue inflow; in the classic capillary-bed model, precapillary sphincters regulate entry into individual branches"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Arterioles specifically retain active vascular smooth muscle (which makes them the chief resistance vessels), and capillaries lack internal flap valves.",
+        "Thick elastic lamellae belong to large proximal elastic arteries like the aorta, and precapillary sphincters are involuntary smooth muscle rings regulated by local metabolic/chemical signals rather than voluntary skeletal muscle.",
+        "True capillaries have NO tunica media (zero smooth muscle) and cannot generate primary systemic vasoconstriction.",
+        "Arterioles are key resistance vessels. The metarteriole and discrete sphincter arrangement is a simplified model and is not universal across organs; microvascular organization varies."
+      ],
+      "foundation_to_review": "Arteriolar muscle regulates resistance. Capillaries lack a conventional muscular tunica media; associated pericytes and local control vary by tissue. Do not assume every capillary bed has identical metarterioles and sphincters.",
+      "common_misconception": "Assuming capillaries constrict their own smooth-muscle walls or thinking large elastic arteries are the primary resistance vessels.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "source_locator": "Section 20.1 Structure and Function of Blood Vessels",
+      "source_ids": [
+        "S1",
+        "S22"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "microvascular_histology|arterioles_resistance_vessels_precapillary_sphincters|capillaries_have_smooth_muscle_myth|capillary_bed_perfusion",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000191",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the nutritional role of the vasa vasorum in large blood vessel walls and contrast arterial versus venous tunica intima and tunica externa histology.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tracing circulation and respiratory anatomy",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In histological sections of large blood vessels such as the aorta and venae cavae, tiny nutrient blood vessels called vasa vasorum appear within the outer wall. Why are vasa vasorum anatomically necessary in large vessels, and which microscopic tunic contrast distinguishes large arteries from large veins?",
+      "options": [
+        "Vasa vasorum supply outer regions beyond effective luminal diffusion; large arteries have a substantial media, while large veins typically have a prominent adventitia",
+        "Vasa vasorum are exclusively lymphatic valves inside capillaries; histologically, veins have the thickest tunica media and prominent internal/external elastic membranes",
+        "Luminal blood inside the aorta contains zero oxygen, requiring vasa vasorum to deliver air; histologically, arteries lack a tunica externa altogether",
+        "Vasa vasorum are sensory nerves innervating smooth muscle; histologically, both arteries and veins show identical smooth endothelium and identical tunic proportions"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Diffusion distance limits nutrition of thick vessel walls. Vasa vasorum supply outer wall regions. Identify vessel type using wall composition and proportions, not a universal smooth-versus-wavy endothelial rule.",
+        "Vasa vasorum are blood vessels, not lymphatic valves. Large veins generally have a less developed media than comparable arteries; elastic tissue is not categorically absent.",
+        "The aorta carries oxygenated blood, but diffusion from its lumen alone cannot nourish all outer wall regions. It has an adventitia.",
+        "Nervi vasorum are nerves; vasa vasorum are vessels. Tunic proportions differ, but endothelial waviness alone is not a reliable universal discriminator."
+      ],
+      "foundation_to_review": "Vasa vasorum nourish outer large-vessel walls. Compare media and adventitia; avoid absolute rules about intimal waviness or absence of elastic tissue in veins.",
+      "common_misconception": "Assuming blood flowing through the aortic lumen diffuses easily across the entire thickness of the aortic wall, or confusing vasa vasorum (vessels) with nervi vasorum (nerves).",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/20-1-structure-and-function-of-blood-vessels",
+      "source_locator": "Section 20.1 Structure and Function of Blood Vessels",
+      "source_ids": [
+        "S1",
+        "S22"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "vessel_wall_histology|vasa_vasorum_artery_wavy_media_vs_vein_smooth_externa|luminal_diffusion_aorta_wall_myth|large_vessel_microscopy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000192",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical boundaries and myofilament composition of the Z-disc, A band, I band, H zone, and M line within a skeletal muscle sarcomere.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "The alternating dark and light striations of a skeletal muscle fiber reflect repeating microscopic contractile units called sarcomeres arranged end-to-end along each myofibril. Which structural description accurately defines a single sarcomere and its bands?",
+      "options": [
+        "Extends from one M line to the next M line; the dark A band contains only thin actin filaments while the light I band contains only thick myosin filaments",
+        "Extends across the entire length of a muscle belly from tendon to tendon; the H zone is the collagen sheath wrapping each fascicle",
+        "Extends from one Z-disc (Z-line) to the next Z-disc; the dark A band spans the full length of thick myosin filaments (including overlap), the light I band contains thin actin filaments only, the central H zone contains thick myosin filaments only, and the M line anchors thick filaments at the midline",
+        "Extends from one intercalated disc to the next intercalated disc; Z-discs are hollow calcium-storing tubules surrounding the cell nucleus"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "A sarcomere is bounded by consecutive Z-discs (not M lines), and this swaps thick myosin (dark A band) and thin actin (light I band) filament compositions.",
+        "Thousands of microscopic sarcomeres link in series along each intracellular myofibril—not one sarcomere per whole muscle—and perimysium (not the H zone) wraps fascicles.",
+        "Each sarcomere spans from Z-disc to Z-disc (anchoring thin actin filaments); the dark anisotropic A band covers the entire length of thick myosin filaments (with overlap zones at its ends), the lighter isotropic I band holds non-overlapping thin filaments spanning adjacent sarcomeres across the Z-disc, the central H zone inside the A band holds non-overlapping thick myosin, and the M line holds thick filaments aligned at the center.",
+        "Intercalated discs join adjacent cardiac muscle cells (not skeletal sarcomeres), and the sarcoplasmic reticulum—not Z-discs—forms calcium-storing tubules."
+      ],
+      "foundation_to_review": "Sarcomere (Z-disc to Z-disc): dark A band = full length of thick myosin (+ actin overlap); light I band = thin actin only; H zone = central thick myosin only (no overlap); M line = central anchor of thick myosin.",
+      "common_misconception": "Reversing A band (dark, thick myosin) and I band (light, thin actin only), or defining sarcomere boundaries from M line to M line.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "source_locator": "Section 10.2 Skeletal Muscle",
+      "source_ids": [
+        "S1",
+        "S21"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sarcomere_bands|z_disc_to_z_disc_a_myosin_i_actin_h_zone_m_line|a_band_i_band_filament_swap|skeletal_myofibril_striations",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000193",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Predict how sarcomere band widths change during skeletal muscle shortening based on the sliding-filament geometry of thick and thin myofilaments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "When an electron micrograph of a maximally contracted skeletal muscle sarcomere is compared side by side with a relaxed sarcomere, which dimensional changes accurately reflect the sliding-filament mechanism?",
+      "options": [
+        "Both thick myosin and thin actin filaments physically shrink to half their resting length, causing the A band to narrow dramatically while the I band stays constant",
+        "Thin actin filaments slide inward past stationary-length thick myosin filaments toward the M line, narrowing the I band and H zone and pulling Z-discs closer together while the width of the A band remains constant",
+        "Z-discs move farther apart as the H zone widens, pushing thin actin filaments completely out of the A band",
+        "The A band, I band, and H zone all shorten proportionally by 50 percent because myosin heads digest overlapping actin segments"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Neither actin nor myosin protein filaments shorten physically during contraction; therefore, the A band (defined by the fixed length of thick myosin filaments) does NOT narrow.",
+        "As myosin cross-bridges pull thin actin filaments inward toward the central M line, the Z-discs are drawn closer together, overlap expands, and the non-overlapping regions—the I band and the central H zone—narrow (or nearly disappear at full contraction), while the A band remains unchanged in width because thick filament length is constant.",
+        "Z-discs moving apart and H-zone widening occur during passive stretching/relaxation, not during sarcomere contraction.",
+        "Myosin heads walk along binding sites on actin without digesting actin, and the A band does not shorten."
+      ],
+      "foundation_to_review": "During sarcomere contraction: filament lengths stay constant → A band stays CONSTANT width; Z-discs move closer → I band narrows, H zone narrows/disappears, zone of overlap widens.",
+      "common_misconception": "Assuming the dark A band shrinks alongside the I band and H zone when a skeletal muscle shortens.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "source_locator": "Section 10.2 Skeletal Muscle",
+      "source_ids": [
+        "S1",
+        "S21"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "sarcomere_contraction_geometry|i_band_h_zone_narrow_a_band_constant_width|a_band_shortens_myth|sliding_filament_micrograph",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000194",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the three membrane structures comprising a skeletal muscle triad and explain how it couples sarcolemmal depolarization to deep myofibrillar calcium release.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Skeletal muscle fibers are wide cells packed with hundreds of deep myofibrils that must contract almost simultaneously upon motor-neuron stimulation. Which three closely apposed microscopic membrane structures form a skeletal muscle triad to solve this signaling challenge?",
+      "options": [
+        "Three fused endomysial collagen bundles carrying blood capillaries directly inside the Z-disc",
+        "One motor-neuron axon terminal flanked by two Schwann cells at the tendon insertion",
+        "Two transverse (T) tubules flanking a single mitochondrion inside the cell nucleus",
+        "One transverse (T) tubule (an inward tubular invagination of the sarcolemma) flanked by two expanded terminal cisternae of the calcium-storing sarcoplasmic reticulum"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Endomysial collagen and capillaries sit extracellularly outside the sarcolemma rather than forming the intracellular triad inside the muscle fiber.",
+        "The motor neuron meets the muscle fiber superficially at the neuromuscular junction rather than forming repeating intracellular triads along every sarcomere.",
+        "A triad consists of one central T-tubule flanked by two sarcoplasmic reticulum terminal cisternae (not two T-tubules around a mitochondrion inside the nucleus).",
+        "Located near each A–I band junction in mammalian skeletal muscle, a triad pairs one central transverse (T) tubule—conducting surface sarcolemmal action potentials deep into the cell interior—with two flanking terminal cisternae of the sarcoplasmic reticulum, triggering synchronized calcium release onto deep sarcomeres."
+      ],
+      "foundation_to_review": "Skeletal muscle triad = 1 T-tubule (sarcolemmal invagination conducting action potentials inward) + 2 flanking terminal cisternae of the sarcoplasmic reticulum (intracellular Ca2+ reservoir).",
+      "common_misconception": "Confusing T-tubules (continuous with the outer plasma membrane/sarcolemma and open to extracellular fluid) with the closed intracellular sarcoplasmic reticulum.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "source_locator": "Section 10.2 Skeletal Muscle",
+      "source_ids": [
+        "S1",
+        "S21"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skeletal_muscle_triad|one_t_tubule_two_sr_terminal_cisternae_calcium_coupling|t_tubule_equals_sr_confusion|excitation_contraction_microanatomy",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "missing_lesson_mapping",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000195",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the structural basis for the absence of visible striations in smooth muscle despite the presence of actin and myosin myofilaments.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Smooth muscle cells in the walls of blood vessels and hollow viscera generate sustained contractions using actin and myosin filaments, yet under light microscopy they completely lack the transverse striations seen in skeletal and cardiac muscle. Which microscopic arrangement explains this non-striated appearance?",
+      "options": [
+        "Smooth muscle lacks aligned repeating sarcomeres and Z-discs; instead, its thick and thin filaments crisscross obliquely in a lattice anchored to cytoplasmic and sarcolemmal dense bodies, shortening the spindle-shaped cell in a corkscrew-like fashion",
+        "Smooth muscle contains actin filaments exclusively and relies on passive collagen recoil in place of myosin motor proteins",
+        "Smooth muscle contains thick myosin filaments packed inside the nucleus while extracellular smooth ER drives contraction outside the plasma membrane",
+        "Smooth muscle actually has identical aligned sarcomeres and Z-discs to skeletal muscle, but thick myelin sheaths hide the stripes under standard stains"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Transverse striations appear only when thousands of thick and thin filaments align in strict register inside repeating sarcomeres; smooth muscle arranges its actin and myosin in diagonal, crisscrossing lattices tethered to dense bodies (functional analogs of Z-discs), producing smooth non-striated cytoplasm that contracts like wringing out a sponge and tolerates wide organ stretching.",
+        "Smooth muscle definitely uses both actin and myosin (interacting via cross-bridges regulated by calcium-calmodulin rather than troponin) to generate active contractile force.",
+        "Contractile myofilaments sit in the sarcoplasm (not inside the nucleus), and smooth ER lies intracellularly rather than outside the plasma membrane.",
+        "Smooth muscle genuinely lacks repeating sarcomeres and Z-discs, and myelin sheaths belong to axons rather than muscle cells."
+      ],
+      "foundation_to_review": "Smooth muscle microanatomy: spindle-shaped, uninucleate, NO sarcomeres/Z-discs/T-tubules → NO striations; actin and myosin form oblique crisscrossing lattices anchored to dense bodies (allowing wide stretch and sustained tonic contraction).",
+      "common_misconception": "Thinking smooth muscle lacks actin and myosin altogether simply because it shows no microscopic striations.",
+      "source_url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-8-smooth-muscle",
+      "source_locator": "Section 10.8 Smooth Muscle",
+      "source_ids": [
+        "S1",
+        "B8-S23"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "smooth_muscle_microarchitecture|oblique_myofilaments_dense_bodies_no_sarcomeres_no_striations|smooth_muscle_lacks_actin_myosin_myth|muscle_striation_basis",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "lesson_depth_gap",
+        "independent_academic_review_pending"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 195,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000196",
+    "remaining_outcomes": [
+      "Audit and attach exact UHS COMPASS PDF outcome codes and page locators across Units I to X once compasscurriculumv113062025.pdf is directly opened",
+      "Retroactively verify chapter/section locators for Batches 2 to 7 OpenStax references (S11 to S16)",
+      "Optional deeper Basic Anatomy expansion (towards defensible ceiling of ~800 to 1,500 distinct conceptual MCQs): regional surface anatomy, clinical-anatomical correlations across dermatomes/myotomes, abdominal wall/inguinal canal layers, mediastinum subdivisions, detailed cranial nerve pathways and foramina, and histology microscopy differential scenarios",
+      "Advance through remaining Semester 1 catalog subjects in semester order (LOCAL-UHS-001 Arts and Humanities, LOCAL-UHS-002 Natural Sciences, LOCAL-UHS-003 Functional English, LOCAL-UHS-004 Ideology and Constitution of Pakistan, LOCAL-UHS-005 Quantitative Reasoning I, LOCAL-UHS-007 Fundamental of Nursing I, plus noting practical/clinical scope boundaries for Lab/Clinical/PERLS/COMPASS courses)"
+    ],
+    "blocked_items": [
+      {
+        "id": "LOCAL-UHS-006__Q000171",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000172",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000173",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000174",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000175",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000176",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000177",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000178",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000179",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000180",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000181",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000182",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000183",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000184",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000185",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000186",
+        "reasons": [
+          "official_outcome_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000187",
+        "reasons": [
+          "official_outcome_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000188",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000189",
+        "reasons": [
+          "official_outcome_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000190",
+        "reasons": [
+          "official_outcome_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000191",
+        "reasons": [
+          "official_outcome_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000192",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000193",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000194",
+        "reasons": [
+          "official_outcome_unverified",
+          "missing_lesson_mapping",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      },
+      {
+        "id": "LOCAL-UHS-006__Q000195",
+        "reasons": [
+          "official_outcome_unverified",
+          "lesson_depth_gap",
+          "independent_academic_review_pending"
+        ]
+      }
+    ]
+  }
+}

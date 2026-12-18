@@ -1,0 +1,3042 @@
+{
+  "backup": "D:\\Exam_helper\\backups\\curriculum-snapshot-20261116T043432709824Z.db",
+  "history_before": {
+    "users": 70,
+    "student_progress": 24,
+    "payments": 65,
+    "enrollments": 65,
+    "mistake_notebook_items": 6,
+    "bookmarked_items": 24
+  },
+  "history_after": {
+    "users": 70,
+    "student_progress": 24,
+    "payments": 65,
+    "enrollments": 65,
+    "mistake_notebook_items": 6,
+    "bookmarked_items": 24
+  },
+  "subjects": {
+    "review_required": 258,
+    "published": 289
+  },
+  "study_units": {
+    "review_required": 1576,
+    "published": 790
+  },
+  "mcq_questions": {
+    "review_required": 28897,
+    "quarantined": 15671,
+    "published": 976
+  },
+  "quarantine_reasons": {
+    "duplicate_question": 10749,
+    "invalid_answer_key": 522,
+    "template_filler": 4400
+  },
+  "curricula": [
+    {
+      "id": "PU_BSCS_SNAPSHOT_2026_11",
+      "name": "Punjab University BSCS — published scheme snapshot",
+      "source_url": "https://pu.edu.pk/home/bos2_pro/267/160",
+      "courses": [
+        {
+          "id": 279,
+          "code": "CC-110",
+          "name": "Digital Logic Design",
+          "semester": 2,
+          "canonical_key": "digital-logic",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 280,
+          "code": "CC-110L",
+          "name": "Digital Logic Design Lab",
+          "semester": 2,
+          "canonical_key": "digital-logic-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 276,
+          "code": "CC-112",
+          "name": "Programming Fundamentals",
+          "semester": 2,
+          "canonical_key": "programming-c",
+          "units": 8,
+          "questions": 8,
+          "coverage": "partial"
+        },
+        {
+          "id": 278,
+          "code": "CC-112L",
+          "name": "Programming Fundamentals Lab",
+          "semester": 2,
+          "canonical_key": "programming-c-lab",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 289,
+          "code": "CC-210N",
+          "name": "Computer Organization & Assembly Language",
+          "semester": 3,
+          "canonical_key": "assembly",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 285,
+          "code": "CC-211",
+          "name": "Object Oriented Programming",
+          "semester": 3,
+          "canonical_key": "oop",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 286,
+          "code": "CC-211-L",
+          "name": "Object Oriented Programming Lab",
+          "semester": 3,
+          "canonical_key": "oop-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 293,
+          "code": "CC-212",
+          "name": "Software Engineering",
+          "semester": 4,
+          "canonical_key": "software-engineering",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 294,
+          "code": "CC-213",
+          "name": "Data Structures",
+          "semester": 4,
+          "canonical_key": "data-structures",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 295,
+          "code": "CC-213L",
+          "name": "Data Structures Lab",
+          "semester": 4,
+          "canonical_key": "data-structures-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 296,
+          "code": "CC-214",
+          "name": "Computer Networks",
+          "semester": 4,
+          "canonical_key": "networks",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 287,
+          "code": "CC-215",
+          "name": "Database Systems",
+          "semester": 3,
+          "canonical_key": "databases",
+          "units": 9,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 288,
+          "code": "CC-215-L",
+          "name": "Database Systems Lab",
+          "semester": 3,
+          "canonical_key": "databases-lab",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 300,
+          "code": "CC-310",
+          "name": "Artificial Intelligence",
+          "semester": 5,
+          "canonical_key": "ai",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 301,
+          "code": "CC-310L",
+          "name": "Artificial Intelligence Lab",
+          "semester": 5,
+          "canonical_key": "ai-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 297,
+          "code": "CC-312",
+          "name": "Information Security",
+          "semester": 4,
+          "canonical_key": "security",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 302,
+          "code": "CC-313",
+          "name": "Analysis of Algorithms",
+          "semester": 5,
+          "canonical_key": "algorithms",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 298,
+          "code": "DC-220",
+          "name": "Advanced Database Management Systems",
+          "semester": 4,
+          "canonical_key": "advanced-databases",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 303,
+          "code": "DC-320",
+          "name": "Theory of Automata and Formal Languages",
+          "semester": 5,
+          "canonical_key": "automata",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 304,
+          "code": "DC-321",
+          "name": "Human Computer Interaction",
+          "semester": 5,
+          "canonical_key": "hci",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 305,
+          "code": "DC-321L",
+          "name": "Human Computer Interaction Lab",
+          "semester": 5,
+          "canonical_key": "hci-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 306,
+          "code": "DC-322",
+          "name": "Computer Architecture",
+          "semester": 5,
+          "canonical_key": "architecture",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 307,
+          "code": "DC-322L",
+          "name": "Computer Architecture Lab",
+          "semester": 5,
+          "canonical_key": "architecture-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 308,
+          "code": "EC-330",
+          "name": "Web Technologies",
+          "semester": 5,
+          "canonical_key": "web",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 309,
+          "code": "EC-330L",
+          "name": "Web Technologies Lab",
+          "semester": 5,
+          "canonical_key": "web-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 274,
+          "code": "GE-160A",
+          "name": "Applications of Information and Communication Technologies",
+          "semester": 1,
+          "canonical_key": "ict",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 290,
+          "code": "GE-162",
+          "name": "Calculus & Analytical Geometry",
+          "semester": 3,
+          "canonical_key": "calculus",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 271,
+          "code": "GE-167",
+          "name": "Discrete Structures",
+          "semester": 1,
+          "canonical_key": "discrete",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 272,
+          "code": "GE-169",
+          "name": "Applied Physics",
+          "semester": 1,
+          "canonical_key": "physics",
+          "units": 8,
+          "questions": 15,
+          "coverage": "partial"
+        },
+        {
+          "id": 291,
+          "code": "GE-192",
+          "name": "Introduction to Management",
+          "semester": 3,
+          "canonical_key": "management",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 270,
+          "code": "GENG-101",
+          "name": "Functional English",
+          "semester": 1,
+          "canonical_key": "english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 282,
+          "code": "GENG-201",
+          "name": "Expository Writing",
+          "semester": 2,
+          "canonical_key": "writing",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 283,
+          "code": "GISL-101",
+          "name": "Islamic Studies",
+          "semester": 2,
+          "canonical_key": "islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 284,
+          "code": "GPST-201",
+          "name": "Pakistan Studies",
+          "semester": 3,
+          "canonical_key": "pakistan",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 292,
+          "code": "HQ-003N",
+          "name": "Fehm-e-Quran I (Fall 2025 onward)",
+          "semester": 3,
+          "canonical_key": "quran-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 299,
+          "code": "HQ-004N",
+          "name": "Fehm-e-Quran II (Fall 2025 onward)",
+          "semester": 4,
+          "canonical_key": "quran-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 310,
+          "code": "HQ-005",
+          "name": "Tarjuma-e-Quran",
+          "semester": 5,
+          "canonical_key": "quran-3",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 316,
+          "code": "HQ-006",
+          "name": "Tarjuma-e-Quran",
+          "semester": 6,
+          "canonical_key": "quran-4",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 322,
+          "code": "HQ-007",
+          "name": "Tarjuma-e-Quran",
+          "semester": 7,
+          "canonical_key": "quran-5",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 328,
+          "code": "HQ-008",
+          "name": "Tarjuma-e-Quran",
+          "semester": 8,
+          "canonical_key": "quran-6",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 311,
+          "code": "LOCAL-PU-6-I1",
+          "name": "Interdisciplinary slot 1 — college selection required",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 312,
+          "code": "LOCAL-PU-6-I2",
+          "name": "Interdisciplinary slot 2 — college selection required",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 313,
+          "code": "LOCAL-PU-6-M1",
+          "name": "Major slot 1 — college selection required",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 314,
+          "code": "LOCAL-PU-6-M2",
+          "name": "Major slot 2 — college selection required",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 315,
+          "code": "LOCAL-PU-6-M3",
+          "name": "Major slot 3 — college selection required",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 317,
+          "code": "LOCAL-PU-7-INT",
+          "name": "Fieldwork / Internship",
+          "semester": 7,
+          "canonical_key": "internship",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 318,
+          "code": "LOCAL-PU-7-M1",
+          "name": "Major slot 1 — college selection required",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 319,
+          "code": "LOCAL-PU-7-M2",
+          "name": "Major slot 2 — college selection required",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 320,
+          "code": "LOCAL-PU-7-M3",
+          "name": "Major slot 3 — college selection required",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 321,
+          "code": "LOCAL-PU-7-M4",
+          "name": "Major slot 4 — college selection required",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 323,
+          "code": "LOCAL-PU-8-CAP",
+          "name": "Capstone Project",
+          "semester": 8,
+          "canonical_key": "capstone",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 324,
+          "code": "LOCAL-PU-8-M1",
+          "name": "Major slot 1 — college selection required",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 325,
+          "code": "LOCAL-PU-8-M2",
+          "name": "Major slot 2 — college selection required",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 326,
+          "code": "LOCAL-PU-8-M3",
+          "name": "Major slot 3 — college selection required",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 327,
+          "code": "LOCAL-PU-8-M4",
+          "name": "Major slot 4 — college selection required",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 275,
+          "code": "MD-001",
+          "name": "Math Deficiency I (where required)",
+          "semester": 1,
+          "canonical_key": "math-deficiency-1",
+          "units": 3,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 277,
+          "code": "MD-002",
+          "name": "Math Deficiency II (where required)",
+          "semester": 2,
+          "canonical_key": "math-deficiency-2",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 273,
+          "code": "MS-251",
+          "name": "Probability & Statistics",
+          "semester": 1,
+          "canonical_key": "statistics",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 281,
+          "code": "MS-252",
+          "name": "Linear Algebra",
+          "semester": 2,
+          "canonical_key": "linear-algebra",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "FAST_BSCS_TENTATIVE_2026_11",
+      "name": "FAST-NUCES BSCS — tentative published plan",
+      "source_url": "https://www.nu.edu.pk/Program/BS(CS)",
+      "courses": [
+        {
+          "id": 347,
+          "code": "AHX21",
+          "name": "Arts and Humanities Elective I",
+          "semester": 3,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 359,
+          "code": "AI2002",
+          "name": "Artificial Intelligence",
+          "semester": 5,
+          "canonical_key": "ai",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 331,
+          "code": "CL1000",
+          "name": "Introduction to Information and Communication Technology",
+          "semester": 1,
+          "canonical_key": "ict-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 332,
+          "code": "CS1002",
+          "name": "Programming Fundamentals",
+          "semester": 1,
+          "canonical_key": "programming",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 339,
+          "code": "CS1004",
+          "name": "Object Oriented Programming",
+          "semester": 2,
+          "canonical_key": "oop",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 345,
+          "code": "CS2001",
+          "name": "Data Structures",
+          "semester": 3,
+          "canonical_key": "data-structures",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 362,
+          "code": "CS2005",
+          "name": "Database Systems",
+          "semester": 6,
+          "canonical_key": "databases",
+          "units": 9,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 351,
+          "code": "CS2006",
+          "name": "Operating Systems",
+          "semester": 4,
+          "canonical_key": "operating-systems",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 357,
+          "code": "CS2009",
+          "name": "Design and Analysis of Algorithms",
+          "semester": 5,
+          "canonical_key": "algorithms",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 375,
+          "code": "CS2019",
+          "name": "Computing Internship (semester flexible)",
+          "semester": 8,
+          "canonical_key": "internship",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 356,
+          "code": "CS3001",
+          "name": "Computer Networks",
+          "semester": 5,
+          "canonical_key": "networks",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 364,
+          "code": "CS3002",
+          "name": "Information Security",
+          "semester": 6,
+          "canonical_key": "security",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 352,
+          "code": "CS3004",
+          "name": "Software Design and Analysis",
+          "semester": 4,
+          "canonical_key": "software-design",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 353,
+          "code": "CS3005",
+          "name": "Theory of Automata",
+          "semester": 4,
+          "canonical_key": "automata",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 363,
+          "code": "CS3009",
+          "name": "Software Engineering",
+          "semester": 6,
+          "canonical_key": "software-engineering",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 369,
+          "code": "CS4075",
+          "name": "Cloud Computing",
+          "semester": 7,
+          "canonical_key": "cloud",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 368,
+          "code": "CS4091",
+          "name": "Final Year Project I",
+          "semester": 7,
+          "canonical_key": "capstone-1",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 373,
+          "code": "CS4092",
+          "name": "Final Year Project II",
+          "semester": 8,
+          "canonical_key": "capstone-2",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 355,
+          "code": "CSX01",
+          "name": "CS Elective I",
+          "semester": 5,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 360,
+          "code": "CSX02",
+          "name": "CS Elective II",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 361,
+          "code": "CSX03",
+          "name": "CS Elective III",
+          "semester": 6,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 365,
+          "code": "CSX04",
+          "name": "CS Elective IV",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 366,
+          "code": "CSX05",
+          "name": "CS Elective V",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 371,
+          "code": "CSX07",
+          "name": "CS Elective VII",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 372,
+          "code": "CSX08",
+          "name": "CS Elective VIII",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 344,
+          "code": "EE1005",
+          "name": "Digital Logic Design",
+          "semester": 3,
+          "canonical_key": "digital-logic",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 350,
+          "code": "EE2003",
+          "name": "Computer Organization and Assembly Language",
+          "semester": 4,
+          "canonical_key": "assembly",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 374,
+          "code": "LOCAL-FAST-CERT",
+          "name": "Professional Certification",
+          "semester": 8,
+          "canonical_key": "certification",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 370,
+          "code": "LOCAL-FAST-CS6",
+          "name": "CS Elective VI",
+          "semester": 8,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 358,
+          "code": "LOCAL-FAST-IDS1",
+          "name": "Interdisciplinary Elective I",
+          "semester": 5,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 367,
+          "code": "LOCAL-FAST-IDS2",
+          "name": "Interdisciplinary Elective II",
+          "semester": 7,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 346,
+          "code": "MG4011",
+          "name": "Entrepreneurship",
+          "semester": 3,
+          "canonical_key": "entrepreneurship",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 330,
+          "code": "MT1003",
+          "name": "Calculus and Analytical Geometry",
+          "semester": 1,
+          "canonical_key": "calculus",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 349,
+          "code": "MT1004",
+          "name": "Linear Algebra",
+          "semester": 4,
+          "canonical_key": "linear-algebra",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 337,
+          "code": "MTxxxx-I",
+          "name": "Qualitative Reasoning I (source wording)",
+          "semester": 2,
+          "canonical_key": "reasoning-1",
+          "units": 3,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 343,
+          "code": "MTxxxx-II",
+          "name": "Qualitative Reasoning II (source wording)",
+          "semester": 3,
+          "canonical_key": "reasoning-2",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 338,
+          "code": "NSxxxx",
+          "name": "Natural Science Elective",
+          "semester": 2,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        },
+        {
+          "id": 335,
+          "code": "SS1007",
+          "name": "Islamic Studies / Ethics",
+          "semester": 1,
+          "canonical_key": "islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 333,
+          "code": "SS1012",
+          "name": "Functional English",
+          "semester": 1,
+          "canonical_key": "english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 334,
+          "code": "SS1013",
+          "name": "Ideology and Constitution of Pakistan",
+          "semester": 1,
+          "canonical_key": "constitution",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 340,
+          "code": "SS1014",
+          "name": "Expository Writing",
+          "semester": 2,
+          "canonical_key": "writing",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 336,
+          "code": "SS1015",
+          "name": "Pakistan Studies",
+          "semester": 2,
+          "canonical_key": "pakistan",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 329,
+          "code": "SS1019",
+          "name": "Understanding of Sirat-Un-Nabi PBUH (non-credit)",
+          "semester": 1,
+          "canonical_key": "seerah",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 341,
+          "code": "SS1021",
+          "name": "Understanding of Holy Quran I",
+          "semester": 2,
+          "canonical_key": "quran-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 342,
+          "code": "SS1022",
+          "name": "Understanding of Holy Quran II",
+          "semester": 2,
+          "canonical_key": "quran-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 354,
+          "code": "SS2043",
+          "name": "Civics and Community Engagement",
+          "semester": 4,
+          "canonical_key": "civics",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 348,
+          "code": "SSX31",
+          "name": "Social Science Elective I",
+          "semester": 3,
+          "canonical_key": "elective",
+          "units": 0,
+          "questions": 0,
+          "coverage": "selection_required"
+        }
+      ]
+    },
+    {
+      "id": "UHS_BSN_COMPASS_2025",
+      "name": "UHS BS Nursing — COMPASS 2025",
+      "source_url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "courses": [
+        {
+          "id": 376,
+          "code": "LOCAL-UHS-001",
+          "name": "Arts and Humanities",
+          "semester": 1,
+          "canonical_key": "arts",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 377,
+          "code": "LOCAL-UHS-002",
+          "name": "Natural Sciences",
+          "semester": 1,
+          "canonical_key": "natural-science",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 378,
+          "code": "LOCAL-UHS-003",
+          "name": "Functional English",
+          "semester": 1,
+          "canonical_key": "english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 379,
+          "code": "LOCAL-UHS-004",
+          "name": "Ideology and Constitution of Pakistan",
+          "semester": 1,
+          "canonical_key": "constitution",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 380,
+          "code": "LOCAL-UHS-005",
+          "name": "Quantitative Reasoning I",
+          "semester": 1,
+          "canonical_key": "reasoning-1",
+          "units": 3,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 381,
+          "code": "LOCAL-UHS-006",
+          "name": "Basic Anatomy",
+          "semester": 1,
+          "canonical_key": "anatomy",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 382,
+          "code": "LOCAL-UHS-007",
+          "name": "Fundamental of Nursing I",
+          "semester": 1,
+          "canonical_key": "nursing-fundamentals-1",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 383,
+          "code": "LOCAL-UHS-008",
+          "name": "Fundamental of Nursing I Lab",
+          "semester": 1,
+          "canonical_key": "nursing-fundamentals-1-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 384,
+          "code": "LOCAL-UHS-009",
+          "name": "Clinical Training",
+          "semester": 1,
+          "canonical_key": "clinical-1",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 385,
+          "code": "LOCAL-UHS-010",
+          "name": "Social Sciences",
+          "semester": 2,
+          "canonical_key": "social-science",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 386,
+          "code": "LOCAL-UHS-011",
+          "name": "Expository Writing",
+          "semester": 2,
+          "canonical_key": "writing",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 387,
+          "code": "LOCAL-UHS-012",
+          "name": "Quantitative Reasoning II",
+          "semester": 2,
+          "canonical_key": "reasoning-2",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 388,
+          "code": "LOCAL-UHS-013",
+          "name": "Islamic Studies",
+          "semester": 2,
+          "canonical_key": "islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 389,
+          "code": "LOCAL-UHS-014",
+          "name": "Basic Biochemistry",
+          "semester": 2,
+          "canonical_key": "biochemistry",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 390,
+          "code": "LOCAL-UHS-015",
+          "name": "Basic Physiology",
+          "semester": 2,
+          "canonical_key": "physiology",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 391,
+          "code": "LOCAL-UHS-016",
+          "name": "Fundamental of Nursing II",
+          "semester": 2,
+          "canonical_key": "nursing-fundamentals-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 392,
+          "code": "LOCAL-UHS-017",
+          "name": "Fundamental of Nursing II Clinical",
+          "semester": 2,
+          "canonical_key": "nursing-fundamentals-2-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 393,
+          "code": "LOCAL-UHS-018",
+          "name": "Clinical Training",
+          "semester": 2,
+          "canonical_key": "clinical-2",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 394,
+          "code": "LOCAL-UHS-019",
+          "name": "General Pathology / Pathophysiology I",
+          "semester": 3,
+          "canonical_key": "pathophysiology-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 395,
+          "code": "LOCAL-UHS-020",
+          "name": "ICT (Computer Sciences)",
+          "semester": 3,
+          "canonical_key": "ict",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 396,
+          "code": "LOCAL-UHS-021",
+          "name": "Civics and Community Engagement",
+          "semester": 3,
+          "canonical_key": "civics",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 397,
+          "code": "LOCAL-UHS-022",
+          "name": "Entrepreneurship",
+          "semester": 3,
+          "canonical_key": "entrepreneurship",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 398,
+          "code": "LOCAL-UHS-023",
+          "name": "Adult Health Nursing I",
+          "semester": 3,
+          "canonical_key": "adult-health-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 399,
+          "code": "LOCAL-UHS-024",
+          "name": "Adult Health Nursing I Clinical",
+          "semester": 3,
+          "canonical_key": "adult-health-1-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 400,
+          "code": "LOCAL-UHS-025",
+          "name": "Health Assessment I",
+          "semester": 3,
+          "canonical_key": "health-assessment-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 401,
+          "code": "LOCAL-UHS-026",
+          "name": "Health Assessment I Lab",
+          "semester": 3,
+          "canonical_key": "health-assessment-1-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 402,
+          "code": "LOCAL-UHS-027",
+          "name": "Pharmacology I",
+          "semester": 3,
+          "canonical_key": "pharmacology-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 403,
+          "code": "LOCAL-UHS-028",
+          "name": "Microbiology",
+          "semester": 3,
+          "canonical_key": "microbiology",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 404,
+          "code": "LOCAL-UHS-029",
+          "name": "English Proficiency Course 1",
+          "semester": 3,
+          "canonical_key": "epc-1",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 405,
+          "code": "LOCAL-UHS-030",
+          "name": "Clinical Training",
+          "semester": 3,
+          "canonical_key": "clinical-3",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 406,
+          "code": "LOCAL-UHS-031",
+          "name": "Special Pathology / Pathophysiology II",
+          "semester": 4,
+          "canonical_key": "pathophysiology-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 407,
+          "code": "LOCAL-UHS-032",
+          "name": "Adult Health Nursing II",
+          "semester": 4,
+          "canonical_key": "adult-health-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 408,
+          "code": "LOCAL-UHS-033",
+          "name": "Adult Health Nursing II Clinical",
+          "semester": 4,
+          "canonical_key": "adult-health-2-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 409,
+          "code": "LOCAL-UHS-034",
+          "name": "Health Assessment II",
+          "semester": 4,
+          "canonical_key": "health-assessment-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 410,
+          "code": "LOCAL-UHS-035",
+          "name": "Health Assessment II Lab",
+          "semester": 4,
+          "canonical_key": "health-assessment-2-lab",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 411,
+          "code": "LOCAL-UHS-036",
+          "name": "Pharmacology II",
+          "semester": 4,
+          "canonical_key": "pharmacology-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 412,
+          "code": "LOCAL-UHS-037",
+          "name": "Developmental Psychology",
+          "semester": 4,
+          "canonical_key": "developmental-psychology",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 413,
+          "code": "LOCAL-UHS-038",
+          "name": "English Proficiency Course 2",
+          "semester": 4,
+          "canonical_key": "epc-2",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 414,
+          "code": "LOCAL-UHS-039",
+          "name": "Clinical Training",
+          "semester": 4,
+          "canonical_key": "clinical-4",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 415,
+          "code": "LOCAL-UHS-040",
+          "name": "Pediatric Health Nursing I",
+          "semester": 5,
+          "canonical_key": "pediatric-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 416,
+          "code": "LOCAL-UHS-041",
+          "name": "Pediatric Health Nursing I Clinical",
+          "semester": 5,
+          "canonical_key": "pediatric-1-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 417,
+          "code": "LOCAL-UHS-042",
+          "name": "Community Health Nursing I",
+          "semester": 5,
+          "canonical_key": "community-health-1",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 418,
+          "code": "LOCAL-UHS-043",
+          "name": "Community Health Nursing I Clinical",
+          "semester": 5,
+          "canonical_key": "community-health-1-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 419,
+          "code": "LOCAL-UHS-044",
+          "name": "Reproductive Health",
+          "semester": 5,
+          "canonical_key": "reproductive-health",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 420,
+          "code": "LOCAL-UHS-045",
+          "name": "Reproductive Health Clinical",
+          "semester": 5,
+          "canonical_key": "reproductive-health-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 421,
+          "code": "LOCAL-UHS-046",
+          "name": "Teaching / Learning: Principles / Practices",
+          "semester": 5,
+          "canonical_key": "teaching",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 422,
+          "code": "LOCAL-UHS-047",
+          "name": "Nursing Ethics",
+          "semester": 5,
+          "canonical_key": "nursing-ethics",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 423,
+          "code": "LOCAL-UHS-048",
+          "name": "English Proficiency Course 3",
+          "semester": 5,
+          "canonical_key": "epc-3",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 424,
+          "code": "LOCAL-UHS-049",
+          "name": "Pediatric Health Nursing II",
+          "semester": 6,
+          "canonical_key": "pediatric-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 425,
+          "code": "LOCAL-UHS-050",
+          "name": "Pediatric Health Nursing II Clinical",
+          "semester": 6,
+          "canonical_key": "pediatric-2-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 426,
+          "code": "LOCAL-UHS-051",
+          "name": "Mental Health Nursing",
+          "semester": 6,
+          "canonical_key": "mental-health",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 427,
+          "code": "LOCAL-UHS-052",
+          "name": "Mental Health Nursing Clinical",
+          "semester": 6,
+          "canonical_key": "mental-health-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 428,
+          "code": "LOCAL-UHS-053",
+          "name": "Epidemiology",
+          "semester": 6,
+          "canonical_key": "epidemiology",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 429,
+          "code": "LOCAL-UHS-054",
+          "name": "Nursing Theories & Models",
+          "semester": 6,
+          "canonical_key": "nursing-theories",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 430,
+          "code": "LOCAL-UHS-055",
+          "name": "Leadership / Management in Nursing",
+          "semester": 6,
+          "canonical_key": "nursing-leadership",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 431,
+          "code": "LOCAL-UHS-056",
+          "name": "Applied Nutrition",
+          "semester": 6,
+          "canonical_key": "nutrition",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 432,
+          "code": "LOCAL-UHS-057",
+          "name": "English Proficiency Course 4",
+          "semester": 6,
+          "canonical_key": "epc-4",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 433,
+          "code": "LOCAL-UHS-058",
+          "name": "Nursing Research",
+          "semester": 7,
+          "canonical_key": "nursing-research",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 434,
+          "code": "LOCAL-UHS-059",
+          "name": "Critical Nursing Care",
+          "semester": 7,
+          "canonical_key": "critical-care",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 435,
+          "code": "LOCAL-UHS-060",
+          "name": "Critical Nursing Care Clinical",
+          "semester": 7,
+          "canonical_key": "critical-care-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 436,
+          "code": "LOCAL-UHS-061",
+          "name": "Diagnostic Procedures",
+          "semester": 7,
+          "canonical_key": "diagnostics",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 437,
+          "code": "LOCAL-UHS-062",
+          "name": "English Proficiency Course 5",
+          "semester": 7,
+          "canonical_key": "epc-5",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 438,
+          "code": "LOCAL-UHS-063",
+          "name": "Internship / Field Experience",
+          "semester": 7,
+          "canonical_key": "internship",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 439,
+          "code": "LOCAL-UHS-064",
+          "name": "Community Health Nursing II",
+          "semester": 8,
+          "canonical_key": "community-health-2",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 440,
+          "code": "LOCAL-UHS-065",
+          "name": "Community Health Nursing II Clinical",
+          "semester": 8,
+          "canonical_key": "community-health-2-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 441,
+          "code": "LOCAL-UHS-066",
+          "name": "Oncology and Palliative Care Nursing",
+          "semester": 8,
+          "canonical_key": "oncology-palliative",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 442,
+          "code": "LOCAL-UHS-067",
+          "name": "Oncology and Palliative Care Nursing Clinical",
+          "semester": 8,
+          "canonical_key": "oncology-palliative-clinical",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 443,
+          "code": "LOCAL-UHS-068",
+          "name": "English Proficiency Course 6",
+          "semester": 8,
+          "canonical_key": "epc-6",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 444,
+          "code": "LOCAL-UHS-069",
+          "name": "Arabic Language Course",
+          "semester": 8,
+          "canonical_key": "arabic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 445,
+          "code": "LOCAL-UHS-070",
+          "name": "Capstone Project",
+          "semester": 8,
+          "canonical_key": "capstone",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 447,
+          "code": "LOCAL-UHS-COMPASS-1",
+          "name": "COMPASS 1",
+          "semester": 1,
+          "canonical_key": "compass-1",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 449,
+          "code": "LOCAL-UHS-COMPASS-2",
+          "name": "COMPASS 2",
+          "semester": 2,
+          "canonical_key": "compass-2",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 451,
+          "code": "LOCAL-UHS-COMPASS-3",
+          "name": "COMPASS 3",
+          "semester": 3,
+          "canonical_key": "compass-3",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 453,
+          "code": "LOCAL-UHS-COMPASS-4",
+          "name": "COMPASS 4",
+          "semester": 4,
+          "canonical_key": "compass-4",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 455,
+          "code": "LOCAL-UHS-COMPASS-5",
+          "name": "COMPASS 5",
+          "semester": 5,
+          "canonical_key": "compass-5",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 457,
+          "code": "LOCAL-UHS-COMPASS-6",
+          "name": "COMPASS 6",
+          "semester": 6,
+          "canonical_key": "compass-6",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 459,
+          "code": "LOCAL-UHS-COMPASS-7",
+          "name": "COMPASS 7",
+          "semester": 7,
+          "canonical_key": "compass-7",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 461,
+          "code": "LOCAL-UHS-COMPASS-8",
+          "name": "COMPASS 8",
+          "semester": 8,
+          "canonical_key": "compass-8",
+          "units": 1,
+          "questions": 1,
+          "coverage": "partial"
+        },
+        {
+          "id": 446,
+          "code": "LOCAL-UHS-PERLS-1",
+          "name": "PERLS 1",
+          "semester": 1,
+          "canonical_key": "perls-1",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 448,
+          "code": "LOCAL-UHS-PERLS-2",
+          "name": "PERLS 2",
+          "semester": 2,
+          "canonical_key": "perls-2",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 450,
+          "code": "LOCAL-UHS-PERLS-3",
+          "name": "PERLS 3",
+          "semester": 3,
+          "canonical_key": "perls-3",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 452,
+          "code": "LOCAL-UHS-PERLS-4",
+          "name": "PERLS 4",
+          "semester": 4,
+          "canonical_key": "perls-4",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 454,
+          "code": "LOCAL-UHS-PERLS-5",
+          "name": "PERLS 5",
+          "semester": 5,
+          "canonical_key": "perls-5",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 456,
+          "code": "LOCAL-UHS-PERLS-6",
+          "name": "PERLS 6",
+          "semester": 6,
+          "canonical_key": "perls-6",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 458,
+          "code": "LOCAL-UHS-PERLS-7",
+          "name": "PERLS 7",
+          "semester": 7,
+          "canonical_key": "perls-7",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 460,
+          "code": "LOCAL-UHS-PERLS-8",
+          "name": "PERLS 8",
+          "semester": 8,
+          "canonical_key": "perls-8",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "NUST_NET_ENGINEERING_2026_11",
+      "name": "NUST NET Engineering",
+      "source_url": "https://nust.edu.pk/admissions/undergraduates/subjects-included-in-net-with-weightings/",
+      "courses": [
+        {
+          "id": 464,
+          "code": "LOCAL-NET-ENG",
+          "name": "English (20%)",
+          "semester": 1,
+          "canonical_key": "net-english",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 462,
+          "code": "LOCAL-NET-MATH",
+          "name": "Mathematics (50%)",
+          "semester": 1,
+          "canonical_key": "net-math",
+          "units": 12,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 463,
+          "code": "LOCAL-NET-PHYS",
+          "name": "Physics (30%)",
+          "semester": 1,
+          "canonical_key": "net-physics",
+          "units": 8,
+          "questions": 15,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "FBISE_HSSC_MEDICAL_2024",
+      "name": "FBISE HSSC Medical Group",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "courses": [
+        {
+          "id": 465,
+          "code": "LOCAL-FBISE-1-1-1",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 466,
+          "code": "LOCAL-FBISE-1-1-2",
+          "name": "English — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 467,
+          "code": "LOCAL-FBISE-1-1-3",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 468,
+          "code": "LOCAL-FBISE-1-1-4",
+          "name": "Islamiat / Religious Education — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 469,
+          "code": "LOCAL-FBISE-1-1-5",
+          "name": "Physics — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-physics",
+          "units": 6,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 470,
+          "code": "LOCAL-FBISE-1-1-6",
+          "name": "Chemistry — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-chemistry",
+          "units": 7,
+          "questions": 12,
+          "coverage": "partial"
+        },
+        {
+          "id": 471,
+          "code": "LOCAL-FBISE-1-1-7",
+          "name": "Biology — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-biology",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 472,
+          "code": "LOCAL-FBISE-1-2-1",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 473,
+          "code": "LOCAL-FBISE-1-2-2",
+          "name": "English — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-english",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 474,
+          "code": "LOCAL-FBISE-1-2-3",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 475,
+          "code": "LOCAL-FBISE-1-2-4",
+          "name": "Pakistan Studies — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-pakistan",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 476,
+          "code": "LOCAL-FBISE-1-2-5",
+          "name": "Physics — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-physics",
+          "units": 4,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 477,
+          "code": "LOCAL-FBISE-1-2-6",
+          "name": "Chemistry — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-chemistry",
+          "units": 3,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 478,
+          "code": "LOCAL-FBISE-1-2-7",
+          "name": "Biology — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-biology",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "FBISE_HSSC_ENGINEERING_2024",
+      "name": "FBISE HSSC Engineering Group",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "courses": [
+        {
+          "id": 479,
+          "code": "LOCAL-FBISE-2-1-1",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 480,
+          "code": "LOCAL-FBISE-2-1-2",
+          "name": "English — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 481,
+          "code": "LOCAL-FBISE-2-1-3",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 482,
+          "code": "LOCAL-FBISE-2-1-4",
+          "name": "Islamiat / Religious Education — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 483,
+          "code": "LOCAL-FBISE-2-1-5",
+          "name": "Physics — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-physics",
+          "units": 6,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 484,
+          "code": "LOCAL-FBISE-2-1-6",
+          "name": "Chemistry — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-chemistry",
+          "units": 7,
+          "questions": 12,
+          "coverage": "partial"
+        },
+        {
+          "id": 485,
+          "code": "LOCAL-FBISE-2-1-7",
+          "name": "Mathematics — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-math",
+          "units": 5,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 486,
+          "code": "LOCAL-FBISE-2-2-1",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 487,
+          "code": "LOCAL-FBISE-2-2-2",
+          "name": "English — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-english",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 488,
+          "code": "LOCAL-FBISE-2-2-3",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 489,
+          "code": "LOCAL-FBISE-2-2-4",
+          "name": "Pakistan Studies — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-pakistan",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 490,
+          "code": "LOCAL-FBISE-2-2-5",
+          "name": "Physics — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-physics",
+          "units": 4,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 491,
+          "code": "LOCAL-FBISE-2-2-6",
+          "name": "Chemistry — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-chemistry",
+          "units": 3,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 492,
+          "code": "LOCAL-FBISE-2-2-7",
+          "name": "Mathematics — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-math",
+          "units": 6,
+          "questions": 6,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "FBISE_HSSC_CS_2024",
+      "name": "FBISE HSSC General Science / Computer Science",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "courses": [
+        {
+          "id": 493,
+          "code": "LOCAL-FBISE-2-1-1",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 494,
+          "code": "LOCAL-FBISE-2-1-2",
+          "name": "English — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 495,
+          "code": "LOCAL-FBISE-2-1-3",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 496,
+          "code": "LOCAL-FBISE-2-1-4",
+          "name": "Islamiat / Religious Education — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 497,
+          "code": "LOCAL-FBISE-2-1-5",
+          "name": "Physics (elective option) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-physics",
+          "units": 6,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 498,
+          "code": "LOCAL-FBISE-2-1-6",
+          "name": "Mathematics (elective option) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-math",
+          "units": 5,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 499,
+          "code": "LOCAL-FBISE-2-1-7",
+          "name": "Economics (elective option) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-economics",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 500,
+          "code": "LOCAL-FBISE-2-1-8",
+          "name": "Computer Science & Entrepreneurship (elective option) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-computer-science",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 501,
+          "code": "LOCAL-FBISE-2-1-9",
+          "name": "Statistics (elective option) — Part 1",
+          "semester": 1,
+          "canonical_key": "hssc-1-statistics",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 502,
+          "code": "LOCAL-FBISE-2-2-1",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 503,
+          "code": "LOCAL-FBISE-2-2-2",
+          "name": "English — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-english",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 504,
+          "code": "LOCAL-FBISE-2-2-3",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 505,
+          "code": "LOCAL-FBISE-2-2-4",
+          "name": "Pakistan Studies — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-pakistan",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 506,
+          "code": "LOCAL-FBISE-2-2-5",
+          "name": "Physics (elective option) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-physics",
+          "units": 4,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 507,
+          "code": "LOCAL-FBISE-2-2-6",
+          "name": "Mathematics (elective option) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-math",
+          "units": 6,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 508,
+          "code": "LOCAL-FBISE-2-2-7",
+          "name": "Economics (elective option) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-economics",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 509,
+          "code": "LOCAL-FBISE-2-2-8",
+          "name": "Computer Science & Entrepreneurship (elective option) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-computer-science",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 510,
+          "code": "LOCAL-FBISE-2-2-9",
+          "name": "Statistics (elective option) — Part 2",
+          "semester": 2,
+          "canonical_key": "hssc-2-statistics",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "FBISE_SSC_SCIENCE_2024",
+      "name": "FBISE SSC Science",
+      "source_url": "https://mail.fbise.edu.pk/Syllabus/Scheme-of-Studies.pdf",
+      "courses": [
+        {
+          "id": 511,
+          "code": "LOCAL-FBISE-3-1-1",
+          "name": "Urdu (approved alternative where eligible) — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 512,
+          "code": "LOCAL-FBISE-3-1-2",
+          "name": "English — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 513,
+          "code": "LOCAL-FBISE-3-1-3",
+          "name": "Translation of Holy Quran / Ethics — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 514,
+          "code": "LOCAL-FBISE-3-1-4",
+          "name": "Islamiat / Religious Education — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-islamic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 515,
+          "code": "LOCAL-FBISE-3-1-5",
+          "name": "Mathematics — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-math",
+          "units": 3,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 516,
+          "code": "LOCAL-FBISE-3-1-6",
+          "name": "Physics — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-physics",
+          "units": 4,
+          "questions": 10,
+          "coverage": "partial"
+        },
+        {
+          "id": 517,
+          "code": "LOCAL-FBISE-3-1-7",
+          "name": "Chemistry — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-chemistry",
+          "units": 4,
+          "questions": 8,
+          "coverage": "partial"
+        },
+        {
+          "id": 518,
+          "code": "LOCAL-FBISE-3-1-8",
+          "name": "Biology (choose Biology or Computer Science) — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-biology",
+          "units": 5,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 532,
+          "code": "LOCAL-FBISE-3-1-9",
+          "name": "Computer Science & Entrepreneurship (choose Biology or Computer Science) — Part 1",
+          "semester": 1,
+          "canonical_key": "ssc-1-computer-science",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 519,
+          "code": "LOCAL-FBISE-3-2-1",
+          "name": "Urdu (approved alternative where eligible) — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-urdu",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 520,
+          "code": "LOCAL-FBISE-3-2-2",
+          "name": "English — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-english",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 521,
+          "code": "LOCAL-FBISE-3-2-3",
+          "name": "Translation of Holy Quran / Ethics — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-quran",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 522,
+          "code": "LOCAL-FBISE-3-2-4",
+          "name": "Pakistan Studies — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-pakistan",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 523,
+          "code": "LOCAL-FBISE-3-2-5",
+          "name": "Mathematics — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-math",
+          "units": 5,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 524,
+          "code": "LOCAL-FBISE-3-2-6",
+          "name": "Physics — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-physics",
+          "units": 4,
+          "questions": 5,
+          "coverage": "partial"
+        },
+        {
+          "id": 525,
+          "code": "LOCAL-FBISE-3-2-7",
+          "name": "Chemistry — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-chemistry",
+          "units": 5,
+          "questions": 7,
+          "coverage": "partial"
+        },
+        {
+          "id": 526,
+          "code": "LOCAL-FBISE-3-2-8",
+          "name": "Biology (choose Biology or Computer Science) — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-biology",
+          "units": 4,
+          "questions": 6,
+          "coverage": "partial"
+        },
+        {
+          "id": 533,
+          "code": "LOCAL-FBISE-3-2-9",
+          "name": "Computer Science & Entrepreneurship (choose Biology or Computer Science) — Part 2",
+          "semester": 2,
+          "canonical_key": "ssc-2-computer-science",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "PMDC_MDCAT_2025",
+      "name": "PMDC MDCAT 2025 subject structure",
+      "source_url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2025.pdf",
+      "courses": [
+        {
+          "id": 527,
+          "code": "LOCAL-MDCAT-BIO",
+          "name": "Biology",
+          "semester": 1,
+          "canonical_key": "mdcat-biology",
+          "units": 9,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 528,
+          "code": "LOCAL-MDCAT-CHEM",
+          "name": "Chemistry",
+          "semester": 1,
+          "canonical_key": "mdcat-chemistry",
+          "units": 8,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 530,
+          "code": "LOCAL-MDCAT-ENG",
+          "name": "English",
+          "semester": 1,
+          "canonical_key": "mdcat-english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 531,
+          "code": "LOCAL-MDCAT-LOGIC",
+          "name": "Logical Reasoning",
+          "semester": 1,
+          "canonical_key": "mdcat-logic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 529,
+          "code": "LOCAL-MDCAT-PHYS",
+          "name": "Physics",
+          "semester": 1,
+          "canonical_key": "mdcat-physics",
+          "units": 9,
+          "questions": 17,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "PMDC_MDCAT_2026",
+      "name": "PMDC MDCAT 2026 — 2025 syllabus retained",
+      "source_url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2026%20Date%20Announcement.pdf",
+      "courses": [
+        {
+          "id": 554,
+          "code": "LOCAL-MDCAT-BIO",
+          "name": "Biology",
+          "semester": 1,
+          "canonical_key": "mdcat-biology",
+          "units": 9,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 555,
+          "code": "LOCAL-MDCAT-CHEM",
+          "name": "Chemistry",
+          "semester": 1,
+          "canonical_key": "mdcat-chemistry",
+          "units": 8,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 557,
+          "code": "LOCAL-MDCAT-ENG",
+          "name": "English",
+          "semester": 1,
+          "canonical_key": "mdcat-english",
+          "units": 3,
+          "questions": 3,
+          "coverage": "partial"
+        },
+        {
+          "id": 558,
+          "code": "LOCAL-MDCAT-LOGIC",
+          "name": "Logical Reasoning",
+          "semester": 1,
+          "canonical_key": "mdcat-logic",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 556,
+          "code": "LOCAL-MDCAT-PHYS",
+          "name": "Physics",
+          "semester": 1,
+          "canonical_key": "mdcat-physics",
+          "units": 9,
+          "questions": 17,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "UET_ECAT_ENGINEERING_2026",
+      "name": "UET ECAT — Mathematics, Physics, Chemistry",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "courses": [
+        {
+          "id": 537,
+          "code": "LOCAL-ECAT-ENGINEERING-CHEMISTRY",
+          "name": "Chemistry (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-chemistry",
+          "units": 8,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 534,
+          "code": "LOCAL-ECAT-ENGINEERING-ENGLISH",
+          "name": "English (10 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-english",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 535,
+          "code": "LOCAL-ECAT-ENGINEERING-MATH",
+          "name": "Mathematics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-math",
+          "units": 12,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 536,
+          "code": "LOCAL-ECAT-ENGINEERING-PHYSICS",
+          "name": "Physics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-physics",
+          "units": 8,
+          "questions": 15,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "UET_ECAT_COMPUTING_2026",
+      "name": "UET ECAT — Mathematics, Physics, Computer Science",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "courses": [
+        {
+          "id": 541,
+          "code": "LOCAL-ECAT-COMPUTING-COMPUTER-SCIENCE",
+          "name": "Computer Science (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-computer-science",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 538,
+          "code": "LOCAL-ECAT-COMPUTING-ENGLISH",
+          "name": "English (10 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-english",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 539,
+          "code": "LOCAL-ECAT-COMPUTING-MATH",
+          "name": "Mathematics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-math",
+          "units": 12,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 540,
+          "code": "LOCAL-ECAT-COMPUTING-PHYSICS",
+          "name": "Physics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-physics",
+          "units": 8,
+          "questions": 15,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "UET_ECAT_STATISTICS_2026",
+      "name": "UET ECAT — Mathematics, Physics, Statistics",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "courses": [
+        {
+          "id": 542,
+          "code": "LOCAL-ECAT-STATISTICS-ENGLISH",
+          "name": "English (10 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-english",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 543,
+          "code": "LOCAL-ECAT-STATISTICS-MATH",
+          "name": "Mathematics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-math",
+          "units": 12,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 544,
+          "code": "LOCAL-ECAT-STATISTICS-PHYSICS",
+          "name": "Physics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-physics",
+          "units": 8,
+          "questions": 15,
+          "coverage": "partial"
+        },
+        {
+          "id": 545,
+          "code": "LOCAL-ECAT-STATISTICS-STATISTICS",
+          "name": "Statistics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-statistics",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "UET_ECAT_MEDICAL_2026",
+      "name": "UET ECAT — Biology, Physics, Chemistry",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "courses": [
+        {
+          "id": 547,
+          "code": "LOCAL-ECAT-MEDICAL-BIOLOGY",
+          "name": "Biology (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-biology",
+          "units": 8,
+          "questions": 10,
+          "coverage": "partial"
+        },
+        {
+          "id": 549,
+          "code": "LOCAL-ECAT-MEDICAL-CHEMISTRY",
+          "name": "Chemistry (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-chemistry",
+          "units": 8,
+          "questions": 13,
+          "coverage": "partial"
+        },
+        {
+          "id": 546,
+          "code": "LOCAL-ECAT-MEDICAL-ENGLISH",
+          "name": "English (10 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-english",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 548,
+          "code": "LOCAL-ECAT-MEDICAL-PHYSICS",
+          "name": "Physics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-physics",
+          "units": 8,
+          "questions": 15,
+          "coverage": "partial"
+        }
+      ]
+    },
+    {
+      "id": "UET_ECAT_MATH_STATS_CS_2026",
+      "name": "UET ECAT — Mathematics, Statistics, Computer Science",
+      "source_url": "https://admission.uet.edu.pk/faqs",
+      "courses": [
+        {
+          "id": 553,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-COMPUTER-SCIENCE",
+          "name": "Computer Science (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-computer-science",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        },
+        {
+          "id": 550,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-ENGLISH",
+          "name": "English (10 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-english",
+          "units": 2,
+          "questions": 2,
+          "coverage": "partial"
+        },
+        {
+          "id": 551,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-MATH",
+          "name": "Mathematics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-math",
+          "units": 12,
+          "questions": 14,
+          "coverage": "partial"
+        },
+        {
+          "id": 552,
+          "code": "LOCAL-ECAT-MATH_STATS_CS-STATISTICS",
+          "name": "Statistics (30 questions)",
+          "semester": 1,
+          "canonical_key": "ecat-statistics",
+          "units": 4,
+          "questions": 4,
+          "coverage": "partial"
+        }
+      ]
+    }
+  ],
+  "coverage_summary": {
+    "course_placements": 289,
+    "named_courses": 263,
+    "named_courses_with_revision": 263,
+    "elective_slots_requiring_selection": 26,
+    "unique_authored_lesson_titles": 248,
+    "complete_official_outcome_coverage_certified": false
+  }
+}

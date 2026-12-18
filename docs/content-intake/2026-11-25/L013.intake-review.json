@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Residual volume definition and spirometry limits",
+    "Bohr effect versus temperature/BPG",
+    "Carcinogens beyond tar and metaplasia versus malignancy",
+    "Quiet expiration and pharynx scope",
+    "Model assumptions and synchronized exercises",
+    "Assessment reverse mappings"
+  ],
+  "numerical_checks_passed": 12,
+  "remaining": [
+    "Official source verification attempted on 2026-11-26: both web tools failed connection; direct WHO request returned HTTP 403. No new verification dates asserted.",
+    "Exact official Unit 13 PDF locator and current curriculum applicability require verification; O54-O56 checked against existing manifest only.",
+    "Qualified academic/clinical review remains required, including pneumothorax, chemoreceptor thresholds, tissue PO2, COPD mechanisms, and all answer distractors.",
+    "Review remaining condensed tables and Roman Urdu for consistency before publication; corrections do not establish full academic sufficiency."
+  ],
+  "live_database_changed": false
+}

@@ -1,0 +1,8 @@
+{
+  "started_at": "2026-11-15T18:32:52.115928+00:00",
+  "image": "postgres:18",
+  "status": "passed",
+  "server_version": "18.7 (Debian 18.7-1.pgdg13+2)",
+  "output": "[Seed 1/5] Seeding Academic Categories & Tracks...\n[Seed 1/5] Seeding Academic Categories & Tracks...\nPostgreSQL migration and seed checks passed: (285, 760, 907)\nPostgreSQL pg_dump/psql restore verified: every application table fingerprint matches.\n",
+  "container_removed": true
+}

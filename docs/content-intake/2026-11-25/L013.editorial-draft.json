@@ -1,0 +1,773 @@
+{
+  "schema_version": "prepvault-content-v1",
+  "curriculum_id": "PMDC_MDCAT_2026",
+  "course_code": "LOCAL-MDCAT-BIO",
+  "lesson_id": "L013",
+  "unit_number": 13,
+  "title": "Unit 13: Respiration",
+  "outcome_ids": [
+    "O54",
+    "O55",
+    "O56"
+  ],
+  "prerequisites": [
+    "Cellular aerobic respiration (O2 as terminal electron acceptor in oxidative phosphorylation and CO2 release in pyruvate oxidation and the citric acid cycle) from Unit 2.",
+    "Quaternary structure of hemoglobin (2 alpha + 2 beta subunits with 4 iron-containing heme groups) from Unit 3.",
+    "Pulmonary circulation (pulmonary arteries carrying deoxygenated blood from RV to lungs; pulmonary veins returning oxygenated blood to LA) from Unit 11.",
+    "Medullary respiratory rhythmicity center and pontine breathing modulation (Unit 5), and basic gas laws (Boyle's Law and diffusion down partial-pressure gradients)."
+  ],
+  "objectives": [
+    "Describe the anatomical parts and physiological functions of the human conducting and respiratory zones, the mucociliary escalator, pulmonary surfactant, pleural mechanics (Boyle's Law), spirometry volumes, and medullary chemoreceptor control of breathing (O54).",
+    "Explain external and internal gas exchange via Fick's Law and alveolar-capillary partial-pressure gradients, and trace O2 transport (hemoglobin binding and Bohr shift) and CO2 transport (bicarbonate/carbonic anhydrase, chloride shift, and carbaminohemoglobin) (O55).",
+    "Analyze the specific biological mechanisms by which tobacco smoke constituents (tar, carbon monoxide, nicotine, and oxidants/irritants) damage respiratory epithelium and cause chronic bronchitis, emphysema (COPD), and lung cancer (O56)."
+  ],
+  "notes_markdown": "# Unit 13: Respiration (Human Respiratory System, Gas Exchange, and Smoking)\n\n## 1. Main Parts and Functions of the Human Respiratory System (Outcome O54)\n\nBiologists distinguish **three connected processes** that students frequently conflate:\n1. **Pulmonary Ventilation (Breathing):** Mechanical bulk airflow into (inspiration) and out of (expiration) the lungs.\n2. **External & Internal Respiration (Gas Exchange):** Passive diffusion of $\\text{O}_2$ and $\\text{CO}_2$ across alveoli–pulmonary capillaries (**external**) and systemic capillaries–body tissues (**internal**).\n3. **Cellular Respiration:** Intracellular oxidation of glucose, fats, and amino acids to generate ATP (Unit 2).\n\n### A. Anatomical Division: Conducting Zone vs. Respiratory Zone\nThe respiratory tract splits into the **conducting zone** (airways that condition and transport air without gas exchange, forming the **anatomical dead space $\\approx 150\\text{ mL}$**) and the **respiratory zone** (thin-walled structures where gas exchange actually occurs).\n\n| Structure | Zone | Key Structural Features | Primary Physiological Function |\n|---|---|---|---|\n| **Nasal Cavity** | Conducting | Nasal hairs (*vibrissae*), mucus-secreting ciliated epithelium, rich superficial capillary plexus, olfactory epithelium | **Filters** dust/microbes, **warms** inspired air toward $37^\\circ\\text{C}$, and **humidifies** air to protect delicate alveoli from drying and thermal shock; olfaction |\n| **Pharynx** | Conducting | Nasopharynx, oropharynx, laryngopharynx | Nasopharynx conducts air; oropharynx and laryngopharynx are shared air/food passages |\n| **Larynx (Voice Box)** | Conducting | Cartilaginous framework (thyroid/Adam's apple, cricoid, **epiglottis** [elastic cartilage]), paired **vocal cords** | **Epiglottis** folds over the **glottis** during swallowing to prevent food aspiration; vibrating vocal cords generate speech (**phonation**) |\n| **Trachea (Windpipe)** | Conducting | ~10–12 cm tube reinforced by **16–20 C-shaped hyaline cartilage rings** (open posteriorly facing the esophagus); lined by **pseudostratified ciliated columnar epithelium** + mucus-secreting **goblet cells** | Cartilage keeps airway supported against collapse (patent) under negative inspiratory pressure while the open posterior muscular wall lets the esophagus expand during swallowing; **mucociliary escalator** sweeps trapped debris upward to be swallowed or coughed out |\n| **Bronchi (Primary, Secondary, Tertiary)** | Conducting | Trachea bifurcates into right/left primary bronchi entering lungs at the **hilum**; irregular cartilage plates decrease progressively while smooth muscle increases | Distribute air to lung lobes (right lung = **3 lobes**; left lung = **2 lobes** + cardiac notch) and lobules |\n| **Terminal Bronchioles** | Conducting | Diameter $<1\\text{ mm}$; **NO cartilage**; wall dominated by **smooth muscle** | Adjust airway diameter (**bronchodilation** via sympathetic epinephrine; **bronchoconstriction** via parasympathetic ACh or histamine in asthma) to regulate airflow resistance |\n| **Respiratory Bronchioles, Alveolar Ducts & Alveoli** | **Respiratory** | ~300–500 million microscopic air sacs; walls 1 cell thick surrounded by dense pulmonary capillary beds and elastic fibers | **Sole site of pulmonary gas exchange** (~$70\\text{–}100\\text{ m}^2$ total surface area) |\n\n### B. Cellular Architecture of an Alveolus & Pulmonary Surfactant\n1. **Type I Alveolar Cells (Pneumocytes):** Ultra-thin simple squamous epithelial cells covering ~95% of alveolar surface area; minimize diffusion distance.\n2. **Type II Alveolar Cells:** Cuboidal secretory cells producing **pulmonary surfactant** (a lipoprotein mixture rich in the phospholipid **dipalmitoylphosphatidylcholine [DPPC]**). *Why surfactant is life-saving:* Water molecules lining each moist alveolus exert strong inward **surface tension** that would collapse small alveoli (**atelectasis**). Surfactant molecules insert between water molecules, drastically **lowering surface tension**, reducing the work of breathing, and preventing alveolar collapse on expiration. *(Premature infants born before adequate Type II cell surfactant production risk **Neonatal Respiratory Distress Syndrome [NRDS]**.)*\n3. **Alveolar Macrophages (Dust Cells):** Wander across alveolar interiors phagocytosing fine inhaled particles and bacteria that escaped the upper mucociliary escalator.\n\n### C. Pleural Membranes & Mechanics of Breathing (Boyle's Law)\nEach lung is wrapped in a double-layered serous membrane: the inner **visceral pleura** adheres to the lung surface, and the outer **parietal pleura** lines the thoracic wall and diaphragm. The narrow **pleural cavity** between them contains lubricating **pleural fluid** and maintains a **negative intrapleural pressure** (~$-4\\text{ mmHg}$ below atmospheric pressure), keeping the elastic lungs expanded against the chest wall. *(Air entering the pleural cavity—a **pneumothorax**—destroys this suction and causes lung collapse.)*\n\nAirflow obeys **Boyle's Law** ($P_1 V_1 = P_2 V_2$ at constant temperature): increasing thoracic volume lowers intrapulmonary pressure below atmospheric pressure ($760\\text{ mmHg}$), drawing air in; decreasing volume raises pressure above atmospheric, forcing air out.\n\n| Phase | Muscle Action | Thoracic Volume & Intrapulmonary Pressure | Energy Cost |\n|---|---|---|---|\n| **Quiet Inspiration (Inhalation)** | **Diaphragm contracts** (flattens downward) + **external intercostal muscles contract** (pull ribs upward and outward) | Volume **increases** $\\implies$ intrapulmonary pressure drops (~$758\\text{–}759\\text{ mmHg}$, $-1\\text{ to }-2\\text{ mmHg}$ relative) $\\implies$ air flows **IN** | **Active** (requires ATP) |\n| **Quiet Expiration (Exhalation)** | Diaphragm relaxes (domes upward) + external intercostals relax (ribs drop inward/downward) | Net elastic recoil of the respiratory system **decreases** volume $\\implies$ pressure rises (~$761\\text{–}762\\text{ mmHg}$) $\\implies$ air flows **OUT** | **Passive** (no muscle contraction needed) |\n| **Forced Expiration** *(exercise, coughing)* | **Internal intercostal** and **abdominal wall muscles** contract forcefully | Rapid, large decrease in thoracic volume $\\implies$ fast expulsion | **Active** (requires ATP) |\n\n### D. Lung Volumes, Dead Space, and Chemical Control of Breathing\n- **Standard Adult Spirometry Volumes:** **Tidal Volume ($TV \\approx 500\\text{ mL}$)** = normal quiet breath; **Inspiratory Reserve Volume ($IRV \\approx 3,000\\text{ mL}$)**; **Expiratory Reserve Volume ($ERV \\approx 1,100\\text{ mL}$)**; **Residual Volume ($RV \\approx 1,200\\text{ mL}$)** = volume remaining after maximal expiration. Residual volume is the volume remaining after maximal expiration; 1,200 mL is an illustrative adult value, not a universal constant. It is not permanently isolated air. Surfactant and transpulmonary pressure help stabilize alveoli. Simple spirometry cannot directly measure RV or capacities containing RV (FRC and TLC).\n  - **Vital Capacity ($VC$):** Maximum air exhaled after maximal inhalation: $VC = TV + IRV + ERV \\approx 4,600\\text{ mL}$.\n  - **Total Lung Capacity ($TLC$):** $TLC = VC + RV \\approx 5,800\\text{ mL}$.\n- **Minute Ventilation vs. Alveolar Ventilation Rate:** Because the last ~$150\\text{ mL}$ of every breath stays in the conducting dead space ($V_D$) without reaching alveoli:\n  $$\\dot{V}_E = TV \\times RR \\qquad \\text{and} \\qquad \\dot{V}_A = (TV - V_D) \\times RR$$\n- **Primary Chemical Stimulus to Breathe:** Breathing rhythm originates in the **medulla oblongata** (smoothed by the **pons**). In a healthy person at sea level, the **strongest minute-to-minute chemical driver of breathing rate and depth is arterial $P_{\\text{CO}_2}$ (acting via $\\text{H}^+$ / pH)**, *not* mild drops in $\\text{O}_2$! Blood $\\text{CO}_2$ crosses the blood-brain barrier into CSF, forms carbonic acid ($\\text{H}_2\\text{CO}_3 \\to \\text{H}^+ + \\text{HCO}_3^-$), and lowers CSF pH, activating **central medullary chemoreceptors** to increase ventilation. Peripheral **carotid and aortic body chemoreceptors** monitor blood $\\text{CO}_2$, $\\text{H}^+$, and severe drops in $P_{\\text{O}_2}$ ($<60\\text{ mmHg}$).\n\n---\n\n## 2. Process of Gas Exchange in Human Lungs & Gas Transport (Outcome O55)\n\n### A. Fick's Law & the Respiratory Membrane\nAll pulmonary and tissue gas exchange occurs **purely by passive simple diffusion** down partial-pressure gradients (never active transport!). Diffusion rate ($R$) scales according to **Fick's Law**:\n$$R \\propto \\frac{A \\cdot D \\cdot \\Delta P}{d}$$\nwhere $A$ = surface area (~$70\\text{–}100\\text{ m}^2$), $D$ = gas diffusion constant (note: $\\text{CO}_2$ is ~20 times more water-soluble than $\\text{O}_2$, diffusing rapidly even across a small gradient), $\\Delta P$ = partial-pressure difference across the membrane, and $d$ = thickness of the **respiratory (alveolar-capillary) membrane (~$0.5\\text{ }\\mu\\text{m}$)**, which consists of just three ultra-thin fused layers: (1) Type I alveolar squamous cell, (2) fused basement membranes, and (3) pulmonary capillary endothelial cell.\n\n### B. Partial-Pressure Gradients (External vs. Internal Respiration)\n| Site | $P_{\\text{O}_2}$ (mmHg) | $P_{\\text{CO}_2}$ (mmHg) | Net Diffusion Direction |\n|---|---|---|---|\n| **Alveolar Air** | $\\approx 104$ | $\\approx 40$ | — |\n| **Pulmonary Arterial Blood (arriving at lungs)** | $\\approx 40$ | $\\approx 45$ | $\\text{O}_2$: Alveoli ($104$) $\\to$ Blood ($40$), $\\Delta P = 64\\text{ mmHg}$<br>$\\text{CO}_2$: Blood ($45$) $\\to$ Alveoli ($40$), $\\Delta P = 5\\text{ mmHg}$ |\n| **Pulmonary Venous / Systemic Arterial Blood (leaving lungs)** | $\\approx 100$ *(~95–100 after shunt)* | $\\approx 40$ | Equilibrates rapidly within ~0.25 s of the ~0.75 s capillary transit time |\n| **Resting Systemic Tissue Cells** | $\\approx 40$ *(lower during exercise)* | $\\approx 45$ *(higher during exercise)* | $\\text{O}_2$: Blood ($100$) $\\to$ Tissues ($40$)<br>$\\text{CO}_2$: Tissues ($45$) $\\to$ Blood ($40$) |\n\n```mermaid\nflowchart LR\n  ALV[Alveolus: PO2 104, PCO2 40 mmHg] <-->|External Respiration across 0.5 um Membrane| PCAP[Pulmonary Capillary: O2 enters RBC -> HbO2; HCO3- + H+ -> CO2 exits]\n  PCAP -->|Systemic Arteries: PO2 ~100, PCO2 40| SCAP[Systemic Capillary: Bohr Shift unloads O2; CO2 enters RBC -> HCO3- + Cl- shift]\n  SCAP <-->|Internal Respiration| TIS[Metabolizing Tissue: PO2 <=40, PCO2 >=45 mmHg]\n  SCAP -->|Systemic Veins -> RV -> Pulmonary Artery: PO2 40, PCO2 45| PCAP\n```\n\n### C. Oxygen Transport & the Bohr Effect\n1. **~98.5% Bound to Hemoglobin (Oxyhemoglobin, $\\text{HbO}_2$):** Inside red blood cells, each tetrameric hemoglobin ($2\\alpha + 2\\beta$) carries **4 iron-containing heme groups** (ferrous iron, **$\\text{Fe}^{2+}$**); each $\\text{Fe}^{2+}$ binds 1 $\\text{O}_2$ molecule reversibly (up to **$4\\text{ O}_2$ per Hb**). *Cooperative binding:* Binding the first $\\text{O}_2$ shifts hemoglobin's quaternary shape, making the 2nd, 3rd, and 4th $\\text{O}_2$ bind much more readily—generating the classic **S-shaped (sigmoidal) oxygen-hemoglobin dissociation curve** (high loading plateau at alveolar $P_{\\text{O}_2} = 100\\text{ mmHg}$, steep unloading slope at tissue $P_{\\text{O}_2} = 20\\text{–}40\\text{ mmHg}$).\n2. **~1.5% Dissolved Directly in Blood Plasma:** Small fraction, yet it determines plasma $P_{\\text{O}_2}$ that drives diffusion into cells.\n3. **Oxygen unloading:** The Bohr effect is the reduction in hemoglobin oxygen affinity caused by increased CO2 and/or decreased pH. Increased temperature and increased RBC 2,3-BPG also shift the oxygen dissociation curve right, through separate mechanisms. BPG adaptation is not an immediate response to a brief sprint.\n\n### D. Carbon Dioxide Transport, Carbonic Anhydrase, and the Chloride Shift\nCarbon dioxide travels from tissues to lungs in three forms:\n1. **~70% as Bicarbonate Ions ($\\text{HCO}_3^-$) Dissolved in Blood Plasma:** $\\text{CO}_2$ diffuses from tissues into RBCs, where the zinc-containing enzyme **carbonic anhydrase** accelerates hydration by >10,000-fold:\n   $$\\text{CO}_2 + \\text{H}_2\\text{O} \\xrightleftharpoons{\\text{carbonic anhydrase}} \\text{H}_2\\text{CO}_3 \\rightleftharpoons \\text{H}^+ + \\text{HCO}_3^-$$\n   - Hemoglobin acts as an intracellular buffer by binding the released $\\text{H}^+$ (preventing sharp blood acidosis). Meanwhile, $\\text{HCO}_3^-$ diffuses out of the RBC into plasma via an anion exchanger (**Band 3**); to preserve electrical neutrality across the RBC membrane, **chloride ions ($\\text{Cl}^-$) move INTO the RBC** (**Chloride Shift / Hamburger Phenomenon**).\n   - **At the lungs (exact reversal):** Low alveolar $P_{\\text{CO}_2}$ and oxygenation of hemoglobin (**Haldane effect**—oxyhemoglobin releases bound $\\text{H}^+$ and $\\text{CO}_2$ more readily) drive $\\text{HCO}_3^-$ *back into* RBCs (with $\\text{Cl}^-$ moving out), reforming $\\text{CO}_2 + \\text{H}_2\\text{O}$ for exhalation.\n2. **~20–23% as Carbaminohemoglobin ($\\text{HbCO}_2$):** $\\text{CO}_2$ binds reversibly to terminal **amino ($-\\text{NH}_2$) groups on the globin polypeptide chains**—**NOT** to the heme iron atom (so $\\text{CO}_2$ does *not* directly compete with $\\text{O}_2$ for the heme binding site!).\n3. **~7–10% Dissolved Physically in Blood Plasma.**\n\n---\n\n## 3. Effects of Smoking on the Respiratory System (Outcome O56)\n\nTobacco smoke is an aerosol of **over 7,000 chemical compounds**, including hundreds of toxicants and at least ~70 established **carcinogens**. *(Educational scope note: Clinical diagnosis, smoking-cessation pharmacotherapy, and COPD/oncology management require qualified medical supervision.)*\n\n### A. Four Major Toxic Constituents and Their Mechanisms of Harm\n| Constituent | Primary Biological Mechanism of Harm | Major Physiological / Clinical Consequence |\n|---|---|---|\n| **Tar** *(sticky brown particulate condensate)* | Deposits on bronchial/alveolar mucosa; delivers potent **carcinogens** (polycyclic aromatic hydrocarbons e.g. benzo[a]pyrene, nitrosamines) that form DNA adducts and mutate cell-cycle genes (*TP53*, *KRAS*); irritates mucosa and coats cilia | Primary driver of **lung cancer (bronchogenic carcinoma)** and chronic airway inflammation |\n| **Carbon Monoxide (CO)** | Colorless, odorless gas binding hemoglobin heme **$\\text{Fe}^{2+}$ with ~200–250 times higher affinity than $\\text{O}_2$**, forming stable **carboxyhemoglobin (HbCO)** | Two-fold hypoxic injury: (1) **reduces total $\\text{O}_2$-carrying capacity** of blood, AND (2) **shifts remaining $\\text{O}_2$–Hb curve LEFT**, impairing oxygen unloading to heart, brain, and exercising tissues (also raises fetal hypoxia/low-birth-weight risk during pregnancy) |\n| **Nicotine** | Psychoactive alkaloid acting on central nicotinic ACh receptors (stimulating mesolimbic dopamine reward pathways) and sympathetic ganglia | Drives powerful **chemical addiction** (keeping smokers exposed to tar and CO); causes acute **vasoconstriction**, increased heart rate, and elevated blood pressure *(note: nicotine causes addiction/cardiovascular strain, whereas tar and oxidants are the primary carcinogens/alveolar destroyers)* |\n| **Irritant Gases & Oxidants** *(acrolein, nitrogen oxides, formaldehyde, free radicals)* | Directly **paralyze and destroy respiratory cilia** (crippling the mucociliary escalator); stimulate goblet-cell hyperplasia; recruit neutrophils/macrophages that release excess **elastase** while oxidatively inactivating protective **$\\alpha_1$-antitrypsin** | Chronic mucus buildup, recurrent airway infections, **chronic bronchitis**, and irreversible alveolar elastin breakdown (**emphysema**) |\n\n### B. Major Smoking-Induced Respiratory Diseases\n1. **Chronic Bronchitis (Component of COPD):** Persistent airway irritation triggers **goblet-cell hyperplasia** and mucus hypersecretion while **paralyzing cilia**. Unable to sweep mucus upward, smokers rely on persistent coughing (**\"smoker's cough\"**), suffer narrowed inflamed bronchioles, and experience frequent secondary bacterial infections.\n2. **Emphysema (Component of COPD — Chronic Obstructive Pulmonary Disease):** Smoke oxidants inactivate $\\alpha_1$-antitrypsin while recruited neutrophils release excess **elastase**, permanently digesting **elastic fibers in alveolar septa**. Adjacent tiny alveoli rupture and coalesce into giant, floppy air spaces:\n   - **Severe loss of gas-exchange surface area ($A$)** $\\implies$ impaired $\\text{O}_2$ diffusion (**hypoxemia**) and shortness of breath (**dyspnea**).\n   - **Loss of lung elastic recoil** $\\implies$ small unsupported bronchioles collapse prematurely during exhalation, trapping stale air (**air trapping**, elevated residual volume, **\"barrel chest\"**, and exhausting active exhalation).\n3. **Lung Cancer (Bronchogenic Carcinoma):** Tar carcinogens induce progressive somatic mutations in bronchial epithelial DNA, disrupting growth control and potentially producing malignant tumors that can invade and spread; metaplasia itself is not cancer. Smoking accounts for the vast majority of lung cancer deaths worldwide.\n4. **Secondhand Smoke (Passive Smoking) & Asthma:** Non-smokers breathing environmental tobacco smoke inhale the many of the same carcinogens, CO, and airway irritants, elevating risks of asthma exacerbations, pediatric bronchitis/pneumonia, lung cancer, and heart disease.\n\n---\n\n## 4. Worked Examples\n\n### Worked Example 1: Why Rapid Shallow Breathing Impairs Alveolar Ventilation (Dead-Space Math)\n**Problem:** Compare three adults who all maintain the **exact same total Minute Ventilation ($\\dot{V}_E = 6,000\\text{ mL/min}$)** with an identical anatomical dead space of **$V_D = 150\\text{ mL}$**:\n- **Person A (Normal quiet breathing):** $TV = 500\\text{ mL}$, $RR = 12\\text{ breaths/min}$\n- **Person B (Rapid shallow breathing):** $TV = 250\\text{ mL}$, $RR = 24\\text{ breaths/min}$\n- **Person C (Slow deep breathing):** $TV = 1,000\\text{ mL}$, $RR = 6\\text{ breaths/min}$\n\nCalculate Minute Ventilation ($\\dot{V}_E$) and **Alveolar Ventilation Rate ($\\dot{V}_A$)** for each person, determine the percentage drop in fresh alveolar air from Person A to Person B, and state the edge case when $TV = 150\\text{ mL}$.\n\n**Step-by-Step Solution:**\n1. **Verify Minute Ventilation ($\\dot{V}_E = TV \\times RR$):**\n   - Person A: $500 \\times 12 = 6,000\\text{ mL/min} = 6.0\\text{ L/min}$.\n   - Person B: $250 \\times 24 = 6,000\\text{ mL/min} = 6.0\\text{ L/min}$.\n   - Person C: $1,000 \\times 6 = 6,000\\text{ mL/min} = 6.0\\text{ L/min}$.\n2. **Calculate Alveolar Ventilation Rate ($\\dot{V}_A = (TV - V_D) \\times RR$):**\n   - **Person A:** $(500 - 150) \\times 12 = 350 \\times 12 = \\mathbf{4,200\\text{ mL/min} (4.2\\text{ L/min})}$.\n   - **Person B:** $(250 - 150) \\times 24 = 100 \\times 24 = \\mathbf{2,400\\text{ mL/min} (2.4\\text{ L/min})}$.\n   - **Person C:** $(1,000 - 150) \\times 6 = 850 \\times 6 = \\mathbf{5,100\\text{ mL/min} (5.1\\text{ L/min})}$.\n3. **Percentage drop from Person A to Person B:**\n   $$\\frac{4,200 - 2,400}{4,200} \\times 100\\% = \\frac{1,800}{4,200} \\times 100\\% = \\frac{3}{7} \\times 100\\% \\approx \\mathbf{42.9\\%\\text{ reduction}}$$\n   - *Check:* Even though Person B breathes twice as fast and moves the exact same $6.0\\text{ L/min}$ total air, $24 \\times 150 = 3,600\\text{ mL/min}$ ($60\\%$) is wasted oscillating dead-space air!\n**Model edge case:** If TV = VD, the simplified equation predicts VA = 0. This is an idealized calculation, not a clinical prediction of time to injury or death.\n\n### Worked Example 2: Quantitative Impact of Smoking — Emphysema (Fick's Law) & Carbon Monoxide (HbCO)\n**Problem:**\n(a) A chronic heavy smoker develops severe emphysema that reduces functional alveolar gas-exchange surface area to **$50\\%$ of normal** ($A = 0.50\\,A_0$), while accompanying airway inflammation/edema thickens the respiratory membrane to **$1.25$ times normal** ($d = 1.25\\,d_0$). Assuming the same partial-pressure gradient ($\\Delta P$) and diffusion constant ($D$), calculate the smoker's diffusion rate as a percentage of normal using Fick's Law.\n(b) The same smoker has a hemoglobin concentration of **$15.0\\text{ g/dL}$** (where $1.0\\text{ g}$ Hb carries $1.34\\text{ mL O}_2$ at $100\\%$ saturation), and **$10\\%$ of hemoglobin binding sites are occupied by carbon monoxide (HbCO)**. Calculate the maximum hemoglobin-bound $\\text{O}_2$ content (in $\\text{mL O}_2/\\text{dL}$) before vs. with $10\\%$ HbCO, and state the additional physiological penalty CO imposes on the remaining $90\\%$ of oxyhemoglobin.\n\n**Step-by-Step Solution:**\n1. **Fick's Law diffusion ratio ($R \\propto \\frac{A \\cdot \\Delta P}{d}$):**\n   $$\\frac{R_{\\text{smoker}}}{R_{\\text{normal}}} = \\frac{0.50\\,A_0 / (1.25\\,d_0)}{A_0 / d_0} = \\frac{0.50}{1.25} = \\frac{50}{125} = \\frac{2}{5} = \\mathbf{0.40\\ (40\\%\\text{ of normal})}$$\n   - Diffusion capacity drops by **$60\\%$**, explaining severe breathlessness on mild exertion.\n2. **Hemoglobin $\\text{O}_2$-carrying capacity with $10\\%$ HbCO:**\n   - Normal $100\\%$ Hb-bound capacity $= 15.0\\text{ g/dL} \\times 1.34\\text{ mL O}_2/\\text{g} = \\mathbf{20.10\\text{ mL O}_2/\\text{dL}}$.\n   - With $10\\%$ blocked by CO ($90\\%$ available): $0.90 \\times 20.10 = \\mathbf{18.09\\text{ mL O}_2/\\text{dL}}$ (a direct loss of **$2.01\\text{ mL O}_2/\\text{dL}$**).\n   - *Check:* $18.09 + 2.01 = 20.10$. Exact!\n3. **Second penalty of CO (Left shift):** Binding of CO to one heme subunit stabilizes hemoglobin's high-affinity R-state, **shifting the $\\text{O}_2$–Hb dissociation curve to the LEFT**—so the remaining $90\\%$ of bound oxygen fails to unload readily into metabolizing tissues!\n\n---\n\n## 5. Common Misconceptions & How to Diagnose Them\n\n1. **Misconception:** \"Quiet exhalation happens because respiratory muscles actively squeeze the lungs, and the lungs pull air in by expanding on their own.\"\n   - **Why it is wrong:** Lungs contain **no skeletal muscle** and follow chest-wall expansion passively via pleural suction; **quiet inspiration is active** (diaphragm + external intercostals contract), whereas **quiet expiration is passive** (elastic recoil as those muscles relax).\n2. **Misconception:** \"Low blood oxygen ($P_{\\text{O}_2}$) is the primary everyday signal telling a healthy person's brain to breathe faster.\"\n   - **Why it is wrong:** In healthy individuals at sea level, elevated arterial **$P_{\\text{CO}_2}$ (acting via CSF $\\text{H}^+$ / low pH on central medullary chemoreceptors)** is the dominant minute-to-minute breathing drive; peripheral $\\text{O}_2$ sensors fire strongly only when $P_{\\text{O}_2}$ drops sharply ($<60\\text{ mmHg}$).\n3. **Misconception:** \"Most $\\text{CO}_2$ travels in blood attached to hemoglobin, or binds the same iron atom as $\\text{O}_2$.\"\n   - **Why it is wrong:** Two errors! First, **~70% of $\\text{CO}_2$ travels as plasma bicarbonate ($\\text{HCO}_3^-$)**, only ~20–23% as carbaminohemoglobin. Second, $\\text{CO}_2$ binds **amino ($-\\text{NH}_2$) groups on the globin protein chains**, NOT the heme $\\text{Fe}^{2+}$ atom (unlike CO, which *does* bind heme $\\text{Fe}^{2+}$!).\n4. **Misconception:** \"Exhaling as hard as possible empties 100% of air out of the lungs.\"\n- **Correction:** Residual volume is the volume remaining after maximal expiration; 1,200 mL is an illustrative adult value, not a universal constant. It is not permanently isolated air. Surfactant and transpulmonary pressure help stabilize alveoli. Simple spirometry cannot directly measure RV or capacities containing RV (FRC and TLC).\n5. **Misconception:** \"Nicotine is the main chemical in cigarette smoke that causes lung cancer.\"\n   - **Why it is wrong:** **Nicotine** is the primary addictive alkaloid (and drives cardiovascular vasoconstriction), whereas **tar** (polycyclic aromatic hydrocarbons, nitrosamines, and combustion carcinogens) is the primary cause of **lung cancer**.\n6. **Misconception:** \"Carbon monoxide reduces oxygen delivery solely by occupying hemoglobin binding sites.\"\n   - **Why it is wrong:** CO inflicts a **double blow**: it blocks heme sites (~200–250× higher affinity than $\\text{O}_2$) AND **shifts the dissociation curve LEFT**, preventing remaining bound $\\text{O}_2$ from unloading to tissues.\n\n### Assumptions and interpretation\n- Adult volumes and gas-transport percentages are illustrative and vary with conditions. For effective alveolar ventilation use physiological dead space; anatomical dead space approximates it in a healthy example.\n- Boyle's law describes a fixed quantity of gas at constant temperature; breathing is an open system where muscle-driven pressure gradients move air.\n- The Fick-law examples hold diffusion coefficient and pressure gradient constant. A combined area/thickness change is hypothetical and does not determine clinical severity.\n- The CO capacity calculation assumes all remaining available binding sites are oxygen-saturated; it is not a measurement of actual oxygen content.\n- Tobacco carcinogens occur in particulate and gas phases; tar is a mixture, not the sole cancer-causing chemical. Nicotine primarily sustains addiction.\n",
+  "practice_markdown": "## L013-E001\n(a) Explain why the cartilage rings of the human trachea are C-shaped (open posteriorly) rather than complete O-shaped rings, and describe the role of the mucociliary escalator. (b) Explain the physiological role of pulmonary surfactant secreted by Type II alveolar cells, and contrast quiet inspiration with quiet expiration using Boyle's Law.\n\n### Solution\n(a) C-shaped hyaline cartilage rings keep the trachea patent under normal conditions against negative inspiratory pressure while leaving the soft posterior smooth-muscle wall flexible so the adjacent esophagus can expand during swallowing. The mucociliary escalator traps inhaled particles in goblet-cell mucus and sweeps them upward via coordinated ciliary beating to the pharynx. (b) Pulmonary surfactant (DPPC phospholipids from Type II pneumocytes) reduces alveolar water surface tension, preventing alveolar collapse (atelectasis) and easing inflation. By Boyle's Law (P1V1 = P2V2), quiet inspiration is ACTIVE (diaphragm + external intercostals contract -> thoracic volume rises -> pressure falls below atmospheric -> air enters), whereas quiet expiration is PASSIVE (muscles relax -> elastic recoil shrinks volume -> pressure rises above atmospheric -> air exits).\n\n### Marking\n- Explains C-ring patency + posterior esophageal expansion and mucociliary escalator function (2 marks)\n- Explains Type II pulmonary surfactant reducing surface tension to prevent alveolar collapse (2 marks)\n- Contrasts active quiet inspiration vs. passive elastic-recoil quiet expiration using Boyle's Law (2 marks)\n\n## L013-E002\nA healthy adult has TV = 500 mL, IRV = 3,100 mL, ERV = 1,200 mL, RV = 1,200 mL, anatomical dead space V_D = 150 mL, and a resting respiratory rate RR = 15 breaths/min. Calculate: (a) Vital Capacity (VC), (b) Total Lung Capacity (TLC), (c) Minute Ventilation (V_E), and (d) Alveolar Ventilation Rate (V_A). Explain why breathing rate rises sharply when someone holds their breath for 45 seconds.\n\n### Solution\n(a) VC = TV + IRV + ERV = 500 + 3,100 + 1,200 = 4,800 mL (4.8 L). (b) TLC = VC + RV = 4,800 + 1,200 = 6,000 mL (6.0 L). (c) Minute Ventilation = 500 x 15 = 7,500 mL/min (7.5 L/min). (d) Alveolar Ventilation Rate = (500 - 150) x 15 = 350 x 15 = 5,250 mL/min (5.25 L/min). Holding breath raises arterial PCO2; CO2 diffuses into CSF and forms carbonic acid (raising CSF [H+] / lowering pH), strongly stimulating central medullary chemoreceptors to drive ventilation.\n\n### Marking\n- Computes exact VC (4,800 mL), TLC (6,000 mL), Minute Ventilation (7,500 mL/min), and Alveolar Ventilation (5,250 mL/min) (1 mark each) (4 marks)\n- Explains breath-hold respiratory drive via rising PCO2 -> CSF H+ activating central medullary chemoreceptors (2 marks)\n\n## L013-E003\nTrace the exact sequence of molecular events for CO2 entering a systemic capillary RBC from an active skeletal muscle fiber—including the enzyme involved, the chloride shift, hemoglobin buffering, and how the process reverses inside a pulmonary capillary to exhale CO2. Specify the approximate percentage of CO2 carried by all three transport forms.\n\n### Solution\nThree CO2 transport forms: ~70% plasma HCO3-, ~20-23% carbaminohemoglobin, ~7-10% dissolved in plasma. In systemic capillaries: CO2 enters RBCs -> carbonic anhydrase catalyzes CO2 + H2O -> H2CO3 -> H+ + HCO3- -> hemoglobin buffers H+ -> HCO3- diffuses into plasma in exchange for Cl- entering the RBC (chloride shift) to preserve electrical neutrality. In pulmonary capillaries: low alveolar PCO2 and hemoglobin oxygenation (Haldane effect releasing H+) reverse the exchange (HCO3- re-enters RBC, Cl- exits), regenerating H2CO3 -> H2O + CO2 via carbonic anhydrase so CO2 diffuses into alveoli for exhalation.\n\n### Marking\n- Gives accurate percentage distribution of all three CO2 transport forms (~70%, ~20-23%, ~7-10%) (1 marks)\n- Traces carbonic anhydrase, hemoglobin H+ buffering, and chloride shift in systemic RBCs (3 marks)\n- Explains reversal in pulmonary capillaries driven by low alveolar PCO2 and Haldane effect (2 marks)\n\n## L013-E004\n(a) Distinguish the Bohr effect from the effects of temperature and RBC 2,3-BPG on oxygen affinity. Explain the benefit of a right shift in active tissues. (b) Distinguish carbaminohemoglobin from carboxyhemoglobin by gas and binding site.\n\n### Solution\n(a) The Bohr effect is the reduction in hemoglobin oxygen affinity caused by increased CO2 and/or decreased pH. Increased temperature and increased RBC 2,3-BPG also shift the oxygen dissociation curve right, through separate mechanisms. BPG adaptation is not an immediate response to a brief sprint. A right shift promotes oxygen unloading at a given PO2. (b) CO2 binds globin amino groups in carbaminohemoglobin; CO binds heme iron in carboxyhemoglobin, reducing oxygen capacity and impairing unloading from remaining sites.\n\n### Marking\n- Distinguishes CO2/pH Bohr effect from temperature and BPG effects and explains enhanced unloading (3 marks)\n- Accurately distinguishes carbaminohemoglobin (CO2 on globin -NH2) from carboxyhemoglobin (CO on heme Fe2+) (2 marks)\n\n## L013-E005\nLink each of the four major tobacco smoke components (tar, carbon monoxide, nicotine, and airway irritants/oxidants) to its exact biological mechanism and resulting respiratory/systemic effect. Then explain mechanistically how emphysema impairs BOTH gas diffusion (Fick's Law) and exhalation.\n\n### Solution\nTar: delivers carcinogens forming DNA adducts/mutations (lung cancer) and irritates mucosa. Carbon monoxide: binds heme Fe2+ ~200-250x tighter than O2 (HbCO), cutting O2-carrying capacity and shifting the O2-Hb curve left (impaired tissue unloading). Nicotine: addictive alkaloid stimulating dopamine pathways and sympathetic vasoconstriction/elevated HR & BP. Irritants/oxidants: paralyze cilia + trigger goblet-cell mucus hypersecretion (chronic bronchitis) and inactivate alpha-1-antitrypsin while elevating neutrophil elastase (emphysema). In emphysema, enzymatic destruction of alveolar elastic septa (1) drastically lowers surface area (A) in Fick's Law (causing hypoxemia) and (2) destroys elastic recoil so small airways collapse during exhalation, causing air trapping and elevated residual volume.\n\n### Marking\n- Correctly links tar, CO, nicotine, and irritants/oxidants to their distinct mechanisms and consequences (1 mark each) (4 marks)\n- Explains emphysema's dual impairment: reduced Fick surface area AND loss of elastic recoil/air trapping during expiration (2 marks)",
+  "cheat_sheet_markdown": "## Quick Revision Sheet — Unit 13: Respiration\n\n- **Conducting vs. Respiratory Zones (O54):**\n  - *Conducting (dead space ~150 mL):* Nasal cavity (warms, humidifies, filters) $\\to$ pharynx $\\to$ larynx (**epiglottis** prevents aspiration; vocal cords) $\\to$ trachea (**C-shaped hyaline cartilage rings** open posteriorly for esophagus; **mucociliary escalator**) $\\to$ bronchi $\\to$ terminal bronchioles (**smooth muscle, NO cartilage**).\n  - *Respiratory:* Respiratory bronchioles, alveolar ducts, **alveoli** (~300–500 million; **Type I** squamous for diffusion, **Type II** secrete **surfactant** lowering surface tension to prevent collapse, **alveolar macrophages**).\n- **Ventilation & Control (O54):**\n  - **Boyle's Law ($P_1 V_1 = P_2 V_2$):** **Quiet inspiration = ACTIVE** (diaphragm + external intercostals contract $\\to V\\uparrow, P\\downarrow$); **Quiet expiration = PASSIVE** (elastic recoil); **Forced expiration = ACTIVE** (internal intercostals + abdominals).\n  - **Pleura:** Negative intrapleural pressure keeps lungs expanded (pneumothorax $\\to$ collapse).\n  - **Spirometry:** $TV \\approx 500\\text{ mL}$, $RV \\approx 1,200\\text{ mL}$ (never emptied), $VC = TV + IRV + ERV$, $TLC = VC + RV$; $\\dot{V}_A = (TV - V_D) \\times RR$ (deep slow breaths beat shallow fast breaths!).\n  - **Primary breathing drive:** Arterial **$P_{\\text{CO}_2}$ $\\to$ CSF $\\text{H}^+$** on **central medullary chemoreceptors**.\n- **Gas Exchange & Transport (O55):**\n  - Pure **passive diffusion** via **Fick's Law** ($R \\propto \\frac{A \\cdot D \\cdot \\Delta P}{d}$; membrane ~$0.5\\text{ }\\mu\\text{m}$, area ~$70\\text{–}100\\text{ m}^2$).\n  - **Alveolar air:** $P_{\\text{O}_2} = 104$, $P_{\\text{CO}_2} = 40\\text{ mmHg}$. **Pulmonary arterial blood:** $P_{\\text{O}_2} = 40$, $P_{\\text{CO}_2} = 45\\text{ mmHg}$.\n  - **$\\text{O}_2$ transport:** **~98.5% oxyhemoglobin** (4 $\\text{O}_2$ on heme $\\text{Fe}^{2+}$, cooperative sigmoidal curve) + ~1.5% plasma. **Right shift (CO2/pH: Bohr effect; temperature/BPG: separate effects)** ($\\uparrow P_{\\text{CO}_2}, \\downarrow \\text{pH}, \\uparrow T, \\uparrow \\text{2,3-BPG}$) unloads more $\\text{O}_2$ in active muscle.\n  - **$\\text{CO}_2$ transport:** **~70% plasma $\\text{HCO}_3^-$** (via RBC **carbonic anhydrase** + **chloride shift**), **~20–23% carbaminohemoglobin** (binds **globin $-\\text{NH}_2$**, NOT heme!), **~7–10% dissolved in plasma**.\n- **Effects of Smoking (O56):**\n  - **Tar:** Carcinogens $\\to$ DNA mutations $\\to$ **lung cancer**; coats airways.\n  - **Carbon Monoxide (CO):** ~200–250× affinity for heme **$\\text{Fe}^{2+}$** (**HbCO**) $\\to$ lowers $\\text{O}_2$ capacity AND **shifts curve LEFT** (blocks tissue $\\text{O}_2$ unloading).\n  - **Nicotine:** **Addiction** + vasoconstriction / $\\uparrow$ HR & BP (NOT the primary carcinogen).\n  - **Irritants/Oxidants:** Paralyze cilia + goblet hyperplasia $\\to$ **chronic bronchitis**; inactivate $\\alpha_1$-antitrypsin + excess neutrophil **elastase** $\\to$ destroys alveolar elastin $\\to$ **emphysema** (collapsed surface area + lost elastic recoil + air trapping).\n\n**Volume measurement:** Residual volume is the volume remaining after maximal expiration; 1,200 mL is an illustrative adult value, not a universal constant. It is not permanently isolated air. Surfactant and transpulmonary pressure help stabilize alveoli. Simple spirometry cannot directly measure RV or capacities containing RV (FRC and TLC).\n\n**Terminology:** The Bohr effect is the reduction in hemoglobin oxygen affinity caused by increased CO2 and/or decreased pH. Increased temperature and increased RBC 2,3-BPG also shift the oxygen dissociation curve right, through separate mechanisms. BPG adaptation is not an immediate response to a brief sprint.\n\n**Smoking:** Carcinogens occur in both particulate and gas phases; nicotine chiefly sustains addiction.\n",
+  "roman_urdu_support_markdown": "## Roman Urdu Support (Concept Clarification)\n\n**1. Quiet Inspiration Active hai magar Quiet Expiration Passive kyun hai?**\nSaans andar lete waqt (**inspiration**) diaphragm aur external intercostal muscles **ATP kharch kar ke sukadte hain**, jis se seene (thorax) ka volume barhta hai aur **Boyle's Law** ke mutabiq pressure kam ho kar hawa andar khinchti hai. Aam saans bahar nikalte waqt (**quiet expiration**) yeh patthe sirf **aaram (relax)** karte hain aur lungs ki qudrati **elastic recoil** khud hawa bahar dhakel deti hai—is liye quiet expiration **passive** hai.\n\n**2. $\\text{CO}_2$ Transport: Carbaminohemoglobin vs. Carboxyhemoglobin (Important Exam Trap):**\n- **~70% $\\text{CO}_2$** blood plasma mein **bicarbonate ($\\text{HCO}_3^-$)** ki shakal mein safar karta hai (RBC ke **carbonic anhydrase** aur **chloride shift** ke zariye).\n- **Carbaminohemoglobin ($\\text{HbCO}_2$)** mein $\\text{CO}_2$ hemoglobin ke **globin protein ke amino ($-\\text{NH}_2$) groups** se jurti hai—iron (heme) se NAHI! Is ke baraks, cigarette ke dhuen ki zehreeli **Carbon Monoxide (CO)** seedha **heme iron ($\\text{Fe}^{2+}$)** par $\\text{O}_2$ se ~200–250 guna zyada taqat se chipak kar **Carboxyhemoglobin (HbCO)** banati hai aur baaqi $\\text{O}_2$ ko bhi tissues mein release hone se rokti hai (left shift).\n\n**3. Smoking ke Teen Bade Nuqsanat:**\n- **Nicotine** nasha (addiction) aur khoon ki ragon ka sukadna (vasoconstriction) paida karti hai, jabke **Tar** mein mojood carcinogens **lung cancer** ki asal wajah hain.\n- **Chronic bronchitis:** Cilia paralyze ho jaate hain aur zyada mucus jamne se \"smoker's cough\" aur infections hote hain.\n- **Emphysema:** Neutrophil **elastase** alveoli ki lachakdar deewarein tor deta hai, jis se gas exchange ka **surface area** bohat kam ho jata hai aur purani hawa lungs mein phans (air trapping) jati hai.\n\n### English / Roman Urdu Glossary *(flag: review Roman Urdu phrasing with a language editor)*\n- **Pulmonary surfactant:** Type II alveolar cells se nikalne wala madda jo pani ka surface tension kam kar ke alveoli ko chipakne se bachaye\n- **Mucociliary escalator:** Mucus aur hilte hue cilia ka nizam jo gard aur jarseem ko saans ki naali se upar nikalta hai\n- **Chloride shift:** RBC se $\\text{HCO}_3^-$ bahar nikalne par electrical balance rakhne ke liye $\\text{Cl}^-$ ka andar aana\n- **Emphysema:** Smoking ki wajah se alveoli ki deewaron ka tootna jis se surface area aur elastic recoil khatam ho jaye\n- **Carboxyhemoglobin (HbCO):** Carbon monoxide aur hemoglobin ka mazboot gair-tabai murakkab jo oxygen transport rokta hai\n\n**Wazahat:** RV maximal saans bahar nikalne ke baad bachne wala volume hai; simple spirometry se seedha measure nahin hota. Bohr effect CO2 aur pH ka asar hai; temperature aur 2,3-BPG alag mechanisms se right shift karte hain. Smoke ke gas aur particulate dono hisson mein carcinogens ho sakte hain.\n",
+  "flashcards": [
+    {
+      "q": "Why are tracheal hyaline cartilage rings C-shaped (open posteriorly) rather than complete closed O-shaped rings?",
+      "a": "The rigid anterior C-arc prevents tracheal collapse during negative inspiratory pressure, while the soft open posterior muscular wall allows the esophagus directly behind it to expand during swallowing."
+    },
+    {
+      "q": "What are the three cell types inside a pulmonary alveolus, and what is the life-saving role of Type II cells?",
+      "a": "Type I squamous cells (diffusion barrier), alveolar macrophages (phagocytosis), and Type II cuboidal cells, which secrete pulmonary surfactant (DPPC phospholipids) to reduce water surface tension and prevent alveolar collapse (atelectasis)."
+    },
+    {
+      "q": "Contrast quiet inspiration, quiet expiration, and forced expiration in terms of muscle action and ATP requirement.",
+      "a": "Quiet inspiration is ACTIVE (diaphragm + external intercostals contract -> volume increases, pressure drops). Quiet expiration is PASSIVE (muscles relax -> elastic recoil shrinks volume). Forced expiration is ACTIVE (internal intercostals + abdominal muscles contract)."
+    },
+    {
+      "q": "Why is breathing rate driven primarily by arterial PCO2 rather than mild drops in PO2 in a healthy person at sea level?",
+      "a": "Blood CO2 crosses into CSF, forms H2CO3 -> H+ + HCO3-, and lowers CSF pH, powerfully stimulating central medullary chemoreceptors; peripheral O2 chemoreceptors respond increasingly strongly as PO2 falls, especially below ~60 mmHg."
+    },
+    {
+      "q": "Why does slow, deep breathing ventilate the alveoli far more effectively than rapid, shallow breathing at the exact same total Minute Ventilation?",
+      "a": "Every breath wastes ~150 mL filling anatomical dead space (V_D). Because Alveolar Ventilation = (TV - V_D) x RR, doubling rate while halving tidal volume wastes twice as much air in dead space."
+    },
+    {
+      "q": "State the three ultra-thin layers of the respiratory membrane (~0.5 um) and the four variables in Fick's Law of diffusion.",
+      "a": "Layers: (1) Type I alveolar squamous epithelium, (2) fused basement membranes, (3) pulmonary capillary endothelium. Fick's Law: Rate is proportional to (Surface Area x Diffusion Constant x Delta P) / Membrane Thickness."
+    },
+    {
+      "q": "Give the typical sea-level partial pressures (PO2 and PCO2) in alveolar air versus deoxygenated blood arriving via the pulmonary artery.",
+      "a": "Alveolar air: PO2 ≈ 104 mmHg, PCO2 ≈ 40 mmHg. Arriving pulmonary arterial blood: PO2 ≈ 40 mmHg, PCO2 ≈ 45 mmHg."
+    },
+    {
+      "q": "How does the Bohr effect differ from other causes of a right shift?",
+      "a": "The Bohr effect is the reduction in hemoglobin oxygen affinity caused by increased CO2 and/or decreased pH. Increased temperature and increased RBC 2,3-BPG also shift the oxygen dissociation curve right, through separate mechanisms. BPG adaptation is not an immediate response to a brief sprint."
+    },
+    {
+      "q": "State the three ways CO2 is transported in human blood with approximate percentages, and name the enzyme driving the dominant pathway.",
+      "a": "~70% as plasma bicarbonate (HCO3-) catalyzed inside RBCs by carbonic anhydrase; ~20-23% as carbaminohemoglobin; ~7-10% dissolved directly in plasma."
+    },
+    {
+      "q": "What is the Chloride Shift (Hamburger phenomenon), and why must it occur inside systemic capillary RBCs?",
+      "a": "As negatively charged HCO3- diffuses out of RBCs into plasma, negatively charged Cl- ions move INTO RBCs via an anion exchanger to maintain transmembrane electrical neutrality (reversing in the lungs)."
+    },
+    {
+      "q": "Distinguish carbaminohemoglobin (HbCO2) from carboxyhemoglobin (HbCO) by gas bound, binding site, and physiological effect.",
+      "a": "Carbaminohemoglobin binds physiological CO2 reversibly to globin amino (-NH2) groups (not heme). Carboxyhemoglobin binds toxic CO to heme Fe2+ (~200-250x higher affinity than O2), reducing O2 capacity AND shifting the curve LEFT to block O2 unloading."
+    },
+    {
+      "q": "Distinguish the primary biological harms of tar, nicotine, and carbon monoxide in tobacco smoke.",
+      "a": "Tar delivers carcinogens causing DNA mutations (lung cancer) and coats mucosa; nicotine drives chemical addiction and sympathetic vasoconstriction/elevated BP; CO forms HbCO causing severe tissue hypoxia."
+    },
+    {
+      "q": "Explain the cellular mechanism linking cigarette smoking to chronic bronchitis.",
+      "a": "Smoke irritants paralyze and destroy respiratory cilia (breaking the mucociliary escalator) while inducing goblet-cell hyperplasia and mucus hypersecretion, causing chronic productive cough, airway narrowing, and recurrent infections."
+    },
+    {
+      "q": "Explain the protease-antiprotease mechanism of smoking-induced emphysema and its two major functional defects.",
+      "a": "Smoke oxidants inactivate alpha-1-antitrypsin while recruited neutrophils release excess elastase, digesting alveolar elastic septa -> (1) drastically reduced gas-exchange surface area (hypoxemia) and (2) loss of elastic recoil causing airway collapse and air trapping (barrel chest)."
+    },
+    {
+      "q": "Why does residual volume (~1,200 mL) remain in healthy lungs after maximal forced exhalation, and how does it change in emphysema?",
+      "a": "Residual volume is the volume remaining after maximal expiration; 1,200 mL is an illustrative adult value, not a universal constant. It is not permanently isolated air. Surfactant and transpulmonary pressure help stabilize alveoli. Simple spirometry cannot directly measure RV or capacities containing RV (FRC and TLC). Emphysema can increase RV through loss of recoil and premature airway closure."
+    }
+  ],
+  "exercises": [
+    {
+      "id": "L013-E001",
+      "outcome_ids": [
+        "O54"
+      ],
+      "prompt": "(a) Explain why the cartilage rings of the human trachea are C-shaped (open posteriorly) rather than complete O-shaped rings, and describe the role of the mucociliary escalator. (b) Explain the physiological role of pulmonary surfactant secreted by Type II alveolar cells, and contrast quiet inspiration with quiet expiration using Boyle's Law.",
+      "solution_markdown": "(a) C-shaped hyaline cartilage rings keep the trachea patent under normal conditions against negative inspiratory pressure while leaving the soft posterior smooth-muscle wall flexible so the adjacent esophagus can expand during swallowing. The mucociliary escalator traps inhaled particles in goblet-cell mucus and sweeps them upward via coordinated ciliary beating to the pharynx. (b) Pulmonary surfactant (DPPC phospholipids from Type II pneumocytes) reduces alveolar water surface tension, preventing alveolar collapse (atelectasis) and easing inflation. By Boyle's Law (P1V1 = P2V2), quiet inspiration is ACTIVE (diaphragm + external intercostals contract -> thoracic volume rises -> pressure falls below atmospheric -> air enters), whereas quiet expiration is PASSIVE (muscles relax -> elastic recoil shrinks volume -> pressure rises above atmospheric -> air exits).",
+      "rubric": [
+        {
+          "criterion": "Explains C-ring patency + posterior esophageal expansion and mucociliary escalator function",
+          "marks": 2
+        },
+        {
+          "criterion": "Explains Type II pulmonary surfactant reducing surface tension to prevent alveolar collapse",
+          "marks": 2
+        },
+        {
+          "criterion": "Contrasts active quiet inspiration vs. passive elastic-recoil quiet expiration using Boyle's Law",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L013-E002",
+      "outcome_ids": [
+        "O54"
+      ],
+      "prompt": "A healthy adult has TV = 500 mL, IRV = 3,100 mL, ERV = 1,200 mL, RV = 1,200 mL, anatomical dead space V_D = 150 mL, and a resting respiratory rate RR = 15 breaths/min. Calculate: (a) Vital Capacity (VC), (b) Total Lung Capacity (TLC), (c) Minute Ventilation (V_E), and (d) Alveolar Ventilation Rate (V_A). Explain why breathing rate rises sharply when someone holds their breath for 45 seconds.",
+      "solution_markdown": "(a) VC = TV + IRV + ERV = 500 + 3,100 + 1,200 = 4,800 mL (4.8 L). (b) TLC = VC + RV = 4,800 + 1,200 = 6,000 mL (6.0 L). (c) Minute Ventilation = 500 x 15 = 7,500 mL/min (7.5 L/min). (d) Alveolar Ventilation Rate = (500 - 150) x 15 = 350 x 15 = 5,250 mL/min (5.25 L/min). Holding breath raises arterial PCO2; CO2 diffuses into CSF and forms carbonic acid (raising CSF [H+] / lowering pH), strongly stimulating central medullary chemoreceptors to drive ventilation.",
+      "rubric": [
+        {
+          "criterion": "Computes exact VC (4,800 mL), TLC (6,000 mL), Minute Ventilation (7,500 mL/min), and Alveolar Ventilation (5,250 mL/min) (1 mark each)",
+          "marks": 4
+        },
+        {
+          "criterion": "Explains breath-hold respiratory drive via rising PCO2 -> CSF H+ activating central medullary chemoreceptors",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L013-E003",
+      "outcome_ids": [
+        "O55"
+      ],
+      "prompt": "Trace the exact sequence of molecular events for CO2 entering a systemic capillary RBC from an active skeletal muscle fiber—including the enzyme involved, the chloride shift, hemoglobin buffering, and how the process reverses inside a pulmonary capillary to exhale CO2. Specify the approximate percentage of CO2 carried by all three transport forms.",
+      "solution_markdown": "Three CO2 transport forms: ~70% plasma HCO3-, ~20-23% carbaminohemoglobin, ~7-10% dissolved in plasma. In systemic capillaries: CO2 enters RBCs -> carbonic anhydrase catalyzes CO2 + H2O -> H2CO3 -> H+ + HCO3- -> hemoglobin buffers H+ -> HCO3- diffuses into plasma in exchange for Cl- entering the RBC (chloride shift) to preserve electrical neutrality. In pulmonary capillaries: low alveolar PCO2 and hemoglobin oxygenation (Haldane effect releasing H+) reverse the exchange (HCO3- re-enters RBC, Cl- exits), regenerating H2CO3 -> H2O + CO2 via carbonic anhydrase so CO2 diffuses into alveoli for exhalation.",
+      "rubric": [
+        {
+          "criterion": "Gives accurate percentage distribution of all three CO2 transport forms (~70%, ~20-23%, ~7-10%)",
+          "marks": 1
+        },
+        {
+          "criterion": "Traces carbonic anhydrase, hemoglobin H+ buffering, and chloride shift in systemic RBCs",
+          "marks": 3
+        },
+        {
+          "criterion": "Explains reversal in pulmonary capillaries driven by low alveolar PCO2 and Haldane effect",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L013-E004",
+      "outcome_ids": [
+        "O55"
+      ],
+      "prompt": "(a) Distinguish the Bohr effect from the effects of temperature and RBC 2,3-BPG on oxygen affinity. Explain the benefit of a right shift in active tissues. (b) Distinguish carbaminohemoglobin from carboxyhemoglobin by gas and binding site.",
+      "solution_markdown": "(a) The Bohr effect is the reduction in hemoglobin oxygen affinity caused by increased CO2 and/or decreased pH. Increased temperature and increased RBC 2,3-BPG also shift the oxygen dissociation curve right, through separate mechanisms. BPG adaptation is not an immediate response to a brief sprint. A right shift promotes oxygen unloading at a given PO2. (b) CO2 binds globin amino groups in carbaminohemoglobin; CO binds heme iron in carboxyhemoglobin, reducing oxygen capacity and impairing unloading from remaining sites.",
+      "rubric": [
+        {
+          "criterion": "Distinguishes CO2/pH Bohr effect from temperature and BPG effects and explains enhanced unloading",
+          "marks": 3
+        },
+        {
+          "criterion": "Accurately distinguishes carbaminohemoglobin (CO2 on globin -NH2) from carboxyhemoglobin (CO on heme Fe2+)",
+          "marks": 2
+        }
+      ]
+    },
+    {
+      "id": "L013-E005",
+      "outcome_ids": [
+        "O56"
+      ],
+      "prompt": "Link each of the four major tobacco smoke components (tar, carbon monoxide, nicotine, and airway irritants/oxidants) to its exact biological mechanism and resulting respiratory/systemic effect. Then explain mechanistically how emphysema impairs BOTH gas diffusion (Fick's Law) and exhalation.",
+      "solution_markdown": "Tar: delivers carcinogens forming DNA adducts/mutations (lung cancer) and irritates mucosa. Carbon monoxide: binds heme Fe2+ ~200-250x tighter than O2 (HbCO), cutting O2-carrying capacity and shifting the O2-Hb curve left (impaired tissue unloading). Nicotine: addictive alkaloid stimulating dopamine pathways and sympathetic vasoconstriction/elevated HR & BP. Irritants/oxidants: paralyze cilia + trigger goblet-cell mucus hypersecretion (chronic bronchitis) and inactivate alpha-1-antitrypsin while elevating neutrophil elastase (emphysema). In emphysema, enzymatic destruction of alveolar elastic septa (1) drastically lowers surface area (A) in Fick's Law (causing hypoxemia) and (2) destroys elastic recoil so small airways collapse during exhalation, causing air trapping and elevated residual volume.",
+      "rubric": [
+        {
+          "criterion": "Correctly links tar, CO, nicotine, and irritants/oxidants to their distinct mechanisms and consequences (1 mark each)",
+          "marks": 4
+        },
+        {
+          "criterion": "Explains emphysema's dual impairment: reduced Fick surface area AND loss of elastic recoil/air trapping during expiration",
+          "marks": 2
+        }
+      ]
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "L013-Q001",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "Why are the 16-20 hyaline cartilage rings reinforcing the human trachea C-shaped (incomplete posteriorly) rather than closed circular rings?",
+      "option_a": "To allow gas exchange to occur directly through the posterior wall of the trachea",
+      "option_b": "To keep the airway supported against collapse against negative inspiratory pressure while allowing the soft posterior wall to yield as food passes down the adjacent esophagus",
+      "option_c": "To let the vocal cords drop into the chest during swallowing",
+      "option_d": "To ensure the trachea collapses completely during every quiet exhalation",
+      "correct_option": "B",
+      "explanation": "B is correct: the anterior hyaline cartilage C-arc keeps the tracheal lumen patent, while the open posterior trachealis muscle faces the esophagus so swallowed food boluses can expand forward smoothly. A is wrong because trachea is conducting zone (no gas exchange). C and D are anatomically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q002",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "Which structural feature distinguishes terminal bronchioles from primary and secondary bronchi?",
+      "option_a": "Terminal bronchioles lack cartilage entirely and regulate airway diameter primarily through smooth muscle",
+      "option_b": "Terminal bronchioles are supported by solid bone rings instead of cartilage",
+      "option_c": "Terminal bronchioles are lined by stratified keratinized skin epithelium",
+      "option_d": "Terminal bronchioles carry deoxygenated blood from the right ventricle",
+      "correct_option": "A",
+      "explanation": "A is correct: bronchi contain cartilage plates/rings, whereas bronchioles (<1 mm) lose cartilage completely and rely on circumferential smooth muscle (controlling airway resistance, as seen in asthma bronchoconstriction). B, C, and D are anatomically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q003",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "Which alveolar cells secrete pulmonary surfactant, and what exact physical hazard does surfactant prevent inside human alveoli?",
+      "option_a": "Type I squamous cells; prevents oxygen from dissolving in blood plasma",
+      "option_b": "Alveolar macrophages; prevents carbon dioxide from leaving capillaries",
+      "option_c": "Goblet cells; prevents the epiglottis from closing during swallowing",
+      "option_d": "Type II cuboidal alveolar cells; reduces water surface tension inside moist alveoli to prevent alveolar collapse (atelectasis)",
+      "correct_option": "D",
+      "explanation": "D is correct: Type II pneumocytes secrete phospholipid-rich surfactant (DPPC), which breaks water-to-water cohesive surface tension inside microscopic alveoli, stabilizing small alveoli and easing inflation. A (Type I) forms the thin diffusion wall. B (macrophages) phagocytose dust/microbes. C (goblet cells) secrete airway mucus.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q004",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "According to Boyle's Law, which exact sequence of mechanical events causes air to enter the human lungs during QUIET INSPIRATION?",
+      "option_a": "Diaphragm and external intercostals relax -> thoracic volume drops -> intrapulmonary pressure rises -> air enters",
+      "option_b": "Alveolar smooth muscle contracts actively to suck oxygen directly into the nasal cavity",
+      "option_c": "Diaphragm contracts (flattens) and external intercostals contract (raise ribs) -> thoracic volume increases -> intrapulmonary pressure falls slightly below atmospheric pressure -> air flows in",
+      "option_d": "Internal intercostals and abdominal muscles contract -> thoracic volume expands -> air flows in",
+      "correct_option": "C",
+      "explanation": "C is correct: quiet inspiration is an ACTIVE muscular process—contraction of the diaphragm and external intercostals enlarges thoracic volume, dropping intrapulmonary pressure ~1-2 mmHg below atmospheric pressure (760 mmHg) so air moves down the pressure gradient into the lungs. A describes expiration (wrong flow direction). B is false (lungs have no skeletal muscle). D describes forced expiration muscles.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q005",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "Why is QUIET EXPIRATION (normal resting exhalation) physiologically classified as a PASSIVE process in a healthy adult?",
+      "option_a": "It normally requires no active expiratory muscle contraction; once the diaphragm and external intercostals relax, passive net elastic recoil of the respiratory system shrinks thoracic volume and pushes air out",
+      "option_b": "Because oxygen diffuses backward into the thoracic cavity to push the ribs down",
+      "option_c": "Because ATP is permanently unavailable during exhalation",
+      "option_d": "Because internal intercostal and abdominal muscles contract forcefully during every quiet resting breath",
+      "correct_option": "A",
+      "explanation": "A is correct: elastic energy stored in stretched lung elastin fibers and rib cage during active inspiration is released passively upon inspiratory muscle relaxation, raising alveolar pressure slightly above atmospheric to drive quiet exhalation. B and C are false. D describes forced (active) expiration, not quiet resting expiration.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q006",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "A healthy resting adult has a tidal volume (TV) of 600 mL, an anatomical dead space (V_D) of 150 mL, and a respiratory rate (RR) of 14 breaths/min. What is this person's Alveolar Ventilation Rate (fresh air reaching the alveoli per minute)?",
+      "option_a": "8,400 mL/min",
+      "option_b": "6,300 mL/min",
+      "option_c": "2,100 mL/min",
+      "option_d": "4,500 mL/min",
+      "correct_option": "B",
+      "explanation": "B is correct: Alveolar Ventilation Rate = (TV - V_D) x RR = (600 - 150) mL x 14 breaths/min = 450 x 14 = 6,300 mL/min (6.3 L/min). A (8,400 mL/min) is total Minute Ventilation (600 x 14), forgetting to subtract dead space. C (2,100 mL/min) is dead-space ventilation alone (150 x 14). D miscalculates the product.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q007",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "A penetrating chest wound punctures the parietal pleura, letting atmospheric air enter the pleural cavity (pneumothorax) and abolishing negative intrapleural pressure. What is the immediate mechanical consequence on the affected side?",
+      "option_a": "The affected lung doubles in volume and over-inflates permanently",
+      "option_b": "The heart stops pumping blood into the aorta immediately due to epiglottis closure",
+      "option_c": "Surfactant production increases 100-fold and seals the chest wall within 5 seconds",
+      "option_d": "The elastic affected lung collapses inward (atelectasis) because negative intrapleural suction holding it against the chest wall is lost",
+      "correct_option": "D",
+      "explanation": "D is correct: normally, sub-atmospheric intrapleural pressure (~-4 mmHg) balances inward elastic lung recoil; equalizing intrapleural pressure with atmospheric air lets the lung recoil inward and collapse. A, B, and C are physiologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q008",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "In a healthy person breathing room air at sea level, what is the PRIMARY minute-to-minute chemical stimulus that signals the brainstem to increase breathing rate and depth?",
+      "option_a": "Rising arterial PCO2 crossing into cerebrospinal fluid to increase [H+] (lower CSF pH), activating central medullary chemoreceptors",
+      "option_b": "A 2% drop in blood nitrogen gas (N2) concentration",
+      "option_c": "Direct detection of mild O2 drops (from 100 to 90 mmHg) by nasal hairs",
+      "option_d": "Rising blood glucose concentration acting on the epiglottis",
+      "correct_option": "A",
+      "explanation": "A is correct: central medullary chemoreceptors respond sensitively to CSF H+ generated by arterial CO2 (hypercapnia), serving as the chief minute-to-minute respiratory drive; peripheral O2 chemoreceptors fire strongly only during pronounced hypoxia (PO2 < 60 mmHg). B, C, and D are physiologically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q009",
+      "outcome_ids": [
+        "O54"
+      ],
+      "stem": "Which statement correctly defines residual volume and its measurement?",
+      "option_a": "Tidal volume; warms incoming nasal air",
+      "option_b": "Vital capacity; measures dead space in the trachea",
+      "option_c": "Air remaining after maximal expiration; it cannot be measured directly by simple spirometry",
+      "option_d": "Inspiratory reserve volume; prevents food from entering the larynx",
+      "correct_option": "C",
+      "explanation": "Residual volume is the volume remaining after maximal expiration; 1,200 mL is an illustrative adult value, not a universal constant. It is not permanently isolated air. Surfactant and transpulmonary pressure help stabilize alveoli. Simple spirometry cannot directly measure RV or capacities containing RV (FRC and TLC).",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q010",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "Which structural combination forms the ultra-thin (~0.5 um) respiratory membrane across which O2 and CO2 diffuse during external respiration in human lungs?",
+      "option_a": "C-shaped hyaline cartilage, smooth muscle, and goblet cells",
+      "option_b": "Type I alveolar squamous epithelium, fused basement membranes, and pulmonary capillary endothelium",
+      "option_c": "Parietal pleura, visceral pleura, and intercostal skeletal muscle",
+      "option_d": "Stratified squamous skin, tunica media, and tunica externa",
+      "correct_option": "B",
+      "explanation": "B is correct: minimizing diffusion thickness (~0.5 um) requires just single-cell Type I alveolar epithelium, fused basal laminae, and single-cell capillary endothelium. A, C, and D describe conducting airways, thoracic walls, or thick blood vessels incapable of rapid gas diffusion.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q011",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "Deoxygenated blood arrives at pulmonary capillaries with PO2 = 40 mmHg and PCO2 = 45 mmHg, facing alveolar air with PO2 = 104 mmHg and PCO2 = 40 mmHg. Why does CO2 still unload rapidly across only a 5 mmHg gradient compared with O2's 64 mmHg gradient?",
+      "option_a": "CO2 is actively pumped out of capillaries by ATP-driven CO2 pumps",
+      "option_b": "CO2 has a much smaller molecular weight than O2 (12 vs 32 g/mol)",
+      "option_c": "CO2 is roughly 20 times more soluble in water/plasma than O2, giving it a much higher diffusion constant across the moist respiratory membrane",
+      "option_d": "Alveoli contain zero CO2, creating an infinite gradient",
+      "correct_option": "C",
+      "explanation": "C is correct: in Fick's Law, diffusion rate depends on solubility/diffusivity (D) as well as Delta P; CO2's ~20-fold greater solubility in aqueous membranes allows rapid equilibration across a modest 5 mmHg gradient. A is false (all pulmonary gas exchange is passive). B is chemically false (CO2 = 44 g/mol > O2 = 32 g/mol). D is false (alveolar PCO2 ≈ 40 mmHg).",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q012",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "Why does the oxygen-hemoglobin dissociation curve exhibit an S-shaped (sigmoidal) profile rather than a straight line?",
+      "option_a": "Cooperative binding: binding of the first O2 molecule to one heme subunit induces a conformational shift in tetrameric hemoglobin that progressively increases affinity for the 2nd, 3rd, and 4th O2 molecules",
+      "option_b": "Because each hemoglobin molecule can bind only a single O2 molecule",
+      "option_c": "Because 98.5% of oxygen dissolves freely in blood plasma without using hemoglobin",
+      "option_d": "Because oxygen binds covalently and irreversibly to hemoglobin iron",
+      "correct_option": "A",
+      "explanation": "A is correct: positive cooperativity across hemoglobin's 4 subunits creates the sigmoidal curve—ensuring near-complete saturation (~98%) across the upper plateau in lungs while allowing steep O2 unloading across tissue PO2 (20-40 mmHg). B describes monomeric myoglobin (hyperbolic). C and D are biochemically false.",
+      "difficulty": "Medium",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q013",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "During exercise, increased CO2, lower pH and higher temperature affect hemoglobin oxygen affinity. What is their combined effect?",
+      "option_a": "They shift the curve to the LEFT, locking O2 tightly onto hemoglobin so muscles receive less oxygen",
+      "option_b": "They have zero effect on hemoglobin's oxygen affinity",
+      "option_c": "They permanently oxidize heme Fe2+ into Fe3+ (methemoglobin)",
+      "option_d": "They shift the curve to the RIGHT, decreasing hemoglobin's O2 affinity and promoting enhanced O2 unloading directly into active muscle fibers",
+      "correct_option": "D",
+      "explanation": "D is correct: the Bohr right shift (driven by higher PCO2, lower pH, higher temperature, and 2,3-BPG) decreases Hb affinity for O2 so working tissues extract far more O2 from passing capillary blood. A describes the opposite (left shift in cool, alkaline lungs). B and C are inaccurate. Terminology: The Bohr effect is the reduction in hemoglobin oxygen affinity caused by increased CO2 and/or decreased pH. Increased temperature and increased RBC 2,3-BPG also shift the oxygen dissociation curve right, through separate mechanisms. BPG adaptation is not an immediate response to a brief sprint.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q014",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "In what primary chemical form is the majority (~70%) of metabolic carbon dioxide transported from systemic tissues back to the human lungs?",
+      "option_a": "Bound to heme Fe2+ iron as carboxyhemoglobin",
+      "option_b": "Dissolved in blood plasma as bicarbonate ions (HCO3-), formed inside RBCs by carbonic anhydrase",
+      "option_c": "Dissolved physically as free CO2 gas bubbles in blood plasma",
+      "option_d": "Bound to plasma albumin as urea",
+      "correct_option": "B",
+      "explanation": "B is correct: ~70% of CO2 travels as plasma HCO3- (catalyzed inside RBCs by carbonic anhydrase), ~20-23% as carbaminohemoglobin, and ~7-10% dissolved in plasma. A confuses CO2 with carbon monoxide (CO). C accounts for only ~7-10% (and gas bubbles would cause fatal embolism). D confuses CO2 with nitrogenous waste.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q015",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "During CO2 loading in systemic capillary red blood cells, newly formed bicarbonate ions (HCO3-) diffuse out into blood plasma. What is the immediate purpose of the CHLORIDE SHIFT (Hamburger phenomenon)?",
+      "option_a": "Cl- ions enter the RBC in 1:1 exchange for exiting HCO3- ions to maintain transmembrane electrical neutrality",
+      "option_b": "Cl- ions bind directly to heme iron to help carry extra O2",
+      "option_c": "Cl- ions inhibit carbonic anhydrase so no more HCO3- can form",
+      "option_d": "Cl- ions diffuse out of the RBC alongside HCO3- to make the RBC positively charged",
+      "correct_option": "A",
+      "explanation": "A is correct: exporting negatively charged HCO3- out of the RBC without compensation would create an electrical imbalance; the Band 3 anion exchanger imports Cl- into the RBC (chloride shift) in systemic tissues and reverses the exchange in pulmonary capillaries. B, C, and D contradict RBC ion transport.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q016",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "In the ~20-23% of carbon dioxide transported as CARBAMINOHEMOGLOBIN (HbCO2), to which exact part of the hemoglobin molecule does CO2 bind?",
+      "option_a": "The ferrous iron atom (Fe2+) inside the heme ring, directly displacing O2",
+      "option_b": "The phospholipid membrane surrounding the red blood cell",
+      "option_c": "Terminal amino (-NH2) groups on the globin polypeptide chains, NOT the heme iron",
+      "option_d": "The zinc ion at the active site of carbonic anhydrase",
+      "correct_option": "C",
+      "explanation": "C is correct: CO2 forms carbamino linkages with terminal -NH2 groups of globin chains without competing directly for the heme Fe2+ site (unlike toxic CO, which binds heme Fe2+). A describes CO/O2, not CO2. B and D are inaccurate.",
+      "difficulty": "Medium",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q017",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "How does oxygenation of hemoglobin inside pulmonary capillaries assist the unloading of CO2 into the alveoli (the Haldane effect)?",
+      "option_a": "Oxygenated hemoglobin binds H+ and CO2 much more tightly, trapping CO2 permanently in blood",
+      "option_b": "Oxygenated hemoglobin has lower affinity for H+ and CO2 (acting as a stronger acid), releasing H+ that combines with returning HCO3- to regenerate CO2 for exhalation",
+      "option_c": "Oxygen directly destroys carbonic anhydrase inside lung capillaries",
+      "option_d": "Oxygen converts plasma bicarbonate irreversibly into urea",
+      "correct_option": "B",
+      "explanation": "B is correct: the Haldane effect complements the Bohr effect—in pulmonary capillaries, binding of O2 to Hb promotes release of both carbamino-bound CO2 and Hb-buffered H+, driving H+ + HCO3- -> H2CO3 -> H2O + CO2 for rapid exhalation. A reverses the Haldane effect. C and D are biochemically false.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q018",
+      "outcome_ids": [
+        "O55"
+      ],
+      "stem": "Which statement accurately distinguishes EXTERNAL RESPIRATION from CELLULAR RESPIRATION?",
+      "option_a": "External respiration occurs inside mitochondria to make 32 ATP, whereas cellular respiration is the diffusion of O2 across alveoli",
+      "option_b": "Both terms refer exclusively to contraction of the diaphragm",
+      "option_c": "External respiration uses active ATP pumps, whereas cellular respiration uses passive Boyle's Law expansion",
+      "option_d": "External respiration is passive gas exchange (O2 and CO2) between pulmonary alveoli and pulmonary capillary blood, whereas cellular respiration is intracellular oxidation of fuels to synthesize ATP",
+      "correct_option": "D",
+      "explanation": "D is correct: external respiration swaps gases between alveoli and pulmonary blood, internal respiration swaps gases between systemic blood and tissue cells, and cellular respiration oxidizes organic nutrients inside cells to generate ATP. A reverses them. B and C misdefine both processes.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q019",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "Which statement correctly distinguishes tobacco-smoke carcinogens from its principal addictive constituent?",
+      "option_a": "Multiple carcinogens in particulate and gas phases contribute to cancer; nicotine is the principal addictive constituent",
+      "option_b": "Nicotine is the sole carcinogen causing lung cancer; tar causes only temporary euphoria",
+      "option_c": "Water vapor drives lung cancer; carbon dioxide causes nicotine addiction",
+      "option_d": "Pulmonary surfactant causes lung cancer; oxygen causes vasoconstriction",
+      "correct_option": "A",
+      "explanation": "Tobacco smoke is a complex mixture. Carcinogens can damage DNA and disrupt growth control. Tar contains carcinogens but is not the sole source; nicotine principally sustains addiction.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L013-Q020",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "Carbon monoxide (CO) inhaled in cigarette smoke inflicts a TWO-FOLD impairment on tissue oxygen delivery. What are these two simultaneous mechanisms?",
+      "option_a": "CO destroys alveolar macrophages and paralyzes the diaphragm directly",
+      "option_b": "CO binds heme Fe2+ ~200-250 times more tightly than O2 (forming carboxyhemoglobin and cutting total O2-carrying capacity) AND shifts the remaining O2-Hb dissociation curve LEFT (impairing O2 unloading to tissues)",
+      "option_c": "CO binds globin amino groups reversibly and shifts the O2-Hb curve RIGHT, causing excess oxygen delivery",
+      "option_d": "CO converts red blood cells into platelets and raises arterial PO2 to 300 mmHg",
+      "correct_option": "B",
+      "explanation": "B is correct: CO both blocks O2-binding heme sites (HbCO) AND stabilizes hemoglobin's high-affinity state (left shift), preventing remaining bound O2 from unloading efficiently in systemic capillaries. A, C (reverses binding site and shift direction), and D are physiologically false.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1",
+        "T2"
+      ]
+    },
+    {
+      "id": "L013-Q021",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "Why do chronic heavy smokers frequently develop a persistent mucus-producing 'smoker's cough' and recurrent bacterial bronchial infections (chronic bronchitis)?",
+      "option_a": "Tobacco smoke turns hyaline cartilage rings into rigid bone",
+      "option_b": "Tobacco smoke completely stops all mucus production by goblet cells",
+      "option_c": "Smoke irritants paralyze and destroy respiratory cilia (crippling the mucociliary escalator) while stimulating goblet-cell hyperplasia and mucus hypersecretion, trapping mucus and microbes in airways",
+      "option_d": "Nicotine causes alveoli to secrete hydrochloric acid into the trachea",
+      "correct_option": "C",
+      "explanation": "C is correct: paralyzed cilia can no longer sweep excess, thickened goblet-cell mucus upward, forcing chronic coughing to clear airways and creating a stagnant breeding ground for bacteria (chronic bronchitis). A, B (opposite of mucus hypersecretion), and D are biologically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L013-Q022",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "What cellular and biochemical imbalance directly causes the irreversible breakdown of alveolar walls in smoking-induced EMPHYSEMA?",
+      "option_a": "Excess deposition of surfactant by hyperactive Type II cells",
+      "option_b": "Increased synthesis of elastic fibers by red blood cells",
+      "option_c": "Autoimmune destruction of the diaphragm by B-cell IgE antibodies",
+      "option_d": "Smoke oxidants inactivate protective alpha-1-antitrypsin while recruited neutrophils/macrophages release excess elastase, digesting elastic fibers in alveolar septa",
+      "correct_option": "D",
+      "explanation": "D is correct: emphysema results from a protease-antiprotease imbalance—excess neutrophil elastase unopposed by inactivated alpha-1-antitrypsin destroys alveolar elastin walls, merging tiny alveoli into large, non-elastic bullae. A, B, and C do not explain emphysema pathology.",
+      "difficulty": "Hard",
+      "cognitive_skill": "analysis",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L013-Q023",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "How does emphysema alter lung mechanics during exhalation and spirometric Residual Volume (RV)?",
+      "option_a": "Loss of elastic recoil causes small airways to collapse prematurely during exhalation, trapping stale air and abnormally INCREASING Residual Volume (contributing to a 'barrel chest')",
+      "option_b": "Increased elastic recoil empties 100% of lung air on every breath, dropping Residual Volume to 0 mL",
+      "option_c": "Gas-exchange surface area doubles, making exhalation effortless",
+      "option_d": "Emphysema affects only the nasal cavity and leaves alveolar recoil and Residual Volume unchanged",
+      "correct_option": "A",
+      "explanation": "A is correct: without elastic fibers tethering bronchioles open and driving passive recoil, airways collapse early during expiration, causing severe air trapping, elevated RV, hyperinflated 'barrel chest', and exhausting active exhalation. B, C, and D contradict emphysema pathophysiology.",
+      "difficulty": "Medium",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L013-Q024",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "Chronic Obstructive Pulmonary Disease (COPD), most commonly caused by long-term tobacco smoking, encompasses which two major overlapping respiratory conditions?",
+      "option_a": "Asthma and pulmonary embolism only",
+      "option_b": "Chronic bronchitis and emphysema",
+      "option_c": "Pneumothorax and vocal-cord laryngitis",
+      "option_d": "Tuberculosis and neonatal respiratory distress syndrome",
+      "correct_option": "B",
+      "explanation": "B is correct: COPD is classically defined by persistent, largely irreversible airflow limitation arising from a combination of chronic bronchitis (mucus hypersecretion/airway inflammation) and emphysema (alveolar wall destruction and loss of elastic recoil). A, C, and D list distinct non-COPD conditions.",
+      "difficulty": "Easy",
+      "cognitive_skill": "recall",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    },
+    {
+      "id": "L013-Q025",
+      "outcome_ids": [
+        "O55",
+        "O56"
+      ],
+      "stem": "In a hypothetical diffusion model, surface area falls to 60% of normal and membrane thickness doubles. With diffusion coefficient and pressure gradient unchanged, what is the new diffusion rate?",
+      "option_a": "60% of normal",
+      "option_b": "120% of normal",
+      "option_c": "30% of normal (a 70% loss of diffusion capacity)",
+      "option_d": "15% of normal",
+      "correct_option": "C",
+      "explanation": "C is correct: by Fick's Law (R proportional to A / d at constant D and Delta P), R_new / R_normal = 0.60 / 2.0 = 0.30 = 30% of normal (a 70% drop in diffusion rate). A ignores the doubled membrane thickness. B multiplies 0.60 x 2 instead of dividing. D divides by 4 instead of 2. This is a proportional diffusion model, not a measure of overall lung function or disease severity.",
+      "difficulty": "Hard",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T1"
+      ]
+    },
+    {
+      "id": "L013-Q026",
+      "outcome_ids": [
+        "O56"
+      ],
+      "stem": "Which statement accurately describes the biological risk of secondhand tobacco smoke (passive smoking) to non-smokers?",
+      "option_a": "Exhaled and sidestream smoke loses all tar carcinogens and carbon monoxide within 1 centimeter of the cigarette",
+      "option_b": "Secondhand smoke affects only adults over age 60 and poses zero risk to children",
+      "option_c": "Passive smoking builds natural active immunity against emphysema",
+      "option_d": "Secondhand smoke contains the same toxic tar carcinogens, CO, and airway irritants, significantly elevating risks of asthma exacerbations, childhood respiratory infections, lung cancer, and cardiovascular disease",
+      "correct_option": "D",
+      "explanation": "D is correct: sidestream and exhaled tobacco smoke expose non-smokers to carcinogens, CO, and ciliotoxic irritants, with no risk-free level of secondhand smoke exposure—especially harming infants and children. A, B, and C are scientifically and clinically false.",
+      "difficulty": "Easy",
+      "cognitive_skill": "application",
+      "provenance": "original_practice",
+      "source_ids": [
+        "S3",
+        "T2",
+        "T3"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S3",
+      "url": "https://pmdc.pk/Documents/Syllabus/Uniform%20Curriculum%20MDCAT-2025%20%20Final%20(26-05-2025).pdf",
+      "title": "Uniform Curriculum MDCAT-2025 Final (26-05-2025)",
+      "locator": "Unit 13: Respiration — Outcomes 13.1 to 13.3 (exact PDF page numbers pending direct full-PDF inspection)",
+      "role": "syllabus",
+      "checked_on": "2026-11-25"
+    },
+    {
+      "id": "T1",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-1-organs-and-structures-of-the-respiratory-system",
+      "title": "OpenStax Anatomy and Physiology 2e — Chapter 22: The Respiratory System (Sections 22.1–22.5)",
+      "locator": "Sections 22.1 (Organs & Structures), 22.3 (Process of Breathing / Boyle's Law / Spirometry), 22.4 (Gas Exchange & Partial Pressures), and 22.5 (Transport of O2 and CO2)",
+      "role": "teaching_reference",
+      "checked_on": null
+    },
+    {
+      "id": "T2",
+      "url": "https://www.cdc.gov/tobacco/about/index.html",
+      "title": "Centers for Disease Control and Prevention (CDC) — Health Effects of Cigarette Smoking and Secondhand Smoke",
+      "locator": "Respiratory Effects (COPD, Emphysema, Chronic Bronchitis, Lung Cancer) and Secondhand Smoke sections",
+      "role": "clinical_guideline",
+      "checked_on": null
+    },
+    {
+      "id": "T3",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-(copd)",
+      "title": "World Health Organization (WHO) — Tobacco and COPD Fact Sheets",
+      "locator": "Tobacco Smoke Constituents, COPD Pathophysiology, and Global Burden sections",
+      "role": "clinical_guideline",
+      "checked_on": null
+    }
+  ],
+  "quality_checks": {
+    "answer_keys_rechecked": true,
+    "numerical_results_rechecked": true,
+    "code_execution_performed": false,
+    "duplicates_checked": true,
+    "clinical_review_required": true,
+    "independent_review_completed": false
+  },
+  "unresolved_items": [
+    "Exact PDF page locators for Unit 13 (Outcomes 13.1–13.3) inside S3 require direct full-PDF inspection.",
+    "External teaching/clinical references T1, T2, and T3 were not live-browsed in this turn (checked_on is null); verify URLs and latest CDC/WHO COPD and tobacco summaries during editorial review.",
+    "Clinical descriptions of COPD (chronic bronchitis, emphysema), carbon monoxide toxicity, NRDS, and lung cancer require qualified medical/faculty review before publication.",
+    "Roman Urdu glossary and explanation require review by a qualified Urdu/Roman Urdu language editor.",
+    "Official source verification attempted on 2026-11-26: both web tools failed connection; direct WHO request returned HTTP 403. No new verification dates asserted.",
+    "Exact official Unit 13 PDF locator and current curriculum applicability require verification; O54-O56 checked against existing manifest only.",
+    "Qualified academic/clinical review remains required, including pneumothorax, chemoreceptor thresholds, tissue PO2, COPD mechanisms, and all answer distractors.",
+    "Review remaining condensed tables and Roman Urdu for consistency before publication; corrections do not establish full academic sufficiency."
+  ],
+  "publication_status": "review_required"
+}

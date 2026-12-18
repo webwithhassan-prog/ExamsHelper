@@ -1,0 +1,20 @@
+{
+  "status": "editorial_draft_not_published",
+  "reviewed_on": "2026-11-26",
+  "repairs": [
+    "Regional meniscal vascularity",
+    "Contraction versus shortening and electrical all-or-none versus force",
+    "Overlapping ATP systems and multifactorial fatigue",
+    "OA whole-joint description",
+    "Median atlanto-axial distinction and annulus fibrosus wording",
+    "Sarcomere geometry assumptions"
+  ],
+  "numerical_cases_checked": 5,
+  "remaining": [
+    "Official Unit 9 page locator not reverified; mapping checked against existing manifest.",
+    "Supplemental AAOS, NIH and OpenStax evidence retrieved through search; submitted T1/T2 remain unverified as full chapter references.",
+    "Academic and medical review pending for all remaining mechanisms, arthritis cases, distractors and condensed-summary consistency.",
+    "Roman Urdu requires qualified language review."
+  ],
+  "live_database_changed": false
+}

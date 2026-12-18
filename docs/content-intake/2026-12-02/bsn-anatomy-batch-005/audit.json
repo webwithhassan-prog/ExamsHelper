@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-02",
+  "submission_sha256": "3a72a18dfdd3e99dc7155b67629c6dfc406a3fbff1fd9b3ecc5bbe3fe7895663",
+  "item_count": 25,
+  "edited_items": 12,
+  "changes": [
+    {
+      "id": "LOCAL-UHS-006__Q000097",
+      "field": "option_explanations",
+      "before": [
+        "This swaps the two fontanelles: the posterior fontanelle is the smaller triangular soft spot that typically closes early in infancy, while the anterior fontanelle is larger and closes later.",
+        "Fontanelles are temporary dense fibrous membranes that ossify into sutures during infancy and early childhood; they do not serve as permanent CSF drainage ports.",
+        "The anterior fontanelle sits anteriorly at the junction of the frontal and parietal bones rather than posteriorly near the temporal bones.",
+        "Fontanelles permit slight cranial bone overlap during birth and accommodate rapid postnatal brain growth; the diamond-shaped anterior fontanelle (frontal-parietal junction) is the largest and closes later than the triangular posterior fontanelle (parietal-occipital junction)."
+      ],
+      "after": [
+        "This swaps the two fontanelles: the posterior fontanelle is the smaller triangular soft spot that typically closes early in infancy, while the anterior fontanelle is larger and closes later.",
+        "Fontanelles are temporary fibrous gaps that narrow as adjacent skull bones grow. Their closure does not mean all adjacent sutures fuse in infancy; sutures continue to accommodate skull growth.",
+        "The anterior fontanelle sits anteriorly at the junction of the frontal and parietal bones rather than posteriorly near the temporal bones.",
+        "Fontanelles permit slight cranial bone overlap during birth and accommodate rapid postnatal brain growth; the diamond-shaped anterior fontanelle (frontal-parietal junction) is the largest and closes later than the triangular posterior fontanelle (parietal-occipital junction)."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000098",
+      "field": "foundation_to_review",
+      "before": "All adult skull joints are immovable sutures except the paired temporomandibular joints (TMJ), where the mandibular condyle articulates with the temporal bone.",
+      "after": "Among the standard 22 cranial and facial bones, the mandible moves at the paired temporomandibular joints. This simplified classification excludes middle-ear ossicles and does not mean every cranial-base articulation is a suture."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000103",
+      "field": "foundation_to_review",
+      "before": "Intervertebral disc = outer concentric fibrocartilage ring (annulus fibrosus) + inner hydrated gel core (nucleus pulposus); posterolateral bulging can impinge on exiting spinal nerve roots.",
+      "after": "A disc has an outer annulus fibrosus and inner nucleus pulposus. Herniation may affect a nearby root; which root depends on spinal level and herniation location. Do not assume that every posterolateral herniation affects the exiting root."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000104",
+      "field": "option_explanations",
+      "before": [
+        "The palpable sternal angle (angle of Louis) lies precisely in line with the 2nd costal cartilage, allowing clinicians to reliably identify the 2nd rib and count downward to locate lower ribs and intercostal spaces.",
+        "The 1st costal cartilage attaches higher along the lateral border of the manubrium largely hidden behind the clavicle, making it difficult to palpate reliably.",
+        "The 5th costal cartilage attaches lower along the sternal body (and the 5th intercostal space lies lateral at the midclavicular line, not at the sternal angle).",
+        "The 7th costal cartilage attaches inferiorly near the xiphisternal junction rather than at the superior manubriosternal joint."
+      ],
+      "after": [
+        "The palpable sternal angle (angle of Louis) lies precisely in line with the 2nd costal cartilage, allowing clinicians to reliably identify the 2nd rib and count downward to locate lower ribs and intercostal spaces.",
+        "The 1st costal cartilage attaches higher along the lateral border of the manubrium largely hidden behind the clavicle, making it difficult to palpate reliably.",
+        "The fifth costal cartilage is lower on the sternal body. An intercostal space extends between adjacent ribs; it is not confined to the midclavicular line.",
+        "The 7th costal cartilage attaches inferiorly near the xiphisternal junction rather than at the superior manubriosternal joint."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000106",
+      "field": "stem",
+      "before": "Unlike the pelvic girdle, which fuses tightly to the sacrum posteriorly and meets anteriorly at the pubic symphysis, the pectoral girdle attaches to the axial skeleton at only ONE bony joint on each side. Which joint forms this sole bony link, and what biomechanical consequence follows during a fall onto an outstretched hand?",
+      "after": "Unlike the pelvic girdle, which articulates firmly with the sacrum posteriorly and meets anteriorly at the pubic symphysis, the pectoral girdle attaches to the axial skeleton at only ONE bony joint on each side. Which joint forms this sole bony link, and what biomechanical consequence follows during a fall onto an outstretched hand?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000110",
+      "field": "options",
+      "before": [
+        "Sacrum, coccyx, and ilium; narrower subpubic angle less than 70 degrees",
+        "Ilium, femur, and pubis; heavier thicker bones with a narrow heart-shaped pelvic inlet",
+        "Ischium, sacrum, and pubis; deeper narrower pelvic cavity with closely spaced ischial spines",
+        "Ilium, ischium, and pubis; broader shallower pelvis with a wider pelvic outlet and a subpubic angle greater than 90 degrees"
+      ],
+      "after": [
+        "Sacrum, coccyx, and ilium; narrower subpubic angle less than 70 degrees",
+        "Ilium, femur, and pubis; heavier thicker bones with a narrow heart-shaped pelvic inlet",
+        "Ischium, sacrum, and pubis; deeper narrower pelvic cavity with closely spaced ischial spines",
+        "Ilium, ischium, and pubis; a generally broader, shallower pelvis with a wider outlet and subpubic angle"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000110",
+      "field": "option_explanations",
+      "before": [
+        "The sacrum and coccyx belong to the axial vertebral column rather than fusing into the coxal bone, and a narrow subpubic angle less than 70–80 degrees characterizes the male pelvis.",
+        "The femur is the separate thigh bone articulating into the acetabulum rather than fusing into the coxal bone, and a narrow heart-shaped inlet characterizes the male pelvis.",
+        "The sacrum articulates with the ilium at the sacroiliac joint rather than forming part of the coxal bone, and closely spaced ischial spines belong to the narrower male pelvis.",
+        "The superior ilium, posteroinferior ischium, and anterior pubis fuse at the acetabulum to form each coxal bone; in adaptation to childbearing, the adult female pelvis is generally lighter, broader, and shallower with a wider oval pelvic inlet/outlet and a subpubic angle greater than 90 degrees."
+      ],
+      "after": [
+        "The sacrum and coccyx belong to the axial vertebral column rather than fusing into the coxal bone, and a narrow subpubic angle less than 70–80 degrees characterizes the male pelvis.",
+        "The femur is the separate thigh bone articulating into the acetabulum rather than fusing into the coxal bone, and a narrow heart-shaped inlet characterizes the male pelvis.",
+        "The sacrum articulates with the ilium at the sacroiliac joint rather than forming part of the coxal bone, and closely spaced ischial spines belong to the narrower male pelvis.",
+        "Each hip bone combines ilium, ischium and pubis at the acetabulum. Female pelvic morphology is generally broader and shallower with a wider subpubic angle, but individual variation and overlap preclude using one angle cutoff as a universal rule."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000110",
+      "field": "foundation_to_review",
+      "before": "Coxal (hip) bone = fused ilium + ischium + pubis meeting at the acetabulum. Female vs. male pelvis: broader/shallower, wider inlet/outlet, subpubic angle greater than 90 degrees vs. narrower/deeper male pelvis.",
+      "after": "Hip bone = ilium, ischium and pubis. Typical female pelvic morphology has a wider inlet, outlet and subpubic angle than typical male morphology, with substantial individual variation."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000112",
+      "field": "foundation_to_review",
+      "before": "Leg bones: Tibia = medial, primary weight-bearer, forms knee joint with femur and medial malleolus at ankle; Fibula = lateral, non-weight-bearing strut, excluded from knee joint, forms lateral malleolus at ankle.",
+      "after": "The tibia is the main weight-bearing leg bone and forms the medial malleolus. The lateral fibula bears a smaller share of load, provides muscle attachments and forms the lateral malleolus; it does not articulate with the femur."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000115",
+      "field": "option_explanations",
+      "before": [
+        "Posterior neck extensors such as splenius capitis and upper trapezius extend the head backward, and unilateral right SCM turns the chin left rather than right.",
+        "Pulling the right mastoid process downward and forward toward the right sternoclavicular region tilts the right ear toward the right shoulder (ipsilateral lateral flexion) and swings the chin away toward the opposite (left) side (contralateral rotation).",
+        "This reverses both lateral flexion and rotation directions relative to the line of pull on the right mastoid process.",
+        "Strict midline forward flexion of the neck requires bilateral contraction of both right and left sternocleidomastoid muscles together."
+      ],
+      "after": [
+        "Posterior neck extensors such as splenius capitis and upper trapezius extend the head backward, and unilateral right SCM turns the chin left rather than right.",
+        "Pulling the right mastoid process downward and forward toward the right sternoclavicular region tilts the right ear toward the right shoulder (ipsilateral lateral flexion) and swings the chin away toward the opposite (left) side (contralateral rotation).",
+        "This reverses both lateral flexion and rotation directions relative to the line of pull on the right mastoid process.",
+        "Isolated right sternocleidomastoid action is not purely midline flexion: it produces ipsilateral lateral flexion and contralateral rotation. Bilateral action depends on posture and can combine lower cervical flexion with upper cervical extension."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000115",
+      "field": "foundation_to_review",
+      "before": "Sternocleidomastoid (sternum/clavicle → mastoid process): bilateral contraction flexes the neck; unilateral contraction produces ipsilateral lateral flexion plus contralateral head rotation.",
+      "after": "Unilateral sternocleidomastoid action produces ipsilateral lateral flexion and contralateral rotation. Bilateral action depends on head and neck position; it is not simply flexion at every cervical joint."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000116",
+      "field": "options",
+      "before": [
+        "Quiet inspiration: rectus abdominis and internal intercostals; forced expiration: diaphragm flattening downward",
+        "Quiet inspiration: pelvic floor and gluteus maximus; forced expiration: external intercostals lifting the ribs",
+        "Quiet inspiration: diaphragm (flattening inferiorly) and external intercostals (elevating ribs); forced expiration: internal intercostals and abdominal wall muscles",
+        "Quiet inspiration: smooth muscle in the visceral pleura; forced expiration: relaxation of the phrenic nerve without skeletal muscles"
+      ],
+      "after": [
+        "Quiet inspiration: rectus abdominis and internal intercostals; forced expiration: diaphragm flattening downward",
+        "Quiet inspiration: pelvic floor and gluteus maximus; forced expiration: external intercostals lifting the ribs",
+        "Quiet inspiration: diaphragm and external intercostals; forced expiration: interosseous portions of internal intercostals and abdominal muscles",
+        "Quiet inspiration: smooth muscle in the visceral pleura; forced expiration: relaxation of the phrenic nerve without skeletal muscles"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000116",
+      "field": "option_explanations",
+      "before": [
+        "This reverses inspiratory and expiratory muscles: abdominal muscles and internal intercostals depress ribs and compress viscera during forced expiration, whereas diaphragm flattening expands thoracic volume for inspiration.",
+        "Pelvic floor and gluteal muscles are not primary quiet inspiratory muscles, and external intercostals elevate the rib cage during inspiration rather than expiration.",
+        "Contraction of the dome-shaped diaphragm (innervated by the phrenic nerve) flattens it inferiorly while external intercostals elevate the rib cage to enlarge thoracic volume during quiet inspiration; during forced expiration (such as coughing), internal intercostals pull ribs downward and abdominal muscles compress abdominal viscera upward.",
+        "Ventilation is driven by voluntary/autonomically paced skeletal muscles of the chest wall and diaphragm, not by smooth muscle inside the serous pleura."
+      ],
+      "after": [
+        "The diaphragm is the principal inspiratory muscle. Abdominal muscles and the interosseous internal intercostals assist forced expiration; the interchondral portion of internal intercostals can assist inspiration.",
+        "Pelvic floor and gluteal muscles are not primary quiet inspiratory muscles, and external intercostals elevate the rib cage during inspiration rather than expiration.",
+        "Contraction of the dome-shaped diaphragm (innervated by the phrenic nerve) flattens it inferiorly while external intercostals elevate the rib cage to enlarge thoracic volume during quiet inspiration; during forced expiration (such as coughing), internal intercostals pull ribs downward and abdominal muscles compress abdominal viscera upward.",
+        "Ventilation is driven by voluntary/autonomically paced skeletal muscles of the chest wall and diaphragm, not by smooth muscle inside the serous pleura."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000116",
+      "field": "option_explanations",
+      "before": [
+        "The diaphragm is the principal inspiratory muscle. Abdominal muscles and the interosseous internal intercostals assist forced expiration; the interchondral portion of internal intercostals can assist inspiration.",
+        "Pelvic floor and gluteal muscles are not primary quiet inspiratory muscles, and external intercostals elevate the rib cage during inspiration rather than expiration.",
+        "Contraction of the dome-shaped diaphragm (innervated by the phrenic nerve) flattens it inferiorly while external intercostals elevate the rib cage to enlarge thoracic volume during quiet inspiration; during forced expiration (such as coughing), internal intercostals pull ribs downward and abdominal muscles compress abdominal viscera upward.",
+        "Ventilation is driven by voluntary/autonomically paced skeletal muscles of the chest wall and diaphragm, not by smooth muscle inside the serous pleura."
+      ],
+      "after": [
+        "The diaphragm is the principal inspiratory muscle. Abdominal muscles and the interosseous internal intercostals assist forced expiration; the interchondral portion of internal intercostals can assist inspiration.",
+        "Pelvic floor and gluteal muscles are not primary quiet inspiratory muscles, and external intercostals elevate the rib cage during inspiration rather than expiration.",
+        "Diaphragm contraction enlarges the thorax during inspiration. Abdominal muscles and interosseous internal intercostals can assist active expiration. Internal intercostal function differs by portion, so the whole muscle group should not be classified as uniformly expiratory.",
+        "Ventilation is driven by voluntary/autonomically paced skeletal muscles of the chest wall and diaphragm, not by smooth muscle inside the serous pleura."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000116",
+      "field": "foundation_to_review",
+      "before": "Quiet inspiration = diaphragm (primary, ~75%) + external intercostals; quiet expiration = passive elastic recoil; forced expiration = internal intercostals + abdominal wall muscles (rectus, obliques, transversus).",
+      "after": "Quiet inspiration is active, chiefly through the diaphragm; quiet expiration is largely elastic recoil. Forced expiration recruits abdominal muscles and interosseous internal intercostals. Avoid an unqualified percentage or treating every internal intercostal portion identically."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000118",
+      "field": "stem",
+      "before": "The triangular deltoid muscle caps the lateral shoulder, extending from the lateral clavicle, acromion, and scapular spine to the deltoid tuberosity of the humerus. When learning surface anatomy for safe upper-arm intramuscular injection sites, why is the target zone centered in the middle belly below the acromion rather than immediately at the acromial border or distally on the lateral mid-arm?",
+      "after": "On an anatomy model of the deltoid region, which relationship explains why nearby structures must be considered during later supervised intramuscular-injection training?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000118",
+      "field": "options",
+      "before": [
+        "Injecting at the acromion pierces the brachial plexus trunks, whereas injecting distally hits the sternoclavicular joint",
+        "The deltoid contains muscle fibers only at its inferior tendinous tip, while the upper belly consists purely of adipose tissue",
+        "Injecting too high enters the carotid sheath, whereas injecting too low damages the ulnar nerve inside the cubital fossa",
+        "Injecting too high risks entering the subacromial bursa or glenohumeral joint capsule, whereas injecting too low or posteriorly risks injuring the axillary or radial nerve along the humerus"
+      ],
+      "after": [
+        "Injecting at the acromion pierces the brachial plexus trunks, whereas injecting distally hits the sternoclavicular joint",
+        "The deltoid contains muscle fibers only at its inferior tendinous tip, while the upper belly consists purely of adipose tissue",
+        "Injecting too high enters the carotid sheath, whereas injecting too low damages the ulnar nerve inside the cubital fossa",
+        "The subacromial bursa and shoulder capsule are near the upper deltoid region, while important nerves lie deep to or near the humerus"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000118",
+      "field": "option_explanations",
+      "before": [
+        "The main brachial plexus trunks lie medially in the neck/axilla rather than directly at the lateral acromion, and the sternoclavicular joint sits anteriorly at the chest midline.",
+        "The thickest multipennate muscle belly lies in the central triangle of the deltoid below the acromion, tapering inferiorly into its insertion tendon on the deltoid tuberosity.",
+        "The carotid sheath runs inside the neck and the cubital fossa lies distally at the anterior elbow rather than on the lateral mid-arm.",
+        "Centering inside the inverted triangle roughly 2.5 to 5 cm below the lower edge of the acromion and above the axillary fold keeps the needle inside the thick central deltoid belly—below the subacromial bursa/joint capsule and safely away from the axillary nerve posteriorly/deeply and the radial nerve spiraling along the lower lateral humerus."
+      ],
+      "after": [
+        "The main brachial plexus trunks lie medially in the neck/axilla rather than directly at the lateral acromion, and the sternoclavicular joint sits anteriorly at the chest midline.",
+        "The thickest multipennate muscle belly lies in the central triangle of the deltoid below the acromion, tapering inferiorly into its insertion tendon on the deltoid tuberosity.",
+        "The carotid sheath runs inside the neck and the cubital fossa lies distally at the anterior elbow rather than on the lateral mid-arm.",
+        "The upper deltoid region is close to the bursa and shoulder capsule, and neurovascular structures lie nearby. A fixed distance below the acromion cannot guarantee safety across patients. This question identifies anatomy; actual site selection requires patient assessment, current local guidance and supervised clinical competency."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000118",
+      "field": "foundation_to_review",
+      "before": "Deltoid (clavicle/acromion/scapular spine → deltoid tuberosity; prime abductor beyond ~15°); safe anatomical belly sits below the acromion/subacromial bursa and above the radial/axillary nerve zones.",
+      "after": "Deltoid attachments: lateral clavicle, acromion and scapular spine to humeral deltoid tuberosity. Nearby joint, bursal and neurovascular structures matter; a surface landmark alone does not certify an injection site as safe."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000119",
+      "field": "stem",
+      "before": "In nursing anatomy, the ventrogluteal region is emphasized over the posterior dorsogluteal buttock for deep intramuscular anatomy. Which triad accurately names the three bony landmarks framing the ventrogluteal triangle, the target muscle beneath it, and the large nerve avoided by using this anterior-lateral site?",
+      "after": "On a lateral pelvic anatomy model, which set correctly identifies ventrogluteal surface landmarks, underlying muscles and the large nerve lying more posteriorly?"
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000119",
+      "field": "options",
+      "before": [
+        "Ischial tuberosity, sacrum, and coccyx; targets piriformis; avoids the femoral nerve",
+        "Greater trochanter, anterior superior iliac spine (ASIS), and iliac crest; targets gluteus medius (overlying gluteus minimus); avoids the sciatic nerve and superior gluteal vessels",
+        "Pubic symphysis, tibial tuberosity, and patella; targets gluteus maximus; avoids the obturator nerve",
+        "Posterior superior iliac spine, sacral promontory, and lesser trochanter; targets rectus femoris; avoids the radial nerve"
+      ],
+      "after": [
+        "Ischial tuberosity, sacrum, and coccyx; targets piriformis; avoids the femoral nerve",
+        "Greater trochanter, anterior superior iliac spine and iliac crest; gluteus medius over gluteus minimus; sciatic nerve lies more posteriorly",
+        "Pubic symphysis, tibial tuberosity, and patella; targets gluteus maximus; avoids the obturator nerve",
+        "Posterior superior iliac spine, sacral promontory, and lesser trochanter; targets rectus femoris; avoids the radial nerve"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000119",
+      "field": "option_explanations",
+      "before": [
+        "The ischial tuberosity, sacrum, and coccyx sit posteriorly directly near the exit path of the sciatic nerve and piriformis rather than framing the lateral ventrogluteal triangle.",
+        "Placing the palm over the greater trochanter with fingers spread between the anterior superior iliac spine (ASIS) and the iliac crest outlines a thick, consistent muscle mass (gluteus medius over gluteus minimus) well anterior and lateral to the sciatic nerve and superior gluteal neurovascular bundle.",
+        "The pubic symphysis sits anteriorly at the pelvis and the tibial tuberosity sits at the knee; neither frames the lateral gluteal musculature.",
+        "Rectus femoris lies in the anterior thigh and the radial nerve belongs to the upper limb."
+      ],
+      "after": [
+        "The ischial tuberosity, sacrum, and coccyx sit posteriorly directly near the exit path of the sciatic nerve and piriformis rather than framing the lateral ventrogluteal triangle.",
+        "These landmarks orient the lateral gluteal region. Gluteus medius overlies minimus, while the sciatic nerve is more posterior. Superior gluteal neurovascular branches supply this region, so it is incorrect to label it free of those structures or automatically safe for injection.",
+        "The pubic symphysis sits anteriorly at the pelvis and the tibial tuberosity sits at the knee; neither frames the lateral gluteal musculature.",
+        "Rectus femoris lies in the anterior thigh and the radial nerve belongs to the upper limb."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000119",
+      "field": "foundation_to_review",
+      "before": "Ventrogluteal anatomical triangle = greater trochanter + ASIS + iliac crest → accesses thick gluteus medius/minimus away from the posterior sciatic nerve and major gluteal blood vessels.",
+      "after": "The greater trochanter, ASIS and iliac crest orient the lateral gluteal region. Gluteus medius and minimus have their own neurovascular supply. Anatomical recognition does not replace supervised procedural training."
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000120",
+      "field": "options",
+      "before": [
+        "All four quadriceps muscles originate on the pelvis to extend the hip, whereas the hamstrings attach to the patella to extend the knee",
+        "The quadriceps femoris (including vastus lateralis and rectus femoris) insert via the patellar ligament onto the tibial tuberosity to extend the knee, whereas the three posterior hamstrings cross both hip and knee to extend the hip and flex the knee",
+        "The hamstring group consists of four anterior vastus muscles that flex the hip, whereas the quadriceps group sits posteriorly along the linea aspera to flex the knee",
+        "Both quadriceps and hamstrings act strictly as medial thigh adductors inserting along the medial malleolus of the ankle"
+      ],
+      "after": [
+        "All four quadriceps muscles originate on the pelvis to extend the hip, whereas the hamstrings attach to the patella to extend the knee",
+        "Quadriceps extend the knee through the patella and patellar ligament; semitendinosus, semimembranosus and the long head of biceps femoris cross hip and knee, whereas the short head of biceps femoris crosses only the knee",
+        "The hamstring group consists of four anterior vastus muscles that flex the hip, whereas the quadriceps group sits posteriorly along the linea aspera to flex the knee",
+        "Both quadriceps and hamstrings act strictly as medial thigh adductors inserting along the medial malleolus of the ankle"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000120",
+      "field": "option_explanations",
+      "before": [
+        "Only one quadriceps muscle (rectus femoris) originates on the pelvis (flexing, not extending, the hip), while the three vastus muscles originate on the femur; hamstrings insert on the tibia/fibula posteriorly to flex—not extend—the knee.",
+        "The anterior quadriceps femoris (rectus femoris plus vastus lateralis, medialis, and intermedius) converge via the quadriceps tendon, patella, and patellar ligament onto the tibial tuberosity to powerfully extend the knee (with rectus femoris also flexing the hip), while the posterior hamstrings (biceps femoris, semitendinosus, semimembranosus) originate on the ischial tuberosity to extend the hip and flex the knee.",
+        "This reverses both anatomical compartments (anterior vs. posterior) and muscle compositions.",
+        "Medial thigh adduction is performed by the separate medial adductor compartment (adductor longus/brevis/magnus, gracilis, pectineus), and neither thigh group inserts on the ankle malleolus."
+      ],
+      "after": [
+        "Only one quadriceps muscle (rectus femoris) originates on the pelvis (flexing, not extending, the hip), while the three vastus muscles originate on the femur; hamstrings insert on the tibia/fibula posteriorly to flex—not extend—the knee.",
+        "Quadriceps converge on the patella through the quadriceps tendon, with force transmitted to the tibial tuberosity through the patellar ligament. The long head of biceps femoris, semitendinosus and semimembranosus cross hip and knee; the femoral-origin short head of biceps femoris cannot extend the hip.",
+        "This reverses both anatomical compartments (anterior vs. posterior) and muscle compositions.",
+        "Medial thigh adduction is performed by the separate medial adductor compartment (adductor longus/brevis/magnus, gracilis, pectineus), and neither thigh group inserts on the ankle malleolus."
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000120",
+      "field": "foundation_to_review",
+      "before": "Anterior thigh = quadriceps femoris (extend knee via patellar ligament → tibial tuberosity; rectus femoris also flexes hip; vastus lateralis forms a major lateral thigh IM landmark). Posterior thigh = hamstrings (extend hip + flex knee).",
+      "after": "Quadriceps extend the knee; rectus femoris also flexes the hip. The short head of biceps femoris is an important exception to the two-joint posterior-thigh pattern: it crosses the knee but not the hip."
+    }
+  ],
+  "answer_distribution": {
+    "B": 7,
+    "D": 6,
+    "A": 6,
+    "C": 6
+  },
+  "mapped_count": 0,
+  "exact_existing_stem_duplicates": [],
+  "combined_count": 120,
+  "combined_missing_mapping_count": 83,
+  "global_semantic_deduplication_verified": false,
+  "database_writes": 0,
+  "answer_key_letters_changed": false
+}

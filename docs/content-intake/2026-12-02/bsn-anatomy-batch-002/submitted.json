@@ -1,0 +1,1119 @@
+{
+  "format": "prepvault-bsn-editorial-review-v1",
+  "curriculum_id": "UHS_BSN_COMPASS_2025",
+  "official_exam_blueprint_verified": false,
+  "batch": {
+    "course_code": "LOCAL-UHS-006",
+    "batch_number": 2,
+    "target_unique_items": 10000,
+    "actual_item_count": 25,
+    "previous_last_id": "LOCAL-UHS-006__Q000020",
+    "next_id": "LOCAL-UHS-006__Q000046"
+  },
+  "sources": [
+    {
+      "source_id": "S1",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "title": "UHS COMPASS Curriculum for BS Nursing (4-Year Program)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Prior turn search snippets exposed Units I to X topic titles for Basic Anatomy; full PDF remains unopened and exact page locators, outcome codes, and exam weights remain unverified."
+    },
+    {
+      "source_id": "S2",
+      "url": "https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf",
+      "title": "UHS Newsletter, November 2025",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full PDF remains unopened; written-exam question count, duration, negative marking, and cohort weighting remain unknown."
+    },
+    {
+      "source_id": "S3",
+      "url": "https://pnmc.gov.pk/nursing-curriculum/",
+      "title": "Pakistan Nursing and Midwifery Council (PNMC) Nursing Curriculum Directory",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Full 4-Year Generic BSN PDF was not opened in this turn."
+    },
+    {
+      "source_id": "S11",
+      "url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "title": "OpenStax Anatomy and Physiology 2e (Skeletal, Articulations, Muscular, Digestive, and Urinary Chapters)",
+      "locator": null,
+      "verification_status": "unverified",
+      "verified_on": null,
+      "scope_note": "Authoritative standard anatomy textbook mapped for Units I, II, and III foundation drafts; specific chapter/section locators were not live-opened in this turn and require verification during editorial review."
+    }
+  ],
+  "items": [
+    {
+      "id": "LOCAL-UHS-006__Q000021",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish axial skeleton bones from appendicular skeleton girdle bones.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "During a skeletal-system lab station, a nursing student sorts disarticulated bones into the axial and appendicular divisions. Which set consists exclusively of bones belonging to the axial skeleton?",
+      "options": [
+        "Clavicle, scapula, and sternum",
+        "Sternum, ribs, and coxal (hip) bones",
+        "Cranium, hyoid bone, sternum, and vertebral column",
+        "Vertebral column, sacrum, and femora"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "Although the clavicle and scapula articulate near the chest wall, both form the pectoral girdle and belong to the appendicular skeleton rather than the axial skeleton.",
+        "The sternum and ribs are axial, but the paired coxal (hip) bones form the pelvic girdle, which belongs to the appendicular skeleton.",
+        "The axial skeleton comprises the central longitudinal axis of the body: the skull (cranium and facial bones), auditory ossicles, hyoid bone, vertebral column (including sacrum and coccyx), and thoracic cage (sternum and ribs).",
+        "The vertebral column and sacrum belong to the axial skeleton, whereas the femora are lower-limb bones belonging to the appendicular skeleton."
+      ],
+      "foundation_to_review": "The axial skeleton forms the central protective axis (skull, hyoid, vertebral column, thoracic cage), whereas the appendicular skeleton comprises both limb girdles (pectoral and pelvic) and the free limbs.",
+      "common_misconception": "Placing the clavicle, scapula, or hip bones in the axial skeleton because they lie close to the trunk midline.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skeletal_divisions|axial_vs_appendicular_girdles|girdles_in_axial_error|disarticulated_bone_sorting",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000022",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Classify bones by morphological proportion rather than absolute length.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A student examines the phalanges of the fingers and notices they measure only a few centimeters in length. Under standard morphological bone classification, which category do the phalanges belong to, and why?",
+      "options": [
+        "Short bones, because their absolute length is smaller than the carpals",
+        "Long bones, because their length exceeds their width and each has a diaphysis and epiphyses",
+        "Sesamoid bones, because they develop solely inside flexor tendons of the hand",
+        "Irregular bones, because they possess curved articular facets at both ends"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Morphological classification depends on shape and proportion rather than total centimeter length; short bones such as carpals are roughly cube-shaped with nearly equal length and width.",
+        "Long bones are defined by being longer than they are wide and having a tubular shaft (diaphysis) with expanded ends (epiphyses); phalanges, metacarpals, and metatarsals all meet this structural definition.",
+        "Sesamoid bones (such as the patella) are small round bones embedded within tendons to alter mechanical pull, which does not describe the phalanges.",
+        "Irregular bones (such as vertebrae and certain facial bones) have complex shapes that do not fit long, short, or flat profiles, whereas phalanges have a classic tubular shaft-and-end profile."
+      ],
+      "foundation_to_review": "Bones are classified morphologically by proportion and internal architecture (long, short, flat, irregular, sesamoid), not by absolute size.",
+      "common_misconception": "Labeling phalanges as short bones simply because they are physically short in centimeters.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "bone_classification|phalanges_long_bone_proportion|absolute_length_short_bone_fallacy|hand_bone_morphology",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000023",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical distribution and functional roles of the periosteum versus articular cartilage and endosteum on a long bone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When tracing the connective tissue coverings of an intact adult femur, where is the fibrous and cellular periosteum normally absent?",
+      "options": [
+        "Along the anterior shaft of the diaphysis where skeletal muscles attach",
+        "Around the metaphyseal region where nutrient vessels enter the cortex",
+        "Over the bony tuberosities where tendons and ligaments anchor",
+        "Over the epiphyseal joint surfaces covered by hyaline articular cartilage"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The diaphyseal shaft is richly enveloped by periosteum, which contains blood vessels, sensory nerves, and osteogenic cells supporting bone repair and appositional growth.",
+        "Periosteum covers the external cortex across the metaphysis and serves as a conduit for blood vessels supplying compact bone.",
+        "Tendons and ligaments anchor firmly into bone through perforating (Sharpey) collagen fibers continuous with the periosteum at tuberosities and ridges.",
+        "Where epiphyses meet adjacent bones inside synovial joints, the periosteum terminates at the joint margin and is replaced by smooth, avascular hyaline articular cartilage to reduce friction."
+      ],
+      "foundation_to_review": "Periosteum wraps the entire outer surface of a long bone except at synovial joint surfaces (covered by articular cartilage), while endosteum lines the internal medullary cavity.",
+      "common_misconception": "Assuming the periosteum wraps continuously over the articulating ends of a bone beneath or over the joint surface.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "long_bone_anatomy|periosteum_absent_over_articular_cartilage|continuous_periosteum_joint_error|femur_coverings",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000024",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Match cartilage subtypes (hyaline, fibrocartilage, elastic) to anatomical sites based on mechanical loading.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Intervertebral discs and the menisci of the knee withstand repeated heavy axial compression combined with tensile shear forces. Which cartilage subtype is structurally adapted to these sites because of its dense bundles of thick collagen fibers?",
+      "options": [
+        "Fibrocartilage",
+        "Elastic cartilage",
+        "Hyaline cartilage",
+        "Calcified endosteal cartilage"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Fibrocartilage contains tightly packed, parallel bundles of thick collagen fibers within its matrix, giving it superior resistance to both compressive shock and tearing tension in intervertebral discs, knee menisci, and the pubic symphysis.",
+        "Elastic cartilage is rich in branching elastin fibers that prioritize flexible shape recovery in structures like the external ear (auricle) and epiglottis rather than heavy weight-bearing compression.",
+        "Hyaline cartilage has a smooth glassy matrix with fine collagen fibrils well suited for low-friction articular surfaces and tracheal rings, but it lacks the dense reinforcing fiber bundles of fibrocartilage.",
+        "Calcified endosteal cartilage is not one of the three histological cartilage subtypes; the endosteum lines internal bone cavities rather than forming shock-absorbing menisci."
+      ],
+      "foundation_to_review": "The three cartilage types—hyaline (smooth support/gliding), fibrocartilage (dense collagen shock absorption), and elastic (flexible recoil)—differ primarily in extracellular fiber composition.",
+      "common_misconception": "Assuming all joint-associated cartilages (articular surfaces and menisci alike) are hyaline cartilage.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "cartilage_subtypes|fibrocartilage_compression_shear_sites|hyaline_all_joints_overgeneralization|meniscus_intervertebral_disc",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000025",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Correlate structural joint classifications (fibrous, cartilaginous, synovial) with functional mobility categories.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student compares a cranial suture, the pubic symphysis, and the knee joint. Which pairing correctly aligns each joint with its structural and functional classifications?",
+      "options": [
+        "Cranial suture: cartilaginous/amphiarthrosis; pubic symphysis: fibrous/synarthrosis; knee: synovial/diarthrosis",
+        "Cranial suture: fibrous/diarthrosis; pubic symphysis: synovial/amphiarthrosis; knee: cartilaginous/synarthrosis",
+        "Cranial suture: fibrous/synarthrosis; pubic symphysis: cartilaginous/amphiarthrosis; knee: synovial/diarthrosis",
+        "Cranial suture: synovial/synarthrosis; pubic symphysis: cartilaginous/diarthrosis; knee: fibrous/amphiarthrosis"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This swaps cranial sutures and the pubic symphysis: sutures are united by short fibrous connective tissue (not cartilage), whereas the pubic symphysis is united by a pad of fibrocartilage.",
+        "Cranial sutures are immovable (synarthroses), not freely movable (diarthroses), and the pubic symphysis lacks a synovial fluid cavity.",
+        "Cranial sutures interlock tightly via fibrous tissue (fibrous synarthrosis), the pubic symphysis unites the pubic bones via fibrocartilage allowing slight movement (cartilaginous amphiarthrosis), and the knee contains a fluid-filled joint cavity permitting free movement (synovial diarthrosis).",
+        "Neither cranial sutures nor the pubic symphysis fit these labels: sutures have no synovial cavity, and the knee is a freely movable synovial joint rather than a fibrous joint."
+      ],
+      "foundation_to_review": "Joints are classified structurally by uniting tissue/cavity (fibrous, cartilaginous, synovial) and functionally by degree of movement (synarthrosis, amphiarthrosis, diarthrosis).",
+      "common_misconception": "Assuming all joints in the human body contain a synovial fluid cavity or confusing fibrous synarthroses with cartilaginous symphyses.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "joint_classification|structural_functional_three_joint_match|synovial_default_assumption|suture_symphysis_knee",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000026",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Analyze the anatomical trade-off between joint mobility and structural stability in ball-and-socket synovial joints.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "Both the glenohumeral (shoulder) joint and the coxal (hip) joint are multiaxial ball-and-socket synovial joints, yet the shoulder dislocates far more frequently than the hip. Which anatomical difference best explains this contrast?",
+      "options": [
+        "The shoulder lacks a synovial membrane, whereas the hip is fused by fibrocartilage",
+        "The humeral head is smaller than the glenoid cavity, preventing muscular stabilization",
+        "The hip joint is a uniaxial hinge joint incapable of circumduction or rotation",
+        "The glenoid cavity is shallow with a loose joint capsule, sacrificing bony stability for wide range of motion compared with the deep acetabulum"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "Both the shoulder and hip are true synovial joints lined by synovial membranes; neither is fused by fibrocartilage.",
+        "The reverse is true anatomically: the humeral head is substantially larger than the shallow glenoid cavity, and rotator cuff muscles provide much of the shoulder's dynamic stability.",
+        "The hip is a multiaxial ball-and-socket joint capable of flexion, extension, abduction, adduction, rotation, and circumduction, not a uniaxial hinge joint.",
+        "Joint anatomy follows an inverse trade-off between mobility and stability: the shallow glenoid cavity and relatively loose capsule allow extreme shoulder mobility at the expense of bony congruence, whereas the deep acetabulum and strong capsular ligaments prioritize weight-bearing stability at the hip."
+      ],
+      "foundation_to_review": "Across synovial joints, greater mobility generally correlates with reduced bony stability; deep sockets and taut ligaments increase stability while restricting range of motion.",
+      "common_misconception": "Assuming two joints of the same structural subtype (ball-and-socket) have identical bony congruence and stability.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "synovial_joints|shoulder_vs_hip_stability_mobility_tradeoff|identical_ball_socket_assumption|dislocation_anatomy",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000027",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify forearm pronation and supination in terms of radius-ulna orientation from standard anatomical position.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Starting from standard anatomical position with the elbow extended, a patient turns the right palm to face posteriorly so that the radius crosses diagonally over the ulna. What is the precise anatomical name for this forearm movement?",
+      "options": [
+        "Supination",
+        "Pronation",
+        "Adduction",
+        "Eversion"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Supination rotates the forearm laterally so the radius and ulna lie parallel and the palm faces anteriorly (standard anatomical position).",
+        "Pronation is medial rotation of the forearm at the radioulnar joints that crosses the radius over the ulna and turns the palm posteriorly (or downward when the elbow is flexed).",
+        "Adduction moves a limb medially toward the body's midline in the coronal plane, rather than rotating the radius around the ulna.",
+        "Eversion is a specialized foot movement at the intertarsal joints that turns the sole of the foot laterally, not a forearm movement."
+      ],
+      "foundation_to_review": "Pronation crosses the radius over the ulna (palm posterior/down); supination uncrosses them into parallel alignment (palm anterior/up, as in anatomical position).",
+      "common_misconception": "Reversing pronation and supination or describing palm-turning as wrist flexion.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "joint_movements|forearm_pronation_radius_crosses_ulna|pronation_supination_reversal|radioulnar_motion",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000028",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Differentiate cardiac, skeletal, and smooth muscle tissues by striation, branching, nuclei, and intercellular junctions.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": "Tissues, organs and protective membranes",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A histology slide of involuntary muscle tissue shows short, branching, striated cells with centrally located single nuclei joined end-to-end by dark transverse bands called intercalated discs. Which muscle tissue is shown, and where is it located?",
+      "options": [
+        "Cardiac muscle tissue; located in the myocardium of the heart wall",
+        "Skeletal muscle tissue; located in voluntary limb muscles attached to bone",
+        "Smooth muscle tissue; located in the muscularis externa of the stomach and intestines",
+        "Visceral skeletal muscle tissue; located in the walls of systemic arteries"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Cardiac muscle cells are involuntary, striated, branched, and contain one (occasionally two) central nuclei; intercalated discs house desmosomes and gap junctions that mechanically hold cells together and synchronize electrical contraction across the myocardium.",
+        "Skeletal muscle fibers are long, unbranched, cylindrical, multinucleated cells with peripherally displaced nuclei under voluntary control, and they lack intercalated discs.",
+        "Smooth muscle cells are spindle-shaped, non-striated, unbranched involuntary cells with a single central nucleus and no intercalated discs.",
+        "Systemic arterial walls contain smooth muscle rather than skeletal muscle, and skeletal muscle lacks branching and intercalated discs."
+      ],
+      "foundation_to_review": "Distinguish the three muscle tissues using four cues: striations (skeletal + cardiac), branching and intercalated discs (cardiac only), peripheral multinucleation (skeletal only), and spindle shape without striations (smooth only).",
+      "common_misconception": "Assuming all involuntary muscle is non-striated smooth muscle and overlooking striations in cardiac muscle.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "muscle_tissue_histology|cardiac_striated_branched_intercalated_discs|involuntary_equals_nonstriated_myth|microscopy_identification",
+      "quality_flags": [
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000029",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the hierarchical connective tissue sheaths of a skeletal muscle and explain how they transmit contractile force to bone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "In a cross-section of a skeletal muscle belly, connective tissue sheaths organize muscle fibers into nested bundles. Which sequence correctly orders these wrappings from the individual muscle cell outward to the whole muscle, and how do they transmit force to bone?",
+      "options": [
+        "Epimysium → perimysium → endomysium; muscle fibers fuse directly into bone periosteum without collagenous continuity",
+        "Perimysium → endomysium → epimysium; only the outermost epimysium continues into the tendon",
+        "Endomysium → perimysium → epimysium; all three connective tissue sheaths merge continuously into the tendon or aponeurosis attaching to bone",
+        "Sarcolemma → periosteum → endomysium; synovial fluid transmits tension from muscle fibers across the tendon"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the nesting order from outermost to innermost, and skeletal muscle cells do not fuse directly into bone without connective tissue continuity.",
+        "Perimysium surrounds fascicles (bundles of fibers) rather than individual fibers, and force transmission depends on continuity of all three connective tissue sheaths into the tendon, not just the epimysium.",
+        "Endomysium wraps each individual muscle fiber, perimysium bundles fibers into fascicles, and epimysium encloses the entire muscle; all three layers converge at the muscle ends to form tendons or broad aponeuroses that transmit contractile pull to bone.",
+        "The sarcolemma is the muscle cell's plasma membrane and periosteum covers bone; synovial fluid lubricates joints rather than transmitting muscular tension."
+      ],
+      "foundation_to_review": "Nested skeletal muscle connective tissue sheaths (endomysium → perimysium → epimysium) are structurally continuous with tendons and aponeuroses, channeling contractile force from individual fibers to skeletal attachments.",
+      "common_misconception": "Confusing the prefix order of endo-/peri-/epi-mysium or thinking tendons attach only to the outer skin of a muscle.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "skeletal_muscle_architecture|endomysium_perimysium_epimysium_tendon_continuity|sheath_order_reversal|force_transmission",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000030",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish hollow organs of the alimentary canal (GI tract) from accessory digestive organs.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Ingested food travels sequentially through the hollow organs of the alimentary canal while accessory digestive organs add secretions via ducts. Which group contains only accessory digestive organs through which ingested food does NOT pass?",
+      "options": [
+        "Esophagus, stomach, and duodenum",
+        "Salivary glands, liver, gallbladder, and pancreas",
+        "Pharynx, liver, pancreas, and jejunum",
+        "Gallbladder, cecum, appendix, and rectum"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The esophagus, stomach, and duodenum are all sequential hollow segments of the alimentary canal through which swallowed food directly passes.",
+        "The salivary glands, liver, gallbladder, and pancreas (along with teeth and tongue in the oral cavity) are accessory digestive organs; secretions enter the GI lumen through ducts, while food never enters the liver, gallbladder, or pancreas.",
+        "Although the liver and pancreas are accessory organs, the pharynx and jejunum are hollow passageways of the alimentary canal.",
+        "The gallbladder is an accessory organ, whereas the cecum and rectum are parts of the large intestine along the alimentary canal."
+      ],
+      "foundation_to_review": "The digestive system divides into the continuous alimentary canal (mouth to anus) and accessory digestive structures that aid mechanical or chemical breakdown without housing the food stream inside solid parenchyma.",
+      "common_misconception": "Treating the liver, gallbladder, or pancreas as hollow stops that food passes through during digestion.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "digestive_organization|alimentary_canal_vs_accessory_organs|food_passing_through_liver_pancreas_myth|gi_organ_grouping",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000031",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish the outermost adventitia of the thoracic esophagus from the serosa of intraperitoneal abdominal GI organs.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "The alimentary canal shares a four-layer wall plan from the esophagus to the anal canal, yet the outermost layer of the thoracic esophagus differs structurally from that of the intraperitoneal jejunum. What accounts for this difference?",
+      "options": [
+        "The thoracic esophagus has a fibrous adventitia anchoring it to mediastinal tissues, whereas the intraperitoneal jejunum has a smooth serosa (visceral peritoneum) surfaced by mesothelium",
+        "The thoracic esophagus lacks a mucosa and submucosa, whereas the jejunum contains only smooth muscle and serosa",
+        "The thoracic esophagus is wrapped in visceral peritoneum, whereas the jejunum is anchored directly to the sternum by adventitia",
+        "The thoracic esophagus has an outer layer of hyaline cartilage rings, whereas the jejunum has an outer layer of stratified squamous epithelium"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Above the diaphragm, the esophagus lies outside the peritoneal cavity and is anchored to surrounding mediastinal structures by dense fibrous connective tissue called adventitia; inside the peritoneal cavity, the jejunum is covered by a smooth, mesothelium-surfaced serosa (visceral peritoneum) to permit frictionless peristaltic motion.",
+        "Both the esophagus and jejunum possess all four GI wall layers (mucosa, submucosa, muscularis externa, and outer covering); only the outermost layer differs between adventitia and serosa.",
+        "Visceral peritoneum exists only inside the abdominopelvic cavity, not around the thoracic esophagus, and the jejunum hangs freely from the mesentery rather than attaching to the sternum.",
+        "Hyaline cartilage rings reinforce the anterior trachea rather than the esophagus, and stratified squamous epithelium lines the esophageal lumen (mucosa), not the outer surface of the jejunum."
+      ],
+      "foundation_to_review": "The fourth (outermost) GI wall tunic is a serosa (visceral peritoneum) on intraperitoneal organs and a fibrous adventitia on segments outside the peritoneal cavity such as the thoracic esophagus and distal rectum.",
+      "common_misconception": "Assuming every segment of the digestive tract from mouth to anus has an outer visceral peritoneal serosa.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "gi_wall_tunics|esophagus_adventitia_vs_jejunum_serosa|universal_serosa_error|four_tunic_comparison",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000032",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the gross anatomical regions of the stomach and its unique third smooth muscle layer.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Unlike most other regions of the gastrointestinal tract that contain two smooth muscle layers in the muscularis externa, the stomach possesses a third innermost layer. Which smooth muscle layer is unique to the stomach, and which distal gastric region funnels chyme through the pyloric sphincter into the duodenum?",
+      "options": [
+        "Outer longitudinal layer; gastric fundus",
+        "Middle circular layer; gastric cardia",
+        "External skeletal layer; greater omentum",
+        "Inner oblique layer; pyloric part (antrum and canal)"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The outer longitudinal smooth muscle layer is standard along the entire GI tract, and the fundus is the superior dome-shaped region located above the level of the cardiac orifice rather than adjacent to the duodenum.",
+        "The circular smooth muscle layer is present throughout the GI tract, and the cardia is the proximal entry region surrounding the lower esophageal opening rather than the distal exit.",
+        "The stomach wall contains involuntary smooth muscle rather than skeletal muscle, and the greater omentum is a peritoneal apron hanging from the greater curvature rather than a lumenal gastric region.",
+        "The stomach adds an innermost oblique smooth muscle layer that strengthens multi-directional mechanical churning, and its funnel-shaped distal pyloric part (pyloric antrum narrowing into the pyloric canal) controls gastric emptying through the pyloric sphincter into the duodenum."
+      ],
+      "foundation_to_review": "The four gross regions of the stomach are cardia, fundus, body, and pyloric part; its muscularis externa contains inner oblique, middle circular, and outer longitudinal smooth muscle layers.",
+      "common_misconception": "Mistaking the fundus for the bottom (distal exit) of the stomach because of the everyday meaning of the word 'fundus' or 'foundation.'",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "stomach_gross_anatomy|inner_oblique_layer_pyloric_part|fundus_bottom_misnomer_error|gastric_regions_muscularis",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000033",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the three subdivisions of the small intestine and locate the entry site of bile and pancreatic secretions.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In what proximal-to-distal order does chyme traverse the three subdivisions of the small intestine, and which subdivision directly receives bile and pancreatic juice via the major duodenal papilla?",
+      "options": [
+        "Jejunum → duodenum → ileum; jejunum receives the secretions",
+        "Ileum → jejunum → duodenum; ileum receives the secretions",
+        "Duodenum → jejunum → ileum; duodenum receives the secretions",
+        "Duodenum → ileum → jejunum; ileum receives the secretions"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The duodenum—not the jejunum—is the first C-shaped segment immediately distal to the pyloric sphincter.",
+        "This completely reverses the anatomical order from the large intestine back toward the stomach; the ileum is the terminal segment opening into the cecum.",
+        "Chyme exits the stomach into the duodenum (shortest, ~25 cm, receiving common bile and main pancreatic ducts at the major duodenal papilla), continues through the jejunum, and ends in the ileum at the ileocecal junction.",
+        "The jejunum precedes the ileum, and digestive secretions from the liver and pancreas enter immediately in the duodenum to neutralize acidic gastric chyme and initiate enzymatic digestion."
+      ],
+      "foundation_to_review": "Small intestine sequence from stomach to cecum: duodenum (chemical mixing with bile and pancreatic juice) → jejunum (major absorption) → ileum (joins cecum at ileocecal valve).",
+      "common_misconception": "Reversing the order of jejunum and ileum or thinking bile enters directly into the stomach.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "small_intestine_anatomy|duodenum_jejunum_ileum_papilla|jejunum_ileum_swap|biliary_pancreatic_entry",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000034",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the macroscopic external and mucosal features that distinguish the colon from the small intestine.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "During an anatomical cadaver demonstration of the abdominal cavity, a student must distinguish a loop of transverse colon from an adjacent loop of small intestine using gross external features. Which triad of structures uniquely identifies the colon?",
+      "options": [
+        "Taeniae coli, haustra, and epiploic (omental) appendages",
+        "Plicae circulares, intestinal villi, and Peyer patches",
+        "Gastric rugae, lesser curvature, and pyloric sphincter",
+        "Renal columns, calyces, and perirenal adipose capsule"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "The colon's outer longitudinal smooth muscle is concentrated into three flat bands called taeniae coli whose resting tone puckers the wall into pocket-like haustra, and its serosa bears small fat-filled pouches called epiploic appendages.",
+        "Plicae circulares (circular folds), tall finger-like villi, and prominent aggregated lymphoid nodules (Peyer patches in the ileum) are internal hallmarks of the small intestine rather than external features of the colon.",
+        "Gastric rugae, the lesser curvature, and the pyloric sphincter are gross features of the stomach.",
+        "Renal columns, calyces, and the perirenal fat capsule belong to the urinary kidney rather than the gastrointestinal tract."
+      ],
+      "foundation_to_review": "Gross hallmarks of the colon—taeniae coli, haustra, and epiploic appendages—contrast with the smooth external longitudinal coat and internal villi/circular folds of the small intestine.",
+      "common_misconception": "Assuming the colon has internal villi like the small intestine or failing to recognize taeniae coli as modified longitudinal smooth muscle.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "large_intestine_anatomy|taeniae_coli_haustra_epiploic_triad|villi_in_colon_myth|colon_vs_small_intestine_id",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000035",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the anatomical course of the large intestine across abdominal quadrants and localize the cecum and vermiform appendix.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nursing student maps the course of the large intestine onto the four abdominal quadrants. In which quadrant do the cecum and vermiform appendix normally lie, and which colonic flexure turns inferiorly on the left side beneath the spleen?",
+      "options": [
+        "Left lower quadrant; right colic (hepatic) flexure",
+        "Right lower quadrant; left colic (splenic) flexure",
+        "Right upper quadrant; sigmoid colon junction",
+        "Left upper quadrant; ileocecal junction"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The left lower quadrant normally houses the descending-to-sigmoid colon transition, whereas the hepatic flexure lies in the right upper quadrant beneath the liver.",
+        "The ileum joins the blind-ended cecum (with its attached vermiform appendix) in the right lower quadrant; the colon then ascends to the hepatic flexure, crosses transversely, and bends downward at the left colic (splenic) flexure in the left upper quadrant.",
+        "The right upper quadrant contains the liver, gallbladder, and right colic (hepatic) flexure, while the S-shaped sigmoid colon lies in the left lower quadrant and pelvis.",
+        "The ileocecal junction sits in the right lower quadrant rather than the left upper quadrant."
+      ],
+      "foundation_to_review": "Colon frame around the abdomen: cecum/appendix (RLQ) → ascending colon → hepatic flexure (RUQ) → transverse colon → splenic flexure (LUQ) → descending colon → sigmoid colon (LLQ) → rectum.",
+      "common_misconception": "Placing the appendix in the left lower quadrant or reversing the anatomical sides of the hepatic and splenic flexures.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "large_intestine_topography|cecum_appendix_rlq_splenic_flexure|left_right_quadrant_reversal|abdominal_quadrant_mapping",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000036",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Distinguish retroperitoneal abdominal organs from intraperitoneal organs suspended by mesentery.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "During abdominal anatomy review, an instructor contrasts organs suspended freely inside the peritoneal cavity by mesenteries with retroperitoneal organs fixed against the posterior abdominal wall behind the parietal peritoneum. Which group consists primarily of retroperitoneal structures?",
+      "options": [
+        "Stomach, jejunum, ileum, and transverse colon",
+        "Liver, spleen, sigmoid colon, and stomach",
+        "Jejunum, ileum, cecum, and gallbladder",
+        "Kidneys, most of the duodenum, ascending colon, descending colon, and most of the pancreas"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The stomach, jejunum, ileum, and transverse colon are all intraperitoneal organs wrapped by visceral peritoneum and suspended by omenta or mesenteries.",
+        "The spleen, stomach, sigmoid colon, and almost the entire liver are intraperitoneal structures inside the peritoneal cavity rather than retroperitoneal.",
+        "The jejunum and ileum are classic mobile intraperitoneal loops suspended by the mesentery proper.",
+        "The kidneys are primarily retroperitoneal, and the ascending colon, descending colon, most of the duodenum, and most of the pancreas become fixed retroperitoneally behind the parietal peritoneum against the posterior abdominal wall."
+      ],
+      "foundation_to_review": "Intraperitoneal organs are suspended by double-layered peritoneal folds (mesenteries) permitting mobility, whereas retroperitoneal organs lie posterior to the parietal peritoneum against the posterior abdominal wall.",
+      "common_misconception": "Assuming all abdominal organs lie inside the peritoneal cavity or grouping the entire colon as uniformly intraperitoneal.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "peritoneal_organization|retroperitoneal_vs_intraperitoneal_organs|all_abdominal_organs_intraperitoneal_myth|mesentery_fixation",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000037",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the extrahepatic biliary ductal anatomy and distinguish hepatic bile synthesis from gallbladder bile storage.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student traces bile flow from the liver and gallbladder toward the small intestine. Which ductal union forms the common bile duct, and which organ actually synthesizes bile?",
+      "options": [
+        "Main pancreatic duct joins the cystic duct; the gallbladder synthesizes bile",
+        "Right and left hepatic ducts join the pancreatic duct; the duodenum synthesizes bile",
+        "Common hepatic duct joins the cystic duct; the liver synthesizes bile while the gallbladder stores and concentrates it",
+        "Accessory pancreatic duct joins the common hepatic duct; the spleen synthesizes bile"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "The main pancreatic duct joins the distal common bile duct (not the cystic duct) near the duodenum, and the gallbladder does not synthesize bile.",
+        "The right and left hepatic ducts unite to form the common hepatic duct rather than joining the pancreatic duct directly, and the duodenum receives bile rather than producing it.",
+        "Hepatocytes in the liver synthesize bile, which drains via the right and left hepatic ducts into the common hepatic duct; union of the common hepatic duct with the gallbladder's cystic duct forms the common bile duct.",
+        "The spleen filters blood and recycles aged erythrocytes rather than synthesizing bile, and the accessory pancreatic duct opens separately into the duodenum."
+      ],
+      "foundation_to_review": "Liver (hepatocytes) produces bile → right and left hepatic ducts → common hepatic duct + cystic duct (to/from gallbladder for storage and concentration) → common bile duct → duodenum.",
+      "common_misconception": "Believing the gallbladder manufactures bile rather than storing and concentrating bile synthesized by the liver.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "hepatobiliary_anatomy|common_hepatic_cystic_duct_bile_synthesis|gallbladder_produces_bile_myth|biliary_tree_tracing",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000038",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Describe the anatomical regions and adjacent visceral landmarks of the pancreas.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "On a transverse anatomical section of the upper abdomen, the pancreas extends obliquely from right to left posterior to the stomach. Which pair of adjacent organs accurately anchors the pancreatic head on the right and the pancreatic tail on the left?",
+      "options": [
+        "Head nestled against the cecum; tail extending toward the right kidney",
+        "Head nestled inside the C-shaped curve of the duodenum; tail extending toward the hilum of the spleen",
+        "Head fused to the superior surface of the liver; tail entering the pelvic brim",
+        "Head wrapped around the sigmoid colon; tail attaching to the diaphragm anteriorly"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "The cecum sits inferiorly in the right lower quadrant far below the pancreas, and the pancreatic tail extends leftward rather than rightward.",
+        "The broad pancreatic head rests snugly inside the C-shaped curve of the duodenum on the right (where the pancreatic and bile ducts enter), the body crosses midline posterior to the stomach, and the narrow tail tapers leftward to approach the hilum of the spleen.",
+        "The pancreas lies inferior and posterior to the stomach rather than superior to the liver, and it remains in the upper abdomen rather than reaching the pelvic brim.",
+        "The sigmoid colon lies in the left lower quadrant and pelvis, well inferior to the retroperitoneal upper-abdominal pancreas."
+      ],
+      "foundation_to_review": "Pancreatic regions from right to left: head (C-loop of duodenum) → neck → body (posterior to stomach) → tail (approaching the splenic hilum).",
+      "common_misconception": "Placing the pancreatic head on the left side near the spleen or picturing the pancreas anterior to the stomach.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "pancreas_anatomy|head_duodenum_tail_spleen_orientation|pancreas_left_right_inversion|upper_abdomen_relations",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000039",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Explain the bilateral vertical asymmetry and posterior rib protection of the kidneys.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "When reviewing posterior abdominal landmarks for renal assessment, why does the right kidney normally sit slightly inferior to the left kidney?",
+      "options": [
+        "The large right lobe of the liver occupies space immediately superior to the right kidney",
+        "The right kidney is intraperitoneal and hangs freely downward from the mesentery",
+        "The left kidney is pushed superiorly into the thorax by the sigmoid colon",
+        "The right renal artery pulls the right kidney downward because the aorta lies on the right side"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Both kidneys lie retroperitoneally against the posterior abdominal wall (roughly T12 to L3, partially shielded by the 11th and 12th ribs), and the bulk of the right lobe of the liver displaces the right kidney slightly lower than the left.",
+        "Both kidneys are retroperitoneal organs anchored against the posterior abdominal wall; neither is suspended freely by a mesentery.",
+        "The sigmoid colon lies in the left lower quadrant and pelvis and does not elevate the left kidney into the thoracic cavity.",
+        "The abdominal aorta lies slightly to the left of the midline (making the right renal artery longer than the left), and vascular length does not pull the right kidney inferiorly."
+      ],
+      "foundation_to_review": "Kidneys are paired retroperitoneal organs spanning roughly T12–L3, partially protected by floating ribs 11 and 12, with the right kidney slightly lower due to the overlying right hepatic lobe.",
+      "common_misconception": "Assuming both kidneys sit at identical horizontal levels or thinking the spleen pushes the left kidney lower than the right.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "kidney_topography|right_kidney_lower_hepatic_lobe|symmetric_kidney_height_myth|posterior_renal_landmarks",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000040",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Order the three external supportive tissue layers surrounding each kidney from deep to superficial.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Three supportive tissue layers protect and anchor each kidney against the posterior abdominal wall. Which sequence correctly orders these layers from innermost (directly adhering to the renal cortex) to outermost?",
+      "options": [
+        "Renal fascia → perirenal fat capsule → fibrous (renal) capsule",
+        "Perirenal fat capsule → fibrous (renal) capsule → renal fascia",
+        "Visceral peritoneum → renal pelvis → fibrous (renal) capsule",
+        "Fibrous (renal) capsule → perirenal fat capsule → renal fascia"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "This reverses the order from outermost to innermost; the renal fascia is the outermost anchoring envelope rather than the layer directly contacting the renal cortex.",
+        "The perirenal fat capsule cushions the outside of the fibrous capsule rather than lying deep to it against the parenchyma.",
+        "The kidneys are retroperitoneal (not wrapped completely in visceral peritoneum), and the renal pelvis is an internal urine-collecting funnel rather than an external covering.",
+        "Moving from deep to superficial: the dense fibrous (renal) capsule clings directly to the kidney surface, the perirenal fat capsule surrounds it as a shock-absorbing cushion, and the outer renal fascia anchors the kidney and adrenal gland to surrounding structures."
+      ],
+      "foundation_to_review": "External renal coverings from deep to superficial: fibrous (renal) capsule → perirenal fat capsule → renal fascia.",
+      "common_misconception": "Confusing the innermost fibrous capsule with the outermost renal fascia.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "kidney_coverings|fibrous_capsule_perirenal_fat_renal_fascia|fascia_capsule_order_swap|deep_to_superficial_renal_layers",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000041",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Trace the gross internal drainage pathway of urine from the renal medulla out of the kidney.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a frontal (coronal) section of the kidney, urine drains from collecting ducts at the tips of medullary renal pyramids toward the ureter. Which sequence accurately traces this gross drainage pathway?",
+      "options": [
+        "Renal pelvis → major calyx → minor calyx → renal papilla → ureter",
+        "Renal column → renal capsule → minor calyx → renal pelvis → ureter",
+        "Renal papilla → minor calyx → major calyx → renal pelvis → ureter",
+        "Major calyx → renal papilla → minor calyx → ureter → renal pelvis"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses the direction of urine flow inside the kidney; urine drains from smaller cup-like minor calyces into larger major calyces and then into the funnel-shaped renal pelvis.",
+        "Renal columns are inward extensions of cortical tissue separating adjacent pyramids, and the renal capsule is the outer surface covering; neither conducts urine directly into calyces.",
+        "Urine exits the collecting ducts at the apex (renal papilla) of each medullary pyramid, drips into a cup-like minor calyx, converges into a major calyx, collects in the funnel-shaped renal pelvis, and leaves the hilum via the ureter.",
+        "The renal pelvis sits proximal to the ureter inside the renal sinus, and minor calyces drain into major calyces rather than the reverse."
+      ],
+      "foundation_to_review": "Gross renal urine pathway: renal pyramid apex (renal papilla) → minor calyx → major calyx → renal pelvis → ureter.",
+      "common_misconception": "Reversing minor and major calyces or assuming renal columns are drainage ducts.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "kidney_internal_anatomy|papilla_minor_major_calyx_pelvis_ureter|minor_major_calyx_reversal|coronal_kidney_drainage",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000042",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical border and anterior-to-posterior arrangement of major structures at the renal hilum.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "reasoning",
+      "stem": "A student examines the concave medial border of a left kidney model where major vessels and the urinary outflow tract enter and exit the internal renal sinus. What is this anatomical gateway called, and what is the typical anterior-to-posterior arrangement of its three primary structures?",
+      "options": [
+        "Renal cortex; ureter anterior, renal artery middle, renal vein posterior",
+        "Renal papilla; renal artery anterior, ureter middle, renal vein posterior",
+        "Renal column; renal vein anterior, ureter middle, renal artery posterior",
+        "Renal hilum; renal vein anterior, renal artery middle, renal pelvis/ureter posterior"
+      ],
+      "correct_option": "D",
+      "option_explanations": [
+        "The renal cortex is the outer parenchymal zone rather than the medial gateway, and the order listed here completely reverses the standard anterior-to-posterior pedicle arrangement.",
+        "A renal papilla is the internal apex of a medullary pyramid inside the kidney, not the external medial indentation.",
+        "Renal columns separate medullary pyramids internally, and the renal artery normally sits between the anterior renal vein and posterior renal pelvis/ureter.",
+        "The concave medial indentation is the renal hilum (opening into the renal sinus), and its classic anterior-to-posterior arrangement is renal vein (most anterior), renal artery (middle), and renal pelvis transitioning into the ureter (most posterior)."
+      ],
+      "foundation_to_review": "At the medial renal hilum, major pedicle structures typically align from anterior to posterior as Vein → Artery → Pelvis/Ureter (V-A-P).",
+      "common_misconception": "Placing the ureter anteriorly at the hilum or confusing the external hilum with the internal renal cortex or papilla.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "renal_hilum_anatomy|medial_hilum_vap_anterior_to_posterior|ureter_anterior_error|kidney_pedicle_model",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000043",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Relate the oblique intramural course of the ureter through the bladder wall to prevention of urine reflux and identify anatomical ureteral narrowings.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Why does urine normally NOT flow backward up the ureters toward the kidneys when pressure rises inside a filling or contracting urinary bladder?",
+      "options": [
+        "Each ureter enters the posterior bladder wall obliquely so rising intravesical pressure compresses the intramural ureter closed like a physiological valve",
+        "Each ureter contains three pairs of rigid cartilaginous flap valves spaced along its abdominal course",
+        "Skeletal muscle sphincters wrap the renal pelvis and contract voluntarily during bladder filling",
+        "Gravity alone prevents upward flow because the kidneys remain superior to the bladder in every body posture"
+      ],
+      "correct_option": "A",
+      "option_explanations": [
+        "Each ureter tunnels obliquely through the muscular detrusor wall of the posterior bladder; as bladder pressure increases during filling and voiding, the muscular wall compresses this oblique intramural segment shut, preventing vesicoureteral reflux.",
+        "Ureters are muscular retroperitoneal tubes without cartilaginous flap valves; instead they rely on smooth muscle peristalsis and the oblique ureterovesical tunnel.",
+        "Neither the renal pelvis nor the ureters contain voluntary skeletal muscle sphincters; ureteral motility is involuntary smooth muscle peristalsis.",
+        "Gravity alone does not prevent reflux—for example, when lying supine or during high-pressure voiding—which is why the oblique anatomical entry at the ureterovesical junction (also one of the ureter's three narrowings) is essential."
+      ],
+      "foundation_to_review": "Ureters narrow anatomically at the ureteropelvic junction, pelvic brim/iliac vessel crossing, and oblique ureterovesical entry; the oblique intramural path creates a pressure-activated functional antireflux valve.",
+      "common_misconception": "Assuming ureters have anatomical flap valves like leg veins or that gravity alone prevents retrograde urine flow.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "ureter_anatomy|oblique_intramural_antireflux_mechanism|cartilaginous_flap_valve_myth|ureterovesical_junction",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000044",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Identify the anatomical landmarks, muscle wall, and mucosal lining of the urinary bladder trigone.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "When the urinary bladder is empty, most of its inner lining collapses into mucosal folds (rugae), yet a smooth triangular region at the bladder base remains flat. Which three openings define the corners of this trigone, and what epithelium lines the bladder lumen?",
+      "options": [
+        "Two renal papillae and one prostatic duct; simple columnar epithelium",
+        "Two ureteric orifices and the internal urethral orifice; transitional epithelium (urothelium)",
+        "One external urethral orifice and two ejaculatory ducts; stratified squamous keratinized epithelium",
+        "Two major calyces and the external urinary meatus; pseudostratified ciliated epithelium"
+      ],
+      "correct_option": "B",
+      "option_explanations": [
+        "Renal papillae belong to the internal kidney medulla rather than the bladder base, and simple columnar epithelium lines much of the GI tract rather than the distensible urinary bladder.",
+        "The smooth triangular trigone at the inferior posterior bladder wall is outlined by the two ureteric openings superiorly and the internal urethral orifice inferiorly; the bladder wall consists of detrusor smooth muscle lined by stretchable transitional epithelium (urothelium).",
+        "The external urethral orifice lies at the distal exit of the urethra rather than inside the bladder, and keratinized stratified squamous epithelium covers dry external skin rather than wet internal urinary mucosa.",
+        "Major calyces belong to the kidney, and pseudostratified ciliated epithelium lines conducting airways rather than the urinary bladder."
+      ],
+      "foundation_to_review": "The urinary bladder combines a thick detrusor smooth muscle wall, stretchable transitional epithelium (urothelium), collapsible rugae, and a fixed smooth basal trigone defined by the two ureteric orifices and internal urethral orifice.",
+      "common_misconception": "Thinking the trigone lies at the superior dome (apex) of the bladder or folds into rugae like the rest of the empty bladder wall.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": false,
+      "dedup_fingerprint": "urinary_bladder_anatomy|trigone_three_orifices_urothelium|trigone_at_dome_error|empty_bladder_mucosa",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    },
+    {
+      "id": "LOCAL-UHS-006__Q000045",
+      "course_code": "LOCAL-UHS-006",
+      "section": "anatomy",
+      "objective": "Compare the anatomical length, regional segments, and adjacent landmarks of the female and male urethra.",
+      "official_outcome_code": null,
+      "official_outcome_locator": null,
+      "lesson_title": null,
+      "difficulty": "Hard",
+      "cognitive_level": "reasoning",
+      "stem": "Understanding sex-specific urethral anatomy is foundational before students learn urinary catheterization in later skills courses. Which comparison accurately contrasts the adult female and male urethra?",
+      "options": [
+        "The female urethra is approximately 18 to 20 cm long with three named segments, whereas the male urethra is approximately 4 cm long and conducts urine only",
+        "Both female and male urethrae are identical in length (~10 cm) and share both urinary and reproductive pathways",
+        "The female urethra is short (~3 to 4 cm), strictly urinary, and opens anterior to the vaginal orifice, whereas the male urethra is much longer (~18 to 20 cm), comprises prostatic, membranous, and spongy segments, and conducts both urine and semen",
+        "The female urethra passes posteriorly through the rectum before opening at the perineum, whereas the male urethra bypasses the prostate gland entirely"
+      ],
+      "correct_option": "C",
+      "option_explanations": [
+        "This reverses female and male urethral dimensions and functions: the male urethra is the longer (~18–20 cm) three-segment conduit, whereas the female urethra is short and exclusively urinary.",
+        "Female and male urethrae differ markedly in length, curvature, and function; the female urethra serves the urinary system exclusively.",
+        "The adult female urethra measures roughly 3 to 4 cm, travels straight anteriorly to open in the vestibule between the clitoris and vaginal orifice (contributing to higher ascending urinary tract infection susceptibility), whereas the adult male urethra measures roughly 18 to 20 cm across prostatic, membranous, and spongy (penile) segments and serves both urinary and reproductive tracts.",
+        "The female urethra lies anterior to the vagina and never passes through the rectum, and the proximal male urethra runs directly through the prostate gland (prostatic urethra)."
+      ],
+      "foundation_to_review": "Female urethra (~3–4 cm, straight, urinary only, anterior to vaginal orifice) vs. male urethra (~18–20 cm, S-curved, prostatic + membranous + spongy segments, shared urinary/reproductive tract).",
+      "common_misconception": "Confusing the relative anterior-posterior position of the female urethral and vaginal orifices or omitting the membranous segment of the male urethra.",
+      "source_url": "https://openstax.org/details/books/anatomy-and-physiology-2e",
+      "source_locator": null,
+      "source_ids": [
+        "S1",
+        "S11"
+      ],
+      "publication_status": "review_required",
+      "independent_review_completed": false,
+      "clinical_review_required": true,
+      "dedup_fingerprint": "urethra_anatomy|female_vs_male_length_segments_landmarks|urethral_dimension_function_reversal|preclinical_catheterization_basis",
+      "quality_flags": [
+        "missing_lesson_mapping",
+        "official_outcome_unverified",
+        "source_unverified"
+      ]
+    }
+  ],
+  "checkpoint": {
+    "subject_authored_drafts_total": 45,
+    "subject_independently_approved_total": 0,
+    "global_deduplication_verified": false,
+    "next_subject_code": null,
+    "next_item_id": "LOCAL-UHS-006__Q000046",
+    "remaining_outcomes": [
+      "Unit IV: Major systemic arteries and veins (aortic arch, abdominal aorta branches, venae cavae, hepatic portal system), lymphatic vessels and lymphoid organs",
+      "Unit V: Nasal cavity, paranasal sinuses, larynx cartilages, trachea, pulmonary hilum, blood supply and innervation of lungs",
+      "Unit VI: Gross anatomy of male (testis, epididymis, vas deferens, spermatic cord, prostate) and female (ovaries, uterine tubes, uterus, vagina) reproductive systems",
+      "Unit VII: Gross anatomy of endocrine glands (pituitary, thyroid, parathyroid, adrenal glands, endocrine pancreas)",
+      "Unit VIII: Gross anatomy of central/peripheral nervous system (cerebrum, cerebellum, brainstem, meninges, spinal cord, cranial/spinal nerves) and sensory organs (eye, ear)",
+      "Unit IX: Cell ultrastructure, glandular epithelia, loose/dense/adipose/blood connective tissue histology",
+      "Unit X: Specialized histology of compact/spongy bone, cartilage, muscle types, elastic/muscular arteries, capillaries, veins, and lymphoid organs"
+    ],
+    "blocked_items": []
+  }
+}

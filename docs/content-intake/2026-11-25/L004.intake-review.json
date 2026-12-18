@@ -1,0 +1,17 @@
+{
+  "status": "editorial_draft_not_published",
+  "repairs": [
+    "Unescaped quotes in nucleosome description",
+    "Mojibake em dashes",
+    "Human mitochondrial ribosome questions and exercise",
+    "Flagellar filament structure",
+    "Osmotic and membrane absolutes qualified"
+  ],
+  "remaining": [
+    "Propagate organelle-ribosome qualifications through every flashcard and summary",
+    "Review centromere counting wording and chromatin schematic",
+    "Review plant exceptions, cargo-specific glycosylation and all distractors",
+    "Academic and Roman Urdu review"
+  ],
+  "live_database_changed": false
+}
