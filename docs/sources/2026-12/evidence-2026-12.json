@@ -1,0 +1,201 @@
+{
+  "retrieved": "2026-12-18/19",
+  "method": "Direct download from the official host (curl). SHA-256 of the exact bytes saved in this folder. HTML pages are snapshots of a page that can change; the hash identifies this snapshot only.",
+  "policy": "Only documents served by the university/board/regulator count as confirmation. News and coaching sites were used as leads only and are not cited as evidence.",
+  "files": [
+    {
+      "file": "pmdc-mdcat-2026-date-announcement.pdf",
+      "url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20MDCAT-2026%20Date%20Announcement.pdf",
+      "sha256": "1c9ceda416340f067e20314ef1395bd7037a6f41ceb50a86d63358ba353e98e2",
+      "locator": "Public notice No. Exam-15(0)/2026/320, dated 19 May 2026, page 1",
+      "confirms": ["MDCAT curriculum/syllabus 2025 applies to MDCAT 2026", "Originally announced test date in August 2026 (the scan reads 15th August; the later registration notice says 16th August)"],
+      "does_not_confirm": ["The date the test was actually held (see press release)", "Any 2027 syllabus or pattern"]
+    },
+    {
+      "file": "pmdc-mdcat-2026-registration-pattern.pdf",
+      "url": "https://pmdc.pk/Documents/Others/Public%20Notice%20Regarding%20Opening%20of%20Online%20Registration%20Portal%20for%20MDCAT-2026.pdf",
+      "sha256": "02a8c1f569486d2474bab619bedcf940e68b6e0f272e94ec01dd907c39efde3f",
+      "locator": "Public notice, section 'Pattern of MDCAT-2026' (single PDF page, lower half)",
+      "confirms": ["Paper-based MCQ test in English", "180 MCQs, no negative marking", "Biology 81, Chemistry 45, Physics 36, English 9, Logical reasoning 9", "Difficulty Easy 15% / Moderate 70% / Difficult 15%", "Five test-conducting universities by province"],
+      "does_not_confirm": ["Test duration", "Passing percentage", "Rescheduled date"]
+    },
+    {
+      "file": "pmdc-press-mdcat-2026-16sep.pdf",
+      "url": "https://pmdc.pk/Documents/press/press%20release%2016%20sep%20Health%20Minister%20Press%20Conference%20MDCAT%202026.pdf",
+      "sha256": "c0e79ba0d5ae1bc2cd2119c2415cb395ca5e575e2480d0762eae019fb55d2a03",
+      "locator": "PM&DC press release dated 16 September 2026, paragraphs 2-3",
+      "confirms": ["MDCAT 2026 held on 20 September 2026 (moved from August)", "Each province given at least two papers of 180 questions each", "PM&DC question bank of about 8,000 questions; uniform common syllabus", "Universities responsible for conduct and declaration of results"],
+      "does_not_confirm": ["Results or pass percentages", "Paper duration"]
+    },
+    {
+      "file": "pmdc-clarification-mdcat-2026.jpeg",
+      "url": "https://pmdc.pk/Documents/press/PMDC%20CLARIFICATION%20ON%20THE%20CONDUCT%20OF%20MDCAT%202026.jpeg",
+      "sha256": "c26b6c8fb1a421cfe5045b3a4045b82315d60182690f347ae71550a12f3ddf4c",
+      "locator": "PM&DC clarification (image), paragraph 1",
+      "confirms": ["MDCAT held on 20 September 2026 by the five nominated universities; keys and results are the universities' responsibility"],
+      "does_not_confirm": ["Any result data"]
+    },
+    {
+      "file": "pmdc-mdcat-passing-reduction-2025-26.pdf",
+      "url": "https://pmdc.pk/Documents/Others/Notification%20regarding%20timeline%20Extension%20&%20Reduction%20of%20MDAT%20passing%20Percentage%20for%20Session%202025-26..pdf",
+      "sha256": "fd3dab79fb8f4619b10a2d74356ef241e6991b56c30bf5149e25e199008e7d89",
+      "locator": "Notification No. PF.1-C/2026/Council/Notification/1108, dated 8 April 2026, para 3",
+      "confirms": ["One-time reduction of up to 3% in MDCAT passing percentage for vacant seats of session 2025-26 only: MBBS 52%, BDS 47%"],
+      "does_not_confirm": ["The passing percentage applicable to MDCAT 2026 / session 2026-27"]
+    },
+    {
+      "file": "pmdc-admission-deadlines-2026-27.pdf",
+      "url": "https://pmdc.pk/Documents/Others/Admission%20Deadlines%202026-27.pdf",
+      "sha256": "09c7333034f75eed68b9d6c235d25fea774236715392ea48cc3c8e47a1372095",
+      "locator": "Notification No. 65-F-2026-PM&DC (SRC)/284 dated 7 December 2026 (scanned, single page)",
+      "confirms": ["Admission completion deadlines 2026-27: public medical 31 Dec 2026; private medical 31 Jan 2027; public dental 15 Feb 2027; private dental 28 Feb 2027", "Existence of the PM&DC (Admissions, Curriculum and Conduct) Policy and Regulations, 2026"],
+      "does_not_confirm": ["MDCAT 2027 schedule or syllabus"]
+    },
+    {
+      "file": null,
+      "url": "https://pmdc.pk/Documents/law/PM&DC%20(ADMISSIONS,%20CURRICULUM%20AND%20CONDUCT)%20POLICY%20AND%20REGULATIONS%202026.pdf",
+      "sha256": "d6f5c4c469c7fcb7be6d7c9a4621a6e529447c690a19a6e14e3e238a17e09644",
+      "not_committed_reason": "12 MB scanned PDF; re-download and compare the hash",
+      "locator": "Regulation 1(3) p.1; Regulation 5 and 6(3), pp.3-4",
+      "confirms": ["Regulations apply to admissions for academic session 2026-2027 onwards and repeal the 2025 regulations", "Open-merit eligibility: passed MDCAT; HSSC/equivalent with at least 60%; Biology and Chemistry mandatory", "Public-college merit: MDCAT 50%, HSSC 40%, SSC 10%"],
+      "does_not_confirm": ["A numeric MDCAT passing percentage (the text found says 'passed the MDCAT examination' without a figure)"]
+    },
+    {
+      "file": "uhs-bsn-annual-exam-calendar-2026.pdf",
+      "url": "https://datesheets.uhs.edu.pk/uploads/datesheets/140/datesheet_2026_11_12_16_47_49.pdf",
+      "sha256": "5cd90f7baf33cb2188a02ef9075df0686491c54cee15f0f92d241cb7885ea113",
+      "locator": "UHS/CE-26/3149 dated 11-11-2026 (scanned, single page)",
+      "confirms": ["The older professional (annual) B.Sc. Nursing 4-year scheme is still examined: 2nd/3rd Professional 2026 for detained students and Final Professional 2026 between 30 Apr and 12 Jul 2027"],
+      "does_not_confirm": ["Paper format (MCQ count, duration, negative marking, pass mark)"]
+    },
+    {
+      "file": "uhs-bsn-sem3-2024-25-datesheet.pdf",
+      "url": "https://datesheets.uhs.edu.pk/uploads/datesheets/146/datesheet_2026_11_13_14_37_50.pdf",
+      "sha256": "635df5700eca8e21d0c49592fbea520af7fa9f0edaa8018b3e3803697ede1816",
+      "locator": "UHS/CE-26/DS-3151 dated 12-11-2026, page 1 table",
+      "confirms": ["UHS conducts a Final Term Examination for BS Nursing (4-Year) 3rd Semester, session 2024-2025, 7-16 December 2026, per the academic calendar approved in the 41st Academic Council meeting (22 Jan 2026)", "The nine theory papers match the app's COMPASS 2025 semester-3 rows exactly (Pathology/Pathophysiology I, ICT, Health Assessment I, Entrepreneurship, Adult Health Nursing I, Civics and Community Engagement, Microbiology, Pharmacology I, EPC 1)"],
+      "does_not_confirm": ["That papers are MCQ-only", "Question counts, duration, negative marking or pass marks"]
+    },
+    {
+      "file": "uhs-datesheets-nursing.html",
+      "url": "https://datesheets.uhs.edu.pk/category/nursing",
+      "sha256": "d4744fb5f57c1e098d28ec251e4868b271eacc254f80e94f39d2f50b18514f7b",
+      "locator": "Nursing category listing, page 1",
+      "confirms": ["Index of UHS nursing date sheets checked for this refresh"],
+      "does_not_confirm": ["Any BSN MCQ blueprint"]
+    },
+    {
+      "file": null,
+      "url": "https://www.uhs.edu.pk/newsletter.php",
+      "sha256": null,
+      "locator": "Newsletters December 2025 to October 2026 (December 2025, January, February, March, May, July, August, September, October 2026) text-searched for MCQ/nursing",
+      "confirms": ["No newsletter in this range publishes a BSN MCQ paper structure"],
+      "does_not_confirm": ["Absence of an unpublished or college-level circular"]
+    },
+    {
+      "file": "fbise-50pc-mcq-pattern-2026.pdf",
+      "url": "https://www.fbise.edu.pk/notifications/Notification_of_50_percent_Pattern_2026.pdf",
+      "sha256": "a6e536a95436af7dab6d21b80ccc26ad6825e9b79f19815a19b1101155f217b7",
+      "locator": "Notification No.1-10/FBISE/RES/242 dated 07 August 2026, para 1 (i)-(iv)",
+      "confirms": ["50% MCQ + 50% descriptive in Mathematics, Biology, Chemistry, Physics, Computer Science at SSC and HSSC (BoG 124th meeting, 28 July 2026)", "Phase-in: SSC-I/HSSC-I from 2nd Annual 2026 (fresh, Inclusive Scheme 2024); all SSC-I/HSSC-I from 1st Annual 2027; SSC-II/HSSC-II from 1st Annual 2028 (from 1st Annual 2027 for students who sat Part I in 2nd Annual 2026 under the new pattern)"],
+      "does_not_confirm": ["Per-paper MCQ counts and timings (these are in the subject ToS/model papers, not transcribed here)"]
+    },
+    {
+      "file": "fbise-revised-scheme-notification-2026-11-16.pdf",
+      "url": "https://www.fbise.edu.pk/notifications/revised%20scheme%20of%20studies%202024%20new.pdf",
+      "sha256": "8976b96319967f417ac8e6fe3adf33a168af206a0e58c9752d7b962a54ff520c",
+      "locator": "No. 1-1/FBISE/RES/2026/370 dated 16 November 2026, paras 1-3",
+      "confirms": ["NCC revised the Scheme of Studies 2024 (letter dated 12 Nov 2026)", "SSC Mathematics, Physics, Chemistry, Biology/Computer Science papers bilingual (Urdu and English) from 1st Annual 2027"],
+      "does_not_confirm": ["Subject list changes (see the revised scheme itself)"]
+    },
+    {
+      "file": "fbise-scheme-of-studies-2024-revised-v1.pdf",
+      "url": "https://www.fbise.edu.pk/Syllabus/Scheme%20of%20Studies%20updated%20revised%20version-I_newone.pdf",
+      "sha256": "53ff1cac8f4655f85a92cbcb96d1670d0c699799f59639b748ac6b83ce9dd719",
+      "locator": "Inclusive Scheme of Studies 2024 (Revised Version-I): SSC sciences table p.24 (PDF text page 24); HSSC groups p.35; notes p.61-62 item viii",
+      "confirms": ["SSC sciences: Mathematics, Physics, Chemistry, Biology/Computer Science; 1200 marks", "HSSC groups unchanged: Pre-Medical (Phy, Chem, Bio); Pre-Engineering (Phy, Chem, Math); General Science/Computer Science (any three of Physics, Mathematics, Economics, Computer Science, Statistics)", "'Computer Science & Entrepreneurship' renamed 'Computer Science' (Grade 9-12)", "Functional English/Urdu/Mathematics from 2026-27 for Humanities and Technical streams (not the science groups)"],
+      "does_not_confirm": ["Subject-level SLO changes"]
+    },
+    {
+      "file": "fbise-old-curriculum-discontinued.pdf",
+      "url": "https://www.fbise.edu.pk/notifications/Notification%20of%20Old%20Curriculum%20Discontinued%207.pdf",
+      "sha256": "b6ae796efd9756fcc58eede20925bb7ad8755ab549ac2bf2e6657fb036880eb6",
+      "locator": "No.0-5/FBISE/RES/CC/248 dated 10 August 2026",
+      "confirms": ["2nd Annual Examination 2027 is the last under Curriculum/Scheme 2006 (1100 marks); from 1st Annual 2028 only NCP 2022-23 and Inclusive Scheme 2024 (Revised Version-I)"],
+      "does_not_confirm": []
+    },
+    {
+      "file": "fbise-cbt-2027-letter.pdf",
+      "url": "https://www.fbise.edu.pk/notifications/cbt_testing_2027.pdf",
+      "sha256": "aab96fbc01dbe2984f274d7e6d846a03f710a6a616414b9bed639e705ecb8d33",
+      "locator": "No. FBISE/CE(T.A)/2026/335 dated 13 October 2026, para 1",
+      "confirms": ["MCQ portion fixed at 50% of theory marks at SSC-I/HSSC-I from 1st Annual 2027", "FBISE is exploring computer-based testing for that MCQ portion"],
+      "does_not_confirm": ["That CBT will actually be used (feasibility survey only)"]
+    },
+    {
+      "file": "uet-about-ecat.html",
+      "url": "https://ecat.uet.edu.pk/General/Ecat",
+      "sha256": "e5e57f5a0c1f16522944b7b8c2b4ecf67222026b782ba62065da5dd3079b05c9",
+      "locator": "About ECAT, 'Standard of the Test and Subjects to be tested'",
+      "confirms": ["Five combinations unchanged", "100 minutes; English 10 + 90 split equally", "+4 per correct answer; no negative marking; no passing threshold", "Scores valid for Fall 2026"],
+      "does_not_confirm": ["Any 2027 ECAT schedule or change"]
+    },
+    {
+      "file": "uet-admission-faqs.html",
+      "url": "https://admission.uet.edu.pk/faqs",
+      "sha256": "c9dff62fd8c94b3fd4f58f268264cad37a053751c1cdc1d8f920b9b4316f4a6c",
+      "locator": "FAQs 1-6",
+      "confirms": ["Still the Fall 2026 FAQ: applications 8 June to 15 July 2026; ECAT compulsory for engineering/computing/architecture; minimum 60% intermediate for engineering"],
+      "does_not_confirm": ["Fall 2027 cycle"]
+    },
+    {
+      "file": "nust-net-weightings.html",
+      "url": "https://nust.edu.pk/admissions/undergraduates/subjects-included-in-net-with-weightings/",
+      "sha256": "52f08508d7cfc634600739a4afbb55ff4de497d853aedf7ef71cd4a86db89c69",
+      "locator": "NET-Engineering row",
+      "confirms": ["NET-Engineering: Mathematics 50%, Physics 30%, English 20% (unchanged)"],
+      "does_not_confirm": ["Number of questions, duration, negative marking"]
+    },
+    {
+      "file": "nust-dates-to-remember-2027.html",
+      "url": "https://nust.edu.pk/admissions/undergraduates/dates-to-remember/",
+      "sha256": "e87bcf0d4f05acf42de54b3a6896aa23b481f5fa6842ad99782e256093850beb",
+      "locator": "'Schedule of NUST Entry Test - 2027 (Tentative)' table",
+      "confirms": ["NET-2027 series 1-4 tentative registration and test windows (Series 2 registration 13 Dec 2026 - 17 Jan 2027; CBNET Islamabad from 23 Jan 2027)"],
+      "does_not_confirm": ["Final dates (labelled tentative)"]
+    },
+    {
+      "file": "nust-merit-criteria.html",
+      "url": "https://nust.edu.pk/admissions/undergraduates/merit-criteria-for-admission-on-net-basis/",
+      "sha256": "43e46bd2a65db0c6bc304ad88acd1fe2c4cb5dbfc634b29f22fcc7c9275a22f5",
+      "locator": "General Merit Generation Criteria",
+      "confirms": ["Merit: NET 75%, SSC 10%, HSSC Part-I/equivalent 15%; best score across series for Engineering/Computing"],
+      "does_not_confirm": []
+    },
+    {
+      "file": "pu-bscs-scheme-page.html",
+      "url": "https://pu.edu.pk/home/bos2_pro/267/160",
+      "sha256": "7ed4127b592fa5f538cbe79211a5ac8722e486e8506d898ffe464ef6cfabf3d2",
+      "locator": "Semester 1-8 course table",
+      "confirms": ["Every non-LOCAL course code on the page is in PU_BSCS_SNAPSHOT_2026_11 (no new codes)"],
+      "does_not_confirm": ["Lab-code rows (CC-310L, DC-321L, DC-322L, EC-330L) are not shown as separate codes on the HTML page; they came from the scheme PDF and were not re-verified", "Batch applicability"]
+    },
+    {
+      "file": "fast-bscs-program.html",
+      "url": "https://www.nu.edu.pk/Program/BS(CS)",
+      "sha256": "516a2fc647dbb99f03764926685f49b0f84c52c79b88aa741d156ae59b735a81",
+      "locator": "'Tentative Study Plan' table and domain credit summary",
+      "confirms": ["All registry course codes present; 134 credit hours; internship any semester after third", "Page also describes a Technopreneurship specialization stream (not modelled)"],
+      "does_not_confirm": ["Campus/intake-specific offerings"]
+    },
+    {
+      "file": null,
+      "url": "https://www.hec.gov.pk/english/services/students/UEP/Documents/UGE-Policy.pdf",
+      "sha256": "46c2114774f5478d2e15916167344115a89d399a0549e448b04bfb3a8b6ea936",
+      "not_committed_reason": "6 MB; re-download and compare the hash",
+      "locator": "Cover (Version 1.1, effective Fall 2023); Table 1 General Education cluster",
+      "confirms": ["HEC Undergraduate Education Policy V1.1 effective Fall 2023; 12 general-education courses / 30 credit hours"],
+      "does_not_confirm": ["Any 2026 amendment; the reported 'mandatory professional certification' rule (HEC news item, not in V1.1)"]
+    }
+  ]
+}

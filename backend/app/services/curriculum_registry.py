@@ -331,10 +331,16 @@ for suffix, combination in [
                       name=f"{titles.get(key, key.title())} ({10 if key == 'english' else 30} questions)", credits=0)
                  for key in ["english"] + combination])
 
+# December 2026 official-source refresh: findings are attached, never merged into the schemes above.
+from app.services.official_updates import updates_for, summary as update_summary
+for _key, _curriculum in CURRICULA.items():
+    _curriculum["source_updates"] = updates_for(_key)
+
 
 def presets():
     return {track: [dict(id=key, name=c["name"], authority=c["name"],
                         description=c["batch_note"], badge=c["version"], source_url=c["source_url"],
-                        checked_at=c.get('checked_at', CHECKED), default_for_track=DEFAULTS.get(c["track_id"]) == key)
+                        checked_at=c.get('checked_at', CHECKED), default_for_track=DEFAULTS.get(c["track_id"]) == key,
+                        source_update_summary=update_summary(key))
                     for key, c in CURRICULA.items() if c["track_id"] == number]
             for track, number in (("BSN", 6), ("BSCS", 7), ("TRACK_1", 1), ("TRACK_2", 2), ("TRACK_3", 3), ("TRACK_4", 4), ("TRACK_5", 5), ("TRACK_8", 8))}
