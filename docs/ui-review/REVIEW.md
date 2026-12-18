@@ -144,28 +144,23 @@ chunk. In a production build served with mocked data, `/`, `/dashboard`, `/bsn-m
 `cytoscape` chunk. Nothing to change. Not checked: a reader page that does contain a
 diagram (it should fetch Mermaid there, by design).
 
-## Feature trim proposal — owner decision needed
+## Feature trim — applied
 
-Nothing below has been deleted. Two nav entries were changed in this branch (listed in
-the last table). Recommendation per feature:
+The owner approved the proposal as written ("Apply as proposed"). What was done:
 
-| Feature | Where | Recommend | Why |
-|---|---|---|---|
-| BossBattlePage (`/boss-battle`) | AI Lab, Skill Tree | **Remove** | RPG "defeat the examiner" game; duplicates MCQ practice with HP bars and sounds. |
-| ExamBlitzPage (`/blitz`) | was bottom nav | **Hide behind AI Lab menu** | 60-s arcade quiz; could serve as a warm-up but competes with the real simulator. |
-| UniversityWarsModal | header XP pill, dashboard | **Remove** | Inter-university leaderboard; no real cross-campus data yet, invites invented standings. |
-| RankUpModal + XP/rank titles ("Backbencher", "Hostel Survivor") | header, dashboard | **Remove** or reduce to a quiet streak | XP for clicking a "daily drop" isn't learning; header space is better used for search. |
-| Daily Drop / "secrets" (+50 XP) | dashboard tools | **Remove** | Four static tips rotated by date; rewards a click, not study. |
-| TROPHIES / CAMPUS_PULSE constants | `Dashboard.jsx` | **Remove** (dead code) | Not rendered; contain fabricated students and pre-unlocked trophies. |
-| FocusChillWidget (Pomodoro + ambient synth) | every page, floating | **Hide behind a menu** | Covers content on phones; a timer is useful, the synthesizer isn't core. |
-| StickyNotesLayer | reader | **Keep** | Personal notes on a lesson support studying; check it doesn't float over text. |
-| FingertipSuperDock ("Super-Dock") | reader, floating | **Hide behind the reader's Study Tools menu** | Third floating control on the reader. |
-| AntiCopyGuard + watermark | reader, MCQs | **Keep, tone down** | Business need (paid content), but the watermark density hurts legibility. |
-| CareerFypModal, HandoutConverterModal, ClinicalAndDbWorkbenchModal | dashboard tools | **Hide behind a menu** (already collapsed) | Off-loop; FYP/PPSC content is BS CS-only. |
-| ExamPredictorModal | dashboard | **Remove** unless backed by data | "Predicting" exams with no past-paper provenance conflicts with the honesty rules. |
-| VoiceVivaModal, AudioRevisionPlayer | reader | **Keep behind Study Tools** | Can help viva revision; not core. |
-| Ebbinghaus radar | dashboard tools | **Keep (now honest)** | Fine as "recently studied", now with real data only. |
+| Feature | Decision | What changed |
+|---|---|---|
+| BossBattlePage (`/boss-battle`) | Removed | Page and route deleted (the URL now falls through to the dashboard). AI Lab's arcade keeps Blitz only; the Skill Tree's final step now links to a timed MCQ set. |
+| UniversityWarsModal | Removed | Component deleted; header XP/rank pill and the dashboard "Campus Leaderboard" button removed. |
+| RankUpModal, XP and rank titles | Removed | Component deleted; the header keeps a quiet day-streak pill ("Study streak: N days"). |
+| Daily Drop (+50 XP tips) | Removed | Tips, claim button and XP award removed from the dashboard. |
+| ExamPredictorModal ("Guess Paper") | Removed | Component, dashboard/reader entry points and the frontend API call deleted. The backend `/study/subjects/{id}/exam-predictor` endpoint is untouched. |
+| TROPHIES / CAMPUS_PULSE | Removed | Dead constants with fabricated students deleted. |
+| ExamBlitzPage | Behind AI Lab | Already only reachable from AI Lab once the bottom-nav entry went. Route kept. |
+| FocusChillWidget | Behind a menu | No floating pill by default. Opens from a header timer button (≥640 px) and from the reader's Study Tools menu; a small pill shows only while a timer or sound is running. |
+| FingertipSuperDock | Behind Study Tools | Floating dock removed and the component deleted; every action it had is in the reader's Study Tools menu or tab bar (Split Notebook, glossary, calculators, survival sheet, workbench, slide converter). Its Alt+1…8 / Alt+D shortcuts are gone. |
+| AntiCopyGuard watermark | Kept, toned down | Page-wide grid: 24 → 12 tiles, wider spacing, opacity 3.5% → 2.5%. The reader's second, in-card watermark grid removed. Name, phone and ID are still on screen. |
+| StickyNotesLayer, VoiceViva, AudioRevision, Career/Handout/Workbench tools, recently-studied radar | Kept | Unchanged (the tools stay in their collapsed dashboard panel / reader menu). |
 
-Nav entries changed in this branch: mobile bottom nav "Blitz" → "Mistakes"; quick-action
-bar lost "Calculators" and "My study report" (both still in the header). Sidebar gained
-"BSN MCQ practice"; nothing removed from it.
+Dashboard toolkit card 4 ("Rank, Trophies & Daily Drop") became "Study report & notes
+backup", opening the existing personal study report.

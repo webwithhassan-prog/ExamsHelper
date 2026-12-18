@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { 
   Bot, Award, CheckCircle2, AlertTriangle, Sparkles, Send, 
   RotateCcw, BookOpen, Star, FileText, ChevronRight, HelpCircle, Trophy,
-  HeartPulse, Cpu, GraduationCap, Zap, Swords, Mic, Volume2, FileSpreadsheet
+  HeartPulse, Cpu, GraduationCap, Zap, Mic, Volume2, FileSpreadsheet
 } from 'lucide-react';
 import { aiAPI, gamificationAPI } from '../api/client';
 import { soundSynth } from '../utils/audioSynth';
@@ -179,7 +179,7 @@ export default function AiLabPage() {
         </Link>
       </div>
 
-      {/* Quick Interactive Arcade Launchers (60s Blitz & Boss Battle) */}
+      {/* Quick Interactive Arcade Launcher (60s Blitz) */}
       <div className="flex flex-col items-stretch gap-3 p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs">
         <div className="flex items-center gap-2">
           <Trophy className="w-4 h-4 text-amber-500 shrink-0" />
@@ -187,7 +187,7 @@ export default function AiLabPage() {
             Exam Readiness Arcade:
           </span>
           <span className="text-[11px] text-slate-500">
-            Speed drill &amp; boss battle simulators
+            60-second speed drill
           </span>
         </div>
         <div className="flex flex-wrap items-center gap-2 w-full">
@@ -197,13 +197,6 @@ export default function AiLabPage() {
           >
             <Zap className="w-3.5 h-3.5 fill-current" />
             <span>60s Exam Blitz</span>
-          </Link>
-          <Link
-            to="/boss-battle"
-            className="flex-1 sm:flex-none px-3.5 py-1.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 text-rose-600 dark:text-rose-400 text-xs font-bold hover:bg-rose-100 transition flex items-center justify-center gap-1.5 whitespace-nowrap active:scale-95"
-          >
-            <Swords className="w-3.5 h-3.5" />
-            <span>Final Boss Battle</span>
           </Link>
           <button
             onClick={() => openModal(setIsHandoutModalOpen)}

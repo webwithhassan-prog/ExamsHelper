@@ -56,3 +56,18 @@ test('landing page states scope honestly and has no invented discounts', async (
   expect(await page.locator('.line-through').count()).toBe(0);
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(page.viewportSize().width + 1);
 });
+
+test('trimmed features: no floating focus pill until opened, no boss battle, no XP leaderboard', async ({ page }) => {
+  await mockApi(page);
+  await page.goto('/learning-plan');
+  await expect(page.getByRole('button', { name: /Focus & Chill/ })).toHaveCount(0);
+  await expect(page.getByText(/\d+ XP/)).toHaveCount(0);
+  if (page.viewportSize().width >= 640) {
+    await page.getByRole('button', { name: 'Focus timer', exact: true }).click();
+    await expect(page.getByText('Study Sprint & Chill')).toBeVisible();
+    await page.getByRole('button', { name: 'Close focus timer' }).click();
+    await expect(page.getByText('Study Sprint & Chill')).toHaveCount(0);
+  }
+  await page.goto('/boss-battle');
+  await expect(page).toHaveURL(/\/dashboard$/);
+});

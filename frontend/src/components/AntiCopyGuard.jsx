@@ -158,7 +158,7 @@ export const AntiCopyGuard = ({ children, isProtected = true, allowPrint = false
     : 'PrepVault PK • Verified Academic Portal';
 
   // Generate repeated watermark tiles with generous breathing room
-  const watermarkTiles = Array.from({ length: 24 });
+  const watermarkTiles = Array.from({ length: 12 });
 
   return (
     <div
@@ -169,13 +169,13 @@ export const AntiCopyGuard = ({ children, isProtected = true, allowPrint = false
       {isProtected && (
         <div
           id="prepvault-watermark-grid"
-          className="pointer-events-none fixed inset-0 z-40 overflow-hidden select-none grid grid-cols-2 md:grid-cols-3 gap-x-20 gap-y-28 p-8 opacity-[0.035] dark:opacity-[0.045]"
+          className="pointer-events-none fixed inset-0 z-40 overflow-hidden select-none grid grid-cols-2 md:grid-cols-3 gap-x-24 gap-y-40 p-10 opacity-[0.025] dark:opacity-[0.035]"
           aria-hidden="true"
         >
           {watermarkTiles.map((_, idx) => (
             <div
               key={idx}
-              className="transform -rotate-25 flex flex-col items-center justify-center text-center font-mono text-[11px] font-semibold tracking-wider text-slate-900 dark:text-slate-100"
+              className="transform -rotate-12 flex flex-col items-center justify-center text-center font-mono text-[11px] font-semibold tracking-wider text-slate-900 dark:text-slate-100"
             >
               <span>{watermarkText}</span>
               <span className="text-[9px] opacity-60">CONFIDENTIAL & LICENSED USE ONLY</span>

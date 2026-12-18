@@ -4,71 +4,19 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { catalogAPI, paymentsAPI, gamificationAPI } from '../api/client';
 import {
-  BookOpen, CheckSquare, Crown, ShieldCheck,
-  Award, Clock, Zap, Flame, Trophy,
-  ChevronDown, ChevronUp, Play, FileText, HelpCircle,
-  Building2, Pin, RotateCcw, FolderSymlink,
-  Scale, Calendar, Target, Sliders, PlayCircle,
-  Briefcase, GraduationCap, FileSpreadsheet, Activity, Search,
-  Gift, Sparkles, CheckCircle2, Swords, ThumbsUp, Moon, Binary, Stethoscope,
-  FileCode, FlaskConical, Layers
+  BookOpen, CheckSquare, Award, Clock, Zap, ChevronDown, ChevronUp, Play, FileText, HelpCircle, Building2, RotateCcw, Scale, Calendar, Target, Sliders, GraduationCap, Activity, Search, Stethoscope, FileCode, FlaskConical, Layers
 } from 'lucide-react';
 import OfficialAuthorityModal from '../components/OfficialAuthorityModal';
 import CheckoutModal from '../components/CheckoutModal';
-import UniversityWarsModal from '../components/UniversityWarsModal';
 import SpotlightCard from '../components/SpotlightCard';
-import RankUpModal from '../components/RankUpModal';
 import DailyMemoryModal from '../components/DailyMemoryModal';
 import CareerFypModal from '../components/CareerFypModal';
 import HandoutConverterModal from '../components/HandoutConverterModal';
-import ExamPredictorModal from '../components/ExamPredictorModal';
 import ClinicalAndDbWorkbenchModal from '../components/ClinicalAndDbWorkbenchModal';
 import StudyBackupAndCertModal from '../components/StudyBackupAndCertModal';
 import CourseOutlineAndLabModal from '../components/CourseOutlineAndLabModal';
 import { DashboardSkeleton, SubjectCardSkeleton } from '../components/Skeleton';
-import { playLevelUpChime, playSuccessChime, triggerConfettiBurst } from '../utils/audioSynth';
-
-const DAILY_EXAM_SECRETS = [
-  {
-    topic: "UHS Anatomy & Physiology (Active Transport)",
-    secret: "Na+/K+ ATPase is electrogenic (3 Na+ out, 2 K+ in). Cardiac glycosides (Digoxin/Ouabain) inhibit it directly. Drawing the phosphorylation cycle helps explain it.",
-    source: "Illustrative practice example"
-  },
-  {
-    topic: "PU / FAST Digital Logic Design (K-Maps)",
-    secret: "K-Map corner grouping trap: Cells m0, m2, m8, and m10 combine into B'D'. Missing the corner wrap-around is a common grouping mistake.",
-    source: "Illustrative revision tip"
-  },
-  {
-    topic: "UHS Nursing Biochemistry (Acid-Base Balance)",
-    secret: "R-O-M-E Clinical Shortcut: Respiratory Opposite (pH & PaCO2 opposite), Metabolic Equal (pH & HCO3- move together). A quick way to classify acid-base disorders.",
-    source: "Illustrative revision tip"
-  },
-  {
-    topic: "FAST / NUST Data Structures & Algorithms",
-    secret: "In a 0-indexed binary heap array: Parent of node i is floor((i-1)/2), Left Child is 2i+1, Right Child is 2i+2. Useful for heap and tree questions.",
-    source: "Illustrative revision tip"
-  }
-];
-
-const CAMPUS_PULSE_ITEMS = [
-  { id: 1, student: "Bilal", campus: "FAST Lahore", feat: "just scored 100% on CS-102 K-Map Quiz", tag: "CS-102" },
-  { id: 2, student: "Fatima", campus: "UHS Allied Health", feat: "stabilized Anaphylactic Shock in Virtual Ward", tag: "ANAT-101" },
-  { id: 3, student: "Zainab", campus: "PU CIT", feat: "defeated Dr. Logic in Final Boss Battle!", tag: "Boss Slain" },
-  { id: 4, student: "Hamza", campus: "NUST SEECS", feat: "mastered 12 Data Structures viva flashcards", tag: "CS-202" },
-  { id: 5, student: "Ayesha", campus: "Dow University", feat: "unlocked 7-Day Study Streak (+150 XP)", tag: "Streak" },
-];
-
-const TROPHIES = [
-  { id: 'first_blood', title: 'First Blood Quiz', desc: 'Score 100% on your first topic quiz', xp: '+50 XP', icon: CheckCircle2, progress: 100, unlocked: true },
-  { id: 'ninja_2s', title: "2's Complement Ninja", desc: 'Solve hardware binary subtraction', xp: '+75 XP', icon: Binary, progress: 100, unlocked: true },
-  { id: 'care_architect', title: 'Clinical Care Architect', desc: 'Stabilize a patient in Virtual Ward Sim', xp: '+100 XP', icon: Stethoscope, progress: 100, unlocked: true },
-  { id: 'combo_sniper', title: '5x Combo Sniper', desc: 'Achieve 5x consecutive correct answers', xp: '+100 XP', icon: Flame, progress: 100, unlocked: true },
-  { id: 'boss_slayer', title: 'Boss Slayer', desc: 'Defeat an External Examiner in Boss Battle', xp: '+250 XP', icon: Swords, progress: 80, unlocked: false },
-  { id: 'night_owl', title: 'Night Owl 3AM Scholar', desc: 'Complete 3 deep study sessions after 11 PM', xp: '+60 XP', icon: Moon, progress: 100, unlocked: true },
-  { id: 'deans_list', title: "Dean's List Elite", desc: 'Surpass 2,500 total XP milestone', xp: '+150 XP', icon: Award, progress: 100, unlocked: true },
-  { id: 'gold_medalist', title: 'Gold Medalist', desc: 'Attain top rank in University Wars', xp: '+500 XP', icon: Crown, progress: 70, unlocked: false },
-];
+import { playSuccessChime } from '../utils/audioSynth';
 
 const BSN_PRESETS = [
   { id: 'UHS_COMPASS', name: 'UHS Lahore COMPASS', badge: 'UHS Official' },
@@ -87,8 +35,6 @@ export const Dashboard = () => {
   const [subjects, setSubjects] = useState([]);
   const [recentPayments, setRecentPayments] = useState([]);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
-  const [isWarsOpen, setIsWarsOpen] = useState(false);
-  const [isRankModalOpen, setIsRankModalOpen] = useState(false);
   const [gamification, setGamification] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
 
@@ -146,9 +92,6 @@ export const Dashboard = () => {
 
   // Daily Memory Queue & Streak Shield
   const todayKey = new Date().toISOString().slice(0, 10);
-  const [dailyDropClaimed, setDailyDropClaimed] = useState(false);
-  const [isShaking, setIsShaking] = useState(false);
-  const [secretIndex, setSecretIndex] = useState(0);
   const [isDailyMemoryOpen, setIsDailyMemoryOpen] = useState(false);
   const [isShieldActive, setIsShieldActive] = useState(() => {
     try {
@@ -208,8 +151,6 @@ export const Dashboard = () => {
   const [isCareerModalOpen, setIsCareerModalOpen] = useState(false);
   const [isHandoutModalOpen, setIsHandoutModalOpen] = useState(false);
   const [isWorkbenchOpen, setIsWorkbenchOpen] = useState(false);
-  const [isPredictorModalOpen, setIsPredictorModalOpen] = useState(false);
-  const [predictorSubject, setPredictorSubject] = useState(null);
   const [isCertModalOpen, setIsCertModalOpen] = useState(false);
   const [isOutlineModalOpen, setIsOutlineModalOpen] = useState(false);
   const [outlineSubject, setOutlineSubject] = useState(null);
@@ -218,13 +159,10 @@ export const Dashboard = () => {
   // Prevent Modal Stacking
   const closeAllModals = useCallback(() => {
     setIsCheckoutOpen(false);
-    setIsWarsOpen(false);
-    setIsRankModalOpen(false);
     setIsDailyMemoryOpen(false);
     setIsAuthorityModalOpen(false);
     setIsCareerModalOpen(false);
     setIsHandoutModalOpen(false);
-    setIsPredictorModalOpen(false);
     setIsWorkbenchOpen(false);
     setIsCertModalOpen(false);
     setIsOutlineModalOpen(false);
@@ -309,33 +247,6 @@ export const Dashboard = () => {
       return null;
     }
   });
-
-  useEffect(() => {
-    const isClaimed = localStorage.getItem(`prepvault_daily_drop_${todayKey}`) === 'true';
-    setDailyDropClaimed(isClaimed);
-    const dayNum = new Date().getDate();
-    setSecretIndex(dayNum % DAILY_EXAM_SECRETS.length);
-  }, [todayKey]);
-
-  const handleUnlockDailyDrop = async () => {
-    if (dailyDropClaimed || isShaking) return;
-    setIsShaking(true);
-
-    setTimeout(async () => {
-      try {
-        playLevelUpChime();
-        triggerConfettiBurst();
-        await gamificationAPI.awardXP(50, 'daily_exam_drop', 'Unlocked Daily Examiner Secret');
-        localStorage.setItem(`prepvault_daily_drop_${todayKey}`, 'true');
-        setDailyDropClaimed(true);
-        fetchGamification();
-      } catch {
-        setDailyDropClaimed(true);
-      } finally {
-        setIsShaking(false);
-      }
-    }, 550);
-  };
 
   const fetchGamification = () => {
     gamificationAPI.getProfile().then((res) => setGamification(res.data)).catch(() => { });
@@ -434,7 +345,6 @@ export const Dashboard = () => {
     };
   }, [lastStudied, subjects, activeTrack]);
 
-  const activeSecret = DAILY_EXAM_SECRETS[secretIndex];
 
   if (isLoading && subjects.length === 0) {
     return <DashboardSkeleton />;
@@ -818,11 +728,11 @@ export const Dashboard = () => {
               <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white font-heading flex items-center gap-2">
                 <span>Smart Study Tools &amp; Exam Hub</span>
                 <span className="text-[10px] px-2 py-0.5 rounded-full font-mono font-bold bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300">
-                  4 Advanced Toolkits
+                  4 tools
                 </span>
               </h3>
               <p className="text-xs text-slate-500 mt-0.5">
-                Exam Countdown Target, Ebbinghaus Memory Retention Radar, FYP &amp; Licensure Blueprints, Trophies &amp; Standings
+                Exam countdown, recently studied units, career and slide tools, study report
               </p>
             </div>
           </div>
@@ -900,7 +810,7 @@ export const Dashboard = () => {
                       <div className="flex items-center gap-2.5">
                         <Activity className="w-4 h-4 text-emerald-500" />
                         <h4 className="text-xs font-extrabold text-slate-900 dark:text-white uppercase font-mono tracking-wider">
-                          Ebbinghaus Memory Radar
+                          Recently studied
                         </h4>
                       </div>
                       <span className="text-[10px] font-mono font-bold text-slate-400">
@@ -988,50 +898,25 @@ export const Dashboard = () => {
                   </div>
                 </div>
 
-                {/* 4. Gamification, Trophies & Daily Drop */}
+                {/* 4. Personal study report */}
                 <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-4 flex flex-col justify-between">
                   <div className="space-y-3">
-                    <div className="flex items-center justify-between pb-3 border-b border-slate-200/60 dark:border-slate-700/60">
-                      <div className="flex items-center gap-2.5">
-                        <Trophy className="w-4 h-4 text-amber-500" />
-                        <h4 className="text-xs font-extrabold text-slate-900 dark:text-white uppercase font-mono tracking-wider">
-                          Rank, Trophies &amp; Daily Drop
-                        </h4>
-                      </div>
-                      <span className="text-[10px] font-mono font-bold text-amber-600">
-                        {gamification?.xp_points || 0} XP
-                      </span>
+                    <div className="flex items-center gap-2.5 pb-3 border-b border-slate-200/60 dark:border-slate-700/60">
+                      <Award className="w-4 h-4 text-amber-500" />
+                      <h4 className="text-xs font-extrabold text-slate-900 dark:text-white uppercase font-mono tracking-wider">
+                        Study report &amp; notes backup
+                      </h4>
                     </div>
-
-                    <div className="flex items-center justify-between text-xs bg-white dark:bg-slate-800 p-2.5 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
-                      <div>
-                        <p className="font-bold text-slate-900 dark:text-white">{activeSecret.topic}</p>
-                        <p className="text-[11px] text-slate-500 line-clamp-1">{activeSecret.secret}</p>
-                      </div>
-                      <button
-                        onClick={handleUnlockDailyDrop}
-                        disabled={dailyDropClaimed || isShaking}
-                        className="px-2.5 py-1 rounded-lg bg-amber-500 text-white font-bold text-[10px] transition shrink-0 ml-2"
-                      >
-                        {dailyDropClaimed ? 'Claimed' : '+50 XP'}
-                      </button>
-                    </div>
+                    <p className="text-xs text-slate-600 dark:text-slate-300">
+                      Lessons you marked complete and questions you practised, plus an export of notes saved in this browser. Personal activity only, not a certificate.
+                    </p>
                   </div>
-
-                  <div className="grid grid-cols-2 gap-2 pt-2">
-                    <button
-                      onClick={() => openModal(setIsWarsOpen)}
-                      className="py-2 px-3 bg-white dark:bg-slate-800 hover:bg-slate-100 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold text-xs rounded-xl transition text-center"
-                    >
-                      Campus Leaderboard
-                    </button>
-                    <button
-                      onClick={() => openModal(setIsCertModalOpen)}
-                      className="py-2 px-3 bg-white dark:bg-slate-800 hover:bg-slate-100 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold text-xs rounded-xl transition text-center"
-                    >
-                      Certificate &amp; Backup
-                    </button>
-                  </div>
+                  <button
+                    onClick={() => openModal(setIsCertModalOpen)}
+                    className="w-full py-2 px-3 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-bold text-xs rounded-xl transition"
+                  >
+                    Open study report
+                  </button>
                 </div>
               </div>
             </motion.div>
@@ -1044,18 +929,6 @@ export const Dashboard = () => {
         isOpen={isCheckoutOpen}
         onClose={() => setIsCheckoutOpen(false)}
         defaultTrack={activeTrack}
-      />
-
-      <UniversityWarsModal
-        isOpen={isWarsOpen}
-        onClose={() => setIsWarsOpen(false)}
-        onProfileUpdated={fetchGamification}
-      />
-
-      <RankUpModal
-        isOpen={isRankModalOpen}
-        onClose={() => setIsRankModalOpen(false)}
-        user={{ ...user, ...gamification }}
       />
 
       <DailyMemoryModal
@@ -1084,15 +957,6 @@ export const Dashboard = () => {
         isOpen={isHandoutModalOpen}
         onClose={() => setIsHandoutModalOpen(false)}
         defaultTrack={activeTrack}
-      />
-
-      <ExamPredictorModal
-        isOpen={isPredictorModalOpen}
-        onClose={() => setIsPredictorModalOpen(false)}
-        subjectId={predictorSubject?.id || 1}
-        subjectName={predictorSubject?.name || 'Anatomy & Physiology I'}
-        subjectCode={predictorSubject?.code || 'ANAT-101'}
-        track={activeTrack}
       />
 
       <ClinicalAndDbWorkbenchModal
