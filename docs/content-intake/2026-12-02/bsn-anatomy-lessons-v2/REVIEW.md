@@ -22,6 +22,6 @@ Resources opened during targeted review:
 
 ## Reproduction and state
 
-Run `python prepare_bsn_anatomy_lessons_v2.py` from backend. Archive member paths and sizes are checked; original ZIP and member bytes/hashes are preserved. No submitted code was executed and no database rows were written. Lessons remain review_required, independent review false. The live lesson-mapping gap remains unchanged: 196 of the 270 questions lack a live catalog mapping.
+Run `python scripts/intake/prepare_bsn_anatomy_lessons_v2.py` from backend. Archive member paths and sizes are checked; original ZIP and member bytes/hashes are preserved. No submitted code was executed and no database rows were written. Lessons remain review_required, independent review false. The live lesson-mapping gap remains unchanged: 196 of the 270 questions lack a live catalog mapping.
 
 Next unused question: Q000271. Next unused lesson: L16. No need to resend Batch 8.

@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 SOURCE = Path('C:/Users/hp/.codex/attachments/56d6b952-c4aa-4a13-b8c5-f4e8c784351b/Pasted text.txt')
 OUT = ROOT / 'docs/content-intake/2026-12-02/bsn-anatomy-batch-001'
 

@@ -3,6 +3,7 @@
 Run from backend: python prepare_bsn_anatomy_bulk.py
 Original archive members are retained separately from editorial working copies.
 """
+import sys as _sys; _sys.path[:0] = [str(__import__("pathlib").Path(__file__).resolve().parents[2]), str(__import__("pathlib").Path(__file__).resolve().parent)]
 import copy
 import hashlib
 import json
@@ -12,7 +13,7 @@ from pathlib import Path, PurePosixPath
 from app.database import SessionLocal
 from app.models import Subject, StudyUnit, MCQQuestion
 
-BASE = Path(__file__).resolve().parents[1] / 'docs/content-intake/2026-12-02'
+BASE = Path(__file__).resolve().parents[3] / 'docs/content-intake/2026-12-02'
 ZIP = Path('D:/Downloads/prepvault_bsn_LOCAL-UHS-006_Q000221-Q000270_package_v1.zip')
 OUT = BASE / 'bsn-anatomy-package-221-270'
 

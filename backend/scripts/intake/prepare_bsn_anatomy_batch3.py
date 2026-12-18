@@ -1,4 +1,5 @@
 """Stage anatomy batch 3 with a reproducible editorial audit; no DB writes."""
+import sys as _sys; _sys.path[:0] = [str(__import__("pathlib").Path(__file__).resolve().parents[2]), str(__import__("pathlib").Path(__file__).resolve().parent)]
 import copy
 import hashlib
 import json
@@ -8,7 +9,7 @@ from pathlib import Path
 from app.database import SessionLocal
 from app.models import Subject, StudyUnit, MCQQuestion
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / 'docs/content-intake/2026-12-02'
 SOURCE = Path('C:/Users/hp/.codex/attachments/090d4b76-a676-41bb-b4e8-8481d88fc61b/Pasted text.txt')
 

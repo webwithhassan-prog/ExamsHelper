@@ -1,4 +1,5 @@
 """Reproducible file-only lesson intake; originals preserved, no database writes."""
+import sys as _sys; _sys.path[:0] = [str(__import__("pathlib").Path(__file__).resolve().parents[2]), str(__import__("pathlib").Path(__file__).resolve().parent)]
 import copy
 import hashlib
 import json

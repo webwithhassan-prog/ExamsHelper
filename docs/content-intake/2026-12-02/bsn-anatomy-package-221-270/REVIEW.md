@@ -20,4 +20,4 @@ The source registry preserves the generator's claims separately. Only the publis
 
 Do not adopt the manifest's unsupported 800-1,500-question capacity estimate or its other-program count. This archive covers Basic Anatomy only. Exact official UHS outcomes and the cohort-specific exam blueprint remain unverified. Source identifiers are package-local and cannot be used to merge earlier registries blindly.
 
-Reproduce from backend with `python prepare_bsn_anatomy_bulk.py`. The script stages this specific archive and its editorial revisions, uses read-only database checks and preserves original files. It is not a production importer. Next ID: LOCAL-UHS-006__Q000271.
+Reproduce from backend with `python scripts/intake/prepare_bsn_anatomy_bulk.py`. The script stages this specific archive and its editorial revisions, uses read-only database checks and preserves original files. It is not a production importer. Next ID: LOCAL-UHS-006__Q000271.

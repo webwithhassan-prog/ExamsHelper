@@ -1,4 +1,5 @@
 """Editorial staging only: no writes to application tables."""
+import sys as _sys; _sys.path[:0] = [str(__import__("pathlib").Path(__file__).resolve().parents[2]), str(__import__("pathlib").Path(__file__).resolve().parent)]
 import copy
 import hashlib
 import json
@@ -8,7 +9,7 @@ from pathlib import Path
 from app.database import SessionLocal
 from app.models import Subject, StudyUnit, MCQQuestion
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / 'docs/content-intake/2026-12-02'
 SOURCE = Path('C:/Users/hp/.codex/attachments/a3fdb437-445c-4f8a-b661-a22e5c565587/Pasted text.txt')
 

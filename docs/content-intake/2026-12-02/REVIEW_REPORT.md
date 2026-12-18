@@ -26,7 +26,7 @@ Each batch folder contains the original attachment (`submission.txt`), extracted
 
 Validation checked complete JSON, continuous unique IDs, actual item counts, four distinct options, four nonempty option explanations, valid answer letters, defined source references, existing lesson titles, review-only status, and exact normalized stem uniqueness across the nine batches and against current database MCQs. The scripts made no database writes. Answer-key letters were retained. Difficulty labels and cognitive levels are author estimates, not calibrated results. Semantic duplication and distractor quality still require review; an absence of identical stems does not establish 220 independent concepts.
 
-Reproduce from the backend directory with `python prepare_bsn_anatomy_intake.py`, then the numbered scripts `prepare_bsn_anatomy_batch2.py` through `prepare_bsn_anatomy_batch9.py` in order. These scripts depend on the supplied attachment paths and current database for read-only mapping checks.
+Reproduce from the backend directory with `python scripts/intake/prepare_bsn_anatomy_intake.py`, then the numbered scripts `scripts/intake/prepare_bsn_anatomy_batch2.py` through `prepare_bsn_anatomy_batch9.py` in order. These scripts depend on the supplied attachment paths and current database for read-only mapping checks.
 
 ## Editorial findings
 
@@ -92,4 +92,4 @@ The supplied material is a first sample, not a complete curriculum or a 10,000-q
 
 For the next generator batch, resume at Q000171, keep all items `review_required`, supply specific chapter/subsection sources, and report missing lesson mappings honestly. Preserve batch-local source IDs or namespace them before combining files. Do not mark Units I–X complete merely because some of their topics appeared in these batches. Independent educator review, curriculum alignment, semantic deduplication, lesson expansion and unresolved-source checks remain prerequisites for release.
 
-Bulk reproduction: `python prepare_bsn_anatomy_bulk.py` from backend. Earlier batch-specific statements above are historical; see the bulk review for current scope and limitations.
+Bulk reproduction: `python scripts/intake/prepare_bsn_anatomy_bulk.py` from backend. Earlier batch-specific statements above are historical; see the bulk review for current scope and limitations.

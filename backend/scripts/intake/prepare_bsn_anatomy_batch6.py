@@ -1,4 +1,5 @@
 """Reproducible batch 6 editorial staging; never imports into live tables."""
+import sys as _sys; _sys.path[:0] = [str(__import__("pathlib").Path(__file__).resolve().parents[2]), str(__import__("pathlib").Path(__file__).resolve().parent)]
 import copy
 import hashlib
 import json
@@ -8,7 +9,7 @@ from pathlib import Path
 from app.database import SessionLocal
 from app.models import Subject, StudyUnit, MCQQuestion
 
-BASE = Path(__file__).resolve().parents[1] / 'docs/content-intake/2026-12-02'
+BASE = Path(__file__).resolve().parents[3] / 'docs/content-intake/2026-12-02'
 SOURCE = Path('C:/Users/hp/.codex/attachments/ab0937d4-f262-47bf-8b95-687386d98832/Pasted text.txt')
 
 

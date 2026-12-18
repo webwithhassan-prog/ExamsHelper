@@ -37,7 +37,7 @@ This command snapshots local SQLite, applies additive columns, imports versioned
 - `GET /api/admin/content-audit`: administrator-only quality counts.
 - Generated exam predictions, encyclopedic supplements and lab outlines are held back pending academic review.
 
-Read `IMPROVEMENT_HANDOFF.md` for the completed changes, limitations and next steps. Do not use the archived README as current product documentation.
+Read `IMPROVEMENT_HANDOFF.md` for the completed changes, limitations and next steps. Do not use the archived README (`docs/archive/LEGACY_README.md`) as current product documentation.
 
 ## Current revision coverage
 

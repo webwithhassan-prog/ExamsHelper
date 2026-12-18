@@ -1,4 +1,5 @@
 """Editorial staging of batch 8; does not execute submitted code or write DB rows."""
+import sys as _sys; _sys.path[:0] = [str(__import__("pathlib").Path(__file__).resolve().parents[2]), str(__import__("pathlib").Path(__file__).resolve().parent)]
 import copy
 import hashlib
 import json
@@ -7,7 +8,7 @@ from pathlib import Path
 from app.database import SessionLocal
 from app.models import Subject, StudyUnit, MCQQuestion
 
-BASE = Path(__file__).resolve().parents[1] / 'docs/content-intake/2026-12-02'
+BASE = Path(__file__).resolve().parents[3] / 'docs/content-intake/2026-12-02'
 SOURCE = Path('C:/Users/hp/.codex/attachments/427547b6-7c7f-4b78-bfab-d042d7ce0358/Pasted text.txt')
 
 
