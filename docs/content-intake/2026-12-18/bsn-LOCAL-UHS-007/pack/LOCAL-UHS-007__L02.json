@@ -1,0 +1,1048 @@
+{
+ "schema_version": "prepvault-content-v1",
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-007",
+ "lesson_id": "L02",
+ "unit_number": 2,
+ "title": "Unit II: Role of nurse in health care",
+ "official_unit": {
+  "sequence": 2,
+  "printed_label": "Unit II",
+  "title": "Role of nurse in health care",
+  "page": 72
+ },
+ "live_unit_id": 4386,
+ "live_unit_fit": "full",
+ "outcome_ids": [
+  "O02"
+ ],
+ "prerequisites": [],
+ "objectives": [
+  "Apply delegation and accountability",
+  "Apply the advocate role",
+  "Apply the collaborator role",
+  "Apply the communicator role as a link in the team",
+  "Apply the communicator role at handover",
+  "Apply the communicator role with a family member",
+  "Apply the counselor role to decision making",
+  "Apply the counselor role to emotional distress",
+  "Apply the researcher role",
+  "Apply the teacher role to home care",
+  "Apply the teacher role when learner understanding is not checked",
+  "Define leadership in nursing"
+ ],
+ "notes_markdown": "# Unit II: Role of nurse in health care\n\nReview-only MCQ bank for COMPASS 2025 Fundamental of Nursing I Unit II (PDF p. 72). Live app lesson 4386 (“Professional nursing roles and accountability”, full fit) holds the teaching notes.",
+ "practice_markdown": "33 original practice MCQs awaiting nursing-educator review. Not past-paper questions.",
+ "cheat_sheet_markdown": "Printed topics covered: Career roles; Nurse as communicator; Nurse as counselor; Nurse as teacher; Profession and characteristics of a profession; Roles of the professional nurse",
+ "flashcards": [],
+ "exercises": [],
+ "mcqs": [
+  {
+   "id": "FON1-U02-Q001",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which feature most clearly distinguishes a profession from an ordinary occupation?",
+   "option_a": "A fixed monthly salary paid by one employer",
+   "option_b": "A distinctive uniform that the public recognises",
+   "option_c": "A specialised body of knowledge gained through lengthy higher education",
+   "option_d": "Work carried out mainly inside hospital buildings",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "A salary is common to many jobs and does not separate a profession from other occupations.",
+    "B": "Uniforms identify roles but are not a characteristic that makes an occupation a profession.",
+    "C": "A profession rests on a body of theory and research learned through extended formal education; this is its core defining feature.",
+    "D": "Many professions work outside hospitals, and working in a hospital does not make a job a profession."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify the defining feature of a profession",
+   "official_unit_sequence": 2,
+   "topic": "Profession and characteristics of a profession",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): A profession rests on a body of theory and research learned through extended formal education; this is its core defining feature. A (incorrect): A salary is common to many jobs and does not separate a profession from other occupations. B (incorrect): Uniforms identify roles but are not a characteristic that makes an occupation a profession. D (incorrect): Many professions work outside hospitals, and working in a hospital does not make a job a profession."
+  },
+  {
+   "id": "FON1-U02-Q002",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "In the context of a profession, what does autonomy mean for a nurse?",
+   "option_a": "Making decisions within the scope of practice and answering for them",
+   "option_b": "Practising freely without any licence or regulation",
+   "option_c": "Changing medical orders whenever the nurse is uncertain",
+   "option_d": "Choosing personal duty hours without ward needs",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Professional autonomy is self-direction within a defined scope of practice, combined with accountability for the decisions made.",
+    "B": "Professions are regulated and licensed; autonomy does not mean freedom from regulation.",
+    "C": "Autonomy does not give authority to alter medical orders; a nurse who is unsure clarifies or escalates.",
+    "D": "Duty schedules are set by service needs; they are not what professional autonomy refers to."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Explain autonomy as a characteristic of a profession",
+   "official_unit_sequence": 2,
+   "topic": "Profession and characteristics of a profession",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Professional autonomy is self-direction within a defined scope of practice, combined with accountability for the decisions made. B (incorrect): Professions are regulated and licensed; autonomy does not mean freedom from regulation. C (incorrect): Autonomy does not give authority to alter medical orders; a nurse who is unsure clarifies or escalates. D (incorrect): Duty schedules are set by service needs; they are not what professional autonomy refers to."
+  },
+  {
+   "id": "FON1-U02-Q003",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "What is the main purpose of a code of ethics in nursing?",
+   "option_a": "To list the salary scale for each nursing grade",
+   "option_b": "To define the medical treatments nurses may prescribe",
+   "option_c": "To fix the entry marks for nursing schools",
+   "option_d": "To give nurses shared standards of conduct that protect the public",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Pay scales are decided by employers and governments, not by an ethical code.",
+    "B": "A code of ethics does not grant prescribing authority; scope of practice is set by law and regulators.",
+    "C": "Admission criteria are set by educational and regulatory bodies, not by an ethical code.",
+    "D": "A code of ethics states the values and conduct expected of members, which guides practice and protects patients and the public."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "State the purpose of a professional code of ethics",
+   "official_unit_sequence": 2,
+   "topic": "Profession and characteristics of a profession",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W4"
+   ],
+   "explanation": "D (correct): A code of ethics states the values and conduct expected of members, which guides practice and protects patients and the public. A (incorrect): Pay scales are decided by employers and governments, not by an ethical code. B (incorrect): A code of ethics does not grant prescribing authority; scope of practice is set by law and regulators. C (incorrect): Admission criteria are set by educational and regulatory bodies, not by an ethical code."
+  },
+  {
+   "id": "FON1-U02-Q004",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Nurse Saima regularly attends workshops, reads journals and updates her ward practice when new evidence appears. Which characteristic of a profession does this best show?",
+   "option_a": "Obedience to a strict chain of command",
+   "option_b": "Commitment to lifelong learning and a growing knowledge base",
+   "option_c": "Payment that rises with years of service",
+   "option_d": "Reliance on physicians for clinical knowledge",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "A chain of command describes organisational structure and is not what her learning habits demonstrate.",
+    "B": "Professionals keep their knowledge current and contribute to the profession's knowledge base; Saima's habits show this.",
+    "C": "Pay progression is an employment matter and does not describe her learning behaviour.",
+    "D": "Professional nurses build their own knowledge and do not depend on physicians as their source of it."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise continued learning as a professional characteristic",
+   "official_unit_sequence": 2,
+   "topic": "Profession and characteristics of a profession",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Professionals keep their knowledge current and contribute to the profession's knowledge base; Saima's habits show this. A (incorrect): A chain of command describes organisational structure and is not what her learning habits demonstrate. C (incorrect): Pay progression is an employment matter and does not describe her learning behaviour. D (incorrect): Professional nurses build their own knowledge and do not depend on physicians as their source of it."
+  },
+  {
+   "id": "FON1-U02-Q005",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "What does a nurse's registration with the national nursing regulatory council mainly indicate?",
+   "option_a": "The nurse has met minimum standards and is accountable to the council",
+   "option_b": "The nurse is guaranteed a post in a public hospital",
+   "option_c": "The nurse may prescribe therapy on ward rounds",
+   "option_d": "The nurse is protected from legal responsibility",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Registration or licensure shows that a nurse has met required standards, and it places the nurse under the regulator's oversight for safe, ethical practice.",
+    "B": "Registration does not guarantee employment; posts depend on recruitment processes.",
+    "C": "Registration does not confer prescribing authority; the scope of practice is separate.",
+    "D": "Registered nurses remain legally and professionally accountable for their practice."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Explain the purpose of professional registration",
+   "official_unit_sequence": 2,
+   "topic": "Profession and characteristics of a profession",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W6"
+   ],
+   "explanation": "A (correct): Registration or licensure shows that a nurse has met required standards, and it places the nurse under the regulator's oversight for safe, ethical practice. B (incorrect): Registration does not guarantee employment; posts depend on recruitment processes. C (incorrect): Registration does not confer prescribing authority; the scope of practice is separate. D (incorrect): Registered nurses remain legally and professionally accountable for their practice."
+  },
+  {
+   "id": "FON1-U02-Q006",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A colleague argues that nursing is just a job. Which statement best supports the view that nursing is a profession?",
+   "option_a": "Hospitals employ large numbers of nurses in every district each year",
+   "option_b": "Nursing needs physical stamina and very long working hours on wards",
+   "option_c": "Practice rests on theory-based knowledge, is regulated by a council and follows an ethical code",
+   "option_d": "Patients and families value nursing care highly in most communities",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Large workforce numbers describe employment, not professional characteristics.",
+    "B": "Physical demands and long hours do not distinguish professions from other occupations.",
+    "C": "Theory-based knowledge, regulated entry and practice, and an ethical code are recognised hallmarks of a profession.",
+    "D": "Being valued is pleasant but does not define a profession, whose hallmarks are knowledge, regulation and ethics."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Justify nursing as a profession",
+   "official_unit_sequence": 2,
+   "topic": "Profession and characteristics of a profession",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W4"
+   ],
+   "explanation": "C (correct): Theory-based knowledge, regulated entry and practice, and an ethical code are recognised hallmarks of a profession. A (incorrect): Large workforce numbers describe employment, not professional characteristics. B (incorrect): Physical demands and long hours do not distinguish professions from other occupations. D (incorrect): Being valued is pleasant but does not define a profession, whose hallmarks are knowledge, regulation and ethics."
+  },
+  {
+   "id": "FON1-U02-Q007",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which activity best reflects the nurse's role as a care provider?",
+   "option_a": "Preparing the monthly duty roster for the ward",
+   "option_b": "Bathing a dependent patient and monitoring his vital signs",
+   "option_c": "Collecting data for a study on ward infections",
+   "option_d": "Orienting newly joined nurses to ward routines",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Preparing a roster is a management function.",
+    "B": "Direct physical care and monitoring of patients are the core of the care provider role.",
+    "C": "Collecting data for a study is a researcher function.",
+    "D": "Orienting new colleagues is a staff development or educator function."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify a care provider activity",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Direct physical care and monitoring of patients are the core of the care provider role. A (incorrect): Preparing a roster is a management function. C (incorrect): Collecting data for a study is a researcher function. D (incorrect): Orienting new colleagues is a staff development or educator function."
+  },
+  {
+   "id": "FON1-U02-Q008",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A patient scheduled for surgery tells the nurse that he is afraid to refuse because nobody has explained the procedure to him. What is the nurse's best action as patient advocate?",
+   "option_a": "Encourage him to sign because the doctor knows best",
+   "option_b": "Explain the surgical risks in detail herself and take the consent",
+   "option_c": "Record his fear in the notes and proceed as scheduled",
+   "option_d": "Tell the doctor that he needs an explanation and make sure he gets it before consent",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Persuading him to sign denies his right to informed consent.",
+    "B": "Explaining surgical risks and obtaining consent is the responsibility of the treating doctor, so this goes beyond the nurse's role.",
+    "C": "Documenting without acting leaves the patient unprotected and the consent uninformed.",
+    "D": "An advocate protects the patient's right to understand and decide; the nurse reports the gap to the doctor responsible for explaining and ensures it is addressed before consent."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the advocate role",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W4"
+   ],
+   "explanation": "D (correct): An advocate protects the patient's right to understand and decide; the nurse reports the gap to the doctor responsible for explaining and ensures it is addressed before consent. A (incorrect): Persuading him to sign denies his right to informed consent. B (incorrect): Explaining surgical risks and obtaining consent is the responsibility of the treating doctor, so this goes beyond the nurse's role. C (incorrect): Documenting without acting leaves the patient unprotected and the consent uninformed."
+  },
+  {
+   "id": "FON1-U02-Q009",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which description best fits the nurse in the role of manager or coordinator?",
+   "option_a": "Planning, organising and coordinating care and resources for a group of patients",
+   "option_b": "Diagnosing medical conditions to guide treatment",
+   "option_c": "Performing laboratory analysis of patient specimens",
+   "option_d": "Prescribing therapy for assigned patients",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Managers and coordinators organise care, staff and supplies so that patients receive safe and timely care.",
+    "B": "Medical diagnosis belongs to the physician's role.",
+    "C": "Laboratory analysis is carried out by laboratory staff.",
+    "D": "Prescribing is outside the usual scope of a staff nurse and is not the manager role."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Describe the manager role",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Managers and coordinators organise care, staff and supplies so that patients receive safe and timely care. B (incorrect): Medical diagnosis belongs to the physician's role. C (incorrect): Laboratory analysis is carried out by laboratory staff. D (incorrect): Prescribing is outside the usual scope of a staff nurse and is not the manager role."
+  },
+  {
+   "id": "FON1-U02-Q010",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A staff nurse responsible for six patients asks a trained healthcare assistant to record the temperature of stable patients and then checks the readings. Which principle does this illustrate?",
+   "option_a": "Handing both the task and the accountability to the assistant",
+   "option_b": "Referring the patients to another health discipline",
+   "option_c": "Delegating a task while keeping accountability for the outcome",
+   "option_d": "Acting as the assistant's patient advocate",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Accountability cannot be passed on completely; the nurse stays answerable, which is why she checks the readings.",
+    "B": "Referral means sending a patient to another discipline, which is not what happens here.",
+    "C": "With delegation the nurse assigns a task to a competent person, supervises and remains accountable for the patient's care.",
+    "D": "Advocacy means protecting patients' rights and does not describe assigning a task."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply delegation and accountability",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): With delegation the nurse assigns a task to a competent person, supervises and remains accountable for the patient's care. A (incorrect): Accountability cannot be passed on completely; the nurse stays answerable, which is why she checks the readings. B (incorrect): Referral means sending a patient to another discipline, which is not what happens here. D (incorrect): Advocacy means protecting patients' rights and does not describe assigning a task."
+  },
+  {
+   "id": "FON1-U02-Q011",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which nurse action best reflects the role of researcher in everyday practice?",
+   "option_a": "Repeating a procedure the same way as done for years",
+   "option_b": "Reviewing published studies and using the findings to change a ward practice",
+   "option_c": "Asking senior colleagues which method they like best",
+   "option_d": "Recording every procedure in the patient file",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Continuing unchanged habits ignores evidence and is not research use.",
+    "B": "Using evidence from research to improve practice, and taking part in studies, is the researcher role.",
+    "C": "Personal preference of seniors is opinion rather than evidence.",
+    "D": "Documentation is a record-keeping duty and does not itself involve research."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the researcher role",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Using evidence from research to improve practice, and taking part in studies, is the researcher role. A (incorrect): Continuing unchanged habits ignores evidence and is not research use. C (incorrect): Personal preference of seniors is opinion rather than evidence. D (incorrect): Documentation is a record-keeping duty and does not itself involve research."
+  },
+  {
+   "id": "FON1-U02-Q012",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which pairing of nurse action and role is correct?",
+   "option_a": "Preparing the duty roster: care provider",
+   "option_b": "Giving a bed bath: manager",
+   "option_c": "Explaining a diet plan: researcher",
+   "option_d": "Reporting a patient's unmet needs to the team: advocate",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Preparing the roster is a manager function, not direct care.",
+    "B": "A bed bath is direct care, which belongs to the care provider role.",
+    "C": "Explaining a diet plan is a teaching function, not research.",
+    "D": "Speaking up for needs the patient cannot or does not voice is advocacy."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "objective": "Match actions to nursing roles",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Speaking up for needs the patient cannot or does not voice is advocacy. A (incorrect): Preparing the roster is a manager function, not direct care. B (incorrect): A bed bath is direct care, which belongs to the care provider role. C (incorrect): Explaining a diet plan is a teaching function, not research."
+  },
+  {
+   "id": "FON1-U02-Q013",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "In nursing, leadership mainly involves which of the following?",
+   "option_a": "Influencing others to work toward shared patient-care goals",
+   "option_b": "Holding the highest post in the hospital",
+   "option_c": "Giving orders that staff must not question",
+   "option_d": "Performing the most technical procedures",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Leadership is the ability to influence and guide others toward common goals, and any nurse can show it.",
+    "B": "Leadership is not tied to a senior post; staff nurses can lead.",
+    "C": "Unquestioned orders describe authoritarian control, not effective leadership.",
+    "D": "Technical skill is valuable but does not define leadership."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define leadership in nursing",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Leadership is the ability to influence and guide others toward common goals, and any nurse can show it. B (incorrect): Leadership is not tied to a senior post; staff nurses can lead. C (incorrect): Unquestioned orders describe authoritarian control, not effective leadership. D (incorrect): Technical skill is valuable but does not define leadership."
+  },
+  {
+   "id": "FON1-U02-Q014",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A nurse notices that a patient with a foot ulcer is eating poorly. She shares her observations with the doctor and dietitian and the three agree on a joint plan. Which role does this best show?",
+   "option_a": "Researcher testing a new feeding method",
+   "option_b": "Collaborator working with other members of the health team",
+   "option_c": "Case finder screening the community",
+   "option_d": "Manager allocating ward staff",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "No study or testing of a method is taking place, so this is not the researcher role.",
+    "B": "Sharing information and planning care together with other disciplines is the collaborator role.",
+    "C": "Screening a community for cases is a public health activity, which is not described.",
+    "D": "She is not allocating staff or resources, so this is not the manager role."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "objective": "Apply the collaborator role",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Sharing information and planning care together with other disciplines is the collaborator role. A (incorrect): No study or testing of a method is taking place, so this is not the researcher role. C (incorrect): Screening a community for cases is a public health activity, which is not described. D (incorrect): She is not allocating staff or resources, so this is not the manager role."
+  },
+  {
+   "id": "FON1-U02-Q015",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which action best reflects the nurse's role in promoting health?",
+   "option_a": "Waiting for symptoms to appear and then giving care",
+   "option_b": "Referring all well people to hospital for check-ups",
+   "option_c": "Helping a community identify risks and adopt healthy practices before illness occurs",
+   "option_d": "Providing care to patients already admitted to the ward",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Responding after symptoms appear is curative care, not promotion.",
+    "B": "Sending every well person to hospital is neither realistic nor a health promotion approach.",
+    "C": "Health promotion works with people to prevent illness and strengthen healthy practices before disease develops.",
+    "D": "Care for admitted patients is important but is not health promotion."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Explain the health promotion role",
+   "official_unit_sequence": 2,
+   "topic": "Roles of the professional nurse",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Health promotion works with people to prevent illness and strengthen healthy practices before disease develops. A (incorrect): Responding after symptoms appear is curative care, not promotion. B (incorrect): Sending every well person to hospital is neither realistic nor a health promotion approach. D (incorrect): Care for admitted patients is important but is not health promotion."
+  },
+  {
+   "id": "FON1-U02-Q016",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which career role describes a nurse with advanced expertise in a clinical specialty who gives direct care and advises colleagues?",
+   "option_a": "Nurse educator",
+   "option_b": "Nurse manager",
+   "option_c": "Nurse researcher",
+   "option_d": "Clinical nurse specialist",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "A nurse educator mainly teaches students and staff.",
+    "B": "A nurse manager mainly administers a unit's staff and resources.",
+    "C": "A nurse researcher mainly designs and carries out studies.",
+    "D": "A clinical nurse specialist is an expert clinician in a specialty who provides care, consultation and guidance on practice."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify the clinical nurse specialist role",
+   "official_unit_sequence": 2,
+   "topic": "Career roles",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): A clinical nurse specialist is an expert clinician in a specialty who provides care, consultation and guidance on practice. A (incorrect): A nurse educator mainly teaches students and staff. B (incorrect): A nurse manager mainly administers a unit's staff and resources. C (incorrect): A nurse researcher mainly designs and carries out studies."
+  },
+  {
+   "id": "FON1-U02-Q017",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which career role mainly prepares nursing students and in-service staff for practice?",
+   "option_a": "Nurse educator",
+   "option_b": "Nurse manager",
+   "option_c": "Nurse researcher",
+   "option_d": "Clinical nurse specialist",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Nurse educators teach in colleges and clinical settings and prepare students and staff for practice.",
+    "B": "Nurse managers administer units rather than teach as their main function.",
+    "C": "Nurse researchers generate evidence through studies.",
+    "D": "Clinical nurse specialists focus on expert clinical care and consultation."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify the nurse educator role",
+   "official_unit_sequence": 2,
+   "topic": "Career roles",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Nurse educators teach in colleges and clinical settings and prepare students and staff for practice. B (incorrect): Nurse managers administer units rather than teach as their main function. C (incorrect): Nurse researchers generate evidence through studies. D (incorrect): Clinical nurse specialists focus on expert clinical care and consultation."
+  },
+  {
+   "id": "FON1-U02-Q018",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A staff nurse enjoys planning staffing, budgets and quality standards for her ward and wants a career built on this. Which role fits best?",
+   "option_a": "Nurse researcher",
+   "option_b": "Nurse manager or administrator",
+   "option_c": "Nurse educator",
+   "option_d": "Community health nurse",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Researchers design studies and analyse data rather than run units.",
+    "B": "Planning staff, budgets and quality standards is the work of nursing management and administration.",
+    "C": "Educators focus on teaching students and staff.",
+    "D": "Community health nurses work with families and populations outside the hospital."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Match an interest to a career role",
+   "official_unit_sequence": 2,
+   "topic": "Career roles",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Planning staff, budgets and quality standards is the work of nursing management and administration. A (incorrect): Researchers design studies and analyse data rather than run units. C (incorrect): Educators focus on teaching students and staff. D (incorrect): Community health nurses work with families and populations outside the hospital."
+  },
+  {
+   "id": "FON1-U02-Q019",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A nurse wants to work from a basic health unit, making home visits and providing preventive care to families. Which career area suits her best?",
+   "option_a": "Intensive care nursing",
+   "option_b": "Nursing informatics",
+   "option_c": "Community health nursing",
+   "option_d": "Operating theatre nursing",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Intensive care nursing is hospital based and focuses on critically ill patients, not home visits or preventive family care.",
+    "B": "Nursing informatics concerns health data and information systems rather than direct preventive care in homes.",
+    "C": "Community health nursing provides preventive and promotive care to families and populations, including home visits from a basic health unit.",
+    "D": "Operating theatre nursing is hospital based and focused on surgical patients during procedures."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Match an interest to a career role",
+   "official_unit_sequence": 2,
+   "topic": "Career roles",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Community health nursing provides preventive and promotive care to families and populations, including home visits from a basic health unit. A (incorrect): Intensive care nursing is hospital based and focuses on critically ill patients, not home visits or preventive family care. B (incorrect): Nursing informatics concerns health data and information systems rather than direct preventive care in homes. D (incorrect): Operating theatre nursing is hospital based and focused on surgical patients during procedures."
+  },
+  {
+   "id": "FON1-U02-Q021",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Why is communication considered central to every role of the professional nurse?",
+   "option_a": "It is used to gather and share information with patients and the team",
+   "option_b": "It allows nurses to avoid direct patient contact",
+   "option_c": "It replaces the need for written records",
+   "option_d": "It is needed only when patients are anxious",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Nurses assess, teach, advocate and coordinate through communication, so it supports every other role.",
+    "B": "Communication builds contact with patients and does not replace it.",
+    "C": "Written records are still required and communication does not replace them.",
+    "D": "Communication is needed in all care, not just when patients are anxious."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Explain why communication is central to nursing",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as communicator",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Nurses assess, teach, advocate and coordinate through communication, so it supports every other role. B (incorrect): Communication builds contact with patients and does not replace it. C (incorrect): Written records are still required and communication does not replace them. D (incorrect): Communication is needed in all care, not just when patients are anxious."
+  },
+  {
+   "id": "FON1-U02-Q022",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "At shift change, a nurse hands over a patient whose pain has increased overnight. What should her handover include as part of the communicator role?",
+   "option_a": "Only the patient's name, bed number and the diagnosis on the chart",
+   "option_b": "Accurate, concise information including the pain change and pending concerns",
+   "option_c": "Her personal opinion of the patient's character and family",
+   "option_d": "A list of routine tasks that the day nurse may safely skip",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Name and bed alone leave out clinically important changes.",
+    "B": "Handover is a key communication task: complete, accurate information ensures continuity and safe care.",
+    "C": "Opinions about personality add no safe clinical information.",
+    "D": "Telling colleagues to skip tasks is unsafe and unrelated to accurate reporting."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the communicator role at handover",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as communicator",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W2"
+   ],
+   "explanation": "B (correct): Handover is a key communication task: complete, accurate information ensures continuity and safe care. A (incorrect): Name and bed alone leave out clinically important changes. C (incorrect): Opinions about personality add no safe clinical information. D (incorrect): Telling colleagues to skip tasks is unsafe and unrelated to accurate reporting."
+  },
+  {
+   "id": "FON1-U02-Q023",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Why does the nurse record observations and care in the patient's chart as part of the communicator role?",
+   "option_a": "It removes the need to report urgent changes to the senior nurse verbally",
+   "option_b": "It is required only when something goes wrong with the patient's care",
+   "option_c": "It shares accurate information with the whole team and supports continuity of care",
+   "option_d": "It replaces asking the patient directly how he is feeling today",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Urgent changes still need prompt verbal reporting alongside documentation.",
+    "B": "Records are kept for routine care as well as for problems.",
+    "C": "Records give all team members a reliable account of the patient's condition and care over time.",
+    "D": "Charting does not replace speaking with the patient."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Explain recording as communication",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as communicator",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Records give all team members a reliable account of the patient's condition and care over time. A (incorrect): Urgent changes still need prompt verbal reporting alongside documentation. B (incorrect): Records are kept for routine care as well as for problems. D (incorrect): Charting does not replace speaking with the patient."
+  },
+  {
+   "id": "FON1-U02-Q024",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A relative angrily complains that no one told him about a delay in his brother's procedure. What is the nurse's best response in the communicator role?",
+   "option_a": "Explain the likely diagnosis to calm him",
+   "option_b": "Avoid talking to him until the doctor arrives",
+   "option_c": "Tell him hospital routines are not open to questions",
+   "option_d": "Acknowledge his concern, find the facts and refer clinical questions to the doctor",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Giving a diagnosis goes beyond the nurse's role and may be inaccurate.",
+    "B": "Avoiding him increases distrust and leaves his concern unaddressed.",
+    "C": "Dismissing questions is unprofessional and harms trust.",
+    "D": "She shows respect, shares what is within her role and refers medical matters to the doctor, which keeps information accurate and safe."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "objective": "Apply the communicator role with a family member",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as communicator",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): She shows respect, shares what is within her role and refers medical matters to the doctor, which keeps information accurate and safe. A (incorrect): Giving a diagnosis goes beyond the nurse's role and may be inaccurate. B (incorrect): Avoiding him increases distrust and leaves his concern unaddressed. C (incorrect): Dismissing questions is unprofessional and harms trust."
+  },
+  {
+   "id": "FON1-U02-Q025",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A patient tells the nurse that he has stopped taking his tablets because of unpleasant side effects. What is the nurse's best action?",
+   "option_a": "Advise him to keep taking them since doctors know best",
+   "option_b": "Report his statement accurately to the prescriber and document it",
+   "option_c": "Suggest he changes the timing by himself",
+   "option_d": "Say nothing because it is not a nursing matter",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Dismissing his experience ignores a safety concern and does not solve the problem.",
+    "B": "The nurse links patient and team by relaying the information so the prescriber can review the treatment, and records it.",
+    "C": "Altering treatment independently is unsafe and outside the nurse's role.",
+    "D": "Medication concerns are a nursing matter, and silence leaves the problem unaddressed."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the communicator role as a link in the team",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as communicator",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): The nurse links patient and team by relaying the information so the prescriber can review the treatment, and records it. A (incorrect): Dismissing his experience ignores a safety concern and does not solve the problem. C (incorrect): Altering treatment independently is unsafe and outside the nurse's role. D (incorrect): Medication concerns are a nursing matter, and silence leaves the problem unaddressed."
+  },
+  {
+   "id": "FON1-U02-Q026",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "What is the main purpose of the nurse's role as a teacher?",
+   "option_a": "To help patients and families gain knowledge and skills for health",
+   "option_b": "To prepare nursing students for their final examinations",
+   "option_c": "To replace the instructions that the physician has given",
+   "option_d": "To frighten patients into strictly following advice",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Health teaching helps people understand their condition and care so they can manage and promote their own health.",
+    "B": "Examination preparation belongs to the educator role in a school, not patient teaching.",
+    "C": "Teaching complements medical instructions and does not replace them.",
+    "D": "Fear is not an ethical or effective teaching approach."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "State the purpose of the teacher role",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as teacher",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Health teaching helps people understand their condition and care so they can manage and promote their own health. B (incorrect): Examination preparation belongs to the educator role in a school, not patient teaching. C (incorrect): Teaching complements medical instructions and does not replace them. D (incorrect): Fear is not an ethical or effective teaching approach."
+  },
+  {
+   "id": "FON1-U02-Q027",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Before discharge, a nurse shows a patient's daughter how to change a wound dressing and then watches her do it. Which part of the teacher role does this show?",
+   "option_a": "Delegating dressing duties to a relative",
+   "option_b": "Advocating against the patient's discharge",
+   "option_c": "Collecting data for a nursing study",
+   "option_d": "Demonstrating a skill and checking the learner's performance",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "The nurse is preparing the daughter, not delegating her own duty to her.",
+    "B": "There is no sign she is opposing the discharge, so advocacy does not apply.",
+    "C": "No study or data collection is taking place.",
+    "D": "Teaching includes showing a skill and having the learner practise while the nurse observes, so competence is confirmed before going home."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the teacher role to home care",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as teacher",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Teaching includes showing a skill and having the learner practise while the nurse observes, so competence is confirmed before going home. A (incorrect): The nurse is preparing the daughter, not delegating her own duty to her. B (incorrect): There is no sign she is opposing the discharge, so advocacy does not apply. C (incorrect): No study or data collection is taking place."
+  },
+  {
+   "id": "FON1-U02-Q028",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "When does the nurse act as a teacher?",
+   "option_a": "During formal classes organised by the hospital",
+   "option_b": "After a doctor writes an order for teaching",
+   "option_c": "During routine care, such as explaining a procedure while performing it",
+   "option_d": "When the patient is able to read written material",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Formal classes are only one setting, so the teacher role is broader.",
+    "B": "Health teaching is part of nursing practice and does not wait for a physician's order.",
+    "C": "Teaching happens throughout care, in small moments as well as planned sessions.",
+    "D": "Teaching methods can be adapted for patients who cannot read, so literacy does not decide it."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Recognise teaching opportunities",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as teacher",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Teaching happens throughout care, in small moments as well as planned sessions. A (incorrect): Formal classes are only one setting, so the teacher role is broader. B (incorrect): Health teaching is part of nursing practice and does not wait for a physician's order. D (incorrect): Teaching methods can be adapted for patients who cannot read, so literacy does not decide it."
+  },
+  {
+   "id": "FON1-U02-Q029",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A nurse hands a leaflet to a patient who cannot read and walks away. Which teacher-role responsibility has she neglected?",
+   "option_a": "Recording the leaflet's printing date",
+   "option_b": "Making sure the information is understood by the learner",
+   "option_c": "Obtaining a doctor's approval for each leaflet",
+   "option_d": "Choosing the cheapest leaflet available",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "The printing date has no bearing on whether the patient learned.",
+    "B": "Teaching is effective only when the learner understands, so the nurse must choose methods that suit the patient and check understanding.",
+    "C": "Approval is a policy matter and does not decide whether the patient understood.",
+    "D": "Cost is an administrative concern, not a measure of effective teaching."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the teacher role when learner understanding is not checked",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as teacher",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Teaching is effective only when the learner understands, so the nurse must choose methods that suit the patient and check understanding. A (incorrect): The printing date has no bearing on whether the patient learned. C (incorrect): Approval is a policy matter and does not decide whether the patient understood. D (incorrect): Cost is an administrative concern, not a measure of effective teaching."
+  },
+  {
+   "id": "FON1-U02-Q030",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which nurse statement best shows a teaching approach rather than simply giving instructions?",
+   "option_a": "Please show me how you will check your sugar and I will help with any step",
+   "option_b": "You must follow the diet chart exactly or you will return to hospital",
+   "option_c": "Here is your medicine list, so please read it at home",
+   "option_d": "Do not worry, the doctor will tell your family everything",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Asking the patient to demonstrate lets the nurse assess learning and give guidance, which is active teaching.",
+    "B": "Warning and threatening does not build understanding or skill.",
+    "C": "Handing over a list without explanation leaves understanding unchecked.",
+    "D": "Reassurance does not teach the patient anything about self-care."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Distinguish teaching from giving instructions",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as teacher",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Asking the patient to demonstrate lets the nurse assess learning and give guidance, which is active teaching. B (incorrect): Warning and threatening does not build understanding or skill. C (incorrect): Handing over a list without explanation leaves understanding unchecked. D (incorrect): Reassurance does not teach the patient anything about self-care."
+  },
+  {
+   "id": "FON1-U02-Q031",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "Which statement best describes the nurse's role as a counselor?",
+   "option_a": "Telling patients what to do to solve their problems",
+   "option_b": "Diagnosing emotional disorders and prescribing therapy",
+   "option_c": "Helping patients identify problems, cope with stress and reach their own decisions",
+   "option_d": "Making decisions for patients to spare them worry",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Giving solutions removes the patient's own role in decision-making.",
+    "B": "Diagnosing and prescribing are outside the nurse's counseling role.",
+    "C": "Counseling supports people to understand their concerns, build coping skills and make their own informed choices.",
+    "D": "Deciding for patients denies their autonomy."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define the counselor role",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as counselor",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W4"
+   ],
+   "explanation": "C (correct): Counseling supports people to understand their concerns, build coping skills and make their own informed choices. A (incorrect): Giving solutions removes the patient's own role in decision-making. B (incorrect): Diagnosing and prescribing are outside the nurse's counseling role. D (incorrect): Deciding for patients denies their autonomy."
+  },
+  {
+   "id": "FON1-U02-Q032",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A woman with a newly diagnosed chronic illness says, 'I don't know how I will cope.' What is the nurse's best response as counselor?",
+   "option_a": "Assure her that everything will be fine and change the subject",
+   "option_b": "Advise her to cope the way her sister did",
+   "option_c": "Tell her other patients have it worse so she should be grateful",
+   "option_d": "Sit with her, invite her to share her worries and help her explore ways to cope",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "False reassurance and changing the subject block expression of feelings.",
+    "B": "Adopting someone else's way of coping does not fit her own needs.",
+    "C": "Comparing her with others belittles her feelings and discourages sharing.",
+    "D": "Counseling begins with listening and helping the patient put worries into words and find her own coping strategies."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the counselor role to emotional distress",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as counselor",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Counseling begins with listening and helping the patient put worries into words and find her own coping strategies. A (incorrect): False reassurance and changing the subject block expression of feelings. B (incorrect): Adopting someone else's way of coping does not fit her own needs. C (incorrect): Comparing her with others belittles her feelings and discourages sharing."
+  },
+  {
+   "id": "FON1-U02-Q033",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "A man with a severely infected leg asks the nurse to decide for him whether he should accept amputation. What is the nurse's best response as counselor?",
+   "option_a": "Help him weigh options, support his decision and ensure the doctor explains details",
+   "option_b": "Recommend the option that she herself would choose in his place",
+   "option_c": "Tell him to decide quickly so that he can stop worrying soon",
+   "option_d": "Tell him the decision belongs to the family elders to make",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "The counselor supports a patient to make his own informed choice while the doctor provides medical explanation.",
+    "B": "Offering her personal choice replaces his judgment with hers.",
+    "C": "Pressing for a quick decision ignores his need for information and time.",
+    "D": "Handing the decision to the family overrides the patient's right to decide for himself."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "objective": "Apply the counselor role to decision making",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as counselor",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W4"
+   ],
+   "explanation": "A (correct): The counselor supports a patient to make his own informed choice while the doctor provides medical explanation. B (incorrect): Offering her personal choice replaces his judgment with hers. C (incorrect): Pressing for a quick decision ignores his need for information and time. D (incorrect): Handing the decision to the family overrides the patient's right to decide for himself."
+  },
+  {
+   "id": "FON1-U02-Q034",
+   "outcome_ids": [
+    "O02"
+   ],
+   "stem": "During a counseling talk, a patient mentions thoughts of harming himself. What is the nurse's most appropriate action?",
+   "option_a": "Promise to keep it secret and continue counseling alone",
+   "option_b": "Report it promptly to the doctor or senior nurse so he is assessed by a specialist",
+   "option_c": "Wait until the next scheduled session",
+   "option_d": "Tell him to avoid such thoughts",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "A secrecy promise puts the patient at risk and exceeds the nurse's scope.",
+    "B": "Possible self-harm is a safety emergency; the nurse stays with the patient and escalates at once for specialist assessment.",
+    "C": "Waiting delays help for a patient who may be in immediate danger.",
+    "D": "Telling him to avoid the thoughts dismisses his distress and offers no protection."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Recognise when to refer from the counselor role",
+   "official_unit_sequence": 2,
+   "topic": "Nurse as counselor",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W4"
+   ],
+   "explanation": "B (correct): Possible self-harm is a safety emergency; the nurse stays with the patient and escalates at once for specialist assessment. A (incorrect): A secrecy promise puts the patient at risk and exceeds the nurse's scope. C (incorrect): Waiting delays help for a patient who may be in immediate danger. D (incorrect): Telling him to avoid the thoughts dismisses his distress and offers no protection."
+  }
+ ],
+ "sources": [],
+ "quality_checks": {
+  "advisor_reviewed": true,
+  "educator_approved": false
+ },
+ "unresolved_items": [
+  "educator_review_required"
+ ],
+ "publication_status": "review_required"
+}

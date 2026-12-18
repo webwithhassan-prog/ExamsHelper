@@ -1,0 +1,294 @@
+{
+ "structurally_valid": true,
+ "publication_approved": false,
+ "errors": [],
+ "lessons_received": [
+  "L01",
+  "L02",
+  "L03",
+  "L04",
+  "L05",
+  "L06",
+  "L07",
+  "L08",
+  "L09",
+  "L10",
+  "L11"
+ ],
+ "lessons_missing": [],
+ "mcqs": 359,
+ "exercises": 0,
+ "flashcards": 0,
+ "bank_report": {
+  "profile": "bsn-mcq-bank-v1",
+  "targets": {
+   "min_per_unit": 30,
+   "max_per_unit": 50,
+   "min_higher_order_share": 0.4
+  },
+  "units": [
+   {
+    "lesson_id": "L01",
+    "official_unit": 1,
+    "live_unit_id": null,
+    "mcqs": 31,
+    "cognitive_levels": {
+     "recall": 16,
+     "application": 8,
+     "analysis": 7
+    },
+    "difficulty": {
+     "Easy": 9,
+     "Medium": 15,
+     "Hard": 7
+    },
+    "answer_keys": {
+     "B": 8,
+     "D": 7,
+     "A": 8,
+     "C": 8
+    }
+   },
+   {
+    "lesson_id": "L02",
+    "official_unit": 2,
+    "live_unit_id": 4386,
+    "mcqs": 33,
+    "cognitive_levels": {
+     "recall": 15,
+     "application": 14,
+     "analysis": 4
+    },
+    "difficulty": {
+     "Easy": 10,
+     "Medium": 17,
+     "Hard": 6
+    },
+    "answer_keys": {
+     "C": 8,
+     "A": 9,
+     "D": 7,
+     "B": 9
+    }
+   },
+   {
+    "lesson_id": "L03",
+    "official_unit": 3,
+    "live_unit_id": 4543,
+    "mcqs": 32,
+    "cognitive_levels": {
+     "recall": 15,
+     "application": 11,
+     "analysis": 6
+    },
+    "difficulty": {
+     "Easy": 9,
+     "Medium": 17,
+     "Hard": 6
+    },
+    "answer_keys": {
+     "B": 8,
+     "D": 8,
+     "A": 8,
+     "C": 8
+    }
+   },
+   {
+    "lesson_id": "L04",
+    "official_unit": 4,
+    "live_unit_id": 4387,
+    "mcqs": 33,
+    "cognitive_levels": {
+     "recall": 11,
+     "application": 16,
+     "analysis": 6
+    },
+    "difficulty": {
+     "Easy": 9,
+     "Medium": 17,
+     "Hard": 7
+    },
+    "answer_keys": {
+     "B": 6,
+     "D": 8,
+     "A": 9,
+     "C": 10
+    }
+   },
+   {
+    "lesson_id": "L05",
+    "official_unit": 5,
+    "live_unit_id": null,
+    "mcqs": 34,
+    "cognitive_levels": {
+     "recall": 11,
+     "application": 18,
+     "analysis": 5
+    },
+    "difficulty": {
+     "Easy": 11,
+     "Medium": 16,
+     "Hard": 7
+    },
+    "answer_keys": {
+     "B": 8,
+     "C": 9,
+     "A": 8,
+     "D": 9
+    }
+   },
+   {
+    "lesson_id": "L06",
+    "official_unit": 6,
+    "live_unit_id": null,
+    "mcqs": 31,
+    "cognitive_levels": {
+     "recall": 12,
+     "application": 14,
+     "analysis": 5
+    },
+    "difficulty": {
+     "Easy": 9,
+     "Medium": 18,
+     "Hard": 4
+    },
+    "answer_keys": {
+     "B": 5,
+     "D": 9,
+     "C": 9,
+     "A": 8
+    }
+   },
+   {
+    "lesson_id": "L07",
+    "official_unit": 7,
+    "live_unit_id": 4543,
+    "mcqs": 32,
+    "cognitive_levels": {
+     "recall": 12,
+     "application": 13,
+     "analysis": 7
+    },
+    "difficulty": {
+     "Easy": 8,
+     "Medium": 18,
+     "Hard": 6
+    },
+    "answer_keys": {
+     "A": 8,
+     "C": 9,
+     "D": 9,
+     "B": 6
+    }
+   },
+   {
+    "lesson_id": "L08",
+    "official_unit": 8,
+    "live_unit_id": null,
+    "mcqs": 32,
+    "cognitive_levels": {
+     "recall": 11,
+     "application": 14,
+     "analysis": 7
+    },
+    "difficulty": {
+     "Easy": 10,
+     "Medium": 15,
+     "Hard": 7
+    },
+    "answer_keys": {
+     "C": 8,
+     "A": 8,
+     "D": 7,
+     "B": 9
+    }
+   },
+   {
+    "lesson_id": "L09",
+    "official_unit": 9,
+    "live_unit_id": null,
+    "mcqs": 34,
+    "cognitive_levels": {
+     "recall": 12,
+     "application": 15,
+     "analysis": 7
+    },
+    "difficulty": {
+     "Easy": 10,
+     "Medium": 19,
+     "Hard": 5
+    },
+    "answer_keys": {
+     "B": 9,
+     "D": 8,
+     "A": 8,
+     "C": 9
+    }
+   },
+   {
+    "lesson_id": "L10",
+    "official_unit": 10,
+    "live_unit_id": null,
+    "mcqs": 34,
+    "cognitive_levels": {
+     "recall": 15,
+     "application": 16,
+     "analysis": 3
+    },
+    "difficulty": {
+     "Easy": 10,
+     "Medium": 17,
+     "Hard": 7
+    },
+    "answer_keys": {
+     "B": 8,
+     "D": 9,
+     "A": 8,
+     "C": 9
+    }
+   },
+   {
+    "lesson_id": "L11",
+    "official_unit": 11,
+    "live_unit_id": null,
+    "mcqs": 33,
+    "cognitive_levels": {
+     "recall": 12,
+     "application": 15,
+     "analysis": 6
+    },
+    "difficulty": {
+     "Easy": 11,
+     "Medium": 15,
+     "Hard": 7
+    },
+    "answer_keys": {
+     "B": 9,
+     "D": 7,
+     "A": 9,
+     "C": 8
+    }
+   }
+  ],
+  "cognitive_levels": {
+   "recall": 142,
+   "application": 154,
+   "analysis": 63
+  },
+  "official_units_covered": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "official_units_missing": []
+ },
+ "subject_id": 1
+}

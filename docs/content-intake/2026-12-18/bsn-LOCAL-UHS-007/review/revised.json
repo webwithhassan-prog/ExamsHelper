@@ -1,0 +1,111 @@
+[
+ {
+  "id": "FON1-U01-Q006",
+  "unit": 1,
+  "reason": "Options B and D were the same distractor (care restricted to one group). Replaced D with a distinct misconception.",
+  "fields": [
+   "option_explanations.D",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q007",
+  "unit": 1,
+  "reason": "Item rests on the general ethic of compassionate, non-discriminatory care, not a specific quotation. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q014",
+  "unit": 1,
+  "reason": "Post-Reformation decline ('dark period') is standard fundamentals-text history. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q015",
+  "unit": 1,
+  "reason": "Nightingale's training at Kaiserswerth is well established. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q021",
+  "unit": 1,
+  "reason": "Nightingale, Henderson, ANA 1980 and Orem attributions are standard. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q034",
+  "unit": 1,
+  "reason": "Lillian Wald and Henry Street Settlement are standard nursing history. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q019",
+  "unit": 2,
+  "reason": "Worker key and explanations were misaligned (key pointed to Operating theatre nursing, explanations shifted by one option). Corrected key to C and rewrote each option explanation.",
+  "fields": [
+   "correct_option",
+   "option_explanations.A",
+   "option_explanations.B",
+   "option_explanations.C",
+   "option_explanations.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q014",
+  "unit": 3,
+  "reason": "Person-environment-health-nursing metaparadigm is standard textbook content; item does not claim a UHS framework. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q024",
+  "unit": 3,
+  "reason": "Four-phase process later expanded to five with nursing diagnosis is the standard fundamentals-text account. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q025",
+  "unit": 3,
+  "reason": "Nursing process as an adaptation of problem-solving is standard. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q031",
+  "unit": 3,
+  "reason": "Selye's general adaptation syndrome is standard fundamentals content on stress and adaptation. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q020",
+  "unit": 6,
+  "reason": "Ring/donut devices not recommended is the established position in current pressure-injury prevention guidance; verify_fact flag resolved by advisor, educator still reviews.",
+  "fields": [
+   "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q011",
+  "unit": 7,
+  "reason": "R = Rescue is the usual teaching form and the stem already states local policy governs. Flag resolved by advisor.",
+  "fields": [
+   "review_flags"
+  ]
+ }
+]

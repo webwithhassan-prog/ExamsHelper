@@ -1,0 +1,908 @@
+{
+ "format": "bsn-unit-draft-v1",
+ "course_code": "LOCAL-UHS-007",
+ "official_unit": {
+  "sequence": 11,
+  "title": "Process of Hospitalization"
+ },
+ "references": [
+  {
+   "id": "S3",
+   "title": "UHS Nursing Curriculum 2025 (COMPASS) — Fundamental of Nursing I",
+   "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+   "locator": "PDF pp. 72–74"
+  },
+  {
+   "id": "T1",
+   "title": "Kozier & Erb's Fundamentals of Nursing, 11th ed. (Berman, Snyder & Frandsen, 2020)",
+   "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+   "locator": "Recommended reading, PDF p. 74 (textbook not opened by the drafter)"
+  }
+ ],
+ "items": [
+  {
+   "id": "FON1-U11-Q001",
+   "topic": "Definitions of admission, transfer and discharge",
+   "objective": "Define admission",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which statement best defines admission to a hospital?",
+   "options": {
+    "A": "The formal ending of hospital care when the patient leaves for home",
+    "B": "The formal acceptance of a patient into the hospital or ward for care and treatment",
+    "C": "The movement of a patient from one ward or unit to another unit",
+    "D": "A change of the treating doctor without any change of bed or ward"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Describes discharge, not admission.",
+    "B": "Correct. Admission is the formal process of accepting a patient for care, usually with registration, a bed and an initial nursing assessment.",
+    "C": "Incorrect. Describes transfer, not admission.",
+    "D": "Incorrect. A change of doctor alone is neither admission nor transfer; the patient stays in the same bed."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q002",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "State why an identification band is used",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Why is an identification band placed on a patient at admission?",
+   "options": {
+    "A": "To show ward staff whether the patient's treatment costs are paid",
+    "B": "To let staff confirm the patient's identity before care, medicines and procedures",
+    "C": "To list the doctor's daily orders for that patient",
+    "D": "To help visitors locate the correct bed without asking staff"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Billing status has no role in safe identification.",
+    "B": "Correct. Correct patient identification prevents wrong-patient errors; the band is checked against the record before medicines, samples and procedures.",
+    "C": "Incorrect. Orders are written in the treatment chart, not on the band.",
+    "D": "Incorrect. Locating beds is not its purpose and visitor use could breach confidentiality."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q003",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "Choose appropriate orientation content",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "Mr Aslam, 58, has just reached the medical ward from the emergency department and is stable. Which information should the nurse include when orienting him to the unit?",
+   "options": {
+    "A": "The risks and expected outcome of the procedure planned for him",
+    "B": "The diagnoses of other patients in the room so he knows his neighbours",
+    "C": "The date by which the ward expects to discharge him",
+    "D": "The location of the call bell, toilet and bed controls, along with ward routines and visiting times"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Procedure risks are explained by the doctor who obtains consent.",
+    "B": "Incorrect. Sharing other patients' diagnoses breaches confidentiality.",
+    "C": "Incorrect. A firm discharge date is a medical decision and is not part of orientation.",
+    "D": "Correct. Orientation helps the patient feel safe and use the environment independently: call bell, bathroom, bed controls, meal times, visiting rules and who to ask for help."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q004",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "Explain the purpose of admission baseline assessment",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "Mrs Nasreen, 45, is admitted with abdominal pain. The nurse records her vital signs, weight and nursing history on arrival. What is the main purpose of this baseline assessment?",
+   "options": {
+    "A": "It replaces the doctor's examination and confirms the diagnosis",
+    "B": "It gives reference data so that later changes in her condition can be recognised",
+    "C": "It is needed mainly so the accounts office can finalise the bill",
+    "D": "It is required only for patients who appear critically ill"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Nursing assessment does not diagnose or replace medical examination.",
+    "B": "Correct. Admission findings become the baseline against which trends are compared and from which the care plan begins.",
+    "C": "Incorrect. Assessment guides care, not billing.",
+    "D": "Incorrect. All admitted patients need a baseline, not only the critically ill."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q005",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "Document and communicate allergies on admission",
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "stem": "During admission, a young man says he developed a rash after taking a certain antibiotic last year. What is the most appropriate nursing action?",
+   "options": {
+    "A": "Record the allergy and reaction in the chart, follow policy for an allergy alert, and inform the doctor",
+    "B": "Make a note only if the doctor asks about allergies later",
+    "C": "Tell him to refuse that medicine if a nurse offers it",
+    "D": "Mention it to the next shift verbally and leave the chart unchanged"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Allergies must be documented and visibly flagged per hospital policy and reported to the prescriber so the drug is not ordered or given.",
+    "B": "Incorrect. Waiting to be asked risks the allergen being prescribed before the information is recorded.",
+    "C": "Incorrect. Safety cannot depend on the patient alone; the system must carry the alert.",
+    "D": "Incorrect. Verbal-only messages are lost at handover; written documentation is required."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q006",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "Handle patient valuables on admission",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A patient arrives on the ward wearing gold earrings and carrying cash. No relative is present and she is drowsy. What should the nurse do?",
+   "options": {
+    "A": "Leave them unrecorded in the bedside locker, since relatives will collect them later",
+    "B": "Give them to the first visitor who comes to the ward",
+    "C": "Ask a ward attendant to keep them safely until discharge",
+    "D": "List the items with a second staff member and store them securely as the hospital policy directs"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Unrecorded items cannot be accounted for if lost.",
+    "B": "Incorrect. Giving valuables to an unverified visitor is unsafe; release needs the patient's permission or policy.",
+    "C": "Incorrect. Informal custody by one person without a record is not an accountable system.",
+    "D": "Correct. Valuables are itemised, witnessed, stored per policy and documented, which protects the patient and the staff from loss and disputes."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q007",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "Verify consent before a procedure",
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "stem": "A patient has a signed consent form for an operation. When the nurse prepares him for transfer to theatre, he says, \"I do not really know what they will do.\" What is the best action?",
+   "options": {
+    "A": "Reassure him and proceed with the transfer, since the form is already signed",
+    "B": "Explain the surgical steps and risks to him personally before the transfer",
+    "C": "Hold the transfer and tell the doctor that he needs a further explanation",
+    "D": "Ask his brother to confirm the consent on his behalf before the transfer"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. A signed form without understanding is not informed consent.",
+    "B": "Incorrect. Explaining surgical risks is the doctor's role, not the nurse's.",
+    "C": "Correct. Consent must be informed. A signature does not prove understanding; the nurse protects the patient's right by escalating so the doctor can explain again.",
+    "D": "Incorrect. A competent adult decides for himself; relatives cannot replace his understanding."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q008",
+   "topic": "Admission procedures and nursing responsibilities",
+   "objective": "Orient a patient with a language barrier",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A Pashto-speaking patient with little schooling is admitted; the admission forms and ward rules are in English and Urdu. What is the best way to orient him?",
+   "options": {
+    "A": "Give him the printed ward rules and ask him to read them carefully on his own",
+    "B": "Delay orientation until the patient has settled in and asked about it himself",
+    "C": "Orient only his attendant and skip any direct discussion with the patient",
+    "D": "Use a Pashto-speaking staff member or relative to explain, then ask him to repeat key points"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Printed material fails for a patient who cannot read the language.",
+    "B": "Incorrect. Orientation is needed at the start for safety and comfort.",
+    "C": "Incorrect. The patient is the person receiving care and should be addressed, with family included.",
+    "D": "Correct. Orientation works only if the patient understands it. Interpreting and asking for a repeat-back confirms understanding."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q009",
+   "topic": "Definitions of admission, transfer and discharge",
+   "objective": "Define transfer",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which statement best defines transfer of a patient?",
+   "options": {
+    "A": "Moving a patient from one unit, ward or facility to another to continue care",
+    "B": "Formally ending hospital care so the patient goes home",
+    "C": "Registering a new patient and allotting a bed",
+    "D": "A change in the treating doctor with no change of ward"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Transfer means a change of care location within or between facilities, with handover so care continues safely.",
+    "B": "Incorrect. Describes discharge.",
+    "C": "Incorrect. Describes admission.",
+    "D": "Incorrect. A doctor change alone does not move the patient to another unit."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q010",
+   "topic": "Transfer procedures and nursing responsibilities",
+   "objective": "Identify the structure of a handover",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which framework is commonly used to structure a clear nurse-to-nurse handover?",
+   "options": {
+    "A": "Name, bed, diagnosis and diet only",
+    "B": "Situation, background, assessment and recommendation",
+    "C": "Admission date, billing code, ward number and discharge date",
+    "D": "History, examination, diagnosis and prescription"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. These items alone omit condition and pending needs.",
+    "B": "Correct. SBAR organises handover into current situation, relevant background, the nurse's assessment and what is needed next.",
+    "C": "Incorrect. Administrative data do not convey clinical status.",
+    "D": "Incorrect. This resembles a doctor's case note, not a nursing handover structure."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q011",
+   "topic": "Transfer procedures and nursing responsibilities",
+   "objective": "Apply closed-loop communication during handover",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A sending nurse says, \"Fever overnight, penicillin allergy, drip due at six.\" Which response by the receiving nurse shows closed-loop communication?",
+   "options": {
+    "A": "She repeats the key points back and asks the sender to confirm they are correct",
+    "B": "She nods and writes the details later from memory",
+    "C": "She assumes the chart already has everything and asks nothing",
+    "D": "She asks the patient's attendant to confirm the details instead"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Closed-loop communication means message, repeat-back and confirmation, which catches mistakes before they reach the patient.",
+    "B": "Incorrect. Unconfirmed notes from memory invite omission and error.",
+    "C": "Incorrect. Assuming the chart is complete skips verification of urgent items.",
+    "D": "Incorrect. The attendant cannot reliably confirm clinical details."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q012",
+   "topic": "Transfer procedures and nursing responsibilities",
+   "objective": "Select essential transfer documentation",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A nurse is documenting the transfer of a patient from the surgical ward to the high-dependency unit. Which entry set is most complete?",
+   "options": {
+    "A": "Only the new bed number and the name of the porter",
+    "B": "The patient's diet preferences and the visiting timetable",
+    "C": "Time of transfer, condition at transfer, who handed over and received, and belongings sent",
+    "D": "The name of the doctor who admitted the patient and the billing code"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. Bed number alone does not record condition or responsibility.",
+    "B": "Incorrect. Diet and visiting times are not transfer essentials.",
+    "C": "Correct. A transfer note records when, from and to whom, the patient's condition, the people involved and what accompanied the patient, giving a traceable record.",
+    "D": "Incorrect. Admission doctor and billing code do not document transfer safety."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q013",
+   "topic": "Transfer procedures and nursing responsibilities",
+   "objective": "List records that accompany a transferred patient",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which items should accompany a patient transferred to another ward?",
+   "options": {
+    "A": "Only the identification band and the bed tag",
+    "B": "Only the nursing student's personal learning notes",
+    "C": "The visitor list and the receipt for the bed charges",
+    "D": "The medical record, medicine chart, test reports and a belongings list"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. The band identifies but does not carry clinical information.",
+    "B": "Incorrect. Student notes are not part of the legal record.",
+    "C": "Incorrect. Visitor lists and receipts do not support clinical continuity.",
+    "D": "Correct. The receiving team needs the full clinical record, current medicines and reports, plus belongings, to continue care without gaps."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q014",
+   "topic": "Transfer procedures and nursing responsibilities",
+   "objective": "Prepare a referral transfer to a higher facility",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "At a district hospital, the doctor decides a patient needs referral to a tertiary hospital. Which nursing action best supports a safe transfer?",
+   "options": {
+    "A": "Confirm the receiving hospital has accepted, send a written summary with records, and send a trained escort",
+    "B": "Give the relatives a spoken message to pass on to the receiving doctor",
+    "C": "Send the patient with the driver and phone the hospital afterwards",
+    "D": "Wait until the family finds a vehicle before preparing any records"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Safe interfacility transfer needs acceptance by the receiving unit, written information and a suitable escort so the patient is monitored en route.",
+    "B": "Incorrect. Verbal relay through relatives is unreliable and incomplete.",
+    "C": "Incorrect. Calling afterwards leaves the receiving unit unprepared.",
+    "D": "Incorrect. Records and preparation should not wait on transport arrangements."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q015",
+   "topic": "Transfer procedures and nursing responsibilities",
+   "objective": "Explain why the receiving unit is told before transfer",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Why should the nurse inform the receiving unit before a patient is moved?",
+   "options": {
+    "A": "So the bed, equipment and staff are ready when the patient arrives",
+    "B": "So that the transfer need not be documented",
+    "C": "So the family can be asked to settle the ward charges",
+    "D": "So the receiving ward can obtain the patient's consent for admission"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Prior notice allows preparation of a bed, monitoring and staff, avoiding delays and unsafe waiting.",
+    "B": "Incorrect. Documentation is always required.",
+    "C": "Incorrect. Finance is unrelated to clinical preparation.",
+    "D": "Incorrect. Consent for treatment is not obtained by the receiving ward as a result of notice."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q016",
+   "topic": "Definitions of admission, transfer and discharge",
+   "objective": "Define discharge",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which statement best defines discharge from hospital?",
+   "options": {
+    "A": "Accepting a patient for care and giving him a bed",
+    "B": "Moving a patient from the ward to the intensive care unit",
+    "C": "The formal end of hospital care when the patient leaves for home or another care setting",
+    "D": "Stopping all treatment even when the patient is still unstable"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. Describes admission.",
+    "B": "Incorrect. Describes transfer.",
+    "C": "Correct. Discharge ends the hospital episode, with planning so care continues at home or elsewhere.",
+    "D": "Incorrect. Care is not stopped regardless of condition; discharge is planned and ordered."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q017",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Identify when discharge planning starts",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "When should discharge planning begin?",
+   "options": {
+    "A": "At admission, when needs after leaving hospital are first considered",
+    "B": "On the morning the patient is due to go home from the ward",
+    "C": "When the doctor writes the final discharge order in the file",
+    "D": "After the final investigation report has been received"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Early planning leaves time to assess needs, teach and arrange resources.",
+    "B": "Incorrect. Starting on the day leaves no time to teach or arrange support.",
+    "C": "Incorrect. The order marks the end of planning, not the start.",
+    "D": "Incorrect. Planning cannot wait on one report; it develops throughout the stay."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q018",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Select an effective teaching approach before discharge",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "Mr Tariq, newly diagnosed with diabetes, will go home tomorrow. Which approach best prepares him for checking his blood glucose?",
+   "options": {
+    "A": "Give a leaflet and ask whether he has questions",
+    "B": "Demonstrate the steps, then ask him and his wife to show them back to the nurse",
+    "C": "Explain it briefly at the door while he is leaving",
+    "D": "Teach his son and leave the patient out of the session"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. A leaflet alone does not confirm that he can perform the skill.",
+    "B": "Correct. Return demonstration confirms skill and gives the chance to correct errors before discharge.",
+    "C": "Incorrect. Teaching at the door is rushed and ineffective.",
+    "D": "Incorrect. The patient is the primary learner and should be included with the caregiver."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q019",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Review the medicines list with the patient at discharge",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A nurse is preparing a woman for discharge with four medicines. What is the best way to handle the medicines list?",
+   "options": {
+    "A": "Hand her the list and tell her the doctor has prescribed everything",
+    "B": "Tell her the pharmacy will explain everything at collection",
+    "C": "Go through each medicine's name, purpose and timing, give a written list, and check her understanding",
+    "D": "Explain only the most expensive medicines"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. A list without teaching does not ensure safe use.",
+    "B": "Incorrect. Relying on another department leaves the nurse's teaching duty incomplete.",
+    "C": "Correct. A clear written list with teaching about name, purpose, timing and effects reduces errors after discharge.",
+    "D": "Incorrect. All medicines need teaching, not only costly ones."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q020",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "State follow-up information given at discharge",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which information about follow-up should be included in the discharge instructions?",
+   "options": {
+    "A": "Only the name of the ward where the patient stayed during treatment",
+    "B": "Only the hospital's visiting hours for relatives and visitors",
+    "C": "Only the list of staff who were on duty on the day of discharge",
+    "D": "The date, place and purpose of the next visit, and warning signs for earlier return"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Ward name does not guide follow-up.",
+    "B": "Incorrect. Visiting hours concern inpatients and not post-discharge care.",
+    "C": "Incorrect. Staff rosters do not help the patient's continued recovery.",
+    "D": "Correct. Patients need to know when and where to return and which warning signs mean they should not wait."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q021",
+   "topic": "Discharge procedures and nursing responsibilities",
+   "objective": "Respond to a request to leave against medical advice",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "A patient who is still receiving intravenous treatment tells the nurse he wants to go home immediately. What is the nurse's best first response?",
+   "options": {
+    "A": "Tell his relatives to sign and let him leave without informing the doctor",
+    "B": "Lock the ward door so he cannot leave",
+    "C": "Listen to his reasons, inform the doctor and nurse in charge promptly, and follow hospital policy on documentation",
+    "D": "Hold his belongings until he agrees to stay"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. Skipping the doctor removes the chance to explain risks and violates policy.",
+    "B": "Incorrect. Physically preventing departure is not an acceptable nursing action.",
+    "C": "Correct. A competent patient may decide to leave, but the team must be informed so risks are explained and the hospital's procedure and records are followed.",
+    "D": "Incorrect. Withholding belongings is coercive and not a policy-based response."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q022",
+   "topic": "Discharge procedures and nursing responsibilities",
+   "objective": "Return valuables at discharge",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "On the day of discharge, a patient asks for the jewellery stored at admission. What should the nurse do?",
+   "options": {
+    "A": "Hand over the packet without opening or checking it",
+    "B": "Give it to the nearest relative without telling the patient",
+    "C": "Tell the patient to collect it later from the ward attendant",
+    "D": "Check the items against the admission list and have the patient confirm and sign for them"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Unchecked release cannot show nothing is missing.",
+    "B": "Incorrect. Release should be to the patient or person he authorises.",
+    "C": "Incorrect. Delaying return and informal custody invite loss.",
+    "D": "Correct. Matching the admission list and obtaining acknowledgement completes the record and protects both patient and hospital."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q023",
+   "topic": "Discharge procedures and nursing responsibilities",
+   "objective": "Link discharge to community follow-up",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A woman from a remote village is being discharged after surgery. Which action best supports continuity of care at home?",
+   "options": {
+    "A": "Give a written summary and link her with the nearest BHU or LHW for follow-up",
+    "B": "Advise her to phone the hospital herself if anything happens at home",
+    "C": "Tell her relatives that no further care will be needed after the surgery",
+    "D": "Ask her to find a local pharmacist for any questions that arise later"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Continuity means handing over information to the local level of care that can see her soon after discharge.",
+    "B": "Incorrect. Relying on a call alone is weak for a distant patient without a plan.",
+    "C": "Incorrect. Surgical recovery usually needs follow-up.",
+    "D": "Incorrect. A pharmacist cannot replace planned clinical follow-up."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q024",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Explain why the family is included in discharge preparation",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Why is the family included when preparing a patient for discharge?",
+   "options": {
+    "A": "They are responsible for the hospital bill after discharge",
+    "B": "The patient is not permitted to receive instructions",
+    "C": "They take over the hospital's legal duty of care",
+    "D": "They often give care at home and need the knowledge and skills to do it safely"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Billing is not the reason for teaching.",
+    "B": "Incorrect. The patient is taught as well; the family supplements.",
+    "C": "Incorrect. The family does not assume the hospital's professional duty.",
+    "D": "Correct. Family caregivers need teaching so care continues safely at home."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q025",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Respond to a gap in caregiver teaching",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "On the morning of discharge, a nurse finds that the patient's wife, who will change his dressing at home, has never been shown how. Discharge is planned for noon. What is the best action?",
+   "options": {
+    "A": "Give her the supplies and let her learn from people in the community",
+    "B": "Proceed with discharge at noon and ask a neighbour to guide her",
+    "C": "Tell the nurse in charge and doctor, and arrange teaching with return demonstration before leaving",
+    "D": "Leave the dressing care until the hospital visit at the next follow-up"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. Supplies alone do not make her competent.",
+    "B": "Incorrect. A neighbour is not a trained source.",
+    "C": "Correct. Discharge teaching should be completed before leaving, and the nurse escalates so the schedule allows safe preparation.",
+    "D": "Incorrect. Postponing wound care until follow-up risks infection and poor healing."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q026",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Prepare a large family group for caregiving",
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "stem": "Many relatives stay at the bedside of an elderly patient. For discharge preparation, which approach is most effective?",
+   "options": {
+    "A": "Teach all the relatives together during the busiest visiting hours of the day",
+    "B": "Identify the main caregiver, teach that person at the bedside, and explain visiting rules kindly",
+    "C": "Ask all relatives to leave the ward and stay away until discharge",
+    "D": "Tell the family to decide among themselves who learns, without the nurse's help"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Crowded visiting time reduces attention and privacy.",
+    "B": "Correct. Family-centred care respects family involvement while focusing teaching on those who will actually deliver care.",
+    "C": "Incorrect. Excluding the family harms support and ignores their role.",
+    "D": "Incorrect. The nurse should guide who is taught and ensure competence."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q027",
+   "topic": "Preparing patient and family for discharge",
+   "objective": "Assess family readiness for home care",
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "stem": "Which assessment helps the nurse prepare a family for discharge?",
+   "options": {
+    "A": "The number of relatives who visit the patient each day in the ward",
+    "B": "Their willingness and ability to give care, home facilities and available support",
+    "C": "Their opinion of the hospital's doctors and nursing staff",
+    "D": "Whether the family holds any health insurance cover"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Visitor numbers do not show ability to care.",
+    "B": "Correct. Readiness depends on knowledge, skills, resources and home conditions needed for continuing care.",
+    "C": "Incorrect. Opinions of staff do not predict care capacity.",
+    "D": "Incorrect. Insurance may matter for cost but does not show care ability."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q028",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Identify a common emotional reaction to admission",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which reaction is common and expected when an adult is admitted to hospital?",
+   "options": {
+    "A": "Complete calm because nothing in the hospital is unfamiliar to him",
+    "B": "Immediate adaptation to all ward routines without any difficulty",
+    "C": "Anxiety and fear from illness, strange surroundings and uncertainty",
+    "D": "Disinterest in his own illness and in the treatment plan"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. Most patients find the setting unfamiliar and stressful.",
+    "B": "Incorrect. Adaptation takes time and support.",
+    "C": "Correct. Illness, strangers, procedures and uncertainty make anxiety a normal response that nurses should recognise and support.",
+    "D": "Incorrect. Many patients are very concerned about their illness."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q029",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Respond to loss of control and privacy",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A patient is irritable and refuses to wear a hospital gown, saying, \"I do not even decide what to wear.\" Which nurse response is best?",
+   "options": {
+    "A": "Tell him the rules apply to everyone without further discussion",
+    "B": "Record him as uncooperative and avoid him",
+    "C": "Acknowledge his feelings, explain why it is needed, offer choices where possible and protect privacy",
+    "D": "Ask his relatives to persuade him by force"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect. Dismissing his concern increases frustration.",
+    "B": "Incorrect. Avoidance isolates him and labels normal distress.",
+    "C": "Correct. Loss of control and privacy is a normal reaction; respect, explanation and choice restore a sense of control.",
+    "D": "Incorrect. Force violates dignity and consent."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q030",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Recognise regression in a hospitalised child",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A 4-year-old girl who was toilet-trained begins wetting the bed after admission. What is the most appropriate understanding?",
+   "options": {
+    "A": "It is deliberate disobedience that needs firm discipline from the staff",
+    "B": "It shows that the parents neglected her toilet training at home",
+    "C": "It is a permanent loss of skills that will not return after discharge",
+    "D": "It is a common regression due to stress, so reassure the family and avoid scolding"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect. Punishing worsens distress.",
+    "B": "Incorrect. Regression is not evidence of neglect.",
+    "C": "Incorrect. Skills usually return as the child recovers.",
+    "D": "Correct. Young children may revert to earlier behaviour under stress; supportive care and reassurance help."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q031",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Support a child with separation anxiety",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A 2-year-old cries and clings when her mother prepares to leave the ward. What is the best nursing approach?",
+   "options": {
+    "A": "Encourage the mother to stay or visit often and tell the child honestly when she will return",
+    "B": "Advise the mother to slip away while the child is distracted",
+    "C": "Ignore the crying so the child learns to cope",
+    "D": "Move the child to a quiet room away from other children"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Honest explanation and parental presence reduce separation anxiety and preserve trust.",
+    "B": "Incorrect. Slipping away breaks trust and increases fear.",
+    "C": "Incorrect. Ignoring distress adds to anxiety.",
+    "D": "Incorrect. Isolation increases insecurity."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q032",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Apply culturally sensitive family-centred care",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "A woman in a Pakistani hospital asks for a female nurse for a procedure and wants her mother to stay with her. What is the most appropriate response?",
+   "options": {
+    "A": "Insist on the same arrangement for everyone regardless of preference",
+    "B": "Respect her modesty, arrange female staff where possible, and include her mother within ward policy",
+    "C": "Tell her hospitals cannot consider such preferences",
+    "D": "Allow the family to decide all of her care"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Ignoring culture and preference undermines trust.",
+    "B": "Correct. Respecting privacy, gender preferences and family presence supports dignity and cooperation without compromising safety.",
+    "C": "Incorrect. Reasonable requests should be considered.",
+    "D": "Incorrect. The patient's own wishes should guide decisions with family support."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q033",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Respond when family withholds information from an elderly patient",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "The son of an elderly patient asks the staff not to tell his father the diagnosis. What is the best nursing action?",
+   "options": {
+    "A": "Follow the son's request and withhold all information from the patient",
+    "B": "Ask the doctor and nurse in charge to discuss with both what the patient wants to know",
+    "C": "Tell the patient the full diagnosis yourself, against the son's wishes",
+    "D": "Give the patient a printed report to read without any discussion"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect. Withholding without checking the patient's wishes overrides his autonomy.",
+    "B": "Correct. Disclosure is led by the doctor and respects the patient's right to know and family involvement; the nurse escalates.",
+    "C": "Incorrect. Nurses should not disclose a diagnosis on their own initiative.",
+    "D": "Incorrect. A report without explanation can cause distress."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U11-Q034",
+   "topic": "Normal reactions to hospitalisation",
+   "objective": "Recognise stress from role change and finances",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A hospitalised father tells the nurse he worries about who will earn for his family while he is ill. What is the best response?",
+   "options": {
+    "A": "Listen, acknowledge his concern, then inform the nurse in charge about support",
+    "B": "Tell him not to worry because everything will certainly be fine",
+    "C": "Change the subject to his diet and the next meal",
+    "D": "Advise him to leave early and return to work"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct. Worry over role and income is a normal reaction; listening and referral address the concern.",
+    "B": "Incorrect. False reassurance dismisses his concern.",
+    "C": "Incorrect. Avoiding the topic ignores his needs.",
+    "D": "Incorrect. Advising him to leave is unsafe and outside nursing scope."
+   },
+   "reference_ids": [
+    "S3",
+    "T1"
+   ],
+   "review_flags": []
+  }
+ ]
+}

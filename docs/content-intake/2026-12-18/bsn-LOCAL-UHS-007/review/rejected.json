@@ -1,0 +1,92 @@
+[
+ {
+  "id": "FON1-U01-Q020",
+  "unit": 1,
+  "reason": "Same answer and concept as Q019 (hakims gave care in the Mughal period).",
+  "stem": "A history assignment asks whom a household in the Mughal period would most likely have called when a family member fell ill. Which answer is most appropriate?"
+ },
+ {
+  "id": "FON1-U01-Q025",
+  "unit": 1,
+  "reason": "Duplicates Unit III Q011 (WHO definition of health). The printed Unit I topic is the WHO definition of nursing; brief wording ('WHO definition') caused the drift.",
+  "stem": "Which statement matches the World Health Organization definition of health?"
+ },
+ {
+  "id": "FON1-U01-Q026",
+  "unit": 1,
+  "reason": "Near-identical scenario to Unit III Q013 (anxious, isolated man judged by the WHO health definition).",
+  "stem": "At a Basic Health Unit, a nurse meets a man who has no disease but is anxious and socially isolated. According to the WHO definition, how should she view his health?"
+ },
+ {
+  "id": "FON1-U02-Q020",
+  "unit": 2,
+  "reason": "Third item using the same four career-role options as Q016 and Q017; tests the same definitional knowledge.",
+  "stem": "Which description fits a nurse researcher rather than the other career roles?"
+ },
+ {
+  "id": "FON1-U03-Q033",
+  "unit": 3,
+  "reason": "Repeats the concept of Q031 (prolonged stress depletes adaptive reserves).",
+  "stem": "Why can prolonged, unrelieved stress contribute to illness?"
+ },
+ {
+  "id": "FON1-U03-Q034",
+  "unit": 3,
+  "reason": "Distractors (blood group, eye colour, birth height) are implausible; key is guessable.",
+  "stem": "Which of the following is kept within a narrow range by homeostatic mechanisms?"
+ },
+ {
+  "id": "FON1-U04-Q009",
+  "unit": 4,
+  "reason": "Tests the same fact as Q006 option B (written notes are verbal communication); duplicate concept.",
+  "stem": "Nursing notes written in a patient's health record are classified as:"
+ },
+ {
+  "id": "FON1-U06-Q003",
+  "unit": 6,
+  "reason": "Distractors (blood group, time of day, soap) are implausible; key is guessable. Concept covered by Q002 and Q004.",
+  "stem": "Two factors mainly determine whether pressure will damage tissue. Which pair is correct?"
+ },
+ {
+  "id": "FON1-U06-Q005",
+  "unit": 6,
+  "reason": "Same concept and same key as Q029 (lift on draw/slide sheet rather than drag).",
+  "stem": "A student nurse finds that a weak patient has a reddened, scraped area on the elbows after being pulled up the bed on the sheet. Which handling technique would best prevent this friction injury in future?"
+ },
+ {
+  "id": "FON1-U06-Q013",
+  "unit": 6,
+  "reason": "Weak distractors (exercise tolerance, sunlight); moisture concept already tested by Q006 and Q027.",
+  "stem": "A bedridden patient has frequent loose stools and is often wet. Which risk factor for skin breakdown does this most directly represent?"
+ },
+ {
+  "id": "FON1-U07-Q002",
+  "unit": 7,
+  "reason": "Duplicates Unit III Q001 (physiological needs form Maslow's base below safety).",
+  "stem": "According to Maslow's hierarchy, safety and security needs become the main concern after which group of needs is reasonably met?"
+ },
+ {
+  "id": "FON1-U07-Q024",
+  "unit": 7,
+  "reason": "Same concept as Q019 (lowest bed position with brakes locked for a patient at fall risk).",
+  "stem": "Which bed arrangement is generally safest for a patient at risk of falling when the nurse is not at the bedside?"
+ },
+ {
+  "id": "FON1-U08-Q012",
+  "unit": 8,
+  "reason": "Same scenario and answer as Unit IV Q016 (Pashto-speaking patient: use an interpreter and confirm understanding).",
+  "stem": "On a district hospital ward, a 60-year-old Pashto-speaking woman understands little Urdu. A Pashto-speaking nurse is on duty. What is the best way to teach her?"
+ },
+ {
+  "id": "FON1-U08-Q013",
+  "unit": 8,
+  "reason": "Same scenario and answer as Unit III Q002 (severe pain blocks planned teaching: relieve pain first, teach later).",
+  "stem": "Two hours after surgery, a patient is grimacing and rates his pain 8 out of 10. The nurse planned to teach deep breathing. What is the best action?"
+ },
+ {
+  "id": "FON1-U11-Q008",
+  "unit": 11,
+  "reason": "Third version of the same scenario (Pashto-speaking patient: interpreter plus repeat-back); already covered by Unit IV Q016.",
+  "stem": "A Pashto-speaking patient with little schooling is admitted; the admission forms and ward rules are in English and Urdu. What is the best way to orient him?"
+ }
+]

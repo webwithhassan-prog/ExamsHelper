@@ -1,0 +1,1011 @@
+{
+ "schema_version": "prepvault-content-v1",
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-007",
+ "lesson_id": "L03",
+ "unit_number": 3,
+ "title": "Unit III: Goals of nursing and related concepts",
+ "official_unit": {
+  "sequence": 3,
+  "printed_label": "Unit III",
+  "title": "Goals of nursing and related concepts",
+  "page": 72
+ },
+ "live_unit_id": 4543,
+ "live_unit_fit": "partial",
+ "outcome_ids": [
+  "O03"
+ ],
+ "prerequisites": [],
+ "objectives": [
+  "Apply need priorities when a patient is not ready to learn.",
+  "Apply the WHO definition to a patient scenario.",
+  "Classify a nursing activity as independent practice.",
+  "Classify a type of adaptation.",
+  "Define a basic human need.",
+  "Define adaptation.",
+  "Define homeostasis.",
+  "Define self-actualization.",
+  "Describe what the WHO is.",
+  "Explain the shift from task-oriented care to the nursing process.",
+  "Explain why care differs between patients with the same medical diagnosis.",
+  "Identify the characteristics of the nursing process."
+ ],
+ "notes_markdown": "# Unit III: Goals of nursing and related concepts\n\nReview-only MCQ bank for COMPASS 2025 Fundamental of Nursing I Unit III (PDF p. 72). Live app lesson 4543 (“Human needs and prioritizing safety”, partial fit) holds the teaching notes.",
+ "practice_markdown": "32 original practice MCQs awaiting nursing-educator review. Not past-paper questions.",
+ "cheat_sheet_markdown": "Printed topics covered: Basic human needs (Maslow); Basis of nursing practice; Conceptual framework of a generic BSN programme; Goal of the nursing process; Historical perspective of the nursing process; Homeostasis, adaptation and alterations in health; Nursing and nursing practice; World Health Organization (WHO) and definition of health",
+ "flashcards": [],
+ "exercises": [],
+ "mcqs": [
+  {
+   "id": "FON1-U03-Q001",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "According to Maslow's hierarchy of needs, which group of needs forms the base that must be reasonably met before a person can attend to safety and security?",
+   "option_a": "Esteem needs such as recognition and respect",
+   "option_b": "Physiological needs such as oxygen, food and water",
+   "option_c": "Love and belonging needs such as family ties",
+   "option_d": "Self-actualization needs such as personal growth",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Esteem sits near the top of the hierarchy and is pursued only after more basic needs are reasonably met.",
+    "B": "Physiological needs are required for survival and form the base of the hierarchy; they generally demand attention first.",
+    "C": "Belonging is a middle-level need that follows physiological and safety needs, so it is not the base.",
+    "D": "Self-actualization is the highest level and depends on all the lower levels being reasonably satisfied."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify the most basic level of Maslow's hierarchy of needs.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Physiological needs are required for survival and form the base of the hierarchy; they generally demand attention first. A (incorrect): Esteem sits near the top of the hierarchy and is pursued only after more basic needs are reasonably met. C (incorrect): Belonging is a middle-level need that follows physiological and safety needs, so it is not the base. D (incorrect): Self-actualization is the highest level and depends on all the lower levels being reasonably satisfied."
+  },
+  {
+   "id": "FON1-U03-Q002",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A student nurse is asked to give health education to a man on a medical ward. He is groaning with untreated pain and has not eaten since morning. He says he cannot concentrate. Which action reflects the best use of need priorities?",
+   "option_a": "Begin the teaching because the session is on the ward timetable",
+   "option_b": "Tell him that learning will make him feel more respected",
+   "option_c": "Ask his family to listen to the teaching in his place",
+   "option_d": "Report the pain to the nurse in charge, help with a meal, and teach later",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Unmet physiological needs such as pain and hunger reduce readiness to learn, so teaching now would be ineffective.",
+    "B": "This tries to use a higher-level esteem need while a basic physiological need is still unmet.",
+    "C": "Delegating teaching to relatives does not address the patient's own needs and may breach his right to information about his care.",
+    "D": "Pain and hunger are physiological needs that take priority. The student escalates the pain, supports eating, and reschedules the teaching."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply need priorities when a patient is not ready to learn.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Pain and hunger are physiological needs that take priority. The student escalates the pain, supports eating, and reschedules the teaching. A (incorrect): Unmet physiological needs such as pain and hunger reduce readiness to learn, so teaching now would be ineffective. B (incorrect): This tries to use a higher-level esteem need while a basic physiological need is still unmet. C (incorrect): Delegating teaching to relatives does not address the patient's own needs and may breach his right to information about his care."
+  },
+  {
+   "id": "FON1-U03-Q003",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A 70-year-old man in a district hospital is breathing comfortably, eating well and sleeping through the night. He tells the nurse he feels very low because none of his relatives has visited for four days. Which need is most directly unmet?",
+   "option_a": "Love and belonging",
+   "option_b": "Physiological",
+   "option_c": "Safety and security",
+   "option_d": "Self-actualization",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "His distress comes from loss of contact with family, which is a need for affection, connection and belonging.",
+    "B": "Breathing, eating and sleeping are all adequate, so physiological needs are being met.",
+    "C": "Nothing in the scenario suggests physical danger or fear of harm; his distress is about isolation.",
+    "D": "Self-actualization concerns fulfilling personal potential and is not the source of his present sadness."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise an unmet love and belonging need.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): His distress comes from loss of contact with family, which is a need for affection, connection and belonging. B (incorrect): Breathing, eating and sleeping are all adequate, so physiological needs are being met. C (incorrect): Nothing in the scenario suggests physical danger or fear of harm; his distress is about isolation. D (incorrect): Self-actualization concerns fulfilling personal potential and is not the source of his present sadness."
+  },
+  {
+   "id": "FON1-U03-Q004",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "On the surgical ward, a student nurse identifies four concerns for a post-operative patient: he wants to know the visiting hours, he is embarrassed about his scar, he asks for a chaplain visit, and his breathing has become fast and laboured. Which concern should be dealt with first, by alerting the nurse in charge immediately?",
+   "option_a": "Providing the visiting hours so he feels secure",
+   "option_b": "Giving reassurance about the scar to protect his self-esteem",
+   "option_c": "The laboured breathing, because oxygen is a life-sustaining need",
+   "option_d": "Arranging the chaplain visit to support his spiritual needs",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Information about visiting is a safety and belonging concern and can wait until his physiological status is addressed.",
+    "B": "Body image affects esteem, but it is not an immediate threat to life.",
+    "C": "Oxygenation is the most basic physiological need, and laboured breathing may signal deterioration, so it takes priority and is escalated.",
+    "D": "Spiritual support is important, but it is a higher-level need that is addressed after urgent physiological needs."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Prioritise among several needs using the hierarchy.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Oxygenation is the most basic physiological need, and laboured breathing may signal deterioration, so it takes priority and is escalated. A (incorrect): Information about visiting is a safety and belonging concern and can wait until his physiological status is addressed. B (incorrect): Body image affects esteem, but it is not an immediate threat to life. D (incorrect): Spiritual support is important, but it is a higher-level need that is addressed after urgent physiological needs."
+  },
+  {
+   "id": "FON1-U03-Q005",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A woman admitted to a hospital for the first time looks around anxiously and asks whether the staff will explain what is going to happen and whether the ward is safe for her. Which Maslow need level is she mainly expressing?",
+   "option_a": "Esteem, because she wants to be respected by staff",
+   "option_b": "Love and belonging, because she misses her family",
+   "option_c": "Physiological, because she is worried about her appetite",
+   "option_d": "Safety and security, because she needs predictability and protection",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "She is not asking for recognition or status; her questions are about protection and information.",
+    "B": "She does not mention separation from family, so belonging is not the central need.",
+    "C": "No physical need such as hunger or breathing is described in her questions.",
+    "D": "Wanting to know what to expect and whether the setting is safe reflects the need for safety and security."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise a safety and security need in a scenario.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Wanting to know what to expect and whether the setting is safe reflects the need for safety and security. A (incorrect): She is not asking for recognition or status; her questions are about protection and information. B (incorrect): She does not mention separation from family, so belonging is not the central need. C (incorrect): No physical need such as hunger or breathing is described in her questions."
+  },
+  {
+   "id": "FON1-U03-Q006",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which statement best describes the highest level of Maslow's hierarchy, self-actualization?",
+   "option_a": "Being free from physical discomfort and hunger",
+   "option_b": "Striving to realise one's full potential and personal growth",
+   "option_c": "Being accepted as a member of a family or group",
+   "option_d": "Gaining recognition and respect from other people",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "This describes physiological needs at the base of the hierarchy.",
+    "B": "Self-actualization is the drive to fulfil one's potential, grow and create meaning.",
+    "C": "This describes love and belonging, a middle level of the hierarchy.",
+    "D": "This describes esteem needs, which come before self-actualization."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define self-actualization.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Self-actualization is the drive to fulfil one's potential, grow and create meaning. A (incorrect): This describes physiological needs at the base of the hierarchy. C (incorrect): This describes love and belonging, a middle level of the hierarchy. D (incorrect): This describes esteem needs, which come before self-actualization."
+  },
+  {
+   "id": "FON1-U03-Q007",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A nursing instructor discusses how to use Maslow's hierarchy when planning care. Which statement shows the most accurate understanding?",
+   "option_a": "Threatened lower-level needs usually come first, yet needs overlap and several may be active together",
+   "option_b": "A higher need can appear only after every lower need has been fully satisfied",
+   "option_c": "The levels are unrelated, so the order in which needs are met has no value",
+   "option_d": "The hierarchy applies only to sick patients and not to healthy people",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "The hierarchy is a guide to priorities, but people can work on several levels at once, and needs interact.",
+    "B": "Needs do not have to be fully satisfied before others emerge; the hierarchy is flexible rather than rigid.",
+    "C": "The levels are related, and life-threatening lower needs usually take priority, so order does matter.",
+    "D": "Human needs apply to all people, not only to those who are ill."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Judge how the hierarchy should be used in practice.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): The hierarchy is a guide to priorities, but people can work on several levels at once, and needs interact. B (incorrect): Needs do not have to be fully satisfied before others emerge; the hierarchy is flexible rather than rigid. C (incorrect): The levels are related, and life-threatening lower needs usually take priority, so order does matter. D (incorrect): Human needs apply to all people, not only to those who are ill."
+  },
+  {
+   "id": "FON1-U03-Q008",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which statement best defines a basic human need?",
+   "option_a": "A preference that depends on culture and income",
+   "option_b": "A task that is written in the nursing care plan",
+   "option_c": "A requirement that must be met for survival and well-being",
+   "option_d": "A symptom that appears when a disease is present",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Preferences are wants; needs are required for survival and health, whatever the person's culture or income.",
+    "B": "A care plan task is an intervention used to meet needs, not the need itself.",
+    "C": "A need is something necessary for survival, health and well-being.",
+    "D": "A symptom is a sign of illness; needs exist in everyone, whether healthy or ill."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define a basic human need.",
+   "official_unit_sequence": 3,
+   "topic": "Basic human needs (Maslow)",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): A need is something necessary for survival, health and well-being. A (incorrect): Preferences are wants; needs are required for survival and health, whatever the person's culture or income. B (incorrect): A care plan task is an intervention used to meet needs, not the need itself. D (incorrect): A symptom is a sign of illness; needs exist in everyone, whether healthy or ill."
+  },
+  {
+   "id": "FON1-U03-Q009",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which combination best forms the basis of safe professional nursing practice?",
+   "option_a": "Ward tradition and the instructions of senior colleagues alone",
+   "option_b": "Nursing knowledge, research evidence, ethical values and practice standards",
+   "option_c": "Personal habits that the nurse has built over several years",
+   "option_d": "Printed task lists that are applied identically for all patients",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Tradition and instruction without evidence can continue unsafe or outdated practice.",
+    "B": "Professional practice rests on a scientific knowledge base, research evidence, ethics and professional standards.",
+    "C": "Personal habit lacks a verified knowledge base and may not meet professional standards.",
+    "D": "Fixed task lists ignore individual needs and do not reflect a reasoned, knowledge-based approach."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "State what professional nursing practice is based on.",
+   "official_unit_sequence": 3,
+   "topic": "Basis of nursing practice",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Professional practice rests on a scientific knowledge base, research evidence, ethics and professional standards. A (incorrect): Tradition and instruction without evidence can continue unsafe or outdated practice. C (incorrect): Personal habit lacks a verified knowledge base and may not meet professional standards. D (incorrect): Fixed task lists ignore individual needs and do not reflect a reasoned, knowledge-based approach."
+  },
+  {
+   "id": "FON1-U03-Q010",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "During clinical placement, a student learns that a ward routine has no supporting evidence, and a recent review recommends a different approach. What is the most appropriate response?",
+   "option_a": "Keep following the routine because it has always been done that way",
+   "option_b": "Change the routine alone on the next shift without telling anyone",
+   "option_c": "Ignore the review because research from other places cannot apply here",
+   "option_d": "Raise the question with the nurse in charge so the team can review the evidence",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Tradition alone is not a sound basis for practice when better evidence is available.",
+    "B": "A student acting alone outside the agreed protocol is unsafe; change must go through the team.",
+    "C": "Evidence from elsewhere should be judged for relevance rather than dismissed without consideration.",
+    "D": "Evidence-based practice means questioning routines and raising the issue so the team can review the evidence and any protocol."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Respond appropriately to a practice with no supporting evidence.",
+   "official_unit_sequence": 3,
+   "topic": "Basis of nursing practice",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Evidence-based practice means questioning routines and raising the issue so the team can review the evidence and any protocol. A (incorrect): Tradition alone is not a sound basis for practice when better evidence is available. B (incorrect): A student acting alone outside the agreed protocol is unsafe; change must go through the team. C (incorrect): Evidence from elsewhere should be judged for relevance rather than dismissed without consideration."
+  },
+  {
+   "id": "FON1-U03-Q011",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which statement matches the World Health Organization definition of health?",
+   "option_a": "A state of complete physical, mental and social well-being, not only the absence of disease",
+   "option_b": "The absence of disease or infirmity as confirmed by a medical examination",
+   "option_c": "The ability to carry out daily work without needing any medical treatment",
+   "option_d": "A state of physical fitness that is measured by laboratory test results",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "The WHO Constitution defines health as complete physical, mental and social well-being and not merely absence of disease or infirmity.",
+    "B": "This is the narrow biomedical view that the WHO definition specifically goes beyond.",
+    "C": "Working without treatment is a functional view and is not the WHO definition.",
+    "D": "The WHO definition includes mental and social well-being, not only physical fitness or test results."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Recall the WHO definition of health.",
+   "official_unit_sequence": 3,
+   "topic": "World Health Organization (WHO) and definition of health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "W1"
+   ],
+   "explanation": "A (correct): The WHO Constitution defines health as complete physical, mental and social well-being and not merely absence of disease or infirmity. B (incorrect): This is the narrow biomedical view that the WHO definition specifically goes beyond. C (incorrect): Working without treatment is a functional view and is not the WHO definition. D (incorrect): The WHO definition includes mental and social well-being, not only physical fitness or test results."
+  },
+  {
+   "id": "FON1-U03-Q012",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which description of the World Health Organization is correct?",
+   "option_a": "A charity run by nurses to supply hospital equipment",
+   "option_b": "A body that registers and licenses nurses in each country",
+   "option_c": "A United Nations agency that coordinates international public health work",
+   "option_d": "A private company that funds hospital construction projects",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "WHO is an intergovernmental agency, not a nurse-run charity.",
+    "B": "Nurse registration is handled by national councils, such as the PNMC in Pakistan, not by WHO.",
+    "C": "WHO is the United Nations specialised agency responsible for directing and coordinating international health.",
+    "D": "WHO is a public international organisation of member states, not a private company."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Describe what the WHO is.",
+   "official_unit_sequence": 3,
+   "topic": "World Health Organization (WHO) and definition of health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "W1"
+   ],
+   "explanation": "C (correct): WHO is the United Nations specialised agency responsible for directing and coordinating international health. A (incorrect): WHO is an intergovernmental agency, not a nurse-run charity. B (incorrect): Nurse registration is handled by national councils, such as the PNMC in Pakistan, not by WHO. D (incorrect): WHO is a public international organisation of member states, not a private company."
+  },
+  {
+   "id": "FON1-U03-Q013",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A young man has no physical illness on examination, but for months he has felt constantly anxious, avoids people and cannot go to work. Using the WHO definition of health, which statement is most accurate?",
+   "option_a": "He is healthy because no physical disease has been found",
+   "option_b": "He lacks complete well-being because mental and social aspects are affected",
+   "option_c": "Health covers only the body, so his anxiety is a separate issue",
+   "option_d": "Only a physician can say whether someone is healthy or not",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "The WHO definition rejects equating health with absence of physical disease.",
+    "B": "Health includes mental and social well-being, so his anxiety and isolation mean he is not in a state of complete well-being.",
+    "C": "The WHO definition is holistic and covers mental and social dimensions as well as physical.",
+    "D": "The definition is not restricted to a physician's judgement; nursing assessment also considers well-being in all dimensions."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply the WHO definition to a patient scenario.",
+   "official_unit_sequence": 3,
+   "topic": "World Health Organization (WHO) and definition of health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "W1"
+   ],
+   "explanation": "B (correct): Health includes mental and social well-being, so his anxiety and isolation mean he is not in a state of complete well-being. A (incorrect): The WHO definition rejects equating health with absence of physical disease. C (incorrect): The WHO definition is holistic and covers mental and social dimensions as well as physical. D (incorrect): The definition is not restricted to a physician's judgement; nursing assessment also considers well-being in all dimensions."
+  },
+  {
+   "id": "FON1-U03-Q014",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Nursing frameworks are commonly built on four central concepts, often called the metaparadigm. Which set lists them?",
+   "option_a": "Doctor, hospital, disease and treatment",
+   "option_b": "Assessment, diagnosis, planning and evaluation",
+   "option_c": "Physiological, safety, belonging and esteem",
+   "option_d": "Person, environment, health and nursing",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "These are components of the medical model and not the concepts of nursing's metaparadigm.",
+    "B": "These are steps of the nursing process, which is a method, not the metaparadigm concepts.",
+    "C": "These are levels of Maslow's hierarchy of needs, not the metaparadigm.",
+    "D": "Person, environment, health and nursing are the four core concepts that frameworks in nursing commonly address."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Name the four metaparadigm concepts of nursing.",
+   "official_unit_sequence": 3,
+   "topic": "Conceptual framework of a generic BSN programme",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Person, environment, health and nursing are the four core concepts that frameworks in nursing commonly address. A (incorrect): These are components of the medical model and not the concepts of nursing's metaparadigm. B (incorrect): These are steps of the nursing process, which is a method, not the metaparadigm concepts. C (incorrect): These are levels of Maslow's hierarchy of needs, not the metaparadigm."
+  },
+  {
+   "id": "FON1-U03-Q015",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A nurse at a basic health unit plans care for a child with repeated diarrhoea. She asks about the family's drinking-water source, household crowding and sanitation. Which metaparadigm concept is she mainly considering?",
+   "option_a": "Environment",
+   "option_b": "Nursing",
+   "option_c": "Health",
+   "option_d": "Person",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Water source, crowding and sanitation are external surroundings that influence health, so this is the environment concept.",
+    "B": "Nursing refers to the actions and role of the nurse, not to the family's living conditions.",
+    "C": "Health is the outcome being supported; the questions are about conditions that affect it, not health itself.",
+    "D": "The person concept covers the individual's biological, psychological, social and spiritual nature rather than external surroundings."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Link a scenario to the environment concept.",
+   "official_unit_sequence": 3,
+   "topic": "Conceptual framework of a generic BSN programme",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Water source, crowding and sanitation are external surroundings that influence health, so this is the environment concept. B (incorrect): Nursing refers to the actions and role of the nurse, not to the family's living conditions. C (incorrect): Health is the outcome being supported; the questions are about conditions that affect it, not health itself. D (incorrect): The person concept covers the individual's biological, psychological, social and spiritual nature rather than external surroundings."
+  },
+  {
+   "id": "FON1-U03-Q016",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "What is the main purpose of a conceptual framework in a nursing educational programme?",
+   "option_a": "To list the drugs that students are allowed to give",
+   "option_b": "To fix the fees and timetable for each academic year",
+   "option_c": "To give a consistent set of beliefs and concepts that guides teaching and practice",
+   "option_d": "To replace clinical practice with classroom learning",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Drug lists belong to pharmacology and policy, not to a conceptual framework.",
+    "B": "Fees and timetables are administrative matters unrelated to the framework.",
+    "C": "A framework presents the core beliefs and concepts such as person, environment, health and nursing, which guide curriculum and practice.",
+    "D": "A framework guides how classroom and clinical learning are organised; it does not replace clinical practice."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "State the purpose of a conceptual framework.",
+   "official_unit_sequence": 3,
+   "topic": "Conceptual framework of a generic BSN programme",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): A framework presents the core beliefs and concepts such as person, environment, health and nursing, which guide curriculum and practice. A (incorrect): Drug lists belong to pharmacology and policy, not to a conceptual framework. B (incorrect): Fees and timetables are administrative matters unrelated to the framework. D (incorrect): A framework guides how classroom and clinical learning are organised; it does not replace clinical practice."
+  },
+  {
+   "id": "FON1-U03-Q017",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which set lists the broad goals of nursing practice?",
+   "option_a": "Diagnose disease, prescribe treatment, perform surgery and cure illness",
+   "option_b": "Admit, discharge, document and supervise staff",
+   "option_c": "Research, teach, manage and lead",
+   "option_d": "Promote health, prevent illness, restore health and facilitate coping with disability or death",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "These functions belong to medical practice, not to the stated goals of nursing.",
+    "B": "These are administrative activities rather than goals of nursing care.",
+    "C": "These are roles a nurse may take, not the goals of nursing.",
+    "D": "The four commonly stated goals are promoting health, preventing illness, restoring health, and facilitating coping with disability or death."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "List the broad goals of nursing.",
+   "official_unit_sequence": 3,
+   "topic": "Nursing and nursing practice",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): The four commonly stated goals are promoting health, preventing illness, restoring health, and facilitating coping with disability or death. A (incorrect): These functions belong to medical practice, not to the stated goals of nursing. B (incorrect): These are administrative activities rather than goals of nursing care. C (incorrect): These are roles a nurse may take, not the goals of nursing."
+  },
+  {
+   "id": "FON1-U03-Q018",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A nurse sits with the family of a dying patient, listens as they speak of their grief, and ensures that the patient is comfortable and free from distress. Which goal of nursing is mainly being met?",
+   "option_a": "Promoting health and wellness",
+   "option_b": "Facilitating coping with death",
+   "option_c": "Preventing illness and risk",
+   "option_d": "Restoring health after illness",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Health promotion aims to raise the level of wellness, which is not the focus when a patient is dying.",
+    "B": "Comfort and support for the patient and the family during dying and grief is facilitating coping with death.",
+    "C": "Preventing illness targets risk reduction, such as immunisation, and does not fit end-of-life support.",
+    "D": "Restoring health aims at recovery from illness, which does not apply here."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Match a nursing action to the correct goal of nursing.",
+   "official_unit_sequence": 3,
+   "topic": "Nursing and nursing practice",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Comfort and support for the patient and the family during dying and grief is facilitating coping with death. A (incorrect): Health promotion aims to raise the level of wellness, which is not the focus when a patient is dying. C (incorrect): Preventing illness targets risk reduction, such as immunisation, and does not fit end-of-life support. D (incorrect): Restoring health aims at recovery from illness, which does not apply here."
+  },
+  {
+   "id": "FON1-U03-Q019",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "On her own professional judgement, a nurse teaches a patient's relative how to wash hands correctly before feeding the patient. This is an example of which type of nursing function?",
+   "option_a": "Independent",
+   "option_b": "Dependent",
+   "option_c": "Interdependent",
+   "option_d": "Delegated medical",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Independent functions are within nursing scope and carried out on the nurse's own judgement without a physician's order.",
+    "B": "Dependent functions are carried out on the order or supervision of another professional such as a physician.",
+    "C": "Interdependent functions are carried out jointly with other health team members, which is not described here.",
+    "D": "Delegated medical acts are tasks passed from physicians to nurses, which does not describe health teaching."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "application",
+   "objective": "Classify a nursing activity as independent practice.",
+   "official_unit_sequence": 3,
+   "topic": "Nursing and nursing practice",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Independent functions are within nursing scope and carried out on the nurse's own judgement without a physician's order. B (incorrect): Dependent functions are carried out on the order or supervision of another professional such as a physician. C (incorrect): Interdependent functions are carried out jointly with other health team members, which is not described here. D (incorrect): Delegated medical acts are tasks passed from physicians to nurses, which does not describe health teaching."
+  },
+  {
+   "id": "FON1-U03-Q020",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "What is the overall purpose of using the nursing process?",
+   "option_a": "To reduce the amount of time spent with each patient",
+   "option_b": "To replace the physician's medical diagnosis",
+   "option_c": "To deliver organised, individualised, goal-directed care that meets patient needs",
+   "option_d": "To give every patient the same standard set of interventions",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "The aim is better care, not shorter contact; the process does not exist to save time at the patient's expense.",
+    "B": "The nursing process addresses nursing care and does not replace medical diagnosis.",
+    "C": "The goal is a systematic, client-centred approach that identifies needs and plans care to meet them.",
+    "D": "Care is individualised, so identical interventions for everyone would defeat its purpose."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "State the overall purpose of the nursing process.",
+   "official_unit_sequence": 3,
+   "topic": "Goal of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): The goal is a systematic, client-centred approach that identifies needs and plans care to meet them. A (incorrect): The aim is better care, not shorter contact; the process does not exist to save time at the patient's expense. B (incorrect): The nursing process addresses nursing care and does not replace medical diagnosis. D (incorrect): Care is individualised, so identical interventions for everyone would defeat its purpose."
+  },
+  {
+   "id": "FON1-U03-Q021",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Two patients on the same ward both have pneumonia. One is a frail widow living alone and the other a young father with a large supportive family. Their nursing care plans differ. Which feature of the nursing process explains this?",
+   "option_a": "It standardises care by the medical diagnosis",
+   "option_b": "It individualises care according to each person's needs and circumstances",
+   "option_c": "It depends only on the physician's written orders",
+   "option_d": "It targets the disease rather than the whole person",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Standardising by diagnosis would give identical plans, which is the opposite of what is seen here.",
+    "B": "The process assesses each person's needs, resources and responses, so plans differ even with the same diagnosis.",
+    "C": "Physician orders guide medical treatment, but nursing plans are based on the nurse's assessment of the patient.",
+    "D": "The nursing process is holistic and centres on the person, not only on the disease."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Explain why care differs between patients with the same medical diagnosis.",
+   "official_unit_sequence": 3,
+   "topic": "Goal of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): The process assesses each person's needs, resources and responses, so plans differ even with the same diagnosis. A (incorrect): Standardising by diagnosis would give identical plans, which is the opposite of what is seen here. C (incorrect): Physician orders guide medical treatment, but nursing plans are based on the nurse's assessment of the patient. D (incorrect): The nursing process is holistic and centres on the person, not only on the disease."
+  },
+  {
+   "id": "FON1-U03-Q022",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "On the date set for review, a patient's goal has not been achieved. A student nurse reports this to the nurse in charge. Which response best shows that the nursing process is cyclic and dynamic?",
+   "option_a": "Record the goal as failed and close the care plan",
+   "option_b": "Stop all nursing interventions until a physician reviews the patient",
+   "option_c": "Leave the plan unchanged and wait for the patient to improve",
+   "option_d": "Reassess the patient and revise the plan or goal where needed",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Closing the plan ignores the patient's continuing needs; a process that is cyclic continues after evaluation.",
+    "B": "Nursing care does not stop pending a physician; nurses continue care and communicate with the team.",
+    "C": "Keeping an ineffective plan unchanged does not respond to the evaluation findings.",
+    "D": "Evaluation feeds back into reassessment and revision, so the process is repeated and adapted as the patient's condition changes."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Recognise the cyclic, dynamic nature of the nursing process.",
+   "official_unit_sequence": 3,
+   "topic": "Goal of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Evaluation feeds back into reassessment and revision, so the process is repeated and adapted as the patient's condition changes. A (incorrect): Closing the plan ignores the patient's continuing needs; a process that is cyclic continues after evaluation. B (incorrect): Nursing care does not stop pending a physician; nurses continue care and communicate with the team. C (incorrect): Keeping an ineffective plan unchanged does not respond to the evaluation findings."
+  },
+  {
+   "id": "FON1-U03-Q023",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which statement describes a characteristic of the nursing process?",
+   "option_a": "Each phase is completed once and never revisited",
+   "option_b": "It is physician-centred and limited to hospital wards",
+   "option_c": "It is client-centred, goal-oriented and uses critical thinking",
+   "option_d": "It is a fixed list of tasks that cannot be modified",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "The phases overlap and are repeated as new data appear, so the process is not completed once.",
+    "B": "The process centres on the client and is used in the community and other settings as well as hospitals.",
+    "C": "The nursing process is client-centred, aimed at stated goals, and relies on critical thinking and judgement.",
+    "D": "It is flexible and adapted to each client rather than a fixed task list."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Identify the characteristics of the nursing process.",
+   "official_unit_sequence": 3,
+   "topic": "Goal of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): The nursing process is client-centred, aimed at stated goals, and relies on critical thinking and judgement. A (incorrect): The phases overlap and are repeated as new data appear, so the process is not completed once. B (incorrect): The process centres on the client and is used in the community and other settings as well as hospitals. D (incorrect): It is flexible and adapted to each client rather than a fixed task list."
+  },
+  {
+   "id": "FON1-U03-Q024",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "The nursing process was first widely taught as four phases: assessing, planning, implementing and evaluating. Which step was later separated out as its own phase, giving the five-step version?",
+   "option_a": "Nursing diagnosis",
+   "option_b": "Documentation",
+   "option_c": "Discharge",
+   "option_d": "Referral",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Nursing diagnosis was later identified as a distinct step between assessment and planning.",
+    "B": "Documentation is carried out throughout all phases and is not a separate phase.",
+    "C": "Discharge is part of hospital care and is not a phase of the process.",
+    "D": "Referral may be an intervention, but it is not a separate step of the process."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Recall how the phases of the nursing process developed.",
+   "official_unit_sequence": 3,
+   "topic": "Historical perspective of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Nursing diagnosis was later identified as a distinct step between assessment and planning. B (incorrect): Documentation is carried out throughout all phases and is not a separate phase. C (incorrect): Discharge is part of hospital care and is not a phase of the process. D (incorrect): Referral may be an intervention, but it is not a separate step of the process."
+  },
+  {
+   "id": "FON1-U03-Q025",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "The nursing process is generally described as an adaptation of which broader approach?",
+   "option_a": "The medical model of diagnosis followed by treatment",
+   "option_b": "The routine of ward rounds and shift handovers",
+   "option_c": "The sequence of hospital admission procedures",
+   "option_d": "A general problem-solving approach used in science and management",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "The nursing process addresses human responses and needs, which differs from the medical diagnosis-and-treatment model.",
+    "B": "Ward rounds and handovers are communication routines and not the origin of the process.",
+    "C": "Admission procedures are administrative steps and are not the basis of the process.",
+    "D": "The nursing process draws on the logical, systematic steps of general problem solving."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Identify the origin of the nursing process.",
+   "official_unit_sequence": 3,
+   "topic": "Historical perspective of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): The nursing process draws on the logical, systematic steps of general problem solving. A (incorrect): The nursing process addresses human responses and needs, which differs from the medical diagnosis-and-treatment model. B (incorrect): Ward rounds and handovers are communication routines and not the origin of the process. C (incorrect): Admission procedures are administrative steps and are not the basis of the process."
+  },
+  {
+   "id": "FON1-U03-Q026",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A new graduate says she plans to follow only the ward task list for each shift. Her educator explains that the nursing process moved nursing practice away from task-oriented care. Which change best describes this shift?",
+   "option_a": "Care based on the physician's daily instructions",
+   "option_b": "Care based on an assessment of each patient's needs and planned reasoning",
+   "option_c": "Care carried out according to the nurse's seniority",
+   "option_d": "Care that follows the same routine every day",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Following physicians' instructions alone remains task-based and is not the shift described.",
+    "B": "The process moved nursing from task completion to systematic, individualised care built on assessment and reasoned planning.",
+    "C": "Care should be guided by patient needs, not by a nurse's rank.",
+    "D": "A fixed daily routine is the task-oriented approach the process was meant to replace."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Explain the shift from task-oriented care to the nursing process.",
+   "official_unit_sequence": 3,
+   "topic": "Historical perspective of the nursing process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): The process moved nursing from task completion to systematic, individualised care built on assessment and reasoned planning. A (incorrect): Following physicians' instructions alone remains task-based and is not the shift described. C (incorrect): Care should be guided by patient needs, not by a nurse's rank. D (incorrect): A fixed daily routine is the task-oriented approach the process was meant to replace."
+  },
+  {
+   "id": "FON1-U03-Q027",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "Which statement best defines homeostasis?",
+   "option_a": "A disease state caused by an imbalance of body fluids",
+   "option_b": "A medicine-based method for correcting abnormal laboratory values",
+   "option_c": "The body's tendency to keep a relatively stable internal environment",
+   "option_d": "The process by which a person learns to accept illness",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Homeostasis is a normal regulating process, not a disease state.",
+    "B": "Homeostasis is a natural regulatory process and does not depend on medicines.",
+    "C": "Homeostasis is the maintenance of relatively stable internal conditions such as temperature, fluid balance and glucose level.",
+    "D": "Accepting illness is a psychological adjustment and not the definition of homeostasis."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define homeostasis.",
+   "official_unit_sequence": 3,
+   "topic": "Homeostasis, adaptation and alterations in health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "W5"
+   ],
+   "explanation": "C (correct): Homeostasis is the maintenance of relatively stable internal conditions such as temperature, fluid balance and glucose level. A (incorrect): Homeostasis is a normal regulating process, not a disease state. B (incorrect): Homeostasis is a natural regulatory process and does not depend on medicines. D (incorrect): Accepting illness is a psychological adjustment and not the definition of homeostasis."
+  },
+  {
+   "id": "FON1-U03-Q028",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "After a long run, a student sweats heavily and her skin becomes flushed, and her body temperature gradually returns toward its usual level. Which concept does this illustrate?",
+   "option_a": "Homeostasis maintained by negative feedback",
+   "option_b": "A positive feedback loop that increases the change",
+   "option_c": "A pathological response to disease",
+   "option_d": "Failure of the regulating mechanism of the body",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "A rise in temperature triggers sweating and skin vasodilation that lower it again, which is a negative feedback loop.",
+    "B": "In positive feedback the change is amplified, whereas here the response reverses the change.",
+    "C": "Sweating after exertion is a normal response and does not indicate disease.",
+    "D": "Her temperature is returning toward normal, so the regulating mechanism is working."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise negative feedback as a homeostatic mechanism.",
+   "official_unit_sequence": 3,
+   "topic": "Homeostasis, adaptation and alterations in health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "W5"
+   ],
+   "explanation": "A (correct): A rise in temperature triggers sweating and skin vasodilation that lower it again, which is a negative feedback loop. B (incorrect): In positive feedback the change is amplified, whereas here the response reverses the change. C (incorrect): Sweating after exertion is a normal response and does not indicate disease. D (incorrect): Her temperature is returning toward normal, so the regulating mechanism is working."
+  },
+  {
+   "id": "FON1-U03-Q029",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "In nursing, which statement best describes adaptation?",
+   "option_a": "Staying exactly the same when conditions around a person change",
+   "option_b": "A short reflex response that is not repeated",
+   "option_c": "A change that occurs only when a person is hospitalised",
+   "option_d": "A continuing process of adjusting to changes in internal or external conditions",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Adaptation involves change; remaining unchanged would mean failure to adjust.",
+    "B": "Adaptation is a continuing process, not a single brief reflex.",
+    "C": "People adapt in every setting and throughout life, not only in hospital.",
+    "D": "Adaptation is the ongoing process of adjusting physiologically, psychologically and socially to changing conditions."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Define adaptation.",
+   "official_unit_sequence": 3,
+   "topic": "Homeostasis, adaptation and alterations in health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Adaptation is the ongoing process of adjusting physiologically, psychologically and socially to changing conditions. A (incorrect): Adaptation involves change; remaining unchanged would mean failure to adjust. B (incorrect): Adaptation is a continuing process, not a single brief reflex. C (incorrect): People adapt in every setting and throughout life, not only in hospital."
+  },
+  {
+   "id": "FON1-U03-Q030",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A man moves from a coastal city to a high mountain village. Over several weeks his breathing pattern and red blood cell production change, so he copes better with the thinner air. Which type of adaptation is this?",
+   "option_a": "Psychological adaptation",
+   "option_b": "Physiological adaptation",
+   "option_c": "Sociocultural adaptation",
+   "option_d": "Developmental adaptation",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Psychological adaptation involves emotional and mental adjustment, such as coping with stress.",
+    "B": "Changes in breathing and red cell production are body responses that help meet oxygen needs, so this is physiological adaptation.",
+    "C": "Sociocultural adaptation involves adjusting to social customs and roles.",
+    "D": "Developmental adaptation relates to age-related stages such as growth and ageing."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Classify a type of adaptation.",
+   "official_unit_sequence": 3,
+   "topic": "Homeostasis, adaptation and alterations in health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W5"
+   ],
+   "explanation": "B (correct): Changes in breathing and red cell production are body responses that help meet oxygen needs, so this is physiological adaptation. A (incorrect): Psychological adaptation involves emotional and mental adjustment, such as coping with stress. C (incorrect): Sociocultural adaptation involves adjusting to social customs and roles. D (incorrect): Developmental adaptation relates to age-related stages such as growth and ageing."
+  },
+  {
+   "id": "FON1-U03-Q031",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A man has been under severe stress for many months. He now has persistent fatigue, repeated infections and poor ability to cope with even small demands. Which stage of the general adaptation syndrome does this picture most closely resemble?",
+   "option_a": "Alarm stage, with the first mobilisation of defences",
+   "option_b": "Resistance stage, with effective adjustment to stress",
+   "option_c": "Exhaustion stage, with depleted adaptive reserves",
+   "option_d": "Recovery stage, with return to full balance",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "The alarm stage is the initial reaction and is short, not months of declining reserves.",
+    "B": "In the resistance stage the person copes and functions reasonably well, unlike this man.",
+    "C": "Prolonged stress can deplete adaptive reserves, producing fatigue, infection and poor coping, which characterise exhaustion.",
+    "D": "Recovery is not one of the stages of the general adaptation syndrome, and he is clearly not returning to balance."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Interpret the stages of the stress response.",
+   "official_unit_sequence": 3,
+   "topic": "Homeostasis, adaptation and alterations in health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Prolonged stress can deplete adaptive reserves, producing fatigue, infection and poor coping, which characterise exhaustion. A (incorrect): The alarm stage is the initial reaction and is short, not months of declining reserves. B (incorrect): In the resistance stage the person copes and functions reasonably well, unlike this man. D (incorrect): Recovery is not one of the stages of the general adaptation syndrome, and he is clearly not returning to balance."
+  },
+  {
+   "id": "FON1-U03-Q032",
+   "outcome_ids": [
+    "O03"
+   ],
+   "stem": "A child with severe diarrhoea has a rising heart rate and passes less urine, but his blood pressure is still within the expected range. The student nurse reports this to the nurse in charge. Which interpretation is most accurate?",
+   "option_a": "Compensation is protecting circulating volume, so the child needs prompt attention",
+   "option_b": "Homeostasis has failed completely and nothing more can be done for him",
+   "option_c": "The child has adapted well and requires no further monitoring at all",
+   "option_d": "The findings are normal and are unrelated to the fluid he has lost",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Faster heart rate and reduced urine output are the body's compensation for fluid loss, and they warn that balance is under strain, so the team must act.",
+    "B": "Blood pressure is still maintained, so regulation has not failed completely and the child can be helped.",
+    "C": "These are signs of strain, not of successful adaptation, and ongoing monitoring is needed.",
+    "D": "The signs are directly linked to the fluid loss from diarrhoea and are not normal."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Interpret compensatory responses in an alteration in health.",
+   "official_unit_sequence": 3,
+   "topic": "Homeostasis, adaptation and alterations in health",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "W5"
+   ],
+   "explanation": "A (correct): Faster heart rate and reduced urine output are the body's compensation for fluid loss, and they warn that balance is under strain, so the team must act. B (incorrect): Blood pressure is still maintained, so regulation has not failed completely and the child can be helped. C (incorrect): These are signs of strain, not of successful adaptation, and ongoing monitoring is needed. D (incorrect): The signs are directly linked to the fluid loss from diarrhoea and are not normal."
+  }
+ ],
+ "sources": [],
+ "quality_checks": {
+  "advisor_reviewed": true,
+  "educator_approved": false
+ },
+ "unresolved_items": [
+  "educator_review_required"
+ ],
+ "publication_status": "review_required"
+}

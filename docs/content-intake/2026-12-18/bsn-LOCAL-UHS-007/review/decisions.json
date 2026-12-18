@@ -1,0 +1,174 @@
+{
+ "reviewer": "Advisor (Claude Opus 5.5) editorial review — not educator approval",
+ "reviewed_units": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "items": {
+  "FON1-U06-Q003": {
+   "action": "reject",
+   "reason": "Distractors (blood group, time of day, soap) are implausible; key is guessable. Concept covered by Q002 and Q004."
+  },
+  "FON1-U06-Q005": {
+   "action": "reject",
+   "reason": "Same concept and same key as Q029 (lift on draw/slide sheet rather than drag)."
+  },
+  "FON1-U06-Q013": {
+   "action": "reject",
+   "reason": "Weak distractors (exercise tolerance, sunlight); moisture concept already tested by Q006 and Q027."
+  },
+  "FON1-U06-Q020": {
+   "action": "revise",
+   "reason": "Ring/donut devices not recommended is the established position in current pressure-injury prevention guidance; verify_fact flag resolved by advisor, educator still reviews.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U04-Q009": {
+   "action": "reject",
+   "reason": "Tests the same fact as Q006 option B (written notes are verbal communication); duplicate concept."
+  },
+  "FON1-U02-Q019": {
+   "action": "revise",
+   "reason": "Worker key and explanations were misaligned (key pointed to Operating theatre nursing, explanations shifted by one option). Corrected key to C and rewrote each option explanation.",
+   "set": {
+    "correct_option": "C",
+    "option_explanations.A": "Intensive care nursing is hospital based and focuses on critically ill patients, not home visits or preventive family care.",
+    "option_explanations.B": "Nursing informatics concerns health data and information systems rather than direct preventive care in homes.",
+    "option_explanations.C": "Community health nursing provides preventive and promotive care to families and populations, including home visits from a basic health unit.",
+    "option_explanations.D": "Operating theatre nursing is hospital based and focused on surgical patients during procedures."
+   }
+  },
+  "FON1-U02-Q020": {
+   "action": "reject",
+   "reason": "Third item using the same four career-role options as Q016 and Q017; tests the same definitional knowledge."
+  },
+  "FON1-U03-Q033": {
+   "action": "reject",
+   "reason": "Repeats the concept of Q031 (prolonged stress depletes adaptive reserves)."
+  },
+  "FON1-U03-Q034": {
+   "action": "reject",
+   "reason": "Distractors (blood group, eye colour, birth height) are implausible; key is guessable."
+  },
+  "FON1-U03-Q014": {
+   "action": "revise",
+   "reason": "Person-environment-health-nursing metaparadigm is standard textbook content; item does not claim a UHS framework. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U03-Q024": {
+   "action": "revise",
+   "reason": "Four-phase process later expanded to five with nursing diagnosis is the standard fundamentals-text account. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U03-Q025": {
+   "action": "revise",
+   "reason": "Nursing process as an adaptation of problem-solving is standard. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U03-Q031": {
+   "action": "revise",
+   "reason": "Selye's general adaptation syndrome is standard fundamentals content on stress and adaptation. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U01-Q020": {
+   "action": "reject",
+   "reason": "Same answer and concept as Q019 (hakims gave care in the Mughal period)."
+  },
+  "FON1-U01-Q025": {
+   "action": "reject",
+   "reason": "Duplicates Unit III Q011 (WHO definition of health). The printed Unit I topic is the WHO definition of nursing; brief wording ('WHO definition') caused the drift."
+  },
+  "FON1-U01-Q026": {
+   "action": "reject",
+   "reason": "Near-identical scenario to Unit III Q013 (anxious, isolated man judged by the WHO health definition)."
+  },
+  "FON1-U01-Q006": {
+   "action": "revise",
+   "reason": "Options B and D were the same distractor (care restricted to one group). Replaced D with a distinct misconception.",
+   "set": {
+    "options.D": "Keeping supplies at home and visiting the wounded only when called",
+    "option_explanations.D": "Waiting to be called and keeping supplies at home is the opposite of the organised, ready care area she is described as setting up."
+   }
+  },
+  "FON1-U01-Q007": {
+   "action": "revise",
+   "reason": "Item rests on the general ethic of compassionate, non-discriminatory care, not a specific quotation. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U01-Q014": {
+   "action": "revise",
+   "reason": "Post-Reformation decline ('dark period') is standard fundamentals-text history. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U01-Q015": {
+   "action": "revise",
+   "reason": "Nightingale's training at Kaiserswerth is well established. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U01-Q021": {
+   "action": "revise",
+   "reason": "Nightingale, Henderson, ANA 1980 and Orem attributions are standard. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U01-Q034": {
+   "action": "revise",
+   "reason": "Lillian Wald and Henry Street Settlement are standard nursing history. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U07-Q002": {
+   "action": "reject",
+   "reason": "Duplicates Unit III Q001 (physiological needs form Maslow's base below safety)."
+  },
+  "FON1-U07-Q024": {
+   "action": "reject",
+   "reason": "Same concept as Q019 (lowest bed position with brakes locked for a patient at fall risk)."
+  },
+  "FON1-U07-Q011": {
+   "action": "revise",
+   "reason": "R = Rescue is the usual teaching form and the stem already states local policy governs. Flag resolved by advisor.",
+   "set": {
+    "review_flags": []
+   }
+  },
+  "FON1-U08-Q012": {
+   "action": "reject",
+   "reason": "Same scenario and answer as Unit IV Q016 (Pashto-speaking patient: use an interpreter and confirm understanding)."
+  },
+  "FON1-U08-Q013": {
+   "action": "reject",
+   "reason": "Same scenario and answer as Unit III Q002 (severe pain blocks planned teaching: relieve pain first, teach later)."
+  },
+  "FON1-U11-Q008": {
+   "action": "reject",
+   "reason": "Third version of the same scenario (Pashto-speaking patient: interpreter plus repeat-back); already covered by Unit IV Q016."
+  }
+ }
+}

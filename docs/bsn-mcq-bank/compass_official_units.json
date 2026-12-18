@@ -1,0 +1,4092 @@
+{
+ "source_url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+ "source_title": "UHS Nursing Curriculum 2025 (COMPASS), v1.1, 13 June 2025",
+ "extracted_on": "2026-12-18",
+ "extractor": "pypdf text layer + heuristics",
+ "caution": "Headings are first printed lines only; allocations are parsed heuristically. Verify against the PDF page before quoting. Not a verified exam blueprint for any batch.",
+ "courses": [
+  {
+   "heading": "BEHAVIOURAL SCIENCES (ARTS & HUMANITIES)",
+   "page": 24,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Behavioral Sciences and its importance",
+     "page": 24,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Life Cycle",
+     "page": 24,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Biological and Psychological basis of Behavior",
+     "page": 24,
+     "printed_mcq": 7.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Social and Anthropological basis of Behavior",
+     "page": 24,
+     "printed_mcq": 7.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Illness and healthcare professional relationship",
+     "page": 24,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 5,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "NATURAL SCIENCES (BIOPHYSICS)",
+   "page": 26,
+   "credit_line": "Credit Hours: 03 (02+01)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Essentials of thermodynamics",
+     "page": 26,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Molecular Transport in living cells",
+     "page": 26,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Methods of studying macromolecules",
+     "page": 26,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Interactions of molecules in 3-D space-determining",
+     "page": 26,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Biomolecular Structure",
+     "page": 26,
+     "printed_mcq": 5.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Biophysical processes",
+     "page": 26,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Physics of ion channels.",
+     "page": 26,
+     "printed_mcq": 5.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Order and disorder in biological systems",
+     "page": 26,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 8,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "MEDICAL SOCIOLOGY (SOCIAL SCIENCES)",
+   "page": 28,
+   "credit_line": "Credit Hours: 02(02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Evolution of Health and Healing",
+     "page": 28,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Body, Mind, Illness, and Environment",
+     "page": 28,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Theories, Research, and Debates of Medical Sociology",
+     "page": 28,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Social, Environmental, and Occupational Factors in",
+     "page": 28,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "The meaning of Health and Illness from the Patient’s",
+     "page": 28,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Historical Transformation of health Professions and",
+     "page": 28,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Social and Cultural Factors Surrounding the Creation",
+     "page": 28,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Disparities in Health, Access to Healthcare, and the",
+     "page": 28,
+     "printed_mcq": 8.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Organizational and ethical issues in medicine including",
+     "page": 29,
+     "printed_mcq": 7.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 5,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "FUNCTIONAL ENGLISH",
+   "page": 30,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Foundations of Functional English",
+     "page": 30,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Comprehension and Analysis",
+     "page": 30,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Effective Communication",
+     "page": 30,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 3,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "EXPOSITORY WRITING",
+   "page": 32,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Expository Writing",
+     "page": 32,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "The Writing Process",
+     "page": 32,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Essay Organization and Structure",
+     "page": 32,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Different Types of Expository Writing",
+     "page": 32,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Writing for Specific Purposes and Audiences",
+     "page": 32,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Ethical Considerations",
+     "page": 33,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "QUANTATIVE REASONING (I)",
+   "page": 34,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Numerical Literacy",
+     "page": 34,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Fundamental Mathematical Concepts",
+     "page": 34,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Fundamental Statistical Concepts",
+     "page": 34,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 3,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "QUANTATIVE REASONING (II)",
+   "page": 36,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Logic, Logical and Critical Reasoning",
+     "page": 36,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Mathematical Modelling and Analyses",
+     "page": 36,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Statistical Modeling and Analyses",
+     "page": 36,
+     "printed_mcq": 15.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 3,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "IDEOLOGY AND CONSTITUTION OF PAKISTAN",
+   "page": 38,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to the Ideology of Pakistan",
+     "page": 38,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Two-Nation Theory",
+     "page": 38,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Introduction to the Constitution of Pakistan",
+     "page": 38,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Constitution and State Structure",
+     "page": 38,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Fundamental Rights, Principles of Policy and",
+     "page": 38,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Constitutional Amendments",
+     "page": 38,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 5,
+   "sum_of_unit_mcq": 25.0
+  },
+  {
+   "heading": "ISLAMIC STUDIES",
+   "page": 40,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Islam",
+     "page": 40,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Sirah of the Holy Prophet (Peace Be Upon Him) as Uswa-",
+     "page": 40,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Islamic History and Civilization",
+     "page": 40,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Islamic Jurisprudence (Fiqh)",
+     "page": 40,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Family and Society in Islam",
+     "page": 40,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Islam and the Modern World",
+     "page": 40,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "TECHNOLOGIES (ICT)",
+   "page": 42,
+   "credit_line": "Credit Hours: 03 (02+01)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Information  a n d Communication",
+     "page": 42,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Basic ICT Productivity Tools",
+     "page": 42,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "ICT in Education",
+     "page": 42,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "ICT in Health and Well-being",
+     "page": 42,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "ICT in Personal Finance and Shopping",
+     "page": 43,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Digital Citizenship and Online Etiquette",
+     "page": 43,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Ethical Considerations in Use of ICT Platforms",
+     "page": 43,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 5,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "ENTERPRENUERSHIP",
+   "page": 44,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Entrepreneurship",
+     "page": 44,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Entrepreneurial Skills",
+     "page": 44,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Opportunity Recognition and Idea Generation",
+     "page": 44,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Marketing and Sales",
+     "page": 44,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Financial Literacy",
+     "page": 44,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Team Building for Startups",
+     "page": 44,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Regulatory Requirements to Establish Enterprises in",
+     "page": 44,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "CIVICS AND COMMUNITY ENGAGEMENT",
+   "page": 46,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Civics and Citizenship",
+     "page": 46,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "State, Government and Civil Society",
+     "page": 46,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Rights and Responsibilities",
+     "page": 46,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Community Engagement",
+     "page": 46,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Advocacy and Activism",
+     "page": 46,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Digital Citizenship and Technology",
+     "page": 46,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Diversity, Inclusion and Social Justice",
+     "page": 46,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "GENERAL PATHOLOGY",
+   "page": 49,
+   "credit_line": "CREDIT HOURS: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Cellular response to stress and toxic insults",
+     "page": 49,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Inflammation and Repair",
+     "page": 49,
+     "printed_mcq": 8.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Hemodynamic Disorders, Thromboembolic Disease, and",
+     "page": 49,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Diseases of the Immune System",
+     "page": 49,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Neoplasia",
+     "page": 49,
+     "printed_mcq": 8.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Infectious Diseases",
+     "page": 49,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Environmental and Nutritional Diseases",
+     "page": 49,
+     "printed_mcq": 5.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Miscellaneous topics",
+     "page": 49,
+     "printed_mcq": 5.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 7,
+   "sum_of_unit_mcq": 41.0
+  },
+  {
+   "heading": "SPECIAL PATHOLOGY/ PATHOPHYSIOLOGY II",
+   "page": 51,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Genetic Disorders",
+     "page": 51,
+     "printed_mcq": 8.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Endocrine & Metabolic Disorders",
+     "page": 51,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Disorders of Neurological system",
+     "page": 51,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Disorder of Special Senses (Eye & ear)",
+     "page": 51,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Disorder of Cardiovascular system",
+     "page": 51,
+     "printed_mcq": 8.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Alteration in Musculoskeletal support and movement",
+     "page": 52,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 45.0,
+   "printed_total_seq": 9.0,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "DEVELOPMENTAL PSYCHOLOGY",
+   "page": 53,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Psychology",
+     "page": 53,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Theories of Personality Development",
+     "page": 53,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Infancy (0-2 years)",
+     "page": 53,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Pre-School Child (2-6 years)",
+     "page": 53,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "School Child (6-12 years)",
+     "page": 53,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Adolescence (age 12-19)",
+     "page": 53,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Adulthood (age 19-60)",
+     "page": 54,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Old Age (60 and beyond)",
+     "page": 54,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Learning",
+     "page": 54,
+     "printed_mcq": 1.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Intelligence",
+     "page": 54,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Emotions",
+     "page": 54,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XII",
+     "sequence": 12,
+     "printed_number": 12,
+     "title": "Memory",
+     "page": 54,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIII",
+     "sequence": 13,
+     "printed_number": 13,
+     "title": "Motivation",
+     "page": 54,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIV",
+     "sequence": 14,
+     "printed_number": 14,
+     "title": "Stress",
+     "page": 54,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 14,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "TEACHING/LEARNING: PRINCIPLES AND PRACTICES",
+   "page": 55,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Reflective Writing and Critical Thinking",
+     "page": 55,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Stages in Learning, Physical Environment and Well",
+     "page": 55,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Learning Cycle, Models and Learning Styles",
+     "page": 55,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Learning Theories and Characteristics of Adult",
+     "page": 55,
+     "printed_mcq": 7.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "health education/health promotion",
+     "page": 55,
+     "printed_mcq": 7.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Needs Assessment",
+     "page": 55,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "writing Objectives",
+     "page": 55,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Lesson Planning",
+     "page": 56,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 45.0,
+   "printed_total_seq": 9.0,
+   "units_with_allocation": 8,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "EPIDEMIOLOGY",
+   "page": 57,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction of Epidemiology",
+     "page": 57,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Concept of Health & Disease",
+     "page": 57,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Epidemiological Models",
+     "page": 57,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Concepts of prevention",
+     "page": 57,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Basic Measurement",
+     "page": 57,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Epidemiological transition in disease pattern",
+     "page": 57,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Epidemiological Methods",
+     "page": 57,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 8,
+     "printed_number": 9,
+     "title": "Surveillance and notification",
+     "page": 58,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit 9",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Screening",
+     "page": 58,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit 10",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Data management & presentation",
+     "page": 58,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_heading_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 10,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "APPLIED NUTRITION",
+   "page": 59,
+   "credit_line": "Credit hours: 01 (01+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Maternal Nutrition",
+     "page": 59,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Nutritional Considerations in infancy and preschool years",
+     "page": 59,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Weight management",
+     "page": 59,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Enteral and Prenatal Nutrition.",
+     "page": 59,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Nutritional considerations in the prevention and",
+     "page": 60,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Nutritional considerations in the prevention and",
+     "page": 60,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Nutritional considerations in the prevention and",
+     "page": 60,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Nutritional considerations in the prevention and",
+     "page": 60,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 15.0,
+   "printed_total_seq": 3.0,
+   "units_with_allocation": 8,
+   "sum_of_unit_mcq": 15.0
+  },
+  {
+   "heading": "BASIC ANATOMY",
+   "page": 61,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "General Anatomy: Planes, axes, general body organization &",
+     "page": 61,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Gross Anatomy of Digestive system: Oral Cavity, pharynx,",
+     "page": 61,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Gross Anatomy of Urinary system: Kidney, ureter, bladder,",
+     "page": 61,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Gross Anatomy of cardiovascular & lymphatic system",
+     "page": 61,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Gross Anatomy of respiratory system: Nose, paranasal",
+     "page": 61,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Gross Anatomy of reproductive system : Male: Testis,",
+     "page": 61,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Gross Anatomy of endocrine system: Pituitary, thyroid,",
+     "page": 61,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Gross Anatomy of Nervous system & sensory organs",
+     "page": 61,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Histology of cells, tissues, epithelium & connective tissue 5",
+     "page": 61,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 8,
+   "sum_of_unit_mcq": 35.0
+  },
+  {
+   "heading": "BASIC BIOCHEMISTRY",
+   "page": 62,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction",
+     "page": 62,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Carbohydrate metabolism",
+     "page": 62,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Dietary lipid metabolism",
+     "page": 62,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Proteins",
+     "page": 62,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Protein Metabolism",
+     "page": 62,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Vitamins, nutrition, obesity and diabetes mellitus",
+     "page": 62,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Enzymes",
+     "page": 62,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Fibrous proteins",
+     "page": 62,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Cell",
+     "page": 62,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "DNA and RNA",
+     "page": 63,
+     "printed_mcq": 7.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 9,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "BASIC PHYSIOLOGY",
+   "page": 64,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Digestion and absorption of macromolecules",
+     "page": 64,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Hormones (introduction, classification, mechanism of",
+     "page": 64,
+     "printed_mcq": 9.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Blood (composition, characteristics, functions,",
+     "page": 64,
+     "printed_mcq": 9.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Respiration (structure and functions of lungs, transport",
+     "page": 64,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Specialized tissue: muscle",
+     "page": 64,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Specialized tissue: kidney structure and functions, acid",
+     "page": 64,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Specialized tissue: liver (structure and functions)",
+     "page": 64,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    }
+   ],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 7,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "MICROBIOLOGY",
+   "page": 65,
+   "credit_line": "Credit Hours: 01 (01+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Microbiology",
+     "page": 65,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Control of Microorganisms",
+     "page": 65,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Defense Mechanisms of the body",
+     "page": 65,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Human and Microbial Interaction",
+     "page": 65,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Microbiology in Every Day Life",
+     "page": 66,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 15.0,
+   "printed_total_seq": 3.0,
+   "units_with_allocation": 5,
+   "sum_of_unit_mcq": 15.0
+  },
+  {
+   "heading": "DIAGNOSTIC PROCEDURES",
+   "page": 67,
+   "credit_line": "Credit hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Laboratory Investigations - Acid Base Balance",
+     "page": 67,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Laboratory Investigations - Fluid and Electrolytes and Renal",
+     "page": 67,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Laboratory Investigations - Coagulation function",
+     "page": 67,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Laboratory Investigations- Cardiopulmonary Function",
+     "page": 68,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Laboratory Investigations – Complete Blood Count",
+     "page": 68,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Overview - Chest radiography",
+     "page": 68,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Electro Cardio Graph (ECG) Interpretation",
+     "page": 69,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Ultrasound",
+     "page": 70,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "CT Scan and MRI",
+     "page": 70,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 9,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "FUNDAMENTAL OF NURSING-I",
+   "page": 72,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "History of Nursing",
+     "page": 72,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Role of nurse in health care",
+     "page": 72,
+     "printed_mcq": 1.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Goals of nursing and related concepts",
+     "page": 72,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Communication",
+     "page": 72,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Nursing skills",
+     "page": 73,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Skin management",
+     "page": 73,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Concept of safety: risk management",
+     "page": 73,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Concept of Teaching Learning",
+     "page": 73,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Oxygenation: Respiratory Function & Cardiovascular",
+     "page": 73,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_title_continuation"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Activity and Exercise Pattern",
+     "page": 74,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Process of Hospitalization",
+     "page": 74,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 11,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "FUNDAMENTAL OF NURSING-I LAB",
+   "page": 75,
+   "credit_line": "Credit Hours:02 (0+02)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "FUNDAMENTAL OF NURSING-II",
+   "page": 76,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Nursing Process",
+     "page": 76,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Concept of Value Belief",
+     "page": 77,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Self-Concept and Self Perception",
+     "page": 77,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Concept of Pain (Different Therapies)",
+     "page": 77,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Concept of Nutrition and Dietary",
+     "page": 77,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Concept of Elimination",
+     "page": 78,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Concept of Sleep",
+     "page": 78,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Human Reponses to Illness",
+     "page": 78,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Concept of Sexuality",
+     "page": 78,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Concept of Loss & Grieving and Death and Dying",
+     "page": 78,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Concept of Stress & Coping",
+     "page": 79,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit XII",
+     "sequence": 12,
+     "printed_number": 12,
+     "title": "Oral Medication",
+     "page": 79,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIII",
+     "sequence": 13,
+     "printed_number": 13,
+     "title": "Parenteral Medication",
+     "page": 79,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 12,
+   "sum_of_unit_mcq": 28.0
+  },
+  {
+   "heading": "FUNDAMENTAL OF NURSING -II CLINICAL",
+   "page": 80,
+   "credit_line": "Credit Hours: 03 (0+03)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "ADULT HEALTH NURSING-I",
+   "page": 81,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Gastrointestinal Tract",
+     "page": 81,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Fluid, Electrolyte, and Acid Base Balance &",
+     "page": 82,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Genitourinary Tract Disorders",
+     "page": 82,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Reproductive Disorders",
+     "page": 82,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Hematology Disorders",
+     "page": 83,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Immunological Disorders",
+     "page": 83,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 1,
+   "sum_of_unit_mcq": 4.0
+  },
+  {
+   "heading": "ADULT HEALTH NURSING-I CLINICAL",
+   "page": 84,
+   "credit_line": "Credit Hours: 02 (0+02)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "HEALTH ASSESSMENT-I",
+   "page": 85,
+   "credit_line": "Credit Hours: 01 (01+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Health Assessment Concepts",
+     "page": 85,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Interviewing Skills and Health History",
+     "page": 85,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Introduction to Physical Examination (PE) and the",
+     "page": 85,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Assessment of the Skin, Head & Neck",
+     "page": 85,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Assessment of Nose, Mouth & Pharynx",
+     "page": 86,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Assessment of the Abdomen, Anus & Rectum",
+     "page": 86,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Assessment of the Breast, Axilla & Genitalia",
+     "page": 86,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 15.0,
+   "printed_total_seq": 3.0,
+   "units_with_allocation": 7,
+   "sum_of_unit_mcq": 15.0
+  },
+  {
+   "heading": "HEALTH ASSESSMENT LAB-I",
+   "page": 87,
+   "credit_line": "Credit Hours: 01 (0+01)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "PHARMACOLOGY-I",
+   "page": 88,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Pharmacology",
+     "page": 88,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Drugs used to prevent and treat infection",
+     "page": 88,
+     "printed_mcq": 6.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Drugs Affecting the Gastrointestinal System",
+     "page": 88,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Drugs Affecting Hematology System",
+     "page": 89,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Anti-Neoplastic-Drugs",
+     "page": 89,
+     "printed_mcq": 6.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 5,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "ADULT HEALTH NURSING-II",
+   "page": 90,
+   "credit_line": "Credit Hours: 04 (04+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Orthopedic Nursing",
+     "page": 90,
+     "printed_mcq": 8.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Endocrine Nursing",
+     "page": 90,
+     "printed_mcq": 12.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Neurological Nursing",
+     "page": 90,
+     "printed_mcq": 12.0,
+     "printed_seq": 3.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Cardiovascular Disorders",
+     "page": 90,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Pulmonary Nursing",
+     "page": 91,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Eye and ENT Nursing",
+     "page": 91,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Burns",
+     "page": 91,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 60.0,
+   "printed_total_seq": 12.0,
+   "units_with_allocation": 7,
+   "sum_of_unit_mcq": 60.0
+  },
+  {
+   "heading": "ADULT HEALTH NURSING-II CLINICAL",
+   "page": 92,
+   "credit_line": "Credit Hours: 04 (0+04)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "HEALTH ASSESSMENT II",
+   "page": 95,
+   "credit_line": "Credit Hours: 1 (01+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Assessment of the Peripheral Vascular and Musculoskeletal",
+     "page": 95,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Assessment of the Mental Status and Sensory Neuro System",
+     "page": 95,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Assessment of Cardio Vascular System",
+     "page": 95,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Assessment of Thorax and Lungs",
+     "page": 95,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Assessment of the Eyes, & Ears",
+     "page": 96,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Assessment of an Elderly Client",
+     "page": 96,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Assessment of Pediatric Client",
+     "page": 96,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 15.0,
+   "printed_total_seq": 3.0,
+   "units_with_allocation": 7,
+   "sum_of_unit_mcq": 15.0
+  },
+  {
+   "heading": "HEALTH ASSESSMENT II-Lab",
+   "page": 97,
+   "credit_line": "Credit Hours: 01 (0+01)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "PHARMACOLOGY II",
+   "page": 98,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Drugs used in Endocrine Disorders",
+     "page": 98,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Drugs used for Nervous System Disorders",
+     "page": 98,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Drugs used for Autonomic Nervous System Disorders",
+     "page": 98,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Drugs Affecting Parasympathetic Nervous System",
+     "page": 98,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Drugs Affecting the Cardio-Vascular System",
+     "page": 98,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Drugs Affecting the Respiratory System",
+     "page": 99,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Drugs used in Ophthalmic/ENT Disorders",
+     "page": 99,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 25.0
+  },
+  {
+   "heading": "PEDIATRIC HEALTH NURSING-I",
+   "page": 100,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Perspective of Pediatric nursing.",
+     "page": 100,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Growth and development in children and Nursing",
+     "page": 100,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Pharmacological Care aspects while dealing with",
+     "page": 100,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Communication/Therapeutic Play while caring for",
+     "page": 101,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Health promotion of the new born and family from",
+     "page": 101,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Nursing Care Aspects for High-Risk newborn",
+     "page": 101,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Care of child & family during hospitalization",
+     "page": 102,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Common Health problems in Pakistani children and",
+     "page": 102,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Congenital defects of heart and Cardio-vascular",
+     "page": 102,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Paediatric Oncology",
+     "page": 102,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 10,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "PEDIATRIC HEALTH NURSING-I CLINICAL",
+   "page": 104,
+   "credit_line": "Credit Hours: 02 (0+02)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "COMMUNITY HEALTH NURSING-I",
+   "page": 105,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Community Health Nursing",
+     "page": 105,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Primary Health Care (PHC)",
+     "page": 105,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Pakistan Health Care System",
+     "page": 105,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "International Health Organizations and Nursing",
+     "page": 105,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Environment and community health",
+     "page": 105,
+     "printed_mcq": 10.0,
+     "printed_seq": 2.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 6,
+     "printed_number": 5,
+     "title": "Health Education",
+     "page": 106,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 7,
+     "printed_number": 6,
+     "title": "Introduction to Home Visiting",
+     "page": 106,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 7,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "COMMUNITY HEALTH NURSING-I CLINICAL",
+   "page": 107,
+   "credit_line": "Credit Hours: 01 (0+01)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "REPRODUCTIVE HEALTH",
+   "page": 108,
+   "credit_line": "Credit hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to reproductive health",
+     "page": 108,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Immunization",
+     "page": 108,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "FAMILY CENTERED CARE",
+     "page": 108,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Safe motherhood",
+     "page": 109,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Natal care",
+     "page": 109,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Postnatal Care",
+     "page": 109,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Family Planning",
+     "page": 109,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Adolescent reproductive and sexual health",
+     "page": 109,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 8,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "REPRODUCTIVE HEALTH CLINICAL",
+   "page": 111,
+   "credit_line": "Credit hours: 03 (0+03)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "NURSING ETHICS",
+   "page": 112,
+   "credit_line": "Credit Hours: 01 (01+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Nursing Ethics",
+     "page": 112,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Value Set",
+     "page": 112,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Ethical Principles and Theories",
+     "page": 112,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Confidentiality and Informed consent",
+     "page": 112,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Bills of Rights",
+     "page": 112,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Code of Ethics",
+     "page": 113,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Professional Autonomy and Ethics",
+     "page": 113,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Ethical Dilemma in Professional Practice",
+     "page": 113,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 15.0,
+   "printed_total_seq": 3.0,
+   "units_with_allocation": 4,
+   "sum_of_unit_mcq": 7.0
+  },
+  {
+   "heading": "PEDIATRIC HEALTH NURSING-II",
+   "page": 114,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Gastro Intestinal (GI) dysfunctions in Children",
+     "page": 114,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Genito-urinary (GU) dysfunctions in Children",
+     "page": 114,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Fluid and Electrolyte imbalance in Children with various",
+     "page": 114,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Respiratory dysfunction in Children",
+     "page": 115,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Musculo-skeletal dysfunctions in Children",
+     "page": 115,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Neuro-muscular dysfunctions in Children",
+     "page": 115,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Cognitive/Sensory dysfunctions and Rehabilitation",
+     "page": 115,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Cerebral dysfunction in children",
+     "page": 115,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Hematological dysfunctions in Children",
+     "page": 116,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit 10",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Endocrine dysfunctions in Pediatric Clients",
+     "page": 116,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 9,
+   "sum_of_unit_mcq": 26.0
+  },
+  {
+   "heading": "PEDIATRIC HEALTH NURSING-II CLINICAL",
+   "page": 117,
+   "credit_line": "Credit Hours: 02 (0+02)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "MENTAL HEALTH NURSING",
+   "page": 118,
+   "credit_line": "Credit Hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Mental Health & Mental Illness",
+     "page": 118,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Tools of Psychiatric Nursing",
+     "page": 118,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Factors Affecting Mental Health and Mental Illness",
+     "page": 118,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Bio-Psychosocial Interventions",
+     "page": 118,
+     "printed_mcq": 4.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Psycho-Pharmacodynamic",
+     "page": 119,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Personality Disorders",
+     "page": 119,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Anxiety and dysfunctional anxiety responses",
+     "page": 119,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Altered mood states",
+     "page": 119,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Deliberate self-harm and suicidal behavior",
+     "page": 119,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Altered thoughts and perceptions",
+     "page": 119,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Substance abuse and dealing with aggressive clients",
+     "page": 120,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XII",
+     "sequence": 12,
+     "printed_number": 12,
+     "title": "Childhood Mental Disorders",
+     "page": 120,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIII",
+     "sequence": 13,
+     "printed_number": 13,
+     "title": "Geriatric Mental Health problems",
+     "page": 120,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIV",
+     "sequence": 14,
+     "printed_number": 14,
+     "title": "Community Mental Health Nursing",
+     "page": 120,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XV",
+     "sequence": 15,
+     "printed_number": 15,
+     "title": "Rehabilitation and Recovery",
+     "page": 120,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 45.0,
+   "printed_total_seq": 9.0,
+   "units_with_allocation": 15,
+   "sum_of_unit_mcq": 45.0
+  },
+  {
+   "heading": "MENTAL HEALTH NURSING CLINICAL",
+   "page": 121,
+   "credit_line": "Credit Hours: 03 (0+03)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "NURSING THEORIES AND MODELS",
+   "page": 122,
+   "credit_line": "Credit hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "An introduction to nursing theories",
+     "page": 122,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Theory development",
+     "page": 122,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Relationship between theory and the science and",
+     "page": 122,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Need / problem-oriented theory",
+     "page": 122,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Interaction oriented theory",
+     "page": 122,
+     "printed_mcq": 5.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "System oriented Theory",
+     "page": 122,
+     "printed_mcq": 5.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_heading_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Energy Field Theories",
+     "page": 123,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.5,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "conceptual models in Nursing",
+     "page": 123,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 8,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "LEADERSHIP AND MANAGEMENT IN NURSING",
+   "page": 124,
+   "credit_line": "Credit Hour: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Management /Organizational Theories, Structure and",
+     "page": 124,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Management Functions and Their Application to Nursing",
+     "page": 124,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Leadership Theories and Styles",
+     "page": 125,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Power and Politics Nursing",
+     "page": 125,
+     "printed_mcq": 1.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Change Management",
+     "page": 125,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Problem Solving and Decision Making",
+     "page": 125,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Communication in Management",
+     "page": 125,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Negotiation and Collaboration",
+     "page": 126,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Resource Management Financial Management",
+     "page": 126,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Human Resource Management",
+     "page": 126,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Work Load Management",
+     "page": 126,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XII",
+     "sequence": 12,
+     "printed_number": 12,
+     "title": "Motivational Theories, Performance Appraisal and",
+     "page": 126,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIII",
+     "sequence": 13,
+     "printed_number": 13,
+     "title": "Quality Management System",
+     "page": 127,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XIV",
+     "sequence": 14,
+     "printed_number": 14,
+     "title": "Accreditation for Institutions",
+     "page": 127,
+     "printed_mcq": 3.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XV",
+     "sequence": 15,
+     "printed_number": 15,
+     "title": "Hospital Management System (HMS)",
+     "page": 127,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 15,
+   "sum_of_unit_mcq": 30.0
+  },
+  {
+   "heading": "LEADERSHIP AND MANAGEMENT CLINICAL",
+   "page": 128,
+   "credit_line": "Credit hour: 01 (0+01)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "NURSING RESEARCH",
+   "page": 129,
+   "credit_line": "Credit hours: 03 (03+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Introduction to Research",
+     "page": 129,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Ethics in research",
+     "page": 129,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Selecting and identifying the research problems and",
+     "page": 129,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Formulating the hypothesis",
+     "page": 130,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Literature review",
+     "page": 130,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Theories and conceptual models in Research",
+     "page": 130,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Research Methodology",
+     "page": 130,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Methods of Data Collection",
+     "page": 131,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Analysis of Data and Application of Biostatics in",
+     "page": 131,
+     "printed_mcq": 5.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Quantitative Research Design",
+     "page": 131,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Qualitative Research Designs",
+     "page": 132,
+     "printed_mcq": 4.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XII",
+     "sequence": 12,
+     "printed_number": 12,
+     "title": "Proposal Writing",
+     "page": 132,
+     "printed_mcq": 3.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 45.0,
+   "printed_total_seq": 9.0,
+   "units_with_allocation": 6,
+   "sum_of_unit_mcq": 19.0
+  },
+  {
+   "heading": "CRITICAL NURSING CARE",
+   "page": 133,
+   "credit_line": "Credit hours: 04 (04+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Conceptual foundations in critical care nursing",
+     "page": 133,
+     "printed_mcq": 20.0,
+     "printed_seq": 4.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Tools of critical Care",
+     "page": 133,
+     "printed_mcq": 15.0,
+     "printed_seq": 4.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Emergency Nursing",
+     "page": 133,
+     "printed_mcq": 25.0,
+     "printed_seq": 4.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 60.0,
+   "printed_total_seq": 12.0,
+   "units_with_allocation": 3,
+   "sum_of_unit_mcq": 60.0
+  },
+  {
+   "heading": "CRITICAL NURSING CARE CLINICAL",
+   "page": 135,
+   "credit_line": "Credit hours: 04 (0+04)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "COMMUNITY HEALTH NURSING-II",
+   "page": 136,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Review health transition and global health",
+     "page": 136,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Tropical and Communicable Diseases and role of a",
+     "page": 136,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Disorders spread by ingestion of contaminated food",
+     "page": 136,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Disorders spread by insects and animal vector",
+     "page": 136,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Diversity in Community Health Nurse role",
+     "page": 137,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Community as partner",
+     "page": 137,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "COMMUNITY HEALTH NURSING-II CLINICAL",
+   "page": 138,
+   "credit_line": "Credit Hours: 02 (0+02)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "ONCOLOGY AND PALLIATIVE CARE NURSING",
+   "page": 141,
+   "credit_line": "Credit Hours: 02 (02+0)",
+   "units": [
+    {
+     "printed_label": "Unit I",
+     "sequence": 1,
+     "printed_number": 1,
+     "title": "Cancer Biology",
+     "page": 141,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit II",
+     "sequence": 2,
+     "printed_number": 2,
+     "title": "Cancer Treatment Planning",
+     "page": 141,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit III",
+     "sequence": 3,
+     "printed_number": 3,
+     "title": "Surgery in Cancer Treatment",
+     "page": 141,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IV",
+     "sequence": 4,
+     "printed_number": 4,
+     "title": "Radiotherapy in Cancer Treatment",
+     "page": 142,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit V",
+     "sequence": 5,
+     "printed_number": 5,
+     "title": "Antineoplastic Agents in Cancer Treatment",
+     "page": 142,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VI",
+     "sequence": 6,
+     "printed_number": 6,
+     "title": "Safe Handling of Hazardous Drugs",
+     "page": 143,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VII",
+     "sequence": 7,
+     "printed_number": 7,
+     "title": "Nursing Management of Tissue Integrity and Nutrition in",
+     "page": 143,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit VIII",
+     "sequence": 8,
+     "printed_number": 8,
+     "title": "Nursing Management of Pain, Fatigue and Weakness in",
+     "page": 143,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit IX",
+     "sequence": 9,
+     "printed_number": 9,
+     "title": "Nursing Management of Anemia,",
+     "page": 144,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit X",
+     "sequence": 10,
+     "printed_number": 10,
+     "title": "Nursing Management of Extravasation and Peripheral",
+     "page": 144,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XI",
+     "sequence": 11,
+     "printed_number": 11,
+     "title": "Self-esteem and Body Image Concerns in Cancer Patient",
+     "page": 144,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit XII",
+     "sequence": 12,
+     "printed_number": 12,
+     "title": "Effective Communication",
+     "page": 145,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit XIII",
+     "sequence": 13,
+     "printed_number": 13,
+     "title": "Patient Education and Supportive Care",
+     "page": 145,
+     "printed_mcq": null,
+     "printed_seq": null,
+     "allocation_parse": "not_found"
+    },
+    {
+     "printed_label": "Unit XIV",
+     "sequence": 14,
+     "printed_number": 14,
+     "title": "Palliative Care",
+     "page": 145,
+     "printed_mcq": 2.0,
+     "printed_seq": 1.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XV",
+     "sequence": 15,
+     "printed_number": 15,
+     "title": "Death and Dying",
+     "page": 146,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    },
+    {
+     "printed_label": "Unit XVI",
+     "sequence": 16,
+     "printed_number": 16,
+     "title": "Grief and Bereavement",
+     "page": 146,
+     "printed_mcq": 2.0,
+     "printed_seq": 0.0,
+     "allocation_parse": "unit_block_line"
+    }
+   ],
+   "printed_total_mcq": 30.0,
+   "printed_total_seq": 6.0,
+   "units_with_allocation": 13,
+   "sum_of_unit_mcq": 26.0
+  },
+  {
+   "heading": "ONCOLOGY AND PALLIATIVE CARE NURSING CLINICAL",
+   "page": 147,
+   "credit_line": "CREDIT HOURS: 02 (0+02)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  },
+  {
+   "heading": "INTERNSHIP",
+   "page": 148,
+   "credit_line": "Credit hours: 03 (0+03)",
+   "units": [],
+   "printed_total_mcq": null,
+   "printed_total_seq": null,
+   "units_with_allocation": 0,
+   "sum_of_unit_mcq": 0
+  }
+ ]
+}

@@ -1,0 +1,1010 @@
+{
+ "schema_version": "prepvault-content-v1",
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-007",
+ "lesson_id": "L08",
+ "unit_number": 8,
+ "title": "Unit VIII: Concept of Teaching Learning",
+ "official_unit": {
+  "sequence": 8,
+  "printed_label": "Unit VIII",
+  "title": "Concept of Teaching Learning",
+  "page": 73
+ },
+ "live_unit_id": null,
+ "outcome_ids": [
+  "O08"
+ ],
+ "prerequisites": [],
+ "objectives": [
+  "Adapt teaching for hearing and vision loss",
+  "Apply adult learning principles to a patient",
+  "Choose group methods for a community group",
+  "Choose methods to assess learning needs",
+  "Choose return demonstration to evaluate a skill",
+  "Choose suitable materials for low literacy",
+  "Classify an objective in the affective domain",
+  "Critique a vague teaching note",
+  "Define a learning need",
+  "Define experiential readiness",
+  "Define health literacy",
+  "Define readiness to learn"
+ ],
+ "notes_markdown": "# Unit VIII: Concept of Teaching Learning\n\nReview-only MCQ bank for COMPASS 2025 Fundamental of Nursing I Unit VIII (PDF p. 73). No live app lesson covers this unit yet; these items cannot be published until one exists.",
+ "practice_markdown": "32 original practice MCQs awaiting nursing-educator review. Not past-paper questions.",
+ "cheat_sheet_markdown": "Printed topics covered: Assessing readiness: emotional; Assessing readiness: experiential; Barriers to learning and age; Barriers to learning: anxiety; Barriers to learning: literacy; Barriers to learning: sensory deficits; Developing a teaching-learning plan; Documentation of teaching; Evaluation of learning; Evaluation: return demonstration; Evaluation: teach-back; Health literacy and plain language; Identifying patients' learning needs; Involving family in teaching; Learning domains; Learning domains and matching teaching methods; Performing health teaching at the clinical site",
+ "flashcards": [],
+ "exercises": [],
+ "mcqs": [
+  {
+   "id": "FON1-U08-Q001",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "In health teaching, which statement best defines a patient's learning need?",
+   "option_a": "A topic that the nurse personally finds interesting to teach",
+   "option_b": "The diagnosis that is written on the front of the chart",
+   "option_c": "The gap between what the patient knows or can do and what is needed to manage health",
+   "option_d": "Any skill listed in the printed ward leaflet for that disease",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Nurse preference does not identify what the patient actually lacks.",
+    "B": "Incorrect: A diagnosis alone does not show what this patient already knows or can do.",
+    "C": "Correct: A learning need is a gap between current knowledge or skill and what the patient requires for self-care, so teaching is targeted at that gap.",
+    "D": "Incorrect: A leaflet lists general content; it does not show this patient's own gaps."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define a learning need",
+   "official_unit_sequence": 8,
+   "topic": "Identifying patients' learning needs",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: A learning need is a gap between current knowledge or skill and what the patient requires for self-care, so teaching is targeted at that gap. A (incorrect): Incorrect: Nurse preference does not identify what the patient actually lacks. B (incorrect): Incorrect: A diagnosis alone does not show what this patient already knows or can do. D (incorrect): Incorrect: A leaflet lists general content; it does not show this patient's own gaps."
+  },
+  {
+   "id": "FON1-U08-Q002",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which description best fits a patient's readiness to learn?",
+   "option_a": "Willingness and ability to take in and act on information at that moment",
+   "option_b": "The number of free minutes the ward schedule gives the nurse",
+   "option_c": "The highest class of schooling the patient completed",
+   "option_d": "The amount of teaching material the nurse has prepared",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Readiness is about the learner: motivation, physical state, emotional state and experience at the time of teaching.",
+    "B": "Incorrect: Ward time is a nurse-side factor, not the learner's readiness.",
+    "C": "Incorrect: Education level affects literacy but does not tell whether the patient is ready now.",
+    "D": "Incorrect: Prepared material shows the nurse's readiness, not the patient's."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define readiness to learn",
+   "official_unit_sequence": 8,
+   "topic": "Identifying patients' learning needs",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Readiness is about the learner: motivation, physical state, emotional state and experience at the time of teaching. B (incorrect): Incorrect: Ward time is a nurse-side factor, not the learner's readiness. C (incorrect): Incorrect: Education level affects literacy but does not tell whether the patient is ready now. D (incorrect): Incorrect: Prepared material shows the nurse's readiness, not the patient's."
+  },
+  {
+   "id": "FON1-U08-Q003",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A nurse wants a patient to explain in words why a wound must be kept clean. Which learning domain does this target?",
+   "option_a": "Affective domain",
+   "option_b": "Psychomotor domain",
+   "option_c": "Sensory domain",
+   "option_d": "Cognitive domain",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: The affective domain concerns attitudes, feelings and values, not recalling reasons.",
+    "B": "Incorrect: The psychomotor domain concerns physical skills performed by the learner.",
+    "C": "Incorrect: Sensory is not one of the three learning domains; it describes perception.",
+    "D": "Correct: The cognitive domain covers knowing, understanding and reasoning, such as explaining a reason in words."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Name the domain concerned with knowledge and understanding",
+   "official_unit_sequence": 8,
+   "topic": "Learning domains",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: The cognitive domain covers knowing, understanding and reasoning, such as explaining a reason in words. A (incorrect): Incorrect: The affective domain concerns attitudes, feelings and values, not recalling reasons. B (incorrect): Incorrect: The psychomotor domain concerns physical skills performed by the learner. C (incorrect): Incorrect: Sensory is not one of the three learning domains; it describes perception."
+  },
+  {
+   "id": "FON1-U08-Q004",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A patient going home must learn to change his own dry dressing. Which teaching approach best matches this psychomotor goal?",
+   "option_a": "Give a talk on wound healing and ask for questions at the end",
+   "option_b": "Demonstrate the steps, then let him practise while the nurse observes and guides",
+   "option_c": "Hand him a printed leaflet of the steps to read at home",
+   "option_d": "Hold a group discussion about how people feel about wounds",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: A talk builds knowledge but gives no practice of the hand skill.",
+    "B": "Correct: Physical skills are learned by seeing the skill done and then practising with feedback, which builds hand skill and confidence.",
+    "C": "Incorrect: A leaflet alone gives no practice or feedback for a motor skill.",
+    "D": "Incorrect: Discussing feelings addresses attitudes, not the dressing technique."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Match a psychomotor skill to demonstration and return demonstration",
+   "official_unit_sequence": 8,
+   "topic": "Learning domains and matching teaching methods",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: Physical skills are learned by seeing the skill done and then practising with feedback, which builds hand skill and confidence. A (incorrect): Incorrect: A talk builds knowledge but gives no practice of the hand skill. C (incorrect): Incorrect: A leaflet alone gives no practice or feedback for a motor skill. D (incorrect): Incorrect: Discussing feelings addresses attitudes, not the dressing technique."
+  },
+  {
+   "id": "FON1-U08-Q005",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A man with a new colostomy turns away and says he cannot bear his wife seeing it. Which approach best fits this affective need?",
+   "option_a": "Give him a detailed leaflet on the anatomy of the bowel",
+   "option_b": "Start a pouch-change demonstration immediately",
+   "option_c": "Listen, accept his feelings and encourage him to talk about his concerns",
+   "option_d": "Show him a video on diet after stoma surgery",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Facts about anatomy do not address his distress and body-image concern.",
+    "B": "Incorrect: Pushing a skill demonstration before he is ready ignores his feelings.",
+    "C": "Correct: Feelings and acceptance are affective learning; open, accepting discussion helps him express worries before skills are taught.",
+    "D": "Incorrect: Diet content is cognitive and does not address his emotional barrier."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Match an affective goal to supportive discussion",
+   "official_unit_sequence": 8,
+   "topic": "Learning domains and matching teaching methods",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: Feelings and acceptance are affective learning; open, accepting discussion helps him express worries before skills are taught. A (incorrect): Incorrect: Facts about anatomy do not address his distress and body-image concern. B (incorrect): Incorrect: Pushing a skill demonstration before he is ready ignores his feelings. D (incorrect): Incorrect: Diet content is cognitive and does not address his emotional barrier."
+  },
+  {
+   "id": "FON1-U08-Q006",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which learner objective is written in measurable form?",
+   "option_a": "Before discharge the patient will state three signs of wound infection to report",
+   "option_b": "The patient will understand how to care for the wound",
+   "option_c": "The nurse will teach the patient about wound care today",
+   "option_d": "The patient will appreciate why wound care is important",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: It names the learner, uses an observable verb (state) and gives a clear number, so the nurse can check whether it was achieved.",
+    "B": "Incorrect: Understand cannot be directly observed or measured.",
+    "C": "Incorrect: It describes the nurse's activity, not what the learner will do.",
+    "D": "Incorrect: Appreciate is a vague feeling that cannot be observed or counted."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise a measurable learner objective",
+   "official_unit_sequence": 8,
+   "topic": "Developing a teaching-learning plan",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: It names the learner, uses an observable verb (state) and gives a clear number, so the nurse can check whether it was achieved. B (incorrect): Incorrect: Understand cannot be directly observed or measured. C (incorrect): Incorrect: It describes the nurse's activity, not what the learner will do. D (incorrect): Incorrect: Appreciate is a vague feeling that cannot be observed or counted."
+  },
+  {
+   "id": "FON1-U08-Q007",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A nurse writes: By discharge the mother will prepare ORS correctly with the measured scoop and clean water in two of two attempts. Which feature makes this objective measurable?",
+   "option_a": "It states how the mother is expected to feel about ORS",
+   "option_b": "It names an observable behaviour and a criterion for success",
+   "option_c": "It lists the topics the nurse intends to cover",
+   "option_d": "It sets one general goal for the whole ward programme",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Feelings are not stated, and they would be hard to measure.",
+    "B": "Correct: A measurable objective states a visible performance (prepares ORS) and a standard (two of two attempts), so success can be judged.",
+    "C": "Incorrect: Listing nurse topics describes teaching content, not learner performance.",
+    "D": "Incorrect: The objective is specific to one mother, not a general ward goal."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Identify what makes an objective measurable",
+   "official_unit_sequence": 8,
+   "topic": "Developing a teaching-learning plan",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: A measurable objective states a visible performance (prepares ORS) and a standard (two of two attempts), so success can be judged. A (incorrect): Incorrect: Feelings are not stated, and they would be hard to measure. C (incorrect): Incorrect: Listing nurse topics describes teaching content, not learner performance. D (incorrect): Incorrect: The objective is specific to one mother, not a general ward goal."
+  },
+  {
+   "id": "FON1-U08-Q008",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "According to adult learning principles, adults learn best when",
+   "option_a": "the nurse controls all content in a one-way lecture",
+   "option_b": "the topic order follows what is easiest for the teacher",
+   "option_c": "they are treated as passive recipients of expert advice",
+   "option_d": "the content is relevant to their own life problems and their experience is respected",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: One-way lecture ignores their experience and active role.",
+    "B": "Incorrect: Teacher convenience is not a learner-centred principle.",
+    "C": "Incorrect: Adults need to participate, not simply receive instructions.",
+    "D": "Correct: Adults are self-directed, bring experience and want learning that solves real problems they face now."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "State a core principle of adult learning",
+   "official_unit_sequence": 8,
+   "topic": "Developing a teaching-learning plan",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: Adults are self-directed, bring experience and want learning that solves real problems they face now. A (incorrect): Incorrect: One-way lecture ignores their experience and active role. B (incorrect): Incorrect: Teacher convenience is not a learner-centred principle. C (incorrect): Incorrect: Adults need to participate, not simply receive instructions."
+  },
+  {
+   "id": "FON1-U08-Q009",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A 55-year-old shopkeeper with newly found high blood pressure says he has run his shop for 30 years and asks what this has to do with him. What is the best nurse response?",
+   "option_a": "Give him a firm list of rules and tell him that he must follow them",
+   "option_b": "Wait and teach his son instead of him",
+   "option_c": "Link teaching to his goal of staying well enough to keep working",
+   "option_d": "Use the same general talk that is given to every new patient",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: A rule list ignores his self-direction and may increase resistance.",
+    "B": "Incorrect: Bypassing the patient removes his role in managing his own health.",
+    "C": "Correct: Adults want to see why learning matters to them and to take part in setting goals, which builds motivation.",
+    "D": "Incorrect: A generic talk does not connect to his personal reasons for learning."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply adult learning principles to a patient",
+   "official_unit_sequence": 8,
+   "topic": "Developing a teaching-learning plan",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: Adults want to see why learning matters to them and to take part in setting goals, which builds motivation. A (incorrect): Incorrect: A rule list ignores his self-direction and may increase resistance. B (incorrect): Incorrect: Bypassing the patient removes his role in managing his own health. D (incorrect): Incorrect: A generic talk does not connect to his personal reasons for learning."
+  },
+  {
+   "id": "FON1-U08-Q010",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which statement best defines health literacy?",
+   "option_a": "The ability to write one's own name in any language",
+   "option_b": "The ability to find, understand and use health information to make decisions",
+   "option_c": "The number of school years a person has completed",
+   "option_d": "Familiarity with the medical terms doctors use in notes",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Signing a name is not enough to use health information.",
+    "B": "Correct: Health literacy is functional: using information to act on health, and it can be low even in people who can read.",
+    "C": "Incorrect: Years of schooling are only a rough indicator of health literacy.",
+    "D": "Incorrect: Knowing jargon is not the same as understanding and using information."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define health literacy",
+   "official_unit_sequence": 8,
+   "topic": "Health literacy and plain language",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: Health literacy is functional: using information to act on health, and it can be low even in people who can read. A (incorrect): Incorrect: Signing a name is not enough to use health information. C (incorrect): Incorrect: Years of schooling are only a rough indicator of health literacy. D (incorrect): Incorrect: Knowing jargon is not the same as understanding and using information."
+  },
+  {
+   "id": "FON1-U08-Q011",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A farmer with little schooling is being discharged. Which instruction format is most appropriate for him?",
+   "option_a": "A few key messages in simple Urdu, with pictures and a demonstration",
+   "option_b": "A detailed English leaflet with medical terms, to read later",
+   "option_c": "A long list of fifteen instructions spoken once",
+   "option_d": "An Urdu leaflet written in dense paragraphs with medical terms",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Short key messages, pictures and demonstration reduce reading load and help recall for people with limited literacy.",
+    "B": "Incorrect: A language and vocabulary mismatch makes the leaflet unusable for him.",
+    "C": "Incorrect: Too many items given once overloads memory and cannot be re-read.",
+    "D": "Incorrect: Dense text with jargon is still hard to read and understand."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Choose suitable materials for low literacy",
+   "official_unit_sequence": 8,
+   "topic": "Health literacy and plain language",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Short key messages, pictures and demonstration reduce reading load and help recall for people with limited literacy. B (incorrect): Incorrect: A language and vocabulary mismatch makes the leaflet unusable for him. C (incorrect): Incorrect: Too many items given once overloads memory and cannot be re-read. D (incorrect): Incorrect: Dense text with jargon is still hard to read and understand."
+  },
+  {
+   "id": "FON1-U08-Q014",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A patient awaiting biopsy results paces the ward and cannot concentrate on a pre-test explanation. Which response is best?",
+   "option_a": "Give a full, detailed explanation to try to remove his worry",
+   "option_b": "Acknowledge his worry, give brief information now and teach more later",
+   "option_c": "Tell him not to worry because it will be fine",
+   "option_d": "Mark him as non-compliant and skip the teaching session",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Information overload is hard to absorb while anxious.",
+    "B": "Correct: High anxiety narrows attention; accepting feelings and giving small, essential pieces is more effective than overloading him.",
+    "C": "Incorrect: False reassurance dismisses his feelings and may not be true.",
+    "D": "Incorrect: Anxiety is not refusal, so labelling him non-compliant is unfair and inaccurate."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Respond to anxiety as a barrier",
+   "official_unit_sequence": 8,
+   "topic": "Barriers to learning: anxiety",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: High anxiety narrows attention; accepting feelings and giving small, essential pieces is more effective than overloading him. A (incorrect): Incorrect: Information overload is hard to absorb while anxious. C (incorrect): Incorrect: False reassurance dismisses his feelings and may not be true. D (incorrect): Incorrect: Anxiety is not refusal, so labelling him non-compliant is unfair and inaccurate."
+  },
+  {
+   "id": "FON1-U08-Q015",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "An elderly man with hearing loss and cataracts is being taught about home care. Which approach is best?",
+   "option_a": "Check his hearing aid and glasses, reduce noise, face him and use large print",
+   "option_b": "Shout from across the room and use a small-print leaflet",
+   "option_c": "Remove his glasses for comfort and teach while he lies back",
+   "option_d": "Rely entirely on his grandson to pass on the message",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Using his aids, a quiet setting, clear speech at close range and large print compensates for sensory deficits.",
+    "B": "Incorrect: Shouting distorts speech and small print is hard to read with cataracts.",
+    "C": "Incorrect: Removing glasses worsens his vision and reduces his ability to learn.",
+    "D": "Incorrect: Excluding him removes the patient from his own learning."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Adapt teaching for hearing and vision loss",
+   "official_unit_sequence": 8,
+   "topic": "Barriers to learning: sensory deficits",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Using his aids, a quiet setting, clear speech at close range and large print compensates for sensory deficits. B (incorrect): Incorrect: Shouting distorts speech and small print is hard to read with cataracts. C (incorrect): Incorrect: Removing glasses worsens his vision and reduces his ability to learn. D (incorrect): Incorrect: Excluding him removes the patient from his own learning."
+  },
+  {
+   "id": "FON1-U08-Q016",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A nurse gives a printed leaflet to a patient in OPD, and he nods. Later he cannot say what he should do. Which step was most likely missed?",
+   "option_a": "Taking his pulse and temperature before teaching",
+   "option_b": "Asking about his religion before starting the session",
+   "option_c": "Writing in the register that the leaflet was issued",
+   "option_d": "Assessing his literacy and health literacy before choosing the teaching material",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: Vital signs do not explain the lack of understanding.",
+    "B": "Incorrect: Religion is not the key factor in this teaching failure.",
+    "C": "Incorrect: Recording the leaflet does not show or improve his learning.",
+    "D": "Correct: Without a literacy check, the leaflet may have been unreadable to him; nodding does not prove understanding."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Identify the missed assessment step",
+   "official_unit_sequence": 8,
+   "topic": "Barriers to learning: literacy",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: Without a literacy check, the leaflet may have been unreadable to him; nodding does not prove understanding. A (incorrect): Incorrect: Vital signs do not explain the lack of understanding. B (incorrect): Incorrect: Religion is not the key factor in this teaching failure. C (incorrect): Incorrect: Recording the leaflet does not show or improve his learning."
+  },
+  {
+   "id": "FON1-U08-Q017",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which example best shows experiential readiness to learn?",
+   "option_a": "Having enough energy and being free of pain",
+   "option_b": "Previous experience with the illness or earlier health teaching",
+   "option_c": "Accepting the illness and wishing to learn about it",
+   "option_d": "Having a quiet room with good lighting",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: That is physical readiness, concerning energy and comfort.",
+    "B": "Correct: Experiential readiness reflects past experience, coping and exposure that shape how new information is understood.",
+    "C": "Incorrect: That is emotional readiness, concerning acceptance and motivation.",
+    "D": "Incorrect: That is an environmental factor, not the patient's own readiness."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define experiential readiness",
+   "official_unit_sequence": 8,
+   "topic": "Assessing readiness: experiential",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: Experiential readiness reflects past experience, coping and exposure that shape how new information is understood. A (incorrect): Incorrect: That is physical readiness, concerning energy and comfort. C (incorrect): Incorrect: That is emotional readiness, concerning acceptance and motivation. D (incorrect): Incorrect: That is an environmental factor, not the patient's own readiness."
+  },
+  {
+   "id": "FON1-U08-Q018",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A newly diagnosed diabetic patient says the laboratory must have made a mistake and refuses to discuss it. What is the best nurse approach?",
+   "option_a": "Give full teaching immediately to prove the result is correct",
+   "option_b": "Record him as ready, because he is talking",
+   "option_c": "Offer support, give only essential information now and return to teaching later",
+   "option_d": "Delay all teaching until the day of discharge",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Forcing facts on a person in denial often increases resistance.",
+    "B": "Incorrect: Talking is not the same as being ready to learn.",
+    "C": "Correct: Denial shows low emotional readiness. Support and small safe steps keep a link open without forcing information.",
+    "D": "Incorrect: Late teaching leaves little time to practise and reinforce."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Judge emotional readiness",
+   "official_unit_sequence": 8,
+   "topic": "Assessing readiness: emotional",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: Denial shows low emotional readiness. Support and small safe steps keep a link open without forcing information. A (incorrect): Incorrect: Forcing facts on a person in denial often increases resistance. B (incorrect): Incorrect: Talking is not the same as being ready to learn. D (incorrect): Incorrect: Late teaching leaves little time to practise and reinforce."
+  },
+  {
+   "id": "FON1-U08-Q019",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A community nurse at a BHU plans to teach twelve young mothers about handwashing and preparing ORS. Which method is best?",
+   "option_a": "A demonstration with participation by the mothers and group discussion",
+   "option_b": "A pamphlet in English given out at the gate",
+   "option_c": "A formal lecture using medical terms",
+   "option_d": "A single class with the topic only written on a board",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Active participation and practice suit adults and practical skills, and discussion lets them share their own experience.",
+    "B": "Incorrect: An English pamphlet is poorly matched to the audience's language and reading level.",
+    "C": "Incorrect: A lecture with jargon gives no practice and is hard to follow.",
+    "D": "Incorrect: Writing the topic alone gives no demonstration or involvement."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Choose group methods for a community group",
+   "official_unit_sequence": 8,
+   "topic": "Learning domains and matching teaching methods",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Active participation and practice suit adults and practical skills, and discussion lets them share their own experience. B (incorrect): Incorrect: An English pamphlet is poorly matched to the audience's language and reading level. C (incorrect): Incorrect: A lecture with jargon gives no practice and is hard to follow. D (incorrect): Incorrect: Writing the topic alone gives no demonstration or involvement."
+  },
+  {
+   "id": "FON1-U08-Q020",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which statement best describes teach-back?",
+   "option_a": "The nurse repeats all the instructions again, more loudly and slowly",
+   "option_b": "The patient signs a form to say that a leaflet was received",
+   "option_c": "The nurse asks Do you understand? and accepts a yes as proof",
+   "option_d": "The patient restates the teaching in his own words to show understanding",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: Repeating louder does not check what the patient learned.",
+    "B": "Incorrect: A signature shows receipt of a leaflet, not understanding.",
+    "C": "Incorrect: A yes answer is often given out of politeness and is not reliable evidence.",
+    "D": "Correct: Teach-back tests how well the nurse explained by hearing the patient restate the information in his own words."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define teach-back",
+   "official_unit_sequence": 8,
+   "topic": "Evaluation: teach-back",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: Teach-back tests how well the nurse explained by hearing the patient restate the information in his own words. A (incorrect): Incorrect: Repeating louder does not check what the patient learned. B (incorrect): Incorrect: A signature shows receipt of a leaflet, not understanding. C (incorrect): Incorrect: A yes answer is often given out of politeness and is not reliable evidence."
+  },
+  {
+   "id": "FON1-U08-Q021",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A nurse taught a patient to keep his surgical dressing dry. On teach-back he says he will wash the wound daily with water to keep it clean. What should the nurse do?",
+   "option_a": "Record the teaching as successful since he repeated most points",
+   "option_b": "Re-teach that point using different words and ask for teach-back again",
+   "option_c": "Tell him he was careless and repeat the same explanation faster",
+   "option_d": "Leave the correction to the doctor at the follow-up visit",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Partial success leaves a possible wound risk uncorrected.",
+    "B": "Correct: A wrong answer shows the explanation was unclear; re-teaching in a new way and re-checking prevents a harmful error.",
+    "C": "Incorrect: Blaming him is not helpful and the same wording will likely fail again.",
+    "D": "Incorrect: Waiting until follow-up delays correcting an error that matters now."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Respond to an incorrect teach-back",
+   "official_unit_sequence": 8,
+   "topic": "Evaluation: teach-back",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: A wrong answer shows the explanation was unclear; re-teaching in a new way and re-checking prevents a harmful error. A (incorrect): Incorrect: Partial success leaves a possible wound risk uncorrected. C (incorrect): Incorrect: Blaming him is not helpful and the same wording will likely fail again. D (incorrect): Incorrect: Waiting until follow-up delays correcting an error that matters now."
+  },
+  {
+   "id": "FON1-U08-Q022",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A patient was taught to check his blood glucose with a meter. Which is the best way to evaluate whether he can do it?",
+   "option_a": "Ask him to list the steps in writing",
+   "option_b": "Ask whether he feels confident to do it",
+   "option_c": "Ask him to perform the complete procedure while the nurse observes",
+   "option_d": "Review how he manages at the clinic after a month",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Listing steps tests knowledge but not the hands-on skill.",
+    "B": "Incorrect: Confidence does not show correct technique.",
+    "C": "Correct: Return demonstration shows actual performance of a psychomotor skill and lets the nurse correct errors immediately.",
+    "D": "Incorrect: A month's delay leaves errors uncorrected during that period."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Choose return demonstration to evaluate a skill",
+   "official_unit_sequence": 8,
+   "topic": "Evaluation: return demonstration",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: Return demonstration shows actual performance of a psychomotor skill and lets the nurse correct errors immediately. A (incorrect): Incorrect: Listing steps tests knowledge but not the hands-on skill. B (incorrect): Incorrect: Confidence does not show correct technique. D (incorrect): Incorrect: A month's delay leaves errors uncorrected during that period."
+  },
+  {
+   "id": "FON1-U08-Q023",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A man with a mild stroke and slow speech is going home, and his daughter will be his main carer. What is the best teaching plan?",
+   "option_a": "Teach only the patient, since the plan is for him",
+   "option_b": "Teach only the daughter and avoid involving him",
+   "option_c": "Give the daughter a leaflet with no demonstration",
+   "option_d": "Include her as well, with his consent, and assess her own learning needs",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: Excluding the carer leaves no one prepared for home tasks.",
+    "B": "Incorrect: Excluding the patient removes his role and autonomy.",
+    "C": "Incorrect: A leaflet alone does not build practical skills or check understanding.",
+    "D": "Correct: Caregivers need skills and knowledge, and the patient should be involved and consent. Both learners' needs are assessed."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Involve the caregiver in teaching",
+   "official_unit_sequence": 8,
+   "topic": "Involving family in teaching",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: Caregivers need skills and knowledge, and the patient should be involved and consent. Both learners' needs are assessed. A (incorrect): Incorrect: Excluding the carer leaves no one prepared for home tasks. B (incorrect): Incorrect: Excluding the patient removes his role and autonomy. C (incorrect): Incorrect: A leaflet alone does not build practical skills or check understanding."
+  },
+  {
+   "id": "FON1-U08-Q024",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which information should be documented after a health teaching session?",
+   "option_a": "What was taught, the method, who was taught and how well objectives were met",
+   "option_b": "Only that a leaflet was handed over",
+   "option_c": "Only the time the session started",
+   "option_d": "The nurse's opinion of the patient's intelligence",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Complete notes let other staff continue teaching, avoid repetition and provide a legal record of learner response.",
+    "B": "Incorrect: A leaflet entry shows no evidence of what was learned.",
+    "C": "Incorrect: Time alone says nothing about content or outcome.",
+    "D": "Incorrect: Opinions about intelligence are unprofessional and not part of the record."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Know what to document",
+   "official_unit_sequence": 8,
+   "topic": "Documentation of teaching",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Complete notes let other staff continue teaching, avoid repetition and provide a legal record of learner response. B (incorrect): Incorrect: A leaflet entry shows no evidence of what was learned. C (incorrect): Incorrect: Time alone says nothing about content or outcome. D (incorrect): Incorrect: Opinions about intelligence are unprofessional and not part of the record."
+  },
+  {
+   "id": "FON1-U08-Q025",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A night nurse reads the entry: Patient educated. Understands. What is the main weakness of this note?",
+   "option_a": "It should record how long the nurse spent with other patients",
+   "option_b": "It does not state the content, method or evidence of learning, so reinforcement is unclear",
+   "option_c": "It should be written in English only",
+   "option_d": "It should include the family's opinion of the nurse",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Time spent with others is irrelevant to this patient's teaching record.",
+    "B": "Correct: A teaching note should show what was taught, how, and how the learner showed understanding, so the next nurse can continue.",
+    "C": "Incorrect: Language of the note is not the problem; its missing content is.",
+    "D": "Incorrect: Family opinion of the nurse does not record the patient's learning."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Critique a vague teaching note",
+   "official_unit_sequence": 8,
+   "topic": "Documentation of teaching",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: A teaching note should show what was taught, how, and how the learner showed understanding, so the next nurse can continue. A (incorrect): Incorrect: Time spent with others is irrelevant to this patient's teaching record. C (incorrect): Incorrect: Language of the note is not the problem; its missing content is. D (incorrect): Incorrect: Family opinion of the nurse does not record the patient's learning."
+  },
+  {
+   "id": "FON1-U08-Q026",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "After assessing a patient's learning needs and readiness, what is the next step in developing the teaching plan?",
+   "option_a": "Document that the teaching is complete",
+   "option_b": "Evaluate whether the patient met the outcomes",
+   "option_c": "Write measurable learner objectives based on the identified needs",
+   "option_d": "Hand over a leaflet and ask him to read it",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Documenting completion before teaching is premature and inaccurate.",
+    "B": "Incorrect: Evaluation needs objectives and teaching to have happened first.",
+    "C": "Correct: Objectives translate assessed needs into targets; methods, implementation and evaluation follow from them.",
+    "D": "Incorrect: A leaflet without objectives has no target and no way to judge learning."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Sequence the steps of the teaching-learning plan",
+   "official_unit_sequence": 8,
+   "topic": "Developing a teaching-learning plan",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: Objectives translate assessed needs into targets; methods, implementation and evaluation follow from them. A (incorrect): Incorrect: Documenting completion before teaching is premature and inaccurate. B (incorrect): Incorrect: Evaluation needs objectives and teaching to have happened first. D (incorrect): Incorrect: A leaflet without objectives has no target and no way to judge learning."
+  },
+  {
+   "id": "FON1-U08-Q027",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A man newly diagnosed with diabetes is to be discharged tomorrow. His needs include long-term foot care, eye screening, family history and recognising dangerously low blood sugar. Which should the nurse teach first?",
+   "option_a": "A routine schedule for long-term daily foot care",
+   "option_b": "Details of yearly eye screening appointments",
+   "option_c": "How diabetes tends to run in families",
+   "option_d": "Recognising signs of very low blood sugar and when to seek help",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: Foot care matters but is not an immediate threat to life.",
+    "B": "Incorrect: Screening is a long-term concern and can wait.",
+    "C": "Incorrect: Family history is background information, not urgent for safe self-care.",
+    "D": "Correct: Safety-critical needs that could harm him soon after discharge come first; others can be taught in later sessions."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Prioritise learning needs",
+   "official_unit_sequence": 8,
+   "topic": "Identifying patients' learning needs",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: Safety-critical needs that could harm him soon after discharge come first; others can be taught in later sessions. A (incorrect): Incorrect: Foot care matters but is not an immediate threat to life. B (incorrect): Incorrect: Screening is a long-term concern and can wait. C (incorrect): Incorrect: Family history is background information, not urgent for safe self-care."
+  },
+  {
+   "id": "FON1-U08-Q028",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which objective belongs to the affective domain?",
+   "option_a": "The patient will voice willingness to share his illness with his family",
+   "option_b": "The patient will identify three warning signs of infection",
+   "option_c": "The patient will apply a bandage correctly",
+   "option_d": "The patient will describe the purpose of the dressing",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Willingness and attitude are affective outcomes, concerned with feelings, values and acceptance.",
+    "B": "Incorrect: Identifying signs is knowledge, so cognitive.",
+    "C": "Incorrect: Applying a bandage is a physical skill, so psychomotor.",
+    "D": "Incorrect: Describing a purpose is knowledge, so cognitive."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Classify an objective in the affective domain",
+   "official_unit_sequence": 8,
+   "topic": "Learning domains and matching teaching methods",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Willingness and attitude are affective outcomes, concerned with feelings, values and acceptance. B (incorrect): Incorrect: Identifying signs is knowledge, so cognitive. C (incorrect): Incorrect: Applying a bandage is a physical skill, so psychomotor. D (incorrect): Incorrect: Describing a purpose is knowledge, so cognitive."
+  },
+  {
+   "id": "FON1-U08-Q029",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which instruction is written in the best plain language for a patient?",
+   "option_a": "Maintain wound asepsis and monitor for erythema, oedema or purulent exudate.",
+   "option_b": "Keep the wound dry and clean. Come to hospital if it turns red, swollen or leaks pus.",
+   "option_c": "Observe the surgical site for signs of inflammatory sequelae.",
+   "option_d": "Ensure moisture is avoided and report any adverse signs promptly.",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Medical terms are unfamiliar to many patients.",
+    "B": "Correct: Short sentences, everyday words and clear action steps are easier to understand and remember.",
+    "C": "Incorrect: Inflammatory sequelae is jargon and gives no clear action.",
+    "D": "Incorrect: Adverse signs is vague and does not say what to look for."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Select a plain-language instruction",
+   "official_unit_sequence": 8,
+   "topic": "Health literacy and plain language",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: Short sentences, everyday words and clear action steps are easier to understand and remember. A (incorrect): Incorrect: Medical terms are unfamiliar to many patients. C (incorrect): Incorrect: Inflammatory sequelae is jargon and gives no clear action. D (incorrect): Incorrect: Adverse signs is vague and does not say what to look for."
+  },
+  {
+   "id": "FON1-U08-Q030",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "A nurse wants to teach a 7-year-old child about handwashing. Which approach is best?",
+   "option_a": "Give a written list of steps on microorganisms",
+   "option_b": "Give a long lecture about infection spread",
+   "option_c": "Use simple words, play and a demonstration, then ask the child to show the steps",
+   "option_d": "Teach the parents only, as children cannot learn health habits",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Written abstract content is too advanced for his stage.",
+    "B": "Incorrect: Long lectures exceed his attention span.",
+    "C": "Correct: A child's thinking is concrete, so play, demonstration and practice with simple words build the habit.",
+    "D": "Incorrect: Children can learn health habits, and are also learners themselves."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "application",
+   "objective": "Teach a school-age child",
+   "official_unit_sequence": 8,
+   "topic": "Barriers to learning and age",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: A child's thinking is concrete, so play, demonstration and practice with simple words build the habit. A (incorrect): Incorrect: Written abstract content is too advanced for his stage. B (incorrect): Incorrect: Long lectures exceed his attention span. D (incorrect): Incorrect: Children can learn health habits, and are also learners themselves."
+  },
+  {
+   "id": "FON1-U08-Q031",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which is the most direct way to identify a patient's learning needs?",
+   "option_a": "Ask the patient and family what they know and want to know, and observe their skills",
+   "option_b": "Review only the doctor's order sheet",
+   "option_c": "Assume needs from the diagnosis, the same for all with it",
+   "option_d": "Ask a colleague what was taught last time",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: Needs are individual. Asking and observing show what this patient already knows and what is still lacking.",
+    "B": "Incorrect: Orders show treatments, not what the patient understands.",
+    "C": "Incorrect: Individuals with the same diagnosis may need different teaching.",
+    "D": "Incorrect: Past teaching does not show what he learned."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Choose methods to assess learning needs",
+   "official_unit_sequence": 8,
+   "topic": "Identifying patients' learning needs",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: Needs are individual. Asking and observing show what this patient already knows and what is still lacking. B (incorrect): Incorrect: Orders show treatments, not what the patient understands. C (incorrect): Incorrect: Individuals with the same diagnosis may need different teaching. D (incorrect): Incorrect: Past teaching does not show what he learned."
+  },
+  {
+   "id": "FON1-U08-Q032",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "On a district hospital ward, a woman's husband answers every question for her. Which nurse action is best?",
+   "option_a": "Teach only the husband because he speaks for her",
+   "option_b": "Ask him to leave the ward right away",
+   "option_c": "Record that she refuses to learn",
+   "option_d": "Respect norms, include him, and teach her with a female nurse and teach-back",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Incorrect: Teaching only him leaves the patient without knowledge she needs.",
+    "B": "Incorrect: Forcing him out disrespects norms and may end cooperation.",
+    "C": "Incorrect: Silence is not refusal; recording that is unfair and inaccurate.",
+    "D": "Correct: Teaching should respect culture while making sure the patient herself is reached and can show understanding."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Respect culture while teaching a woman",
+   "official_unit_sequence": 8,
+   "topic": "Involving family in teaching",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: Teaching should respect culture while making sure the patient herself is reached and can show understanding. A (incorrect): Incorrect: Teaching only him leaves the patient without knowledge she needs. B (incorrect): Incorrect: Forcing him out disrespects norms and may end cooperation. C (incorrect): Incorrect: Silence is not refusal; recording that is unfair and inaccurate."
+  },
+  {
+   "id": "FON1-U08-Q033",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "After a session, a patient has met two of three objectives. What should the nurse do?",
+   "option_a": "Treat the plan as complete because most objectives were met",
+   "option_b": "Record the results, reinforce the unmet objective and adjust the teaching approach",
+   "option_c": "Delete the unmet objective from the plan",
+   "option_d": "Report that the patient is unwilling to learn",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Incorrect: Most is not enough if the missing item matters for safe care.",
+    "B": "Correct: Evaluation guides further teaching. An unmet objective means a gap remains, so reinforcement or a new method is needed.",
+    "C": "Incorrect: Removing it hides the gap rather than closing it.",
+    "D": "Incorrect: One unmet objective does not mean unwillingness; the method may need change."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Respond when some objectives are not met",
+   "official_unit_sequence": 8,
+   "topic": "Evaluation of learning",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: Evaluation guides further teaching. An unmet objective means a gap remains, so reinforcement or a new method is needed. A (incorrect): Incorrect: Most is not enough if the missing item matters for safe care. C (incorrect): Incorrect: Removing it hides the gap rather than closing it. D (incorrect): Incorrect: One unmet objective does not mean unwillingness; the method may need change."
+  },
+  {
+   "id": "FON1-U08-Q034",
+   "outcome_ids": [
+    "O08"
+   ],
+   "stem": "Which strategy best improves a patient's retention of new health information?",
+   "option_a": "One long session on discharge day covering everything",
+   "option_b": "Giving all the information at the very first meeting",
+   "option_c": "Short sessions with repetition and reinforcement over several days",
+   "option_d": "Not repeating anything so the patient is not bored",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Incorrect: Information overload at the last moment reduces recall.",
+    "B": "Incorrect: Too much at once exceeds what a learner can hold.",
+    "C": "Correct: Small chunks, repeated and linked to routine, are retained better than a large amount delivered once.",
+    "D": "Incorrect: Repetition aids memory and is not unnecessary."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Plan for retention and reinforcement",
+   "official_unit_sequence": 8,
+   "topic": "Performing health teaching at the clinical site",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: Small chunks, repeated and linked to routine, are retained better than a large amount delivered once. A (incorrect): Incorrect: Information overload at the last moment reduces recall. B (incorrect): Incorrect: Too much at once exceeds what a learner can hold. D (incorrect): Incorrect: Repetition aids memory and is not unnecessary."
+  }
+ ],
+ "sources": [],
+ "quality_checks": {
+  "advisor_reviewed": true,
+  "educator_approved": false
+ },
+ "unresolved_items": [
+  "educator_review_required",
+  "missing_live_lesson"
+ ],
+ "publication_status": "review_required"
+}

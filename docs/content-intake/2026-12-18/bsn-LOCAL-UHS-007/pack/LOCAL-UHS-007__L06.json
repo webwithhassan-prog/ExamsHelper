@@ -1,0 +1,981 @@
+{
+ "schema_version": "prepvault-content-v1",
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-007",
+ "lesson_id": "L06",
+ "unit_number": 6,
+ "title": "Unit VI: Skin management",
+ "official_unit": {
+  "sequence": 6,
+  "printed_label": "Unit VI",
+  "title": "Skin management",
+  "page": 73
+ },
+ "live_unit_id": null,
+ "outcome_ids": [
+  "O06"
+ ],
+ "prerequisites": [],
+ "objectives": [
+  "Apply knowledge of sitting posture to pressure points.",
+  "Apply prevention measures in a home-care scenario.",
+  "Choose a head-of-bed position that limits sliding and shear.",
+  "Choose the correct action after finding early skin damage.",
+  "Compare patients to identify the one at highest risk.",
+  "Define shear and recognise a situation that produces it.",
+  "Describe a systematic skin inspection.",
+  "Describe what a risk-assessment scale measures in general terms.",
+  "Document skin findings accurately.",
+  "Explain age-related skin changes that increase risk.",
+  "Explain the mechanism by which pressure damages tissue.",
+  "Explain the use of support surfaces."
+ ],
+ "notes_markdown": "# Unit VI: Skin management\n\nReview-only MCQ bank for COMPASS 2025 Fundamental of Nursing I Unit VI (PDF p. 73). No live app lesson covers this unit yet; these items cannot be published until one exists.",
+ "practice_markdown": "31 original practice MCQs awaiting nursing-educator review. Not past-paper questions.",
+ "cheat_sheet_markdown": "Printed topics covered: Causes of pressure ulcers; Decubitus (pressure) ulcer definition; Preventive nursing interventions; Risk factors for pressure ulcers",
+ "flashcards": [],
+ "exercises": [],
+ "mcqs": [
+  {
+   "id": "FON1-U06-Q001",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Which statement best defines a pressure (decubitus) ulcer?",
+   "option_a": "A superficial skin rash that appears after the skin contacts an irritating soap or bed linen",
+   "option_b": "Localised injury to the skin and underlying tissue, usually over a bony prominence, caused by pressure or by pressure combined with shear",
+   "option_c": "A skin wound that develops only when bacteria invade previously intact and well-nourished skin",
+   "option_d": "A dry, flaking skin change caused by loss of surface oils in older adults who bathe too often",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "This describes contact dermatitis, an irritant or allergic reaction, not tissue injury from sustained pressure.",
+    "B": "A pressure ulcer is tissue damage from sustained pressure, or pressure with shear, which squeezes tissue between a bone and an external surface and reduces its blood supply. It typically forms over bony prominences.",
+    "C": "Infection can complicate an ulcer but is not its cause; the primary injury is from pressure-related ischaemia, not bacterial invasion.",
+    "D": "This describes xerosis (dry skin). Dry skin may add to risk but does not define a pressure ulcer."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Select the best definition of a pressure ulcer.",
+   "official_unit_sequence": 6,
+   "topic": "Decubitus (pressure) ulcer definition",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): A pressure ulcer is tissue damage from sustained pressure, or pressure with shear, which squeezes tissue between a bone and an external surface and reduces its blood supply. It typically forms over bony prominences. A (incorrect): This describes contact dermatitis, an irritant or allergic reaction, not tissue injury from sustained pressure. C (incorrect): Infection can complicate an ulcer but is not its cause; the primary injury is from pressure-related ischaemia, not bacterial invasion. D (incorrect): This describes xerosis (dry skin). Dry skin may add to risk but does not define a pressure ulcer."
+  },
+  {
+   "id": "FON1-U06-Q002",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Which sequence best explains how sustained pressure produces a pressure ulcer?",
+   "option_a": "Pressure stretches the skin, which tears the epidermis and lets bacteria enter, causing local tissue death",
+   "option_b": "Pressure raises skin temperature, which dries the epidermis and makes the skin crack open over a bone",
+   "option_c": "Pressure damages nerve endings, which stops sweat production and causes the surface layers to peel away",
+   "option_d": "Pressure compresses small vessels, which reduces blood flow, so tissue is starved of oxygen and nutrients and begins to die",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Tearing of the epidermis and bacterial entry describe a skin tear or infection, not the primary ischaemic mechanism of pressure injury.",
+    "B": "Warmth and moisture can increase risk, but heat drying and cracking is not the main mechanism of pressure injury.",
+    "C": "Nerve damage from other disease can raise risk because the patient does not feel discomfort, but pressure injury is not caused by loss of sweating.",
+    "D": "When external pressure exceeds capillary pressure for long enough, capillaries are compressed, blood flow falls, and tissue becomes ischaemic. Prolonged ischaemia leads to cell death and ulceration."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Explain the mechanism by which pressure damages tissue.",
+   "official_unit_sequence": 6,
+   "topic": "Decubitus (pressure) ulcer definition",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1",
+    "W5"
+   ],
+   "explanation": "D (correct): When external pressure exceeds capillary pressure for long enough, capillaries are compressed, blood flow falls, and tissue becomes ischaemic. Prolonged ischaemia leads to cell death and ulceration. A (incorrect): Tearing of the epidermis and bacterial entry describe a skin tear or infection, not the primary ischaemic mechanism of pressure injury. B (incorrect): Warmth and moisture can increase risk, but heat drying and cracking is not the main mechanism of pressure injury. C (incorrect): Nerve damage from other disease can raise risk because the patient does not feel discomfort, but pressure injury is not caused by loss of sweating."
+  },
+  {
+   "id": "FON1-U06-Q004",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient is nursed with the head of the bed raised high and gradually slides down toward the foot of the bed. The skin over the sacrum stays in place against the sheet while the bones move. Which force is acting on the tissues?",
+   "option_a": "Friction, because the skin is rubbing across the sheet surface",
+   "option_b": "Moisture, because the sheet surface has become damp from perspiration",
+   "option_c": "Shear, because deeper tissue layers move while the skin surface stays still",
+   "option_d": "Compression, because the weight rests evenly across a wide surface",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Friction is surface rubbing that scrapes the epidermis. Here the skin is held by the sheet while the skeleton slides, which is shear rather than surface rubbing.",
+    "B": "Moisture is a risk factor but is not a force; the stem describes deeper layers moving relative to the surface.",
+    "C": "Shear is the sliding of tissue layers against each other. The skin is held by the sheet while the bone and deep tissue slide, stretching and kinking the small vessels in between.",
+    "D": "Even compression over a wide area would spread load; the stem describes layers sliding, not static compression."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Define shear and recognise a situation that produces it.",
+   "official_unit_sequence": 6,
+   "topic": "Causes of pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Shear is the sliding of tissue layers against each other. The skin is held by the sheet while the bone and deep tissue slide, stretching and kinking the small vessels in between. A (incorrect): Friction is surface rubbing that scrapes the epidermis. Here the skin is held by the sheet while the skeleton slides, which is shear rather than surface rubbing. B (incorrect): Moisture is a risk factor but is not a force; the stem describes deeper layers moving relative to the surface. D (incorrect): Even compression over a wide area would spread load; the stem describes layers sliding, not static compression."
+  },
+  {
+   "id": "FON1-U06-Q006",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Why does prolonged skin moisture from sweat or urine increase the risk of a pressure ulcer?",
+   "option_a": "It softens and weakens the outer skin, so it breaks down more easily under pressure and friction",
+   "option_b": "It makes the skin thicker, so blood vessels are compressed more strongly",
+   "option_c": "It raises the blood supply to the skin, so more tissue is damaged by pressure",
+   "option_d": "It removes all bacteria from the surface, so the skin cannot heal normally",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Moisture macerates the stratum corneum, lowering its resistance to friction and shear, so damage occurs under lower loads.",
+    "B": "Moisture does not thicken skin; it softens and weakens it.",
+    "C": "Moisture does not increase blood supply in a way that worsens damage; the problem is loss of skin barrier strength.",
+    "D": "Moisture does not sterilise skin, and skin bacteria are not removed by wetness."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Explain why prolonged moisture weakens the skin.",
+   "official_unit_sequence": 6,
+   "topic": "Causes of pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Moisture macerates the stratum corneum, lowering its resistance to friction and shear, so damage occurs under lower loads. B (incorrect): Moisture does not thicken skin; it softens and weakens it. C (incorrect): Moisture does not increase blood supply in a way that worsens damage; the problem is loss of skin barrier strength. D (incorrect): Moisture does not sterilise skin, and skin bacteria are not removed by wetness."
+  },
+  {
+   "id": "FON1-U06-Q007",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Which group of areas is most at risk for pressure when a patient lies supine (on the back)?",
+   "option_a": "Knees, ankles and the front of the shins",
+   "option_b": "Hips, shoulders and ears",
+   "option_c": "Palms, forearms and the abdomen",
+   "option_d": "Back of the head, shoulder blades, elbows, sacrum and heels",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "These areas bear weight mainly when the patient lies prone (face down).",
+    "B": "Hips, shoulders and ears bear weight mainly in side-lying.",
+    "C": "These areas are not weight-bearing bony prominences in supine lying.",
+    "D": "In supine lying, the occiput, scapulae, elbows, sacrum and coccyx, and heels have thin tissue over bone and bear body weight."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify pressure sites in the supine position.",
+   "official_unit_sequence": 6,
+   "topic": "Causes of pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): In supine lying, the occiput, scapulae, elbows, sacrum and coccyx, and heels have thin tissue over bone and bear body weight. A (incorrect): These areas bear weight mainly when the patient lies prone (face down). B (incorrect): Hips, shoulders and ears bear weight mainly in side-lying. C (incorrect): These areas are not weight-bearing bony prominences in supine lying."
+  },
+  {
+   "id": "FON1-U06-Q008",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient is lying on the right side. Which area is most at risk of pressure injury in this position?",
+   "option_a": "The back of the head and the shoulder blades",
+   "option_b": "The front of the knees and the toes",
+   "option_c": "The right greater trochanter of the hip, the shoulder and the ear",
+   "option_d": "The sacrum and the heels",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "These areas carry weight in supine lying, not in side-lying.",
+    "B": "Knees and toes carry weight mainly in prone lying.",
+    "C": "In lateral lying, body weight rests on the lateral side: the ear, shoulder, lateral rib area, greater trochanter, and the knee and ankle of the lower leg.",
+    "D": "The sacrum and heels carry weight in supine lying."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify pressure sites in the lateral position.",
+   "official_unit_sequence": 6,
+   "topic": "Causes of pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): In lateral lying, body weight rests on the lateral side: the ear, shoulder, lateral rib area, greater trochanter, and the knee and ankle of the lower leg. A (incorrect): These areas carry weight in supine lying, not in side-lying. B (incorrect): Knees and toes carry weight mainly in prone lying. D (incorrect): The sacrum and heels carry weight in supine lying."
+  },
+  {
+   "id": "FON1-U06-Q009",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "An older man spends most of the day sitting upright in a chair beside his bed. Which area should the nurse inspect most carefully for pressure damage?",
+   "option_a": "The skin over the ischial tuberosities and the sacrum or coccyx",
+   "option_b": "The skin over the front of the thighs and the abdomen",
+   "option_c": "The skin over the upper chest and collarbones",
+   "option_d": "The skin over the palms and fingertips",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "In an upright seated position, most body weight is carried on the ischial tuberosities, and slumping loads the sacrum and coccyx. These areas are at highest risk.",
+    "B": "The front of the thighs and abdomen are not main weight-bearing areas when sitting.",
+    "C": "The chest and collarbones carry little load when sitting and are not typical pressure points.",
+    "D": "The hands are not weight-bearing unless used to push up; they are not the usual concern when sitting."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply knowledge of sitting posture to pressure points.",
+   "official_unit_sequence": 6,
+   "topic": "Causes of pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): In an upright seated position, most body weight is carried on the ischial tuberosities, and slumping loads the sacrum and coccyx. These areas are at highest risk. B (incorrect): The front of the thighs and abdomen are not main weight-bearing areas when sitting. C (incorrect): The chest and collarbones carry little load when sitting and are not typical pressure points. D (incorrect): The hands are not weight-bearing unless used to push up; they are not the usual concern when sitting."
+  },
+  {
+   "id": "FON1-U06-Q010",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Which patient has the highest risk of developing a pressure ulcer because of mobility?",
+   "option_a": "A patient with a spinal injury who cannot move the lower body or change position without help",
+   "option_b": "A patient who walks to the toilet and the corridor several times a day",
+   "option_c": "A patient who sits in a chair for meals and then returns to walk",
+   "option_d": "A patient who changes position freely and sleeps in a comfortable posture",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "A patient who cannot reposition remains under the same pressure for long periods, so tissue ischaemia develops. Limited mobility is a major risk factor.",
+    "B": "Frequent walking relieves pressure often and lowers risk.",
+    "C": "Regular position changes and walking lower risk.",
+    "D": "A patient who moves freely relieves pressure naturally, so risk is low."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "application",
+   "objective": "Recognise reduced mobility as a main risk factor.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): A patient who cannot reposition remains under the same pressure for long periods, so tissue ischaemia develops. Limited mobility is a major risk factor. B (incorrect): Frequent walking relieves pressure often and lowers risk. C (incorrect): Regular position changes and walking lower risk. D (incorrect): A patient who moves freely relieves pressure naturally, so risk is low."
+  },
+  {
+   "id": "FON1-U06-Q011",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient with long-standing diabetic neuropathy has reduced feeling in both feet and does not complain of discomfort when lying in one position. Why does this raise the risk of pressure injury?",
+   "option_a": "Nerve damage increases the blood supply to the feet, so tissue swells",
+   "option_b": "Nerve damage makes the skin thicker, so pressure is spread over a larger area",
+   "option_c": "Nerve damage lowers body temperature, so the skin heals more slowly after injury",
+   "option_d": "The patient does not feel discomfort that normally prompts a change of position, so pressure continues unrelieved",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Neuropathy does not raise blood supply; in diabetes, circulation is often reduced.",
+    "B": "Neuropathy does not thicken skin or spread pressure.",
+    "C": "Neuropathy does not lower body temperature in this way; the main issue here is lost warning sensation.",
+    "D": "Pain and discomfort normally make people shift position. Without sensation the patient does not move, so pressure persists long enough to cause ischaemic injury."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "objective": "Explain why reduced sensation raises risk.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Pain and discomfort normally make people shift position. Without sensation the patient does not move, so pressure persists long enough to cause ischaemic injury. A (incorrect): Neuropathy does not raise blood supply; in diabetes, circulation is often reduced. B (incorrect): Neuropathy does not thicken skin or spread pressure. C (incorrect): Neuropathy does not lower body temperature in this way; the main issue here is lost warning sensation."
+  },
+  {
+   "id": "FON1-U06-Q012",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Why is poor nutrition, especially low protein intake, a risk factor for pressure ulcers?",
+   "option_a": "It increases the thickness of fat over bony prominences, which traps heat",
+   "option_b": "It causes skin to produce excess oil, which attracts bacteria to the surface",
+   "option_c": "It raises the blood pressure, which then increases the pressure on the skin",
+   "option_d": "It weakens tissue and slows repair, so the skin tolerates pressure less and heals more slowly",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Undernutrition tends to reduce, not increase, padding over bony prominences.",
+    "B": "Poor nutrition does not cause excess skin oil.",
+    "C": "Poor nutrition does not raise blood pressure in a way that produces pressure injury.",
+    "D": "Protein, energy, vitamins and minerals are needed to maintain and repair tissue. A deficient patient has thinner, weaker tissue that is damaged more easily and heals slowly."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Link poor nutrition to pressure ulcer risk.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Protein, energy, vitamins and minerals are needed to maintain and repair tissue. A deficient patient has thinner, weaker tissue that is damaged more easily and heals slowly. A (incorrect): Undernutrition tends to reduce, not increase, padding over bony prominences. B (incorrect): Poor nutrition does not cause excess skin oil. C (incorrect): Poor nutrition does not raise blood pressure in a way that produces pressure injury."
+  },
+  {
+   "id": "FON1-U06-Q014",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Which age-related change makes older adults more prone to pressure injury?",
+   "option_a": "Thinner, less elastic skin with less cushioning fat and slower healing",
+   "option_b": "Thicker skin with more fat padding over every bony prominence",
+   "option_c": "Increased sweat gland activity that keeps the skin moist at all times",
+   "option_d": "A faster rate of cell turnover that repairs damage within hours",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "With ageing the epidermis thins, elasticity and subcutaneous padding reduce, and blood flow and repair slow, so skin tolerates pressure and shear less well.",
+    "B": "Ageing typically thins skin and reduces padding rather than increasing it.",
+    "C": "Sweat gland activity usually decreases with age, and skin tends to become drier.",
+    "D": "Cell turnover usually slows with age, so healing is slower, not faster."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Explain age-related skin changes that increase risk.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): With ageing the epidermis thins, elasticity and subcutaneous padding reduce, and blood flow and repair slow, so skin tolerates pressure and shear less well. B (incorrect): Ageing typically thins skin and reduces padding rather than increasing it. C (incorrect): Sweat gland activity usually decreases with age, and skin tends to become drier. D (incorrect): Cell turnover usually slows with age, so healing is slower, not faster."
+  },
+  {
+   "id": "FON1-U06-Q015",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Four patients are admitted to a medical ward. Which one has the greatest combined risk for pressure ulcer development?",
+   "option_a": "A 30-year-old who is fully mobile with a chest infection and eats well",
+   "option_b": "A 45-year-old who walks independently and is admitted for investigation of headache",
+   "option_c": "An 82-year-old who is underweight, unconscious, incontinent of urine and cannot reposition",
+   "option_d": "A 60-year-old who is overweight but walks daily and eats a balanced diet",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "This patient is young, mobile and well nourished, so few risk factors are present.",
+    "B": "This patient moves freely and has no stated risk factors.",
+    "C": "This patient has many combined risks: advanced age, poor nutrition, reduced consciousness and sensation, immobility and moisture from incontinence. Multiple risks together greatly increase the chance of skin breakdown.",
+    "D": "Being overweight is not on its own the main risk when the patient is active, walks and eats well."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "objective": "Compare patients to identify the one at highest risk.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): This patient has many combined risks: advanced age, poor nutrition, reduced consciousness and sensation, immobility and moisture from incontinence. Multiple risks together greatly increase the chance of skin breakdown. A (incorrect): This patient is young, mobile and well nourished, so few risk factors are present. B (incorrect): This patient moves freely and has no stated risk factors. D (incorrect): Being overweight is not on its own the main risk when the patient is active, walks and eats well."
+  },
+  {
+   "id": "FON1-U06-Q016",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A ward uses a standard pressure ulcer risk-assessment scale such as the Braden scale. In general terms, what does this type of scale assess?",
+   "option_a": "Only the patient's age, body weight and height, measured at admission",
+   "option_b": "Only the depth and width of any wound that is already present on the skin",
+   "option_c": "Only the patient's pain score, mood and level of anxiety on the day",
+   "option_d": "Sensory perception, moisture, activity, mobility, nutrition and friction or shear",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Age and weight alone do not capture the main risk areas that these scales score.",
+    "B": "Wound depth is part of staging an existing ulcer, not of a risk scale used to predict who may develop one.",
+    "C": "Pain and mood are important in care but are not the main domains of pressure ulcer risk scales.",
+    "D": "Braden-type scales score several contributors to risk, including sensory perception, moisture, activity, mobility, nutrition, and friction and shear, so risk is assessed in a structured way."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Describe what a risk-assessment scale measures in general terms.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Braden-type scales score several contributors to risk, including sensory perception, moisture, activity, mobility, nutrition, and friction and shear, so risk is assessed in a structured way. A (incorrect): Age and weight alone do not capture the main risk areas that these scales score. B (incorrect): Wound depth is part of staging an existing ulcer, not of a risk scale used to predict who may develop one. C (incorrect): Pain and mood are important in care but are not the main domains of pressure ulcer risk scales."
+  },
+  {
+   "id": "FON1-U06-Q017",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient was assessed as low risk on admission. On day four the patient has a surgery, becomes drowsy and cannot turn without help. What is the best nursing action regarding risk assessment?",
+   "option_a": "Repeat the risk assessment now because the patient's condition has changed",
+   "option_b": "Keep the admission result because it was done by a qualified nurse",
+   "option_c": "Wait until discharge to assess risk again",
+   "option_d": "Ask the family to look at the skin and report any change",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Risk changes with the patient's condition. Surgery, reduced consciousness and loss of mobility raise risk, so assessment should be repeated and the care plan updated.",
+    "B": "An admission score becomes outdated when the patient's condition changes; who completed it does not matter.",
+    "C": "Waiting until discharge removes the chance to prevent damage during the stay.",
+    "D": "Families may help observe, but risk assessment and skin inspection remain a nursing responsibility."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Know when risk assessment should be done and repeated.",
+   "official_unit_sequence": 6,
+   "topic": "Risk factors for pressure ulcers",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Risk changes with the patient's condition. Surgery, reduced consciousness and loss of mobility raise risk, so assessment should be repeated and the care plan updated. B (incorrect): An admission score becomes outdated when the patient's condition changes; who completed it does not matter. C (incorrect): Waiting until discharge removes the chance to prevent damage during the stay. D (incorrect): Families may help observe, but risk assessment and skin inspection remain a nursing responsibility."
+  },
+  {
+   "id": "FON1-U06-Q018",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "What is the main purpose of repositioning an immobile patient at regular intervals?",
+   "option_a": "To make the bed linen last longer",
+   "option_b": "To relieve pressure so blood can return to the compressed tissue",
+   "option_c": "To raise the patient's temperature and encourage sweating",
+   "option_d": "To reduce the number of times the skin needs to be inspected",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Linen life is not the aim of repositioning.",
+    "B": "Turning removes load from one area and allows blood flow to be restored, which prevents prolonged ischaemia.",
+    "C": "Repositioning does not aim to raise temperature or cause sweating, and extra moisture is harmful to skin.",
+    "D": "Repositioning does not replace skin inspection; skin should still be checked at each position change."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "State the purpose of regular repositioning.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Turning removes load from one area and allows blood flow to be restored, which prevents prolonged ischaemia. A (incorrect): Linen life is not the aim of repositioning. C (incorrect): Repositioning does not aim to raise temperature or cause sweating, and extra moisture is harmful to skin. D (incorrect): Repositioning does not replace skin inspection; skin should still be checked at each position change."
+  },
+  {
+   "id": "FON1-U06-Q019",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A nurse positions a patient in side-lying for pressure relief. Which position best reduces load on the trochanter of the hip?",
+   "option_a": "Lying directly at ninety degrees on the side with the legs stacked on each other",
+   "option_b": "Lying flat on the back with the head of the bed fully raised",
+   "option_c": "A tilted side-lying position of about thirty degrees, supported with pillows behind the back and between the knees and ankles",
+   "option_d": "Lying on the side with a firm ring placed under the hip",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "A full ninety-degree side position loads the trochanter directly, concentrating pressure on the bony prominence, and stacked knees and ankles press on each other.",
+    "B": "A raised head of bed in supine increases shear and sacral pressure and is not side-lying.",
+    "C": "A tilted position of around thirty degrees takes weight off the trochanter and spreads it over the larger fleshy area of buttock and back. Pillows keep the legs and ankles from pressing together.",
+    "D": "Ring-shaped devices concentrate pressure around the edge and can reduce blood flow, so they are not recommended."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "objective": "Position a side-lying patient to reduce pressure on the hip.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): A tilted position of around thirty degrees takes weight off the trochanter and spreads it over the larger fleshy area of buttock and back. Pillows keep the legs and ankles from pressing together. A (incorrect): A full ninety-degree side position loads the trochanter directly, concentrating pressure on the bony prominence, and stacked knees and ankles press on each other. B (incorrect): A raised head of bed in supine increases shear and sacral pressure and is not side-lying. D (incorrect): Ring-shaped devices concentrate pressure around the edge and can reduce blood flow, so they are not recommended."
+  },
+  {
+   "id": "FON1-U06-Q020",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A relative brings a rubber ring cushion for a patient with a sore, reddened coccyx and asks the nurse to place it under the patient. What is the best response?",
+   "option_a": "Place it under the patient because the hole will take pressure off the sore area",
+   "option_b": "Fill it with extra water so it feels softer",
+   "option_c": "Use it only for patients who weigh more than the average adult",
+   "option_d": "Explain that ring cushions are not advised and use a pressure-redistributing device after informing the senior nurse",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "The hole seems helpful, but the ring concentrates pressure on the surrounding tissue and can restrict blood flow, so damage may worsen.",
+    "B": "Changing the filling does not remove the problem; the ring shape remains harmful.",
+    "C": "Body weight does not make rings safe; the design still concentrates load on the rim.",
+    "D": "Ring or donut devices are no longer recommended because they create a ring of high pressure around the area. A pressure-redistributing surface and repositioning are used, and the senior nurse is informed."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise that ring or donut cushions are not recommended.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Ring or donut devices are no longer recommended because they create a ring of high pressure around the area. A pressure-redistributing surface and repositioning are used, and the senior nurse is informed. A (incorrect): The hole seems helpful, but the ring concentrates pressure on the surrounding tissue and can restrict blood flow, so damage may worsen. B (incorrect): Changing the filling does not remove the problem; the ring shape remains harmful. C (incorrect): Body weight does not make rings safe; the design still concentrates load on the rim."
+  },
+  {
+   "id": "FON1-U06-Q021",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A student notices persistent redness over a patient's sacrum and plans to rub it firmly with lotion to improve circulation. What should the supervising nurse advise?",
+   "option_a": "Continue rubbing but use warm oil so that the skin does not suffer friction",
+   "option_b": "Rub only during bath time so that the patient stays relaxed and comfortable",
+   "option_c": "Stop; rubbing can injure fragile tissue, so relieve pressure and report",
+   "option_d": "Rub harder and for longer so that the redness fades more quickly",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Oil does not remove the harm of massage on already compromised tissue.",
+    "B": "Timing does not change the risk; massage over reddened bony areas can still injure tissue.",
+    "C": "Massage of reddened bony prominences is not recommended because it can injure damaged capillaries and deeper tissue. The correct approach is to keep weight off the area, protect the skin and report the finding.",
+    "D": "Rubbing harder increases friction and tissue damage and does not remove the cause."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise that massaging reddened bony prominences is not recommended.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Massage of reddened bony prominences is not recommended because it can injure damaged capillaries and deeper tissue. The correct approach is to keep weight off the area, protect the skin and report the finding. A (incorrect): Oil does not remove the harm of massage on already compromised tissue. B (incorrect): Timing does not change the risk; massage over reddened bony areas can still injure tissue. D (incorrect): Rubbing harder increases friction and tissue damage and does not remove the cause."
+  },
+  {
+   "id": "FON1-U06-Q022",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "What is the purpose of a pressure-redistributing mattress or overlay for an at-risk patient?",
+   "option_a": "To keep the patient warm so that fewer blankets are used",
+   "option_b": "To spread body weight over a larger area and lower pressure on bony prominences",
+   "option_c": "To remove the need for repositioning the patient",
+   "option_d": "To make the patient sleep for longer periods",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Warmth is not the purpose; excess heat can even increase sweating and moisture.",
+    "B": "Support surfaces increase the contact area or alternate the load, which lowers peak pressure over bony prominences.",
+    "C": "A support surface assists but does not replace repositioning; patients still need regular turns.",
+    "D": "Support surfaces are not intended to prolong sleep."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Explain the use of support surfaces.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Support surfaces increase the contact area or alternate the load, which lowers peak pressure over bony prominences. A (incorrect): Warmth is not the purpose; excess heat can even increase sweating and moisture. C (incorrect): A support surface assists but does not replace repositioning; patients still need regular turns. D (incorrect): Support surfaces are not intended to prolong sleep."
+  },
+  {
+   "id": "FON1-U06-Q023",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient is lying supine for several days. Which action best protects the heels?",
+   "option_a": "Tuck the sheet tightly over the feet to keep them still and warm all night",
+   "option_b": "Place a small hard roll directly under the Achilles tendon to hold the feet",
+   "option_c": "Place a pillow under the calves so the heels are lifted clear of the bed",
+   "option_d": "Rest the heels directly on the mattress because it gives the feet better support",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "A tight sheet pressing on the feet adds pressure and can restrict circulation.",
+    "B": "A hard roll under the tendon creates a new pressure point and can compress tissue.",
+    "C": "Supporting the length of the calves lifts the heels free of the surface so they carry no load, and slight knee flexion avoids pressure behind the knee.",
+    "D": "The heels have thin tissue over bone, and resting them on the mattress concentrates pressure there."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Offload heels in a bedbound patient.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Supporting the length of the calves lifts the heels free of the surface so they carry no load, and slight knee flexion avoids pressure behind the knee. A (incorrect): A tight sheet pressing on the feet adds pressure and can restrict circulation. B (incorrect): A hard roll under the tendon creates a new pressure point and can compress tissue. D (incorrect): The heels have thin tissue over bone, and resting them on the mattress concentrates pressure there."
+  },
+  {
+   "id": "FON1-U06-Q024",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "How should skin inspection be carried out for a patient at risk of pressure injury?",
+   "option_a": "Only when the patient complains of pain or discomfort in a particular area",
+   "option_b": "Only once at admission and again at discharge from the ward",
+   "option_c": "Only on the areas that the patient points out to the nurse",
+   "option_d": "Regularly, checking all bony prominences and skin under devices",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Many patients, such as those who are unconscious or have reduced sensation, cannot report pain.",
+    "B": "Two checks cannot detect early damage that develops during the stay.",
+    "C": "Patients may not know where damage is developing, especially at the back and heels.",
+    "D": "Regular, head-to-toe inspection of bony prominences and under tubes or devices allows early changes to be found while they can be reversed."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Describe a systematic skin inspection.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Regular, head-to-toe inspection of bony prominences and under tubes or devices allows early changes to be found while they can be reversed. A (incorrect): Many patients, such as those who are unconscious or have reduced sensation, cannot report pain. B (incorrect): Two checks cannot detect early damage that develops during the stay. C (incorrect): Patients may not know where damage is developing, especially at the back and heels."
+  },
+  {
+   "id": "FON1-U06-Q025",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A nurse presses a finger lightly on a red area over a patient's heel and the redness stays when pressure is released and the colour does not pale. What does this finding most likely indicate?",
+   "option_a": "Early pressure-related tissue damage that needs pressure relief and reporting",
+   "option_b": "A normal short-term reaction that needs no action",
+   "option_c": "A sign of excessive skin dryness only",
+   "option_d": "A sign that the skin has been well hydrated",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Redness that does not blanch on light pressure suggests that capillary damage has already occurred. It indicates early pressure injury, so weight is removed from the area and the finding is reported.",
+    "B": "Redness that blanches and fades after relief is a normal reaction; redness that persists does not fit this pattern.",
+    "C": "Dryness would not explain persistent redness that fails to blanch over a bony prominence.",
+    "D": "Good hydration does not cause fixed redness over a pressure point."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Recognise early non-blanching skin damage.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Redness that does not blanch on light pressure suggests that capillary damage has already occurred. It indicates early pressure injury, so weight is removed from the area and the finding is reported. B (incorrect): Redness that blanches and fades after relief is a normal reaction; redness that persists does not fit this pattern. C (incorrect): Dryness would not explain persistent redness that fails to blanch over a bony prominence. D (incorrect): Good hydration does not cause fixed redness over a pressure point."
+  },
+  {
+   "id": "FON1-U06-Q026",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A student nurse finds a new area of non-blanching redness over a patient's sacrum during morning care. What should the student do first?",
+   "option_a": "Apply a thick layer of cream and leave it unreported",
+   "option_b": "Keep the patient off that area and report the finding to the nurse in charge",
+   "option_c": "Wait until the next shift to see if it improves",
+   "option_d": "Cover it with a tight dressing and tell the patient to stay in bed",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Leaving a new finding unreported delays assessment and care planning, and cream does not treat pressure damage.",
+    "B": "A student acts under supervision: relieve pressure from the area immediately and report promptly, so the nurse can assess, document and adjust the care plan.",
+    "C": "Waiting allows damage to progress, and early reversal depends on prompt action.",
+    "D": "A tight dressing is not a student decision and may add pressure; staying in bed on the same area makes things worse."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Choose the correct action after finding early skin damage.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): A student acts under supervision: relieve pressure from the area immediately and report promptly, so the nurse can assess, document and adjust the care plan. A (incorrect): Leaving a new finding unreported delays assessment and care planning, and cream does not treat pressure damage. C (incorrect): Waiting allows damage to progress, and early reversal depends on prompt action. D (incorrect): A tight dressing is not a student decision and may add pressure; staying in bed on the same area makes things worse."
+  },
+  {
+   "id": "FON1-U06-Q027",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient is incontinent of urine. Which skin care approach best prevents moisture-related breakdown?",
+   "option_a": "Leave the wet pad on until the next scheduled bath so the skin is not disturbed",
+   "option_b": "Scrub the skin with a rough cloth and very hot water to remove all residue",
+   "option_c": "Clean gently soon after soiling, dry well and apply a barrier product",
+   "option_d": "Cover the skin with a plastic sheet placed directly against the body",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Prolonged contact with wet pads keeps skin moist and irritated.",
+    "B": "Scrubbing and very hot water damage the skin barrier and increase friction injury.",
+    "C": "Prompt gentle cleansing, careful drying and a barrier product reduce contact with moisture and irritants without damaging the skin.",
+    "D": "Plastic against skin traps moisture and heat and promotes maceration."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Provide continence care that protects skin.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Prompt gentle cleansing, careful drying and a barrier product reduce contact with moisture and irritants without damaging the skin. A (incorrect): Prolonged contact with wet pads keeps skin moist and irritated. B (incorrect): Scrubbing and very hot water damage the skin barrier and increase friction injury. D (incorrect): Plastic against skin traps moisture and heat and promotes maceration."
+  },
+  {
+   "id": "FON1-U06-Q028",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient at risk of pressure ulcers eats very little at meals. Which nursing action best supports skin health?",
+   "option_a": "Reduce fluids so that the patient needs fewer position changes",
+   "option_b": "Limit all protein foods to protect the kidneys of every patient",
+   "option_c": "Allow the patient to skip meals so that the stomach can rest",
+   "option_d": "Encourage adequate food and fluids, and report poor intake so a dietitian or doctor can review it",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Dehydration reduces skin resilience and does not reduce the need for repositioning.",
+    "B": "Routinely limiting protein would weaken tissue repair; any dietary restriction should be ordered for a specific patient.",
+    "C": "Skipping meals worsens undernutrition and raises risk.",
+    "D": "Adequate energy, protein and fluids support skin strength and repair. The nurse encourages intake and escalates poor intake for professional review."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "application",
+   "objective": "Link nutrition and hydration to prevention.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Adequate energy, protein and fluids support skin strength and repair. The nurse encourages intake and escalates poor intake for professional review. A (incorrect): Dehydration reduces skin resilience and does not reduce the need for repositioning. B (incorrect): Routinely limiting protein would weaken tissue repair; any dietary restriction should be ordered for a specific patient. C (incorrect): Skipping meals worsens undernutrition and raises risk."
+  },
+  {
+   "id": "FON1-U06-Q029",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Two nurses need to move a weak patient higher in the bed. Which method best lowers shear and friction on the skin?",
+   "option_a": "Lift the patient on a draw sheet or use a slide sheet, with the patient's skin not dragged across the linen",
+   "option_b": "Hold the patient under the arms and drag the patient up the bed",
+   "option_c": "Ask the patient to pull up using the bed rail without assistance",
+   "option_d": "Raise the head of the bed fully and let gravity slide the patient up",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Lifting on a draw sheet or using a slide sheet moves the whole body without dragging skin over the linen, which reduces shear and friction.",
+    "B": "Dragging produces friction and shear and risks injury to the patient and the nurses.",
+    "C": "A weak patient cannot move safely alone, and pulling on a rail may increase skin rubbing.",
+    "D": "Gravity moves a patient toward the foot of the bed, not up, and raising the head of the bed increases shear."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Use safe handling to lower shear and friction.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Lifting on a draw sheet or using a slide sheet moves the whole body without dragging skin over the linen, which reduces shear and friction. B (incorrect): Dragging produces friction and shear and risks injury to the patient and the nurses. C (incorrect): A weak patient cannot move safely alone, and pulling on a rail may increase skin rubbing. D (incorrect): Gravity moves a patient toward the foot of the bed, not up, and raising the head of the bed increases shear."
+  },
+  {
+   "id": "FON1-U06-Q030",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A patient who is not under a medical restriction is propped half-upright and keeps sliding to the foot of the bed. Which plan best limits shear over the sacrum?",
+   "option_a": "Keep the head of the bed fully upright and place a pillow behind the head",
+   "option_b": "Lie the patient flat all day so that the patient has no chance to slide down",
+   "option_c": "Keep the head of bed only as high as needed and lift the knee section slightly",
+   "option_d": "Remove all pillows and cushions so that nothing interferes with the mattress",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Full upright elevation increases sliding and loads the sacrum and coccyx, raising shear.",
+    "B": "Lying flat all day may be unsafe for some patients (for example, those with breathing difficulty or at risk of aspiration) and does not suit every need.",
+    "C": "Using the lowest elevation the patient's condition allows, with a slight knee lift to stop the patient sliding, limits shear. Elevation is reduced again when it is no longer needed.",
+    "D": "Removing supports does not prevent sliding and takes away the comfort and positioning aids that help distribute pressure."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Choose a head-of-bed position that limits sliding and shear.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Using the lowest elevation the patient's condition allows, with a slight knee lift to stop the patient sliding, limits shear. Elevation is reduced again when it is no longer needed. A (incorrect): Full upright elevation increases sliding and loads the sacrum and coccyx, raising shear. B (incorrect): Lying flat all day may be unsafe for some patients (for example, those with breathing difficulty or at risk of aspiration) and does not suit every need. D (incorrect): Removing supports does not prevent sliding and takes away the comfort and positioning aids that help distribute pressure."
+  },
+  {
+   "id": "FON1-U06-Q031",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "Which skin cleansing practice supports prevention of pressure ulcers in an at-risk patient?",
+   "option_a": "Using very hot water and strong soap to remove all oils from the skin",
+   "option_b": "Using lukewarm water and mild cleanser, then patting dry",
+   "option_c": "Scrubbing rough areas of skin with a stiff brush to remove dead cells",
+   "option_d": "Leaving the skin damp after washing so that it stays soft for longer",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Hot water and strong soap strip protective oils and dry the skin, which makes it more fragile.",
+    "B": "Gentle cleansing with mild products, patting dry rather than rubbing, and moisturising dry skin keeps the barrier intact.",
+    "C": "Stiff brushes abrade the skin and cause friction injury.",
+    "D": "Leaving skin damp encourages maceration and breakdown."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Select suitable skin cleansing practice.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Gentle cleansing with mild products, patting dry rather than rubbing, and moisturising dry skin keeps the barrier intact. A (incorrect): Hot water and strong soap strip protective oils and dry the skin, which makes it more fragile. C (incorrect): Stiff brushes abrade the skin and cause friction injury. D (incorrect): Leaving skin damp encourages maceration and breakdown."
+  },
+  {
+   "id": "FON1-U06-Q032",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "An alert patient sits in a wheelchair for long periods and has good arm strength. Which advice would the nurse give to relieve pressure?",
+   "option_a": "Remain still in one position to avoid causing skin rubbing on the chair",
+   "option_b": "Sit on a firm ring cushion at all times to take pressure off the buttocks",
+   "option_c": "Ask for help only when the skin starts to bleed or looks open",
+   "option_d": "Shift weight regularly, such as leaning forward or to the side",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Staying still keeps pressure on the same tissue and increases ischaemia.",
+    "B": "Ring cushions are not recommended because they concentrate pressure on the rim.",
+    "C": "Waiting for bleeding means damage is already advanced; the aim is prevention.",
+    "D": "Regular weight shifts restore blood flow to compressed tissue. Patients who are able should be taught to do this on their own."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "application",
+   "objective": "Teach an alert patient how to relieve pressure.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Regular weight shifts restore blood flow to compressed tissue. Patients who are able should be taught to do this on their own. A (incorrect): Staying still keeps pressure on the same tissue and increases ischaemia. B (incorrect): Ring cushions are not recommended because they concentrate pressure on the rim. C (incorrect): Waiting for bleeding means damage is already advanced; the aim is prevention."
+  },
+  {
+   "id": "FON1-U06-Q033",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "During a skin check a student nurse notes non-blanching redness, about 3 cm across, over the right heel. Which entry in the record is most useful?",
+   "option_a": "Site, size, colour, blanching, time found, action taken and who was told",
+   "option_b": "Skin looks a bit bad on the foot, nurse to look at it again later",
+   "option_c": "Patient has a skin problem on the heel, will check it again later today",
+   "option_d": "Heel red; relatives told to keep watching and to call if it gets worse",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Clear documentation records exact location, size, appearance, the blanching test, what was done and who was informed. This lets the team track change over time.",
+    "B": "Vague wording cannot be compared between shifts and does not describe the finding.",
+    "C": "This does not state the site, appearance or action taken, and it delays follow-up.",
+    "D": "It omits the size, blanching result and action taken, and it hands responsibility for observation to relatives instead of recording nursing findings."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Document skin findings accurately.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Clear documentation records exact location, size, appearance, the blanching test, what was done and who was informed. This lets the team track change over time. B (incorrect): Vague wording cannot be compared between shifts and does not describe the finding. C (incorrect): This does not state the site, appearance or action taken, and it delays follow-up. D (incorrect): It omits the size, blanching result and action taken, and it hands responsibility for observation to relatives instead of recording nursing findings."
+  },
+  {
+   "id": "FON1-U06-Q034",
+   "outcome_ids": [
+    "O06"
+   ],
+   "stem": "A community nurse visits the home of a frail older woman who stays in bed most of the day and is cared for by her daughter. Which advice best prevents pressure ulcers?",
+   "option_a": "Let the patient lie on her back all day so that the daughter does not disturb her sleep",
+   "option_b": "Place the patient on a ring cushion and rub the sacrum each morning with lotion",
+   "option_c": "Teach the daughter to reposition her regularly, check bony areas, keep skin clean and dry, and encourage food and fluids",
+   "option_d": "Advise the daughter to wait for a skin wound to appear before contacting the health centre",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Keeping the patient on her back keeps pressure on the sacrum and heels and invites breakdown.",
+    "B": "Ring cushions and rubbing reddened areas are not recommended and can cause harm.",
+    "C": "Prevention at home relies on repositioning, regular skin checks of bony prominences, clean dry skin, and good nutrition and fluids, with family taught to do these and when to call for help.",
+    "D": "Waiting for a wound allows damage to develop; family should be taught to report early redness."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Apply prevention measures in a home-care scenario.",
+   "official_unit_sequence": 6,
+   "topic": "Preventive nursing interventions",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Prevention at home relies on repositioning, regular skin checks of bony prominences, clean dry skin, and good nutrition and fluids, with family taught to do these and when to call for help. A (incorrect): Keeping the patient on her back keeps pressure on the sacrum and heels and invites breakdown. B (incorrect): Ring cushions and rubbing reddened areas are not recommended and can cause harm. D (incorrect): Waiting for a wound allows damage to develop; family should be taught to report early redness."
+  }
+ ],
+ "sources": [],
+ "quality_checks": {
+  "advisor_reviewed": true,
+  "educator_approved": false
+ },
+ "unresolved_items": [
+  "educator_review_required",
+  "missing_live_lesson"
+ ],
+ "publication_status": "review_required"
+}

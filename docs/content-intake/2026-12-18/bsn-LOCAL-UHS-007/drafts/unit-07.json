@@ -1,0 +1,933 @@
+{
+  "format": "bsn-unit-draft-v1",
+  "course_code": "LOCAL-UHS-007",
+  "official_unit": {
+    "sequence": 7,
+    "title": "Concept of safety: risk management"
+  },
+  "references": [
+    {
+      "id": "S3",
+      "title": "UHS Nursing Curriculum 2025 (COMPASS) — Fundamental of Nursing I",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "locator": "PDF pp. 72–74"
+    },
+    {
+      "id": "T1",
+      "title": "Kozier & Erb's Fundamentals of Nursing, 11th ed. (Berman, Snyder & Frandsen, 2020)",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "locator": "Recommended reading, PDF p. 74 (textbook not opened by the drafter)"
+    },
+    {
+      "id": "W2",
+      "title": "WHO Patient safety fact sheet",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/patient-safety",
+      "locator": "Fact sheet"
+    },
+    {
+      "id": "W3",
+      "title": "CDC Standard precautions",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "locator": "Standard precautions overview"
+    },
+    {
+      "id": "W4",
+      "title": "ICN Code of Ethics for Nurses",
+      "url": "https://www.icn.ch/resources/publications-and-reports/icn-code-ethics-nurses",
+      "locator": "Code of Ethics"
+    }
+  ],
+  "items": [
+    {
+      "id": "FON1-U07-Q001",
+      "topic": "Safety definition and characteristics",
+      "objective": "Define safety in nursing terms",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "In nursing practice, which statement best defines safety?",
+      "options": {
+        "A": "Being protected from physical and psychological injury or harm",
+        "B": "Having no infection present anywhere in the clinical area",
+        "C": "Following ward routines without changing them for anyone",
+        "D": "Keeping patients inactive so that no accident can occur"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Safety covers freedom from both physical and psychological injury, so it is broader than any single hazard.",
+        "B": "Incorrect. Infection control is one part of safety, but safety also covers injury, poisoning, fire and emotional harm.",
+        "C": "Incorrect. Rigid routines can themselves be unsafe; safe care is adapted to each patient's needs and risks.",
+        "D": "Incorrect. Enforced inactivity causes harm such as weakness and skin damage, so it is not a safety strategy."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q002",
+      "topic": "Safety definition and characteristics",
+      "objective": "Place safety within Maslow's hierarchy of needs",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "According to Maslow's hierarchy, safety and security needs become the main concern after which group of needs is reasonably met?",
+      "options": {
+        "A": "Self-esteem needs",
+        "B": "Physiological needs",
+        "C": "Love and belonging needs",
+        "D": "Self-actualization needs"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. Self-esteem sits above safety in the hierarchy, so it is satisfied later, not earlier.",
+        "B": "Correct. Physiological needs such as air, water and food are the base; safety and security come next.",
+        "C": "Incorrect. Love and belonging sit above safety in the hierarchy.",
+        "D": "Incorrect. Self-actualization is at the top of the hierarchy and follows all lower needs."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q003",
+      "topic": "Safety definition and characteristics",
+      "objective": "Recognise that safety needs vary between individuals",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which statement about a person's safety needs is accurate?",
+      "options": {
+        "A": "They are identical for all patients regardless of age or illness",
+        "B": "They apply only during a hospital admission and not at home",
+        "C": "They vary with age, developmental stage, lifestyle and health status",
+        "D": "They are fully met once the home has been made hazard-free"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. A newborn, a schoolchild and an older adult face quite different hazards, so needs are not identical.",
+        "B": "Incorrect. Safety needs exist in every setting including home, school and work.",
+        "C": "Correct. Safety needs are individual and change with age, development, lifestyle and health, so each person needs their own assessment.",
+        "D": "Incorrect. Removing home hazards helps, but needs change over time and also include behaviour, cognition and health status."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q004",
+      "topic": "Safety definition and characteristics",
+      "objective": "State the aim of patient safety",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which description best fits the aim of patient safety in health care?",
+      "options": {
+        "A": "Treating every patient in exactly the same way to save time",
+        "B": "Reducing service costs before reducing risks to patients",
+        "C": "Identifying the staff member who caused each error",
+        "D": "Reducing the risk of avoidable harm to patients during care"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. Safe care is individualised; identical treatment ignores differing risks.",
+        "B": "Incorrect. Cost matters, but the aim of patient safety is to reduce risk, not to put savings first.",
+        "C": "Incorrect. Safety work focuses on system causes and prevention, not only on finding someone to blame.",
+        "D": "Correct. Patient safety aims to prevent avoidable harm and reduce risk to the minimum acceptable during care."
+      },
+      "reference_ids": [
+        "S3",
+        "W2"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q005",
+      "topic": "Physical and microbial hazards in home and hospital",
+      "objective": "Classify a common hospital physical hazard",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "A student nurse on a medical ward notices a wet patch on the floor near the washroom door. Which type of hazard does it mainly represent?",
+      "options": {
+        "A": "Microbial hazard from organisms spreading",
+        "B": "Psychological hazard from patient anxiety",
+        "C": "Physical hazard with a risk of slipping",
+        "D": "Nutritional hazard from poor food intake"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Water on a floor is not primarily an infection source; the main danger is injury.",
+        "B": "Incorrect. It is not an emotional stressor; it is an environmental injury risk.",
+        "C": "Correct. A wet floor is a physical hazard because it can cause a slip and a fall.",
+        "D": "Incorrect. It has no relation to diet or intake."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q006",
+      "topic": "Physical and microbial hazards in home and hospital",
+      "objective": "Identify a microbial hazard in the home",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "During a home visit, a lady health worker sees that raw chicken and salad vegetables are cut on the same chopping board. Which hazard does this practice mainly create?",
+      "options": {
+        "A": "Electrical hazard from damaged kitchen wiring",
+        "B": "Fire hazard from an unattended cooking flame",
+        "C": "Chemical hazard from cleaning agents on the board",
+        "D": "Microbial hazard through cross-contamination"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. No electrical equipment or wiring is involved in the practice described.",
+        "B": "Incorrect. Nothing in the practice involves heat or fuel.",
+        "C": "Incorrect. No cleaning agents or toxic substances are described.",
+        "D": "Correct. Raw meat carries organisms that can transfer to food eaten uncooked, causing foodborne illness."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q007",
+      "topic": "Physical and microbial hazards in home and hospital",
+      "objective": "Recognise microbial hazard from poor hand hygiene in hospital",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "On a surgical ward, a staff member moves from a patient with a draining wound to the next patient without cleaning her hands. Which hazard does this action mainly create?",
+      "options": {
+        "A": "Transfer of organisms between patients, raising infection risk",
+        "B": "Needle-stick injury to the staff member herself",
+        "C": "Slipping injury caused by a wet corridor floor",
+        "D": "Electrical shock from a damaged bedside socket"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Unclean hands carry organisms from one patient to another and are a major route for healthcare-associated infection.",
+        "B": "Incorrect. Nothing in the scenario involves a sharp instrument.",
+        "C": "Incorrect. The scenario describes no wet floor, so slipping is not the hazard.",
+        "D": "Incorrect. No electrical equipment is described."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q008",
+      "topic": "Physical and microbial hazards in home and hospital",
+      "objective": "Respond to a damaged electrical item",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "While checking a bedside lamp, a nurse sees that the cord insulation is frayed and the wires are exposed. What is the best action?",
+      "options": {
+        "A": "Cover the wires with adhesive tape and keep using the lamp",
+        "B": "Take the lamp out of use, label it unsafe and report it for repair",
+        "C": "Leave it plugged in but tell the patient not to touch it",
+        "D": "Wait for the next routine inspection before reporting it"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. Tape is not a safe repair for exposed wires and still leaves a shock and fire risk.",
+        "B": "Correct. Unsafe equipment must be removed from use and reported so that it cannot injure anyone before it is repaired.",
+        "C": "Incorrect. Relying on the patient's behaviour leaves the hazard in place; confused or sleeping patients cannot be relied on.",
+        "D": "Incorrect. Delay leaves the hazard active; faults are reported promptly."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q009",
+      "topic": "Physical and microbial hazards in home and hospital",
+      "objective": "Explain why open flames are hazardous near oxygen",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "What is the main reason open flames are kept away from a patient who is receiving oxygen?",
+      "options": {
+        "A": "Oxygen is a flammable gas that ignites by itself",
+        "B": "Smoke reduces oxygen delivery from the cylinder",
+        "C": "Oxygen supports burning, so a small flame can become a large fire quickly",
+        "D": "Flames make the cylinder too cold to use"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Oxygen does not burn by itself; it makes other materials burn more readily.",
+        "B": "Incorrect. Smoke harms the lungs, but it does not change delivery from the cylinder, and it is not the fire reason.",
+        "C": "Correct. An oxygen-enriched environment lets fires start easily and spread fast, so flames and sparks are kept away.",
+        "D": "Incorrect. Flames would warm, not cool, the area; the concern is fire."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q010",
+      "topic": "Physical and microbial hazards in home and hospital",
+      "objective": "Advise on household poisoning hazards",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A lady health worker visiting a home with a toddler finds a cleaning liquid stored in an old soft-drink bottle on a low shelf. Which advice best reduces the poisoning hazard?",
+      "options": {
+        "A": "Teach the toddler that the liquid is dangerous and leave it there",
+        "B": "Dilute the liquid with water so it is less harmful if swallowed",
+        "C": "Keep it in the soft-drink bottle but close the cap tightly",
+        "D": "Store it in its original labelled container, out of children's reach"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. A toddler cannot reliably understand or follow warnings, so the hazard must be removed.",
+        "B": "Incorrect. Dilution does not make it safe and may lead to its use for other purposes.",
+        "C": "Incorrect. A tight cap does not prevent a child opening it, and a drink bottle suggests the contents are safe to drink.",
+        "D": "Correct. Original labelling identifies the contents and storage out of reach removes access, which is the strongest control."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q011",
+      "topic": "Ways to minimise hazards",
+      "objective": "Recall a general fire-response mnemonic",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "RACE is a commonly taught mnemonic for responding to a ward fire; local policy governs the actual procedure. What does the letter R prompt the nurse to do?",
+      "options": {
+        "A": "Rescue patients who are in immediate danger",
+        "B": "Report the cause of the fire to the manager",
+        "C": "Remove all equipment from the room",
+        "D": "Restore the electricity supply"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. In this mnemonic R stands for rescue, so people in immediate danger are moved to safety first.",
+        "B": "Incorrect. Reporting the cause comes later; raising the alarm is a separate step.",
+        "C": "Incorrect. Equipment is not prioritised over people.",
+        "D": "Incorrect. Electricity is not restored during a fire; it may need to be isolated."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": [
+        "verify_fact: RACE letters vary slightly between teaching sources (Rescue vs Remove); confirm against the local training material"
+      ]
+    },
+    {
+      "id": "FON1-U07-Q012",
+      "topic": "Ways to minimise hazards",
+      "objective": "Dispose of sharps safely",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "A nurse has just given an injection with a disposable needle. Which action is safest?",
+      "options": {
+        "A": "Recap the needle with both hands and drop it in the general waste",
+        "B": "Discard it without recapping into a puncture-resistant sharps container",
+        "C": "Carry it to the nurses' station and dispose of it later",
+        "D": "Bend the needle first so it cannot be reused, then leave it on the tray"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. Recapping with both hands is a common cause of needle-stick injury, and sharps must not go in general waste.",
+        "B": "Correct. Immediate disposal at the point of use into a puncture-resistant container minimises handling and injury.",
+        "C": "Incorrect. Carrying an exposed needle risks injury to the nurse and to others.",
+        "D": "Incorrect. Bending needles is itself hazardous, and leaving a sharp on a tray exposes others."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q013",
+      "topic": "Ways to minimise hazards",
+      "objective": "Respond to a spill hazard in a corridor",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse sees spilled juice on a busy corridor floor and cannot clean it immediately. What is the best action?",
+      "options": {
+        "A": "Report it to the manager at the end of the shift",
+        "B": "Ask visitors to walk around it until it dries",
+        "C": "Put up a warning sign and arrange cleaning without delay",
+        "D": "Cover it with a paper towel and carry on with her work"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Waiting until the end of the shift leaves the hazard in place for hours.",
+        "B": "Incorrect. Relying on people to notice and avoid the spill does not remove the hazard.",
+        "C": "Correct. Warning others protects them at once, and prompt cleaning removes the hazard.",
+        "D": "Incorrect. A paper towel hides the spill and can itself cause a slip."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q014",
+      "topic": "Ways to minimise hazards",
+      "objective": "Apply a patient identification safeguard",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which practice best reduces the risk of misidentifying a patient before a procedure?",
+      "options": {
+        "A": "Asking 'Are you Mr Khan?' and accepting a nod",
+        "B": "Relying on the bed number written on the chart",
+        "C": "Checking the name displayed on the room door",
+        "D": "Checking at least two identifiers against the wristband and record"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. A confused, hard-of-hearing or drowsy patient may agree to any name.",
+        "B": "Incorrect. Patients move between beds, so bed number can be wrong.",
+        "C": "Incorrect. Room signs are not patient-specific and can be outdated.",
+        "D": "Correct. Using two identifiers checked against the wristband and record is a standard safeguard against identification errors."
+      },
+      "reference_ids": [
+        "S3",
+        "W2"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q015",
+      "topic": "Ways to minimise hazards",
+      "objective": "Reduce fall hazards in an older person's home",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "An elderly man who lives alone has loose rugs and a dimly lit stairway. Which change best reduces his risk of falling?",
+      "options": {
+        "A": "Secure or remove the rugs and improve lighting on the stairs",
+        "B": "Advise him to be more careful and leave the home unchanged",
+        "C": "Ask a neighbour to visit weekly and make no changes",
+        "D": "Suggest loose slippers so that his feet stay warm"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Removing or securing trip hazards and improving lighting directly lowers the physical risk.",
+        "B": "Incorrect. Advice to take care alone does not remove the hazards.",
+        "C": "Incorrect. Occasional visits do not prevent a fall between visits.",
+        "D": "Incorrect. Loose footwear increases the risk of tripping."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q016",
+      "topic": "Ways to minimise hazards",
+      "objective": "Explain the purpose of incident reporting",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "What is the main purpose of completing an incident report after a patient fall?",
+      "options": {
+        "A": "To assign disciplinary blame to the nurse on duty",
+        "B": "To record the facts so that causes can be reviewed and recurrence prevented",
+        "C": "To replace the entry in the patient's clinical record",
+        "D": "To show that the family has no grounds for complaint"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. A safety culture uses reports for learning, not only for punishment.",
+        "B": "Correct. Incident reports allow the causes to be reviewed and changes to be made so that similar events do not recur.",
+        "C": "Incorrect. The clinical record must still document the patient's condition and care; the incident report does not replace it.",
+        "D": "Incorrect. It is not written to defend against complaints."
+      },
+      "reference_ids": [
+        "S3",
+        "W2"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q017",
+      "topic": "Environmental safety assessment",
+      "objective": "State the purpose of an environmental safety assessment",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "What is the main purpose of an environmental safety assessment?",
+      "options": {
+        "A": "To decide the patient's medical diagnosis",
+        "B": "To calculate the cost of care for the family",
+        "C": "To identify hazards in the setting so they can be removed or reduced",
+        "D": "To check that visitors follow the visiting times"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Diagnosis is made through clinical assessment, not by inspecting the surroundings.",
+        "B": "Incorrect. Costing is an administrative activity.",
+        "C": "Correct. The assessment examines the environment for hazards so action can be taken before harm occurs.",
+        "D": "Incorrect. Visiting times are a policy matter, not the aim of the assessment."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q018",
+      "topic": "Environmental safety assessment",
+      "objective": "Prioritise findings during a home safety assessment",
+      "difficulty": "Medium",
+      "cognitive_level": "analysis",
+      "stem": "A nurse assesses the home of a 79-year-old woman with poor vision. Which finding should be dealt with first?",
+      "options": {
+        "A": "A frayed mat in a guest room that is never used",
+        "B": "A stack of old magazines in the store room",
+        "C": "A kitchen tap that drips slowly into the sink",
+        "D": "A dark staircase with no handrail that she climbs several times a day"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. The room is not in use, so the chance of injury is low.",
+        "B": "Incorrect. It is clutter in a rarely used room and carries a lower risk.",
+        "C": "Incorrect. A dripping tap is a nuisance, not a significant injury risk.",
+        "D": "Correct. A frequently used hazard with a high chance and severity of injury, in a person with poor vision, is the top priority."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q019",
+      "topic": "Environmental safety assessment",
+      "objective": "Spot an unsafe bedside setup in a hospital room",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A nurse assesses the room of a drowsy patient who will need to get out of bed to pass urine. Which finding should be corrected first?",
+      "options": {
+        "A": "The bed is in its highest position",
+        "B": "The call bell is clipped within the patient's reach",
+        "C": "The bed brakes are locked",
+        "D": "A night light is switched on"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. A high bed makes getting out difficult and raises the height of any fall, so it should be lowered.",
+        "B": "Incorrect. A call bell within reach is a safe finding that should stay.",
+        "C": "Incorrect. Locked brakes stop the bed rolling and are correct.",
+        "D": "Incorrect. A night light improves visibility and helps prevent falls."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q020",
+      "topic": "Environmental safety assessment",
+      "objective": "Prioritise multiple home hazards",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "During a home visit, a nurse finds an oxygen cylinder in a corner, a family member smoking beside it, and a loose mat at the doorway. Which action addresses the most serious immediate hazard?",
+      "options": {
+        "A": "Secure the mat first because falls are the most common home injury",
+        "B": "Ask him to stop smoking, move him away, and relocate the cylinder away from flames",
+        "C": "Record the three findings and discuss them at the next visit",
+        "D": "Move the cylinder to the kitchen near the stove for better ventilation"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. The mat is a hazard, but a fire near oxygen is more immediately life-threatening.",
+        "B": "Correct. Removing the ignition source and separating it from oxygen deals first with the most dangerous and imminent risk.",
+        "C": "Incorrect. Delaying leaves the family at risk of fire until the next visit.",
+        "D": "Incorrect. A stove is a heat source and would increase the fire risk."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q021",
+      "topic": "Preventive measures for patients and staff",
+      "objective": "Use personal protective equipment to protect staff",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which practice best protects a nurse from occupational exposure when contact with blood or body fluids is likely?",
+      "options": {
+        "A": "Wearing gloves only for patients known to have a blood-borne infection",
+        "B": "Relying on hand washing after contact instead of protective equipment",
+        "C": "Wearing protective equipment suited to the expected contact, such as gloves and eye protection for splashes",
+        "D": "Wearing gloves only when the patient requests them"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Infection status is often unknown, so protection is applied to all patients when exposure is likely.",
+        "B": "Incorrect. Hand washing is essential but does not replace barriers during likely contact.",
+        "C": "Correct. Protective equipment is chosen for the type of exposure expected, as in standard precautions.",
+        "D": "Incorrect. The decision rests on the risk of exposure, not on a patient's request."
+      },
+      "reference_ids": [
+        "S3",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q022",
+      "topic": "Preventive measures for patients and staff",
+      "objective": "Respond to a needle-stick injury",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student nurse is pricked by a used needle while clearing a tray. What is the most appropriate immediate response?",
+      "options": {
+        "A": "Continue the shift and mention it at the end of the week",
+        "B": "Cover the site with a plaster and report only if symptoms appear",
+        "C": "Squeeze and suck the wound to remove any blood",
+        "D": "Wash with soap and running water, then report and follow policy"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. Delayed reporting loses time for follow-up care.",
+        "B": "Incorrect. Exposure must be reported whether or not symptoms are present.",
+        "C": "Incorrect. Sucking the wound does not make it safe and exposes the mouth.",
+        "D": "Correct. Washing reduces contamination, and prompt reporting starts assessment and follow-up under the facility's exposure policy."
+      },
+      "reference_ids": [
+        "S3",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q023",
+      "topic": "Preventive measures for patients and staff",
+      "objective": "Apply the least restrictive principle to restraint",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "An older man with confusion repeatedly tries to pull at his IV line. Which action best follows the principle of using the least restrictive measure?",
+      "options": {
+        "A": "Tell the supervising nurse, look for causes like pain, and try reorientation",
+        "B": "Tie both wrists to the bed rails until the morning round",
+        "C": "Ask a relative to hold his hands through the whole night",
+        "D": "Apply a vest restraint at once to protect the IV line"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Finding and relieving causes, reorienting and observing more closely are the least restrictive options, and the supervisor decides further steps under policy.",
+        "B": "Incorrect. Tying wrists is highly restrictive and used only if less restrictive options fail and policy and orders allow.",
+        "C": "Incorrect. A relative holding his hands for hours is not sustainable and also restricts him.",
+        "D": "Incorrect. Restraint should not be the first response, and a student does not apply one on their own initiative."
+      },
+      "reference_ids": [
+        "S3",
+        "W2",
+        "W4"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q024",
+      "topic": "Preventive measures for patients and staff",
+      "objective": "Keep the bed safe for a patient at risk of falling",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which bed arrangement is generally safest for a patient at risk of falling when the nurse is not at the bedside?",
+      "options": {
+        "A": "Highest position so staff can see the patient easily",
+        "B": "Lowest position with the wheels locked",
+        "C": "Middle height with the wheels unlocked for quick moves",
+        "D": "Highest position with the side rails left down"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. A high bed increases the height of any fall.",
+        "B": "Correct. A low bed reduces the fall distance and locked wheels stop the bed moving when the patient transfers.",
+        "C": "Incorrect. Unlocked wheels allow the bed to roll when the patient leans on it.",
+        "D": "Incorrect. A high bed with the rails down gives the greatest fall risk."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q025",
+      "topic": "Preventive measures for patients and staff",
+      "objective": "Protect staff when a patient becomes aggressive",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient becomes loudly agitated and begins shouting threats at a student nurse in a side room. What is the most appropriate first step?",
+      "options": {
+        "A": "Move closer and touch his arm to try to calm him down",
+        "B": "Close the door so that other patients are not disturbed",
+        "C": "Stay calm, keep a clear exit and call a senior nurse or security",
+        "D": "Continue the procedure quickly so that it finishes sooner"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Moving into the personal space of an agitated person can escalate the situation.",
+        "B": "Incorrect. Closing the door can trap the nurse and isolates her from help.",
+        "C": "Correct. Staying calm, keeping an exit and getting help protects both staff and patient.",
+        "D": "Incorrect. Carrying on increases the risk of harm and is not the priority."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W4"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q026",
+      "topic": "Preventive measures for patients and staff",
+      "objective": "Speak up about an unsafe practice",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A student nurse sees a colleague skip a patient identity check before a procedure because the ward is busy. Which response best supports patient safety?",
+      "options": {
+        "A": "Respectfully raise it at once and tell the supervisor if the check stays undone",
+        "B": "Say nothing, because senior staff are responsible for decisions",
+        "C": "Write a private note and wait for the next teaching session to raise it",
+        "D": "Discuss it with other students after the shift has ended"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Speaking up before harm occurs is a professional duty, and escalation protects the patient.",
+        "B": "Incorrect. Silence lets a safety barrier be bypassed; seniority does not make an omission safe.",
+        "C": "Incorrect. Delay allows the procedure to go ahead without the check.",
+        "D": "Incorrect. Informal discussion does not stop the unsafe act or escalate the concern."
+      },
+      "reference_ids": [
+        "S3",
+        "W2",
+        "W4"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q027",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Identify the patient at highest risk of falling",
+      "difficulty": "Medium",
+      "cognitive_level": "analysis",
+      "stem": "Four patients are admitted on the same night. Which patient is at highest risk of a fall and needs precautions earliest?",
+      "options": {
+        "A": "A 25-year-old with a sprained wrist who walks independently and is alert",
+        "B": "A 45-year-old who awaits tests, walks without help and is oriented",
+        "C": "A 70-year-old who is alert, uses a walker correctly and has good vision",
+        "D": "An 82-year-old who is confused, has poor vision and needs to pass urine at night"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. Young age, independence and alertness mean lower risk.",
+        "B": "Incorrect. Ambulant and oriented, this patient has few risk factors.",
+        "C": "Incorrect. Age raises risk somewhat, but good vision, alertness and correct walker use lower it.",
+        "D": "Correct. Older age, confusion, poor vision and night-time toileting needs combine to give the greatest risk."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q028",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Promote safety for a disoriented patient",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A newly admitted patient is disoriented to time and place. Which nursing measure best promotes safety?",
+      "options": {
+        "A": "Place him in a quiet side room away from the nursing station",
+        "B": "Orient him to his surroundings often and keep him where staff can see him",
+        "C": "Keep the room dark all night to encourage sleep",
+        "D": "Remove his glasses and personal items to avoid clutter"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. A distant room reduces how often staff see him and slows their response.",
+        "B": "Correct. Frequent orientation lowers confusion, and closer observation lets staff intervene early.",
+        "C": "Incorrect. A dark room increases disorientation and the chance of falling when he gets up.",
+        "D": "Incorrect. Glasses and familiar items help orientation and should be kept."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q029",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Plan safety for a patient with visual impairment",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient with a visual impairment is admitted to a ward. Which action best prevents injury?",
+      "options": {
+        "A": "Rearrange the furniture daily to keep the environment stimulating",
+        "B": "Keep the lights off so that he can learn to adapt",
+        "C": "Explain the room layout and keep furniture and belongings in the same places",
+        "D": "Ask relatives to remove the call bell so it will not confuse him"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Changing the layout makes it hard to move around safely.",
+        "B": "Incorrect. Darkness does not help; any remaining vision is useful with good lighting.",
+        "C": "Correct. Orientation to the room and a constant layout let him move safely using memory.",
+        "D": "Incorrect. The call bell is needed; he should be shown how to find it."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q030",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Recognise lifespan-related hazards for a toddler",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which risk is especially relevant to a toddler who explores by putting objects in the mouth?",
+      "options": {
+        "A": "Pressure damage from lying in one position",
+        "B": "Falls caused by age-related balance changes",
+        "C": "Injury from unsteady use of walking aids",
+        "D": "Choking on small objects and swallowing harmful substances"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. Toddlers are mobile and active, so long periods in one position are not typical.",
+        "B": "Incorrect. Age-related balance change belongs to older adulthood.",
+        "C": "Incorrect. Walking aids are not usual for toddlers.",
+        "D": "Correct. Mouthing behaviour makes choking and poisoning the characteristic hazards at this age."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q031",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Link ageing changes to injury risk",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which change in older adults increases their risk of injury?",
+      "options": {
+        "A": "Slower reflexes, reduced vision and less steady balance",
+        "B": "Faster reaction to sudden hazards",
+        "C": "Increased muscle strength and bone density",
+        "D": "Improved vision in dim light"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Slower reflexes, poorer vision and balance make older adults more likely to trip, fall and be injured.",
+        "B": "Incorrect. Reactions generally slow with age.",
+        "C": "Incorrect. Muscle mass and bone density tend to decline, not rise.",
+        "D": "Incorrect. Vision in dim light usually worsens with age."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q032",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Act on dizziness when a patient stands",
+      "difficulty": "Hard",
+      "cognitive_level": "application",
+      "stem": "On the first day after surgery, a 68-year-old woman stands with help and says she feels dizzy and the room is spinning. What should the nurse do first?",
+      "options": {
+        "A": "Encourage her to take a few steps to improve her circulation",
+        "B": "Leave her standing while she fetches a chair",
+        "C": "Help her to sit or lie down safely, stay with her and call for senior help",
+        "D": "Ask her to walk to the washroom as planned"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Incorrect. Walking while dizzy greatly increases the risk of a fall.",
+        "B": "Incorrect. Leaving her unsupported when she is dizzy risks a fall.",
+        "C": "Correct. Making her safe by sitting or lying and staying with her prevents injury while the senior nurse is called to assess; the student does not diagnose.",
+        "D": "Incorrect. Continuing with the plan ignores the new symptom and the fall risk."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q033",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Explain the purpose of a fall-risk assessment tool",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Why is a fall-risk assessment tool used when a patient is admitted?",
+      "options": {
+        "A": "To decide which patients can be discharged early from the ward",
+        "B": "To identify who needs precautions, with reassessment if condition changes",
+        "C": "To replace the nurse's clinical judgment with a numerical score",
+        "D": "To predict the exact day on which a fall will happen"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Incorrect. It is a safety tool, not a discharge-decision tool.",
+        "B": "Correct. The tool flags risk so that precautions are planned, and reassessment keeps them current.",
+        "C": "Incorrect. It supports judgment but does not replace it.",
+        "D": "Incorrect. It estimates risk; it cannot predict the exact timing."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U07-Q034",
+      "topic": "Identifying people at risk (falls, confusion, age, sensory loss)",
+      "objective": "Reassess risk when a patient's condition changes",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A man scored low for fall risk on admission. On the second night after surgery he is newly confused, tries to climb out of bed and has a drip and a catheter. What is the best nursing response?",
+      "options": {
+        "A": "Keep the admission score because a validated tool produced it",
+        "B": "Wait for the routine reassessment in the morning",
+        "C": "Document the confusion and take no further action",
+        "D": "Reassess his risk now, update the precautions, increase observation and inform the senior nurse"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Incorrect. A score reflects risk at one moment and does not remain valid when the condition changes.",
+        "B": "Incorrect. Waiting leaves a high-risk patient without protection through the night.",
+        "C": "Incorrect. Documentation alone does not protect him.",
+        "D": "Correct. New confusion plus attached devices raises his risk, so reassessment and updated precautions with escalation are required."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    }
+  ]
+}

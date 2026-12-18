@@ -23,10 +23,10 @@ def stage(bundle_path, output):
         Base.metadata.create_all(engine)
         with Session(engine) as db, db.begin():
             db.add(AcademicCategory(id=1,name='Isolated review',slug='isolated-review'))
-            db.add(ProgramTrack(id=1,category_id=1,title='MDCAT review',slug='MDCAT-review'))
+            db.add(ProgramTrack(id=1,category_id=1,title='Isolated review track',slug='isolated-review-track'))
             db.add(User(id=1,phone_number='no-login-review-fixture',full_name='Import fixture (not an academic reviewer)',hashed_password='!disabled',role='admin'))
             m=bundle['manifest']
-            db.add(Subject(id=1,track_id=1,curriculum_id=m['curriculum_id'],code=m['course_code'],name='Biology review',publication_status='review_required'))
+            db.add(Subject(id=1,track_id=1,curriculum_id=m['curriculum_id'],code=m['course_code'],name=m.get('course_name','Course')+' (isolated review)',publication_status='review_required'))
             db.flush()
             result=import_draft_pack(db,1,1,bundle)
         return {k:v for k,v in result.items() if k not in ('unit_ids','question_ids')}

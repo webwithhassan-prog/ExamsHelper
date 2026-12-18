@@ -1,0 +1,909 @@
+{
+ "format": "bsn-unit-draft-v1",
+ "course_code": "LOCAL-UHS-007",
+ "official_unit": {
+  "sequence": 1,
+  "title": "History of Nursing"
+ },
+ "references": [
+  {
+   "id": "S3",
+   "title": "UHS Nursing Curriculum 2025 (COMPASS) — Fundamental of Nursing I",
+   "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+   "locator": "PDF pp. 72–74"
+  },
+  {
+   "id": "W1",
+   "title": "WHO Constitution (definition of health)",
+   "url": "https://www.who.int/about/governance/constitution",
+   "locator": "Preamble"
+  },
+  {
+   "id": "W6",
+   "title": "Pakistan Nursing & Midwifery Council",
+   "url": "https://pnmc.gov.pk/",
+   "locator": "Home page"
+  }
+ ],
+ "items": [
+  {
+   "id": "FON1-U01-Q001",
+   "topic": "Ancient cultures and their sites of health care",
+   "objective": "Recall the typical explanation of illness in early societies",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which belief about the cause of illness was most typical in early primitive societies?",
+   "options": {
+    "A": "A result of germs spreading between crowded households",
+    "B": "A punishment or possession by spirits, treated by a priest or medicine man",
+    "C": "A failure of the ruler to provide clean public water",
+    "D": "A disorder that a trained nurse should diagnose and treat alone"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "The germ theory of disease was developed many centuries later, so early societies could not explain illness this way.",
+    "B": "Early societies commonly linked disease to evil spirits, angry gods or magic, so priests, shamans and medicine men gave the care, while women and relatives gave basic comfort.",
+    "C": "Public water supply as a state duty belongs to much later organised states and public health movements, not to early primitive explanations.",
+    "D": "Independent nursing diagnosis is a modern idea; no such role existed in early societies."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q002",
+   "topic": "Ancient cultures and their sites of health care",
+   "objective": "Identify the main site of healing in ancient Greece",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "In ancient Greece, to which setting did the sick commonly travel to rest, bathe and seek healing?",
+   "options": {
+    "A": "Hospital wards run by trained deaconesses",
+    "B": "Field hospitals set up during the Crimean War",
+    "C": "Municipal clinics staffed by public health nurses",
+    "D": "Temples dedicated to the healing god Asclepius"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Deaconess-run care belongs to the early Christian era, not to ancient Greece.",
+    "B": "Field hospitals of the Crimean War belong to the nineteenth century.",
+    "C": "Municipal public health nursing is a late nineteenth and twentieth century development.",
+    "D": "Greek Asclepieia were healing temples where patients rested, bathed and were treated by priest-physicians, making them a main site of care in that culture."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q003",
+   "topic": "Ancient cultures and their sites of health care",
+   "objective": "Identify the Roman military hospital",
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "stem": "Which facility, built beside army camps in ancient Rome, cared for sick and wounded soldiers?",
+   "options": {
+    "A": "Valetudinarium, a military hospital attached to a camp",
+    "B": "Asclepieion, a temple of healing in Greece",
+    "C": "Bimaristan, a hospital of the early Islamic world",
+    "D": "Xenodochium, a hostel for pilgrims and travellers"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "The valetudinarium was the Roman military hospital that served legions, showing that organised institutional care existed in Rome.",
+    "B": "The Asclepieion was a Greek temple of healing, not a Roman military facility.",
+    "C": "The bimaristan belongs to the Islamic era, later than the Roman valetudinaria.",
+    "D": "The xenodochium was an early Christian and Byzantine hostel for strangers and the poor, not a military hospital."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q004",
+   "topic": "Ancient cultures and their sites of health care",
+   "objective": "Link Charaka and Sushruta to the Indian medical tradition",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "The names Charaka and Sushruta are associated with which tradition of the ancient Indian subcontinent?",
+   "options": {
+    "A": "Unani medicine of Greek and Arab origin",
+    "B": "Hippocratic medicine of ancient Greece",
+    "C": "Ayurveda, the traditional medical system of India",
+    "D": "Temple medicine of ancient Egypt under Imhotep"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Unani medicine traces to Greek and Arab sources, not to these two Indian authorities.",
+    "B": "Hippocratic medicine is Greek and is linked with Hippocrates.",
+    "C": "Charaka and Sushruta are classical authorities of Ayurveda, which described medicine, surgery and the qualities of those who attend the sick.",
+    "D": "Imhotep is linked with ancient Egypt, not with the Indian subcontinent."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q005",
+   "topic": "Islam and nursing",
+   "objective": "Recall the contribution of Rufaida Al-Aslamia",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Rufaida Al-Aslamia is remembered in the history of nursing in early Islam mainly because she",
+   "options": {
+    "A": "wrote the first Arabic textbook on drug preparation",
+    "B": "arranged a care tent for the wounded in Madinah and trained others to help",
+    "C": "founded the Red Crescent society in the twentieth century",
+    "D": "served as a physician in a Byzantine royal court"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "A pharmacology textbook is not what she is known for; her fame rests on organised nursing care and teaching.",
+    "B": "Rufaida Al-Aslamia, of the Ansar, is described as setting up a tent clinic to treat the wounded and training other women, so she is often called the first Muslim nurse.",
+    "C": "The Red Crescent movement is a modern humanitarian organisation, many centuries after her time.",
+    "D": "She is not linked with a Byzantine court; her work was among the early Muslim community in Madinah."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm details of the Rufaida narrative (tent location, which battles, training of others) against a standard nursing-history text, as sources vary"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q006",
+   "topic": "Islam and nursing",
+   "objective": "Apply the example of Rufaida to a nursing situation",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A lecturer asks the class which action best reflects the example attributed to Rufaida Al-Aslamia. Which answer is most appropriate?",
+   "options": {
+    "A": "Preparing an organised, stocked care area near the scene and teaching others to give care",
+    "B": "Treating only the members of her own tribe",
+    "C": "Waiting until a senior physician arrives before any care starts",
+    "D": "Limiting all care to a single group of patients"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Rufaida is described as organising a care area for the wounded and teaching helpers, which shows initiative, organisation and teaching in nursing.",
+    "B": "Restricting care to her own tribe contradicts the account of her caring for the wounded generally.",
+    "C": "Waiting for a physician before giving any care does not match her active organisation of care.",
+    "D": "Limiting care to one group of patients goes against the inclusive care described in the account."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: attribution details of the Rufaida account vary between sources; check wording with an educator"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q007",
+   "topic": "Islam and nursing",
+   "objective": "Apply Islamic values of compassion to patient care",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A nurse in a district hospital is asked to care for a patient from a different sect who is frightened and alone. Which response is most consistent with the Islamic ethic of caring for the sick?",
+   "options": {
+    "A": "Give care only after the family arranges payment for her time",
+    "B": "Ask a nurse of the patient's own sect to take over all care",
+    "C": "Complete the tasks but avoid emotional involvement",
+    "D": "Give attentive, compassionate care to the patient as she would to anyone"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Making care conditional on payment contradicts the ethic of service to the sick.",
+    "B": "Transferring the patient because of sect treats belief as a barrier to care, which is not consistent with the ethic.",
+    "C": "Doing tasks without empathy ignores the compassion central to the ethic.",
+    "D": "Islamic teaching encourages visiting and serving the sick with kindness and without discrimination, which supports offering compassionate care to every patient."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm the Islamic ethic phrasing with the course text used for the Islam and nursing topic"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q008",
+   "topic": "Islam and nursing",
+   "objective": "Describe features of early Islamic hospitals",
+   "difficulty": "Hard",
+   "cognitive_level": "recall",
+   "stem": "Large hospitals called bimaristans developed in the early Islamic world. Which feature best describes them?",
+   "options": {
+    "A": "Care limited to soldiers of the ruling army",
+    "B": "Management only by monastic orders in monasteries",
+    "C": "Care for the sick of all classes, with trained staff and separate wards",
+    "D": "Services limited to surgical operations for the wealthy"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "They were not restricted to soldiers; civilians were treated too.",
+    "B": "They were not monastic institutions; that describes some European medieval hospitals.",
+    "C": "Historical accounts describe bimaristans as organised institutions serving different classes of patients, with physicians, attendants and separation of patients by condition.",
+    "D": "They treated many illnesses and were not restricted to surgery for the rich."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm bimaristan features (open to all, separate wards, trained attendants) against a standard text"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q009",
+   "topic": "The founder of modern nursing",
+   "objective": "Identify the founder of modern nursing",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Who is regarded as the founder of modern nursing?",
+   "options": {
+    "A": "Clara Barton of the United States",
+    "B": "Florence Nightingale of England",
+    "C": "Henri Dunant of Switzerland",
+    "D": "Lillian Wald of the United States"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Clara Barton is linked with the American Red Cross.",
+    "B": "Florence Nightingale is called the founder of modern nursing for her reforms in nursing care, hospital sanitation and nurse training.",
+    "C": "Henri Dunant is linked with the foundation of the Red Cross movement.",
+    "D": "Lillian Wald is linked with public health nursing in the community."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q010",
+   "topic": "The founder of modern nursing",
+   "objective": "Apply Nightingale's environmental principles to a ward",
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "stem": "A ward at a busy district hospital is crowded, stuffy and dirty, and many patients develop infections. Which action best applies Nightingale's principles?",
+   "options": {
+    "A": "Keep all windows shut so patients stay warm and quiet",
+    "B": "Add more beds so every patient is closer to a nurse",
+    "C": "Improve fresh air, cleanliness and light, and record the effect on patients",
+    "D": "Limit visiting hours but leave the ward conditions unchanged"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Closed windows reduce fresh air, which she considered harmful to recovery.",
+    "B": "Adding beds worsens crowding and does not improve air or cleanliness.",
+    "C": "Nightingale stressed ventilation, light, cleanliness and observation of results, so improving the environment and checking its effect is the best match.",
+    "D": "Limiting visitors alone does not address the poor conditions she regarded as the cause of illness."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q011",
+   "topic": "The founder of modern nursing",
+   "objective": "Recall Nightingale's contribution in the Crimean War",
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "stem": "Which contribution is credited to Florence Nightingale during the Crimean War?",
+   "options": {
+    "A": "Cutting deaths by improving sanitation and using statistics",
+    "B": "Founding the international Red Cross movement",
+    "C": "Introducing the first general anaesthetic for surgery",
+    "D": "Proving that micro-organisms cause infection"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "At Scutari she improved sanitation, ventilation and supplies and used statistics to show how these changes lowered deaths, which supported hospital reform.",
+    "B": "The Red Cross was founded by Henri Dunant.",
+    "C": "Anaesthesia was developed by physicians, not by Nightingale.",
+    "D": "The germ theory was established by scientists such as Pasteur and Koch, not by her."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q012",
+   "topic": "The founder of modern nursing",
+   "objective": "Explain the significance of the Nightingale training school",
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "stem": "The training school connected with Nightingale at St Thomas' Hospital in London is important in history mainly because it",
+   "options": {
+    "A": "trained only army surgeons for field duty",
+    "B": "was run by a religious order and trained nuns only",
+    "C": "taught nursing entirely through lectures with no ward practice",
+    "D": "set a model of organised nurse training with supervised ward experience"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "It trained nurses, not surgeons.",
+    "B": "It was not limited to nuns; it trained women as nurses outside a religious order.",
+    "C": "Ward experience under supervision was a key part of the training.",
+    "D": "The school became a model for systematic, supervised training that combined teaching and clinical experience, shaping later nursing schools."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q013",
+   "topic": "The founder of modern nursing",
+   "objective": "Select the accurate statement about Nightingale",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "A student writes four statements about Florence Nightingale. Which statement is accurate?",
+   "options": {
+    "A": "She founded the Red Cross after the battle of Solferino",
+    "B": "She argued that nurses need training and that the environment affects recovery",
+    "C": "She created the five-step nursing process used today",
+    "D": "She was the first nurse to hold a university degree"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "The Red Cross founder was Henri Dunant.",
+    "B": "Nightingale promoted trained nurses and held that clean air, light and sanitation help recovery, and she wrote on these ideas in Notes on Nursing.",
+    "C": "The nursing process was developed in the twentieth century.",
+    "D": "University degree programmes for nurses developed after her time."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q014",
+   "topic": "Historical perspective",
+   "objective": "Explain the decline of nursing after religious houses closed",
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "stem": "In parts of Europe, religious houses that had provided nursing were closed after the Reformation. What was the main effect on nursing care for many years?",
+   "options": {
+    "A": "Nursing became a university-based profession",
+    "B": "Trained salaried nurses replaced religious sisters",
+    "C": "Care fell to untrained, poorly regarded women and standards declined",
+    "D": "All hospitals disappeared and care ended"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "University nursing education appeared much later.",
+    "B": "Trained salaried nurses became common only after nineteenth-century reforms.",
+    "C": "Without the religious orders, hospitals often relied on untrained and poorly paid women, so the quality and status of nursing fell until reforms in the nineteenth century.",
+    "D": "Hospitals did not disappear; they continued with poorer nursing standards."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm the period and wording (often called the Dark Period of nursing) against the course text"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q015",
+   "topic": "Historical perspective",
+   "objective": "Recall where Nightingale studied nursing care before the Crimean War",
+   "difficulty": "Hard",
+   "cognitive_level": "recall",
+   "stem": "Where did Florence Nightingale receive part of her formal nursing instruction before going to the Crimean War?",
+   "options": {
+    "A": "The deaconess institute at Kaiserswerth in Germany",
+    "B": "The barrack hospital at Scutari",
+    "C": "The training school at St Thomas' Hospital",
+    "D": "The Johns Hopkins hospital school"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Nightingale studied at the Kaiserswerth institute, where deaconesses were trained to nurse the sick and poor, before taking up her wartime work.",
+    "B": "Scutari is where she worked during the Crimean War, after her instruction.",
+    "C": "The St Thomas' school was opened after the war, using her fund.",
+    "D": "Johns Hopkins was established in the United States after her career began."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm Kaiserswerth and the extent of her training there against a standard text"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q016",
+   "topic": "Historical perspective",
+   "objective": "Recall the origin of the Red Cross movement",
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "stem": "Which event led directly to the creation of the Red Cross movement?",
+   "options": {
+    "A": "Nightingale's sanitary reforms at Scutari",
+    "B": "The first meeting of the World Health Assembly",
+    "C": "The founding of the first university school of nursing",
+    "D": "Henri Dunant's call for neutral care of wounded soldiers after Solferino"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Nightingale's reforms improved hospitals but did not found the Red Cross.",
+    "B": "The World Health Assembly belongs to the twentieth century and to WHO.",
+    "C": "University nursing schools are unrelated to the origin of the movement.",
+    "D": "Dunant, seeing the suffering of wounded soldiers at Solferino, urged neutral voluntary care, which led to the Red Cross movement."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q017",
+   "topic": "Historical perspective",
+   "objective": "Order historical developments in nursing",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "Which sequence lists these developments from earliest to latest: Asclepieia temples, Rufaida's care tent, Kaiserswerth deaconess training, Nightingale's training school?",
+   "options": {
+    "A": "Rufaida's tent, Asclepieia, Nightingale's school, Kaiserswerth",
+    "B": "Asclepieia, Kaiserswerth, Rufaida's tent, Nightingale's school",
+    "C": "Asclepieia, Rufaida's tent, Kaiserswerth, Nightingale's school",
+    "D": "Kaiserswerth, Asclepieia, Nightingale's school, Rufaida's tent"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Rufaida's work came after, not before, the Greek temples.",
+    "B": "Kaiserswerth is a nineteenth-century institution, so it comes after Rufaida's tent.",
+    "C": "The Greek healing temples came first, Rufaida's work in early Islam followed, Kaiserswerth training came in the nineteenth century, and Nightingale's school followed it.",
+    "D": "Kaiserswerth does not precede the Greek temples, and Rufaida's work does not come last."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q018",
+   "topic": "Historical perspective",
+   "objective": "Identify early Christian providers of care",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "In the early Christian era, which group commonly gave organised care to the sick and poor?",
+   "options": {
+    "A": "Roman army medical officers only",
+    "B": "Deaconesses and religious women motivated by charity",
+    "C": "Licensed hospital matrons with state certificates",
+    "D": "Public health nurses employed by city councils"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Roman army medics served soldiers, not the general poor.",
+    "B": "Early Christian communities encouraged charity, and deaconesses and religious women visited and nursed the sick and poor.",
+    "C": "State certification of matrons is a modern development.",
+    "D": "Public health nurses appeared in the nineteenth and twentieth centuries."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q019",
+   "topic": "Nursing in the Mughal period",
+   "objective": "Describe health care in the Mughal period",
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "stem": "Which statement about care of the sick in the Mughal period of India is most consistent with the general history of the period?",
+   "options": {
+    "A": "Hakims and traditional healers gave much care, and nursing was largely informal",
+    "B": "University degree courses prepared nurses for hospitals",
+    "C": "A national council registered all nurses",
+    "D": "Nurses worked in Nightingale-style ward systems"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "In this period traditional systems such as Unani and Ayurveda were practised by hakims and vaidyas, and nursing care was mostly given informally by family and attendants.",
+    "B": "University nursing degrees belong to the modern era.",
+    "C": "A national nursing council is a modern regulatory institution.",
+    "D": "Nightingale-style training and wards came with later reforms."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm the characterisation of health care and nursing in the Mughal period with a standard source"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q020",
+   "topic": "Nursing in the Mughal period",
+   "objective": "Apply knowledge of who gave care in the Mughal period",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A history assignment asks whom a household in the Mughal period would most likely have called when a family member fell ill. Which answer is most appropriate?",
+   "options": {
+    "A": "A registered public health nurse",
+    "B": "A hospital matron with a nursing diploma",
+    "C": "A BSN graduate from a university",
+    "D": "A hakim practising Unani medicine"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Public health nursing did not yet exist as a profession.",
+    "B": "Diploma-based nursing schools came later.",
+    "C": "Degree-level nursing programmes are modern.",
+    "D": "Hakims practising Unani medicine were prominent healers in the Mughal period, so a household would turn to them."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm the role of hakims and absence of registered nurses in the Mughal period"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q021",
+   "topic": "Definitions of nursing by different scholars",
+   "objective": "Recall Nightingale's definition of nursing",
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "stem": "Which definition of nursing is attributed to Florence Nightingale?",
+   "options": {
+    "A": "Helping a person do what he would do unaided if he had the strength",
+    "B": "Diagnosing and treating human responses to health problems",
+    "C": "Putting the patient in the best condition for nature to act on him",
+    "D": "Helping people to overcome deficits in self-care"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "That is Virginia Henderson's definition, stressing independence.",
+    "B": "That is the American Nurses Association (1980) style of definition, built on human responses.",
+    "C": "Nightingale described nursing as placing the patient in the best condition for nature to restore health, reflecting her focus on the environment.",
+    "D": "That is a self-care deficit view, associated with Orem."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm the exact wording of definitions with the course text"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q022",
+   "topic": "Definitions of nursing by different scholars",
+   "objective": "Match a nursing approach to Henderson's definition",
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "stem": "A nurse encourages a recovering patient to bathe himself as far as he can and helps only with what he cannot yet do, aiming for independence. Which definition is this closest to?",
+   "options": {
+    "A": "Nightingale, who stressed placing the patient in the best condition for nature",
+    "B": "Henderson, who stressed helping the person gain independence",
+    "C": "The ANA 1980 view, which centred on human responses to health problems",
+    "D": "The ICN view, which stressed care in all settings"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Nightingale's definition focuses on the environment rather than helping independence.",
+    "B": "Henderson defined nursing as assisting a person with activities he would do unaided if he had the strength, will or knowledge, helping him regain independence.",
+    "C": "The ANA definition centres on responses to health problems, not on helping with daily activities.",
+    "D": "The ICN view is broader and focuses on care across settings, not on this approach."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q023",
+   "topic": "Definitions of nursing by different scholars",
+   "objective": "Recall the ICN view of nursing",
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "stem": "Which element is central to the International Council of Nurses description of nursing?",
+   "options": {
+    "A": "Carrying out tasks delegated by the physician",
+    "B": "Care limited to sick people in hospitals",
+    "C": "Technical procedures only, without health promotion",
+    "D": "Autonomous and collaborative care for people of all ages in all settings"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Nursing includes independent functions, so it is not only delegated tasks.",
+    "B": "Nursing covers well people and communities too, not only the hospital sick.",
+    "C": "Health promotion and prevention are part of nursing, not left out.",
+    "D": "The ICN view describes nursing as autonomous and collaborative care for individuals, families, groups and communities, sick or well, including promotion of health and prevention."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm ICN definition wording against the ICN source before use"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q024",
+   "topic": "Definitions of nursing by different scholars",
+   "objective": "Explain why definitions of nursing change over time",
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "stem": "A definition from the 1860s stresses fresh air and cleanliness, while a modern definition stresses health promotion in all settings. What does this difference mainly show?",
+   "options": {
+    "A": "The scope of nursing has widened from caring for the sick to promoting health in communities",
+    "B": "Nursing has become less important to health care",
+    "C": "Nurses no longer need knowledge of the patient's environment",
+    "D": "Definitions are written only to satisfy legal requirements"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Over time nursing has expanded to prevention, promotion, education and community care, and definitions reflect this broader scope.",
+    "B": "The widening scope shows increased, not reduced, importance.",
+    "C": "The environment is still important in modern nursing, though it is now one part of a wider scope.",
+    "D": "Definitions reflect scholarship and practice, not only legal needs."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q025",
+   "topic": "WHO definition",
+   "objective": "Recall the WHO definition of health",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which statement matches the World Health Organization definition of health?",
+   "options": {
+    "A": "Having no disease or disability at all",
+    "B": "Being able to perform daily tasks without any help",
+    "C": "Complete physical, mental and social well-being, not just no disease",
+    "D": "A balance between the four bodily humours"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "That is the older narrow view, which WHO's definition goes beyond.",
+    "B": "That describes functional independence, not the WHO definition.",
+    "C": "The WHO Constitution defines health as complete physical, mental and social well-being and not merely the absence of disease or infirmity.",
+    "D": "Balance of humours belongs to ancient Greek theory."
+   },
+   "reference_ids": [
+    "S3",
+    "W1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q026",
+   "topic": "WHO definition",
+   "objective": "Apply the WHO definition of health to a community scenario",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "At a Basic Health Unit, a nurse meets a man who has no disease but is anxious and socially isolated. According to the WHO definition, how should she view his health?",
+   "options": {
+    "A": "Healthy, because no disease is present",
+    "B": "Not fully healthy, because mental and social well-being are part of health",
+    "C": "Ill, because only physical findings define health",
+    "D": "Unable to be judged without laboratory tests"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Absence of disease alone does not meet the WHO definition.",
+    "B": "WHO defines health as including mental and social well-being, so his anxiety and isolation mean he is not fully healthy even without disease.",
+    "C": "The WHO definition is not limited to physical findings.",
+    "D": "Judging health under this definition does not depend on laboratory tests alone."
+   },
+   "reference_ids": [
+    "S3",
+    "W1"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q027",
+   "topic": "Types of nursing educational programmes",
+   "objective": "Identify the generic BSN programme",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which programme prepares a student for nursing through a four-year university degree that starts after school completion?",
+   "options": {
+    "A": "Diploma in General Nursing",
+    "B": "Post-RN BSN",
+    "C": "Master of Science in Nursing",
+    "D": "Generic BSN"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "A diploma programme is hospital-based and not a university degree.",
+    "B": "The Post-RN BSN is for nurses who are already registered.",
+    "C": "The MSN is a postgraduate degree taken after a bachelor's degree.",
+    "D": "The generic BSN is a four-year degree started by school leavers, which is the programme described in the COMPASS curriculum."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q028",
+   "topic": "Types of nursing educational programmes",
+   "objective": "Match a registered diploma nurse to a degree-completion programme",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "Nasreen is a registered nurse with a diploma who wants a bachelor's degree while continuing in her career. Which programme is designed for her?",
+   "options": {
+    "A": "Post-RN BSN",
+    "B": "Generic BSN from the first semester",
+    "C": "Doctoral programme in nursing",
+    "D": "Short certificate course"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "The Post-RN BSN builds on a registered nurse's existing diploma and experience to award a bachelor's degree.",
+    "B": "The generic BSN is designed for school leavers with no nursing preparation.",
+    "C": "A doctoral programme requires prior degree-level preparation she has not yet completed.",
+    "D": "A short certificate course does not award a bachelor's degree."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q029",
+   "topic": "Types of nursing educational programmes",
+   "objective": "Describe diploma programmes",
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "stem": "What best distinguishes a hospital-based diploma programme from a degree programme?",
+   "options": {
+    "A": "It is awarded after a research thesis at a university",
+    "B": "It is offered only at the postgraduate level",
+    "C": "It is based in a hospital school and awards a diploma, not a degree",
+    "D": "It has no clinical practice component"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "A research thesis points to higher degree programmes.",
+    "B": "Diploma programmes are entry-level, not postgraduate.",
+    "C": "Diploma programmes are usually conducted in hospital schools of nursing with strong clinical experience and lead to a diploma rather than a degree.",
+    "D": "Clinical practice is a major part of diploma education."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q030",
+   "topic": "Types of nursing educational programmes",
+   "objective": "Order educational levels in nursing",
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "stem": "Which list shows nursing educational levels in order of increasing academic preparation?",
+   "options": {
+    "A": "BSN, diploma, MSN, PhD",
+    "B": "Diploma, BSN, MSN, PhD",
+    "C": "MSN, BSN, diploma, PhD",
+    "D": "Diploma, MSN, BSN, PhD"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "The BSN is a higher level than the diploma.",
+    "B": "The usual ladder moves from diploma to bachelor's, master's and doctoral levels.",
+    "C": "The master's level comes after, not before, the bachelor's.",
+    "D": "The MSN requires a bachelor's degree first."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q031",
+   "topic": "History of nursing education in Pakistan",
+   "objective": "Identify the regulatory body for nursing in Pakistan",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A newly graduated nurse in Pakistan wants to know which body registers nurses and sets standards for nursing practice and education. Which body should she approach?",
+   "options": {
+    "A": "World Health Organization country office",
+    "B": "Drug Regulatory Authority of Pakistan",
+    "C": "Higher Education Commission alone",
+    "D": "Pakistan Nursing and Midwifery Council"
+   },
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "WHO provides technical support but does not register nurses.",
+    "B": "The drug regulator oversees medicines, not nurses.",
+    "C": "HEC recognises degrees but does not register nurses.",
+    "D": "The Pakistan Nursing and Midwifery Council is the national regulator for registration and standards of nurses and midwives."
+   },
+   "reference_ids": [
+    "S3",
+    "W6"
+   ],
+   "review_flags": [
+    "verify_fact: confirm PNMC functions with the current PNMC source"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q032",
+   "topic": "Types of nursing educational programmes",
+   "objective": "Identify the next academic level after the BSN",
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "stem": "A BSN graduate wants advanced clinical or leadership preparation in a specialty. Which is the next academic level?",
+   "options": {
+    "A": "Master of Science in Nursing",
+    "B": "Diploma in General Nursing",
+    "C": "Generic BSN",
+    "D": "Post-RN BSN"
+   },
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "The MSN builds on the BSN and prepares nurses for advanced practice, teaching or leadership.",
+    "B": "A diploma is a lower level than a bachelor's degree.",
+    "C": "She already holds the BSN, so repeating it does not advance her.",
+    "D": "The Post-RN BSN is for diploma nurses, not BSN graduates."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": []
+  },
+  {
+   "id": "FON1-U01-Q033",
+   "topic": "History of nursing education in Pakistan",
+   "objective": "Explain why nursing education in Pakistan moved towards degrees",
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "stem": "A first-semester student asks why her college offers a four-year BSN while her aunt trained in a hospital school. Which explanation is best?",
+   "options": {
+    "A": "Hospital schools were always awarding degree qualifications",
+    "B": "Degrees were introduced mainly to remove clinical practice",
+    "C": "Hospital training has given way to university degrees as roles expanded",
+    "D": "Registration has been stopped for all diploma nurses"
+   },
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Hospital schools awarded diplomas, not degrees.",
+    "B": "Degree programmes include clinical practice.",
+    "C": "Nursing education has moved from hospital-based training towards degree programmes to prepare nurses with stronger theory, research and leadership skills.",
+    "D": "This is not a defensible statement; registration continues for qualified nurses."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm historical shift from hospital diploma to BSN in Pakistan with a Pakistani nursing-education source"
+   ]
+  },
+  {
+   "id": "FON1-U01-Q034",
+   "topic": "Historical perspective",
+   "objective": "Recall the contribution of Lillian Wald",
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "stem": "Lillian Wald is best remembered in nursing history for her work in",
+   "options": {
+    "A": "founding the International Red Cross",
+    "B": "public health nursing in the community",
+    "C": "reforming military hospital sanitation",
+    "D": "creating the first university nursing degree"
+   },
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "The Red Cross was founded by Henri Dunant.",
+    "B": "Lillian Wald is known for community and public health nursing through the Henry Street Settlement in New York.",
+    "C": "Military hospital sanitation reform is linked with Nightingale.",
+    "D": "She is not credited with the first university degree."
+   },
+   "reference_ids": [
+    "S3"
+   ],
+   "review_flags": [
+    "verify_fact: confirm Lillian Wald and Henry Street Settlement details"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,794 @@
+{
+  "format": "bsn-unit-draft-v1",
+  "course_code": "LOCAL-UHS-007",
+  "official_unit": {"sequence": 5, "title": "Nursing skills"},
+  "references": [
+    {"id": "S3", "title": "UHS Nursing Curriculum 2025 (COMPASS) — Fundamental of Nursing I", "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf", "locator": "PDF pp. 72–74"},
+    {"id": "T1", "title": "Kozier & Erb's Fundamentals of Nursing, 11th ed. (Berman, Snyder & Frandsen, 2020)", "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf", "locator": "Recommended reading, PDF p. 74 (textbook not opened by the drafter)"},
+    {"id": "W5", "title": "OpenStax Anatomy & Physiology 2e", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction", "locator": "General physiology reference"}
+  ],
+  "items": [
+    {
+      "id": "FON1-U05-Q001",
+      "topic": "Definitions and terms",
+      "objective": "Define vital signs.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which statement best defines the term vital signs in nursing practice?",
+      "options": {
+        "A": "Laboratory results that doctors use to confirm a medical diagnosis",
+        "B": "Basic body measurements such as temperature, pulse, respiration and blood pressure",
+        "C": "Symptoms that the patient describes in his or her own words to the nurse",
+        "D": "Height, weight and body mass index measured when a patient is admitted"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. Laboratory results are investigations, not vital signs; vital signs are bedside measurements made by the nurse.",
+        "B": "Correct. Vital signs are simple measurements of basic body function that show physiological status and are tracked over time.",
+        "C": "Wrong. What the patient reports is subjective data (symptoms); vital signs are objective measurements.",
+        "D": "Wrong. Anthropometric measurements are useful baseline data but are not classified as vital signs."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q002",
+      "topic": "Definitions and terms",
+      "objective": "Use the correct term for a resting pulse rate below the reference range.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Using an adult resting reference range of 60–100 beats/min, which term describes a resting pulse rate of 52 beats/min in an adult?",
+      "options": {
+        "A": "Tachycardia",
+        "B": "Pulse deficit",
+        "C": "Bradycardia",
+        "D": "Tachypnea"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. Tachycardia is a resting pulse rate above the reference range, not below it.",
+        "B": "Wrong. Pulse deficit is the difference between apical and radial counts, not a rate term.",
+        "C": "Correct. Bradycardia means a pulse rate slower than the lower limit of the reference range.",
+        "D": "Wrong. Tachypnea refers to a fast respiratory rate, not to the pulse."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q003",
+      "topic": "Definitions and terms",
+      "objective": "Identify the term for difficult or laboured breathing.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "After walking to the toilet, Mrs. Naseem says she is short of breath and the nurse sees laboured, effortful breathing. Which term describes difficult or laboured breathing?",
+      "options": {
+        "A": "Dyspnea",
+        "B": "Apnea",
+        "C": "Eupnea",
+        "D": "Bradypnea"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Dyspnea is difficult or laboured breathing, often accompanied by a feeling of breathlessness.",
+        "B": "Wrong. Apnea means the absence of breathing, which is not what is described.",
+        "C": "Wrong. Eupnea is normal, quiet, effortless breathing.",
+        "D": "Wrong. Bradypnea is an abnormally slow respiratory rate; it describes rate, not effort."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q004",
+      "topic": "Definitions and terms",
+      "objective": "Apply the term orthopnea to a bedside observation.",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "In a medical ward, Mr. Tariq breathes comfortably only when propped upright on several pillows and becomes breathless when he lies flat. Which term describes this?",
+      "options": {
+        "A": "Apnea",
+        "B": "Eupnea",
+        "C": "Tachypnea",
+        "D": "Orthopnea"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. Apnea is absence of breathing; Mr. Tariq is breathing.",
+        "B": "Wrong. Eupnea is normal breathing without positional difficulty.",
+        "C": "Wrong. Tachypnea describes a fast rate; the key feature here is breathlessness when lying flat.",
+        "D": "Correct. Orthopnea is difficulty breathing when lying flat that is relieved by sitting or standing upright."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q005",
+      "topic": "Physiology of temperature",
+      "objective": "Distinguish core temperature from surface temperature.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which statement correctly distinguishes core temperature from surface temperature?",
+      "options": {
+        "A": "Both change by the same amount whenever the room temperature changes",
+        "B": "Core temperature of deep tissues stays fairly constant while skin temperature varies with the environment",
+        "C": "Surface temperature is tightly regulated while core temperature follows the surroundings",
+        "D": "Core temperature is the temperature measured only on the skin of the forehead"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. Core temperature is protected from small environmental changes; the skin is not.",
+        "B": "Correct. Deep tissues are kept within a narrow range by thermoregulation, while the skin surface cools or warms with its surroundings.",
+        "C": "Wrong. This reverses the two; the regulated temperature is the core temperature.",
+        "D": "Wrong. Skin readings reflect surface temperature, not core temperature of deep body tissues."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q006",
+      "topic": "Thermoregulation, heat production and heat loss",
+      "objective": "Name the thermoregulatory control centre.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which brain structure acts as the main control centre for thermoregulation by comparing sensed body temperature with a set point?",
+      "options": {
+        "A": "Cerebellum",
+        "B": "Medulla oblongata",
+        "C": "Pituitary gland",
+        "D": "Hypothalamus"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. The cerebellum coordinates movement and balance, not body temperature.",
+        "B": "Wrong. The medulla is involved in basic respiratory and cardiovascular control, not temperature set point.",
+        "C": "Wrong. The pituitary gland is regulated by the hypothalamus but is not the thermostat.",
+        "D": "Correct. The hypothalamus receives temperature signals and triggers heat-producing or heat-losing responses to keep temperature near its set point."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q007",
+      "topic": "Thermoregulation, heat production and heat loss",
+      "objective": "Identify convection as a heat loss mechanism in a ward scenario.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "In a hot ward, a nurse switches on a ceiling fan above a patient whose skin is dry. Which mechanism of heat loss is increased by moving air across the skin?",
+      "options": {
+        "A": "Convection",
+        "B": "Conduction",
+        "C": "Radiation",
+        "D": "Metabolism"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Convection is heat loss to moving air or liquid; the fan removes the warmed layer of air next to the skin.",
+        "B": "Wrong. Conduction needs direct contact with a cooler object, such as a cold compress.",
+        "C": "Wrong. Radiation is transfer of heat as infrared waves to cooler surfaces without contact or air movement.",
+        "D": "Wrong. Metabolism produces heat; it is not a way of losing heat."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q008",
+      "topic": "Thermoregulation, heat production and heat loss",
+      "objective": "Explain shivering as a heat production response.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient waiting in a cold air-conditioned corridor starts to shiver. What is the physiological purpose of shivering?",
+      "options": {
+        "A": "To increase heat loss from the skin surface",
+        "B": "To increase sweat production in the skin",
+        "C": "To increase heat production through involuntary muscle activity",
+        "D": "To widen blood vessels so more blood reaches the skin"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. Shivering is a response to cold and aims to conserve and generate heat, not lose it.",
+        "B": "Wrong. Sweating is a heat-loss response to warmth; it is not triggered by cold.",
+        "C": "Correct. Rapid involuntary skeletal muscle contractions burn energy and generate heat to raise body temperature.",
+        "D": "Wrong. Cold causes skin vessels to narrow (vasoconstriction) to conserve heat; widening would increase loss."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q009",
+      "topic": "Thermoregulation, heat production and heat loss",
+      "objective": "Recognise radiation as heat loss without contact or air movement.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A newborn lies in an open cot next to a cold outer wall. The cot does not touch the wall and there is no draught, yet the baby loses heat. Which mechanism best explains this loss?",
+      "options": {
+        "A": "Evaporation",
+        "B": "Radiation",
+        "C": "Conduction",
+        "D": "Convection"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. Evaporation needs moisture turning to vapour from skin; nothing in the scenario suggests wet skin.",
+        "B": "Correct. Radiation is transfer of heat as infrared waves from a warm body to a cooler surface without contact or moving air.",
+        "C": "Wrong. Conduction requires direct contact, which is excluded because the cot does not touch the wall.",
+        "D": "Wrong. Convection requires moving air or liquid, which is excluded because there is no draught."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q010",
+      "topic": "Types of fever and signs and symptoms",
+      "objective": "Classify a fever pattern from a temperature chart description.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient's temperature chart shows readings that rise and fall widely within each day but never return to the normal range. Which fever pattern is this?",
+      "options": {
+        "A": "Intermittent",
+        "B": "Sustained",
+        "C": "Relapsing",
+        "D": "Remittent"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. In intermittent fever the temperature returns to normal at least once during the day.",
+        "B": "Wrong. In sustained (constant) fever the temperature stays raised with only small fluctuations.",
+        "C": "Wrong. Relapsing fever has fever periods separated by days of normal temperature.",
+        "D": "Correct. Remittent fever fluctuates widely but stays above normal throughout."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q011",
+      "topic": "Types of fever and signs and symptoms",
+      "objective": "Recognise the onset (chill) phase of fever.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient's temperature is beginning to climb quickly. Which observation would the nurse expect during this onset (chill) phase of fever?",
+      "options": {
+        "A": "Shivering, pale cool skin and a feeling of being cold",
+        "B": "Heavy sweating with warm moist skin and falling temperature",
+        "C": "Flushed hot skin with the patient feeling too warm",
+        "D": "Slow deep breathing with warm dry skin and a calm manner"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. While the set point is rising the body acts to conserve and generate heat, so the patient shivers, looks pale and feels cold.",
+        "B": "Wrong. Heavy sweating with falling temperature is the defervescence (flush) phase.",
+        "C": "Wrong. Flushed hot skin appears once the new set point has been reached, not at onset.",
+        "D": "Wrong. Fever usually increases heart and respiratory rates; slow deep breathing is not expected."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q012",
+      "topic": "Types of fever and signs and symptoms",
+      "objective": "Choose a supportive nursing response during defervescence.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient's fever is now falling; the skin is warm, flushed and the patient is sweating heavily. Which nursing action is most appropriate at this stage?",
+      "options": {
+        "A": "Wrap the patient in extra blankets so that the temperature does not drop too fast",
+        "B": "Restrict oral fluids because the patient is already wet with perspiration",
+        "C": "Offer fluids, change damp clothing and linen, and report the readings",
+        "D": "Leave the damp linen in place until the next scheduled bed bath"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. Extra blankets trap heat and cause discomfort during sweating.",
+        "B": "Wrong. Heavy sweating loses fluid, so fluids should be offered, not restricted.",
+        "C": "Correct. Replacing fluid, keeping the skin dry and reporting the readings are supportive actions within the nurse's role.",
+        "D": "Wrong. Damp linen causes chilling and discomfort and can irritate the skin."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q013",
+      "topic": "Types of fever and signs and symptoms",
+      "objective": "Distinguish hyperthermia from fever by mechanism.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A farm labourer is found collapsed after working for hours in direct summer sun, with hot dry skin and a markedly raised body temperature. Which statement best explains why this is classified as hyperthermia rather than fever due to infection?",
+      "options": {
+        "A": "Pyrogens have raised the hypothalamic set point to a higher level",
+        "B": "Heat gain has overwhelmed heat loss while the hypothalamic set point is unchanged",
+        "C": "The body is deliberately raising its set point to destroy microorganisms",
+        "D": "Heat production has dropped below the rate of heat loss from the skin"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. Pyrogen-driven set point elevation is the mechanism of fever, not of heat-related hyperthermia.",
+        "B": "Correct. In hyperthermia the set point is normal but heat load exceeds the body's ability to lose heat, so core temperature rises.",
+        "C": "Wrong. A raised set point as a defence against infection describes fever, not environmental heat illness.",
+        "D": "Wrong. If production fell below loss the temperature would drop, not rise."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q014",
+      "topic": "Normal ranges of temperature, pulse, respiration and blood pressure",
+      "objective": "Interpret a respiratory rate against an adult reference range.",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "Using an adult resting reference range of 12–20 breaths/min, a nurse counts 26 breaths/min in a calm adult sitting in bed. Which term best describes this rate?",
+      "options": {
+        "A": "Bradypnea",
+        "B": "Eupnea",
+        "C": "Tachypnea",
+        "D": "Apnea"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. Bradypnea is a rate below the reference range.",
+        "B": "Wrong. Eupnea is normal breathing, within the reference range.",
+        "C": "Correct. 26 breaths/min is above 20, so the rate is faster than normal, which is tachypnea.",
+        "D": "Wrong. Apnea means breathing has stopped."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q015",
+      "topic": "Normal ranges of temperature, pulse, respiration and blood pressure",
+      "objective": "Convert a Celsius temperature to Fahrenheit correctly.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A thermometer reads 38.6°C. Using the formula °F = (°C × 9/5) + 32, what is this temperature in °F?",
+      "options": {
+        "A": "101.5°F",
+        "B": "69.5°F",
+        "C": "70.6°F",
+        "D": "53.4°F"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. 38.6 × 1.8 = 69.48; adding 32 gives 101.48, which rounds to 101.5°F.",
+        "B": "Wrong. This is 38.6 × 1.8 only; the 32 was not added.",
+        "C": "Wrong. This adds 32 to 38.6 without multiplying by 9/5.",
+        "D": "Wrong. This uses 5/9 (the Fahrenheit-to-Celsius factor) instead of 9/5."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q016",
+      "topic": "Normal ranges of temperature, pulse, respiration and blood pressure",
+      "objective": "Calculate pulse pressure from a blood pressure reading.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient's blood pressure is 128/84 mmHg. What is the pulse pressure?",
+      "options": {
+        "A": "212 mmHg",
+        "B": "106 mmHg",
+        "C": "84 mmHg",
+        "D": "44 mmHg"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. 212 is the sum of systolic and diastolic values, which has no clinical meaning.",
+        "B": "Wrong. 106 is the average of the two values, not their difference.",
+        "C": "Wrong. 84 is the diastolic pressure itself.",
+        "D": "Correct. Pulse pressure is systolic minus diastolic: 128 − 84 = 44 mmHg."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q017",
+      "topic": "Normal ranges of temperature, pulse, respiration and blood pressure",
+      "objective": "Calculate mean arterial pressure using the stated formula.",
+      "difficulty": "Hard",
+      "cognitive_level": "application",
+      "stem": "A patient's blood pressure is 126/78 mmHg. Using MAP = diastolic pressure + one third of the pulse pressure, what is the mean arterial pressure, rounded to the nearest whole number?",
+      "options": {
+        "A": "102 mmHg",
+        "B": "126 mmHg",
+        "C": "94 mmHg",
+        "D": "104 mmHg"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. 102 is the simple average of systolic and diastolic, not the formula given.",
+        "B": "Wrong. 126 adds the whole pulse pressure (48) to the diastolic value instead of one third of it.",
+        "C": "Correct. Pulse pressure is 126 − 78 = 48; one third is 16; MAP = 78 + 16 = 94 mmHg.",
+        "D": "Wrong. 104 adds one third of the diastolic pressure (26) instead of one third of the pulse pressure."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q018",
+      "topic": "Physiology of blood pressure",
+      "objective": "Define systolic blood pressure.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which statement correctly describes systolic blood pressure?",
+      "options": {
+        "A": "The pressure on the arterial walls when the ventricles contract and eject blood",
+        "B": "The pressure on the arterial walls when the ventricles relax and refill with blood",
+        "C": "The difference between the highest and lowest pressures in the arteries",
+        "D": "The average pressure driving blood to the organs during one cardiac cycle"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Systolic pressure is the peak arterial pressure produced as the ventricles contract.",
+        "B": "Wrong. This describes diastolic pressure, the lowest pressure during ventricular relaxation.",
+        "C": "Wrong. This describes pulse pressure, not systolic pressure.",
+        "D": "Wrong. This describes mean arterial pressure."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q019",
+      "topic": "Physiology of blood pressure",
+      "objective": "Explain the effect of peripheral resistance on blood pressure.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A patient is exposed to cold and the arterioles in the skin constrict. If heart rate and stroke volume stay the same, what is the expected effect on arterial blood pressure and why?",
+      "options": {
+        "A": "It falls because blood pools in the narrowed skin vessels",
+        "B": "It stays the same because cardiac output has not changed",
+        "C": "It falls because the narrowed vessels carry less blood volume",
+        "D": "It rises because peripheral resistance to blood flow increases"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. Constricted vessels hold less blood, and the main effect is increased resistance rather than pooling.",
+        "B": "Wrong. Blood pressure depends on both cardiac output and peripheral resistance, so a resistance change alters pressure even if output is constant.",
+        "C": "Wrong. Narrower vessels raise the resistance the heart pumps against; this does not lower pressure.",
+        "D": "Correct. Blood pressure is determined by cardiac output and peripheral resistance, so arteriolar constriction raises pressure."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q020",
+      "topic": "Physiology of respiration",
+      "objective": "Identify the main chemical stimulus of breathing in a healthy adult.",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which change is the main normal chemical stimulus that increases the rate and depth of breathing in a healthy adult?",
+      "options": {
+        "A": "A rise in the arterial oxygen level",
+        "B": "A rise in the arterial carbon dioxide level",
+        "C": "A fall in the arterial carbon dioxide level",
+        "D": "A rise in the blood pH toward alkalinity"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. A higher oxygen level does not drive breathing faster.",
+        "B": "Correct. Rising carbon dioxide (and the resulting hydrogen ion change) is detected by chemoreceptors and stimulates the respiratory centres to increase ventilation.",
+        "C": "Wrong. Falling carbon dioxide reduces the drive to breathe.",
+        "D": "Wrong. A more alkaline blood pH reduces respiratory drive; acidity stimulates it."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q021",
+      "topic": "Warning signs while measuring vital signs",
+      "objective": "Escalate a dangerously slow respiratory rate with reduced consciousness.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "While taking vital signs on the first post-operative day, a nurse counts 8 shallow breaths/min in Mr. Akram, who is difficult to wake. The adult resting reference range is 12–20 breaths/min. What should the nurse do first?",
+      "options": {
+        "A": "Record the value and recheck at the next scheduled round",
+        "B": "Finish the remaining vital signs and then inform the senior nurse",
+        "C": "Lay him flat on his back and recheck the rate in one hour",
+        "D": "Stay with him, call for help and report the findings immediately"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. Delaying action on a slow breathing rate with drowsiness risks respiratory failure.",
+        "B": "Wrong. Completing routine measurements first delays urgent help.",
+        "C": "Wrong. Lying flat does not address the problem and waiting an hour is unsafe.",
+        "D": "Correct. A slow, shallow breathing rate with reduced alertness is a warning sign; the nurse stays with the patient and escalates immediately."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q022",
+      "topic": "Factors affecting temperature, pulse, respiration and blood pressure",
+      "objective": "Interpret a low resting pulse in a physically fit adult.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A fit 25-year-old marathon runner has a resting radial pulse of 54 beats/min (adult resting reference range 60–100). She is alert, free of dizziness and her blood pressure is within her usual range. Which interpretation is most appropriate?",
+      "options": {
+        "A": "Likely a conditioning effect, but the reading is still documented and reported per policy",
+        "B": "A sign of heart failure that needs emergency transfer to the hospital",
+        "C": "A sign of heavy blood loss that must be treated at once",
+        "D": "A measuring error, since values below 60 cannot occur in healthy adults"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Regular endurance training increases stroke volume, so a lower resting rate can be normal for her; the nurse still records it and follows reporting policy.",
+        "B": "Wrong. There are no signs of heart failure and this conclusion cannot be drawn from a rate alone.",
+        "C": "Wrong. Blood loss usually raises the pulse rate and produces symptoms, which are absent here.",
+        "D": "Wrong. Rates below 60 do occur in healthy, well-conditioned people, so the reading should not be dismissed as an error."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q023",
+      "topic": "Factors affecting temperature, pulse, respiration and blood pressure",
+      "objective": "Explain the effect of age on systolic blood pressure.",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which age-related change best explains why systolic blood pressure often rises in older adults?",
+      "options": {
+        "A": "The heart rate rises steadily with each decade of life",
+        "B": "The total blood volume increases with age",
+        "C": "The arterial walls become thinner and more stretchy",
+        "D": "The arterial walls lose elasticity and become stiffer"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. Resting heart rate does not rise steadily with age and does not explain the rise in systolic pressure.",
+        "B": "Wrong. Blood volume does not typically increase with ageing.",
+        "C": "Wrong. This is the opposite of what happens; ageing arteries become less distensible.",
+        "D": "Correct. Stiffer, less elastic arteries cannot expand to absorb the ejected blood, so systolic pressure rises."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q024",
+      "topic": "Factors affecting temperature, pulse, respiration and blood pressure",
+      "objective": "Respond appropriately when activity may have raised a blood pressure reading.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "At 8 am a patient arrives at the ward clinic breathless after climbing two flights of stairs, and the first blood pressure is higher than his usual readings. What is the best nursing action?",
+      "options": {
+        "A": "Record the reading as his baseline blood pressure",
+        "B": "Declare an emergency and call for the doctor straight away",
+        "C": "Let him sit quietly for about five minutes and then repeat the measurement",
+        "D": "Measure the other arm immediately without waiting"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. A reading taken straight after exertion does not represent his resting baseline.",
+        "B": "Wrong. Activity is a likely cause, so a rest and repeat reading should come before escalation unless he is unwell.",
+        "C": "Correct. Exertion temporarily raises blood pressure, so a rest period and repeat measurement gives a more accurate resting value.",
+        "D": "Wrong. Using the other arm without rest does not remove the effect of the exertion."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q025",
+      "topic": "Factors affecting temperature, pulse, respiration and blood pressure",
+      "objective": "Predict the respiratory response to low oxygen availability at altitude.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A healthy man travels from sea level to a high-altitude mountain village. Which respiratory change is expected as a normal response to the lower oxygen availability?",
+      "options": {
+        "A": "A decrease in respiratory rate to save energy",
+        "B": "An increase in respiratory rate and depth",
+        "C": "A temporary pause in breathing for several minutes",
+        "D": "No change, because altitude does not affect breathing"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. Low oxygen stimulates faster breathing rather than slower breathing.",
+        "B": "Correct. Lower oxygen tension stimulates chemoreceptors to increase ventilation as compensation.",
+        "C": "Wrong. Prolonged apnea is not a normal response to altitude.",
+        "D": "Wrong. Altitude does alter oxygen availability and therefore breathing."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q026",
+      "topic": "Characteristics of pulse",
+      "objective": "Interpret a weak, thready pulse volume.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A nurse documents a radial pulse as weak and thready. Which characteristic of the pulse is being described, and what does it suggest?",
+      "options": {
+        "A": "Rhythm; the beats are irregularly spaced",
+        "B": "Rate; the heart is beating too quickly",
+        "C": "Elasticity; the artery wall feels hard and rigid",
+        "D": "Volume; a low stroke volume or poor perfusion"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. Rhythm concerns the spacing of beats, not how strong each beat feels.",
+        "B": "Wrong. Rate is the number of beats per minute; weak and thready describes strength.",
+        "C": "Wrong. Elasticity is the feel of the arterial wall, not the strength of the beat.",
+        "D": "Correct. Pulse volume is the strength of the beat; a weak, thready pulse suggests reduced stroke volume or poor perfusion."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q027",
+      "topic": "Characteristics of pulse",
+      "objective": "Calculate and interpret a pulse deficit.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "Two nurses count at the same time for one full minute: one counts the apical pulse as 96 beats/min and the other counts the radial pulse as 78 beats/min. What is the pulse deficit and what does it mean?",
+      "options": {
+        "A": "18 beats/min; the radial rate is the true heart rate",
+        "B": "18 beats/min; some heartbeats are not producing a palpable radial pulse",
+        "C": "87 beats/min; the average of the two counts is the heart rate",
+        "D": "174 beats/min; the total of the two counts shows the cardiac output"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. The number is right but the interpretation is wrong; the apical count reflects the actual heartbeats.",
+        "B": "Correct. Pulse deficit is apical minus radial (96 − 78 = 18); some contractions are too weak to reach the radial artery.",
+        "C": "Wrong. Pulse deficit is a difference, not an average.",
+        "D": "Wrong. Adding the counts has no meaning and does not measure cardiac output."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q028",
+      "topic": "Methods and sites of measurement",
+      "objective": "Choose the counting period for an irregular pulse.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "While palpating the radial pulse of Mr. Bashir, the nurse notices the beats are irregularly spaced. Which counting method gives the most accurate rate?",
+      "options": {
+        "A": "Count for a full 60 seconds",
+        "B": "Count for 30 seconds and multiply by 2",
+        "C": "Count for 15 seconds and multiply by 4",
+        "D": "Count for 10 seconds and multiply by 6"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. With an irregular rhythm, short counts can miss or over-represent beats, so a full minute is needed.",
+        "B": "Wrong. Half-minute counts are acceptable for a regular rhythm but can be inaccurate when the rhythm is irregular.",
+        "C": "Wrong. A 15-second count magnifies any error by four when beats are irregular.",
+        "D": "Wrong. A 10-second count is the least reliable choice."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q029",
+      "topic": "Characteristics of respiration",
+      "objective": "List the characteristics assessed in respiration.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which set lists the characteristics that a nurse observes when assessing respiration?",
+      "options": {
+        "A": "Rate, rhythm, volume and arterial wall elasticity",
+        "B": "Systolic value, diastolic value and pulse pressure",
+        "C": "Rate, depth, rhythm and ease of breathing",
+        "D": "Rate, rhythm, temperature and skin colour"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. This describes the characteristics of the pulse, not respiration.",
+        "B": "Wrong. These are blood pressure values.",
+        "C": "Correct. Respiration is assessed by its rate, depth, rhythm and the effort or quality of breathing.",
+        "D": "Wrong. Temperature and skin colour are separate observations rather than characteristics of respiration."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q030",
+      "topic": "Methods and sites of measurement",
+      "objective": "Explain why respirations are counted without the patient's awareness.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse keeps her fingers on the patient's wrist after counting the pulse and then counts respirations without announcing it. What is the reason for this technique?",
+      "options": {
+        "A": "Respirations can only be counted while the wrist is being held",
+        "B": "The pulse rate and respiratory rate must always be equal",
+        "C": "The patient does not need to be told what is being measured",
+        "D": "Breathing is partly voluntary, so awareness may change the pattern"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Wrong. Respirations are counted by watching the chest or abdomen; holding the wrist is only to look as if the pulse is still being taken.",
+        "B": "Wrong. Pulse and respiratory rates differ; the usual ratio is several heartbeats per breath.",
+        "C": "Wrong. Patients should be informed about procedures; the technique is about avoiding a change in breathing.",
+        "D": "Correct. Breathing can be consciously controlled, so a patient who knows it is being counted may breathe differently."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q031",
+      "topic": "Methods and sites of measurement",
+      "objective": "State the safe technique for palpating the carotid pulse.",
+      "difficulty": "Hard",
+      "cognitive_level": "application",
+      "stem": "A nurse needs to assess the carotid pulse of an adult patient. Which technique is correct?",
+      "options": {
+        "A": "Palpate one side at a time with light pressure",
+        "B": "Press both carotid arteries together to compare their strength",
+        "C": "Use the thumb with firm pressure to feel the beat clearly",
+        "D": "Massage the neck above the artery to find the beat"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Pressing hard or on both sides can slow the heart or reduce blood flow to the brain, so one side is palpated gently with the fingertips.",
+        "B": "Wrong. Compressing both carotids together can reduce cerebral blood flow.",
+        "C": "Wrong. The thumb has its own pulse and firm pressure can slow the heart rate.",
+        "D": "Wrong. Neck massage can stimulate the carotid sinus and slow the heart, and does not help find the pulse."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q032",
+      "topic": "Methods and sites of measurement",
+      "objective": "Select a suitable temperature route for an unconscious patient.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Mr. Shah is unconscious after a head injury and the nurse needs to measure his temperature. Which route is unsuitable for him?",
+      "options": {
+        "A": "Axillary",
+        "B": "Oral",
+        "C": "Tympanic membrane",
+        "D": "Temporal artery"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Wrong. The axillary route needs no cooperation and can be used safely, although it is less accurate.",
+        "B": "Correct. An unconscious patient cannot keep the probe under the tongue with the mouth closed, so the oral route is unsafe and unreliable.",
+        "C": "Wrong. The tympanic route does not need cooperation and is quick and suitable.",
+        "D": "Wrong. The temporal artery route is non-invasive and needs no cooperation."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q033",
+      "topic": "Methods and sites of measurement",
+      "objective": "Predict the effect of an incorrect cuff size on a blood pressure reading.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A nurse measures blood pressure on a patient with a very large, muscular upper arm using a standard adult cuff that is too narrow. What is the likely effect on the reading and why?",
+      "options": {
+        "A": "A falsely low reading because the cuff compresses the arm too gently",
+        "B": "No effect because the cuff is wrapped around the same arm",
+        "C": "A falsely high reading because more pressure is needed to compress the artery",
+        "D": "A falsely low reading because blood flow is reduced to the forearm"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. A narrow cuff transmits pressure poorly to the artery, which raises rather than lowers the reading.",
+        "B": "Wrong. Cuff width relative to arm size is an important source of measurement error.",
+        "C": "Correct. A cuff that is too narrow does not compress the artery evenly, so higher cuff pressure is needed and the reading is falsely high.",
+        "D": "Wrong. The error does not come from forearm blood flow; it comes from poor pressure transmission."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U05-Q034",
+      "topic": "Warning signs while measuring vital signs",
+      "objective": "Respond to symptoms of faintness during standing blood pressure measurement.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "While a nurse measures standing blood pressure after lying, Ms. Rubina says she feels dizzy and appears pale and sweaty. What is the best action?",
+      "options": {
+        "A": "Complete the standing reading and then let her sit down",
+        "B": "Ask her to stand still for another minute to see if it passes",
+        "C": "Help her to sit or lie down at once, stay with her and report the findings",
+        "D": "Ask her to walk back to bed to settle down"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Wrong. Continuing the procedure risks a faint and fall.",
+        "B": "Wrong. Prolonging standing increases the risk of fainting and injury.",
+        "C": "Correct. Dizziness, pallor and sweating are warning signs; the nurse protects her from a fall, stays with her and reports.",
+        "D": "Wrong. Walking while faint increases the risk of a fall."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    }
+  ]
+}
