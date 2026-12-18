@@ -1,3 +1,19 @@
+import plugin from 'tailwindcss/plugin';
+
+// Some components were written with Tailwind v4 class names (bg-linear-to-r,
+// shadow-xs, outline-hidden…). This project builds with Tailwind 3, which drops
+// unknown classes silently — the dashboard hero rendered white-on-white. These
+// shims give the v4 names their v4 meaning until the project upgrades.
+const gradientDirections = { t: 'top', tr: 'top right', r: 'right', br: 'bottom right', b: 'bottom', bl: 'bottom left', l: 'left', tl: 'top left' };
+const tailwindV4Names = plugin(({ addUtilities }) => {
+  const utilities = {};
+  for (const [key, direction] of Object.entries(gradientDirections)) {
+    utilities[`.bg-linear-to-${key}`] = { 'background-image': `linear-gradient(to ${direction}, var(--tw-gradient-stops))` };
+  }
+  utilities['.outline-hidden'] = { outline: '2px solid transparent', 'outline-offset': '2px' };
+  addUtilities(utilities);
+});
+
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
@@ -42,6 +58,13 @@ export default {
           dark: '#B45309'
         }
       },
+      boxShadow: {
+        '2xs': '0 1px rgb(0 0 0 / 0.05)',
+        xs: '0 1px 2px 0 rgb(0 0 0 / 0.05)',
+      },
+      backdropBlur: { xs: '4px' },
+      borderWidth: { 3: '3px' },
+      spacing: { 0.2: '0.05rem' },
       fontFamily: {
         sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
         heading: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
@@ -49,6 +72,6 @@ export default {
       }
     },
   },
-  plugins: [],
+  plugins: [tailwindV4Names],
 }
 

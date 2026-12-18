@@ -118,8 +118,8 @@ export const LoginPage = () => {
           </button>
         </form>
 
-        {/* Demo Fast-Login Pills */}
-        <div className="pt-2 border-t border-slate-200/80 dark:border-slate-800 space-y-2">
+        {/* Demo fast-login: local development only. Never show credentials on a deployed site. */}
+        {import.meta.env.DEV && <div className="pt-2 border-t border-slate-200/80 dark:border-slate-800 space-y-2">
           <p className="text-[11px] font-semibold text-slate-500 text-center flex items-center justify-center gap-1">
             <KeyRound className="w-3.5 h-3.5" />
             <span>Instant Demo Accounts:</span>
@@ -150,7 +150,7 @@ export const LoginPage = () => {
               <span className="font-mono text-[10px]">03000000000</span>
             </button>
           </div>
-        </div>
+        </div>}
 
         {/* Footer */}
         <p className="text-center text-xs text-slate-500">

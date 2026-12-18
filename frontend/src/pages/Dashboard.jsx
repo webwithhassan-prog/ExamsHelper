@@ -5,12 +5,12 @@ import { useAuth } from '../context/AuthContext';
 import { catalogAPI, paymentsAPI, gamificationAPI } from '../api/client';
 import {
   BookOpen, CheckSquare, Crown, ShieldCheck,
-  Award, Clock, ArrowUpRight, Zap, Flame, Trophy,
+  Award, Clock, Zap, Flame, Trophy,
   ChevronDown, ChevronUp, Play, FileText, HelpCircle,
   Building2, Pin, RotateCcw, FolderSymlink,
   Scale, Calendar, Target, Sliders, PlayCircle,
   Briefcase, GraduationCap, FileSpreadsheet, Activity, Search,
-  Gift, Sparkles, CheckCircle2, Swords, ThumbsUp, Moon, Binary, Stethoscope, UserCheck,
+  Gift, Sparkles, CheckCircle2, Swords, ThumbsUp, Moon, Binary, Stethoscope,
   FileCode, FlaskConical, Layers
 } from 'lucide-react';
 import OfficialAuthorityModal from '../components/OfficialAuthorityModal';
@@ -31,23 +31,23 @@ import { playLevelUpChime, playSuccessChime, triggerConfettiBurst } from '../uti
 const DAILY_EXAM_SECRETS = [
   {
     topic: "UHS Anatomy & Physiology (Active Transport)",
-    secret: "UHS recurrent SEQ: Na+/K+ ATPase is electrogenic (3 Na+ out, 2 K+ in). Cardiac glycosides (Digoxin/Ouabain) inhibit it directly. Always draw the phosphorylation cycle for 5/5 marks!",
+    secret: "Na+/K+ ATPase is electrogenic (3 Na+ out, 2 K+ in). Cardiac glycosides (Digoxin/Ouabain) inhibit it directly. Drawing the phosphorylation cycle helps explain it.",
     source: "Illustrative practice example"
   },
   {
     topic: "PU / FAST Digital Logic Design (K-Maps)",
-    secret: "K-Map corner grouping trap: Cells m0, m2, m8, and m10 combine into B'D'. Missing corner wrap-arounds costs an average of 4 marks in PU & FAST midterms!",
-    source: "PU & FAST Examiner Warning"
+    secret: "K-Map corner grouping trap: Cells m0, m2, m8, and m10 combine into B'D'. Missing the corner wrap-around is a common grouping mistake.",
+    source: "Illustrative revision tip"
   },
   {
     topic: "UHS Nursing Biochemistry (Acid-Base Balance)",
-    secret: "R-O-M-E Clinical Shortcut: Respiratory Opposite (pH & PaCO2 opposite), Metabolic Equal (pH & HCO3- move together). Golden high-yield viva question for UHS boards.",
-    source: "UHS Board Viva Favorite"
+    secret: "R-O-M-E Clinical Shortcut: Respiratory Opposite (pH & PaCO2 opposite), Metabolic Equal (pH & HCO3- move together). A quick way to classify acid-base disorders.",
+    source: "Illustrative revision tip"
   },
   {
     topic: "FAST / NUST Data Structures & Algorithms",
-    secret: "In a 0-indexed binary heap array: Parent of node i is floor((i-1)/2), Left Child is 2i+1, Right Child is 2i+2. Write these indexing formulas on tree questions for instant credit.",
-    source: "FAST/NUST Exam Shortcut"
+    secret: "In a 0-indexed binary heap array: Parent of node i is floor((i-1)/2), Left Child is 2i+1, Right Child is 2i+2. Useful for heap and tree questions.",
+    source: "Illustrative revision tip"
   }
 ];
 
@@ -297,24 +297,6 @@ export const Dashboard = () => {
       });
     }
 
-    if (items.length < 3) {
-      const candidates = activeTrack === 'BSN' ? [
-        { unitId: 1, subjectId: 1, subjectCode: 'ANAT-101', unitTitle: 'Unit 1: Cellular Membrane Transport & Action Potential', hoursAgo: 16, retention: 89, status: 'fresh' },
-        { unitId: 2, subjectId: 1, subjectCode: 'ANAT-101', unitTitle: 'Unit 2: Cardiac Conduction Cycle & Blood Pressure Regulation', hoursAgo: 46, retention: 65, status: 'fading' },
-        { unitId: 3, subjectId: 1, subjectCode: 'ANAT-101', unitTitle: 'Unit 3: Renal Clearance, GFR & Acid-Base Equilibrium', hoursAgo: 94, retention: 36, status: 'critical' },
-      ] : [
-        { unitId: 7, subjectId: 29, subjectCode: 'CS-101', unitTitle: 'Unit 1: Boolean Algebra, Logic Gates & De Morgan Theorems', hoursAgo: 14, retention: 91, status: 'fresh' },
-        { unitId: 8, subjectId: 29, subjectCode: 'CS-101', unitTitle: 'Unit 2: 4-Variable Karnaugh Map SOP & Don\'t Cares', hoursAgo: 44, retention: 67, status: 'fading' },
-        { unitId: 9, subjectId: 29, subjectCode: 'CS-101', unitTitle: 'Unit 3: SR/JK Flip-Flops, Registers & Binary Counters', hoursAgo: 110, retention: 32, status: 'critical' },
-      ];
-
-      candidates.forEach((cand) => {
-        if (!items.some((it) => it.unitId === cand.unitId)) {
-          items.push(cand);
-        }
-      });
-    }
-
     return items;
   }, [subjects, activeTrack]);
 
@@ -459,74 +441,65 @@ export const Dashboard = () => {
   }
 
   return (
-    <div className="space-y-6 max-w-7xl mx-auto pb-24 px-4 sm:px-6">
-      {/* 1. TOP HEADER & RESUME HERO BAR */}
-      <div className="p-5 sm:p-6 rounded-3xl bg-linear-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border border-slate-800 shadow-md">
+    <div className="space-y-6 max-w-7xl mx-auto pb-24">
+      {/* 1. GREETING + RESUME */}
+      <section aria-labelledby="dashboard-greeting" className="p-5 sm:p-6 rounded-3xl bg-linear-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border border-slate-800">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="space-y-1 min-w-0">
-            <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-brand-500/25 border border-brand-400/30 text-brand-300">
-                {activeTrack === 'BSN' ? 'BS Nursing (Generic)' : 'BS Computer Science'} • {subjects.length} Total Courses
-              </span>
-              <span className="text-[11px] text-slate-300 font-medium hidden sm:inline">
-                {activeTrack === 'BSN' ? 'UHS & PNC Curriculum' : 'HEC & FAST/PU Curriculum'}
-              </span>
-            </div>
-
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-white font-heading truncate">
-              Assalam-o-Alaikum, {user?.full_name?.split('(')[0]?.trim() || user?.full_name || 'Student'}!
+          <div className="space-y-1.5 min-w-0">
+            <p className="text-xs font-semibold text-slate-300">
+              {activeTrack === 'BSN' ? 'BS Nursing · UHS & PNC curriculum' : 'BS Computer Science · HEC, FAST & PU curriculum'} · {subjects.length} courses
+            </p>
+            <h1 id="dashboard-greeting" className="text-xl sm:text-2xl font-bold tracking-tight text-white font-heading truncate">
+              Assalam-o-Alaikum, {user?.full_name?.split('(')[0]?.trim() || user?.full_name || 'Student'}
             </h1>
-            <p className="text-xs text-slate-300 truncate max-w-2xl">
-              Next Up: <strong className="text-brand-300">{resumeItem.subjectCode}</strong> — {resumeItem.unitTitle}
+            <p className="text-sm text-slate-300 truncate max-w-2xl">
+              {lastStudied ? 'Last studied' : 'Start with'}: <strong className="text-white">{resumeItem.subjectCode}</strong> — {resumeItem.unitTitle}
             </p>
           </div>
-
-          <div className="flex flex-wrap items-center gap-3 self-start md:self-auto">
-            <Link
-              to="/profile"
-              className="px-4 py-3 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition flex items-center justify-center gap-2 whitespace-nowrap active:scale-95 shrink-0"
-            >
-              <UserCheck className="w-4 h-4 text-indigo-300" />
-              <span>My Profile &amp; Vault</span>
-            </Link>
-
-            {/* Quick Continue Action Button */}
-            <Link
-              to={`/study/${resumeItem.subjectId}/unit/${resumeItem.unitId}`}
-              className="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-xs shadow-lg shadow-brand-600/30 transition flex items-center justify-center gap-2 whitespace-nowrap active:scale-95 shrink-0"
-            >
-              <Play className="w-4 h-4 fill-current" />
-              <span>Continue Where You Left Off →</span>
-            </Link>
-          </div>
+          <Link
+            to={`/study/${resumeItem.subjectId}/unit/${resumeItem.unitId}`}
+            className="min-h-11 px-5 py-3 rounded-xl bg-white text-slate-900 hover:bg-brand-50 font-bold text-sm transition flex items-center justify-center gap-2 whitespace-nowrap shrink-0 self-start md:self-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            <Play className="w-4 h-4 fill-current" aria-hidden="true" />
+            <span>{lastStudied ? 'Continue lesson' : 'Start first lesson'}</span>
+          </Link>
         </div>
-      </div>
+      </section>
+
+      {/* 1b. THE STUDY LOOP: lesson -> MCQs -> mistakes -> plan */}
+      <nav aria-label="Your study loop" className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {[
+          activeTrack === 'BSN'
+            ? { to: '/bsn-mcqs', icon: Stethoscope, title: 'BSN MCQ practice', text: 'Tutor or timed sets by semester', accent: 'text-bsn' }
+            : { to: '/simulator', icon: CheckSquare, title: 'Practise MCQs', text: 'Tutor or timed sets by course', accent: 'text-brand-500' },
+          { to: '/simulator?mode=mistakes', icon: RotateCcw, title: 'Review mistakes', text: 'Questions you got wrong', accent: 'text-rose-500' },
+          { to: '/learning-plan', icon: Calendar, title: "Today's plan", text: 'What fits before your exam', accent: 'text-indigo-500' },
+          { to: '/explore', icon: BookOpen, title: 'Find a lesson', text: 'Every semester and course', accent: 'text-slate-500' },
+        ].map(({ to, icon: Icon, title, text, accent }) => (
+          <Link
+            key={to}
+            to={to}
+            className="group p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 dark:hover:border-brand-500 transition flex flex-col gap-1 min-h-11 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+          >
+            <Icon className={`w-5 h-5 ${accent}`} aria-hidden="true" />
+            <span className="mt-1 text-sm font-bold text-slate-900 dark:text-white">{title}</span>
+            <span className="text-xs text-slate-500 dark:text-slate-400">{text}</span>
+          </Link>
+        ))}
+      </nav>
 
       {/* Pending Payment Alert if applicable */}
       {recentPayments.length > 0 && recentPayments[0].status === 'pending' && (
-        <div className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="p-2 bg-amber-500 text-white rounded-lg shrink-0">
-              <Clock className="w-4 h-4 animate-spin" />
-            </div>
-            <div>
-              <h4 className="text-xs font-bold text-amber-900 dark:text-amber-200">
-                Payment Verification Pending (TID: {recentPayments[0].transaction_tid})
-              </h4>
-              <p className="text-[11px] text-amber-700 dark:text-amber-400">
-                PKR {recentPayments[0].amount_pkr} submission via {recentPayments[0].payment_method} is in review.
-              </p>
-            </div>
+        <div role="status" className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 flex items-start gap-3">
+          <Clock className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
+          <div>
+            <h2 className="text-sm font-bold text-amber-900 dark:text-amber-200">
+              Payment being checked (TID: {recentPayments[0].transaction_tid})
+            </h2>
+            <p className="text-xs text-amber-800 dark:text-amber-300">
+              PKR {recentPayments[0].amount_pkr} via {recentPayments[0].payment_method}. Access opens once the transaction is confirmed by hand.
+            </p>
           </div>
-          <a
-            href={`https://wa.me/923018765432?text=Assalam-o-Alaikum%20PrepVault!%20My%20TID%20is%20${recentPayments[0].transaction_tid}%20for%20${user?.full_name}.%20Please%20verify%20my%20pass.`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shadow-xs transition shrink-0 flex items-center gap-1.5"
-          >
-            <span>Verify on WhatsApp</span>
-            <ArrowUpRight className="w-3.5 h-3.5" />
-          </a>
         </div>
       )}
 
@@ -708,7 +681,6 @@ export const Dashboard = () => {
           {displayedSubjects.map((sub) => {
             const safeUnits = Array.isArray(sub?.units) ? sub.units : [];
             const hasUnits = safeUnits.length > 0;
-            const progressPercent = hasUnits ? Math.min(100, Math.round(((sub.id * 17) % 70) + 25)) : 0;
             const firstUnitId = hasUnits ? safeUnits[0].id : null;
             const effectiveSem = customSubjectLevels[sub.id] || sub.level_number || 1;
 
@@ -772,22 +744,12 @@ export const Dashboard = () => {
                       </span>
                       <span className="flex items-center gap-1 font-mono text-[10px] bg-slate-100 dark:bg-slate-800/80 px-2 py-0.5 rounded-md">
                         <HelpCircle className="w-3 h-3 text-indigo-500 shrink-0" />
-                        {sub.mcq_count || (safeUnits.length * 15) || 100} MCQs
+                        {sub.mcq_count ?? 0} MCQs
                       </span>
                     </div>
-                    <span className="font-mono text-[11px] font-bold text-brand-600 dark:text-brand-400">
-                      {progressPercent}%
-                    </span>
+
                   </div>
 
-                  {/* Progress Line */}
-                  <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                    <div
-                      className={`h-full rounded-full transition-all duration-500 ${activeTrack === 'BSN' ? 'bg-bsn' : 'bg-brand-500'
-                        }`}
-                      style={{ width: `${progressPercent}%` }}
-                    />
-                  </div>
                 </div>
 
                 {/* Card Actions */}
@@ -947,6 +909,9 @@ export const Dashboard = () => {
                     </div>
 
                     <div className="space-y-2">
+                      {memoryDecayItems.length === 0 && (
+                        <p className="text-xs text-slate-500">Units you study will appear here so you can revisit the oldest first.</p>
+                      )}
                       {memoryDecayItems.slice(0, 2).map((item) => (
                         <div key={item.unitId} className="flex items-center justify-between gap-2 text-xs bg-white dark:bg-slate-800 p-2.5 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
                           <div className="truncate">
@@ -961,7 +926,7 @@ export const Dashboard = () => {
                             to={`/study/${item.subjectId}/unit/${item.unitId}?crash=1`}
                             className="px-2 py-1 rounded-lg text-[10px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 hover:bg-amber-500/20 transition shrink-0"
                           >
-                            {item.retention}% Retention
+                            Studied {item.hoursAgo}h ago
                           </Link>
                         </div>
                       ))}

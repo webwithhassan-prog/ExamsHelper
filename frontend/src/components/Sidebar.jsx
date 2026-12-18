@@ -3,7 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import {
   BookOpen, Layers, CheckSquare, Sparkles,
-  ShieldCheck, Crown, GraduationCap, PanelLeftClose, PanelLeftOpen, UserCheck
+  ShieldCheck, Crown, GraduationCap, HeartPulse, CalendarCheck, PanelLeftClose, PanelLeftOpen, UserCheck
 } from 'lucide-react';
 import CheckoutModal from './CheckoutModal';
 
@@ -28,34 +28,15 @@ export const Sidebar = () => {
     });
   };
 
-  // Clean, focused 4-item navigation
+  // The study loop first, then browsing and the rest.
   const navLinks = [
-    { to: '/learning-plan', label: 'My Study Plan', icon: CheckSquare },
-    {
-      to: '/dashboard',
-      label: 'My Subjects',
-      icon: BookOpen,
-    },
-    {
-      to: '/explore',
-      label: 'All Semesters (1-8)',
-      icon: Layers,
-    },
-    {
-      to: '/simulator',
-      label: 'Practice MCQs',
-      icon: CheckSquare,
-    },
-    {
-      to: '/ai-lab',
-      label: 'AI Tutor & Games',
-      icon: Sparkles,
-    },
-    {
-      to: '/profile',
-      label: 'My Profile & Vault',
-      icon: UserCheck,
-    },
+    { to: '/dashboard', label: 'My Subjects', icon: BookOpen },
+    { to: '/bsn-mcqs', label: 'BSN MCQ practice', icon: HeartPulse },
+    { to: '/simulator', label: 'Practice MCQs', icon: CheckSquare },
+    { to: '/learning-plan', label: 'My Study Plan', icon: CalendarCheck },
+    { to: '/explore', label: 'All Semesters (1-8)', icon: Layers },
+    { to: '/ai-lab', label: 'AI Tutor & Games', icon: Sparkles },
+    { to: '/profile', label: 'My Profile & Vault', icon: UserCheck },
   ];
 
   if (user?.role === 'admin') {

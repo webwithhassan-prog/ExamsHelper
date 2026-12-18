@@ -176,20 +176,20 @@ export const Navbar = () => {
               }}
               title="Open study calculators"
               aria-label="Pocket Solvers"
-              className="p-2 text-slate-500 hover:text-brand-600 dark:text-slate-400 dark:hover:text-brand-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
+              className={`${user ? '' : 'hidden sm:block '}p-2 text-slate-500 hover:text-brand-600 dark:text-slate-400 dark:hover:text-brand-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0`}
             >
               <Calculator className="w-4 h-4" />
             </button>
 
-            {/* Verified Certificate & Cross-Device Backup Modal */}
-            <button
+            {/* Personal study report & local notes backup (signed-in only) */}
+            {user && <button
               onClick={() => setIsCertModalOpen(true)}
               title="Personal study report and local notes backup"
               aria-label="Study report & notes backup"
               className="p-2 text-slate-500 hover:text-amber-500 dark:text-slate-400 dark:hover:text-amber-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
             >
               <Award className="w-4 h-4" />
-            </button>
+            </button>}
 
             {user ? (
               <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
@@ -250,6 +250,7 @@ export const Navbar = () => {
                 <button
                   onClick={handleLogout}
                   title="Logout from device"
+                  aria-label="Log out"
                   className="p-2 text-slate-400 hover:text-red-500 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
                 >
                   <LogOut className="w-4 h-4" />
@@ -261,7 +262,7 @@ export const Navbar = () => {
                   to="/login"
                   className="px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition whitespace-nowrap"
                 >
-                  Student Login
+                  Log in
                 </Link>
                 <Link
                   to="/register"

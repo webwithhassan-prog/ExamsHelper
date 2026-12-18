@@ -52,6 +52,9 @@ test('plan, diagnostic feedback and narrow layout work with isolated API fixture
   await expect(page.getByRole('link', { name: 'Motion graphs and constant acceleration' })).toHaveAttribute('href', '/study/1/unit/2');
   await page.getByRole('button', { name: 'Diagnostic', exact: true }).click();
   await page.getByRole('radio', { name: 'B. 11 m', exact: true }).check();
+  // The draft is written by an effect after the click; reload only once it is stored.
+  await expect.poll(() => page.evaluate(() => Object.keys(sessionStorage)
+    .some(k => k.startsWith('pv_practice_draft_') && sessionStorage.getItem(k).includes('"B"')))).toBe(true);
   await page.reload();
   await expect(page.getByRole('radio', { name: 'B. 11 m', exact: true })).toBeChecked();
   await page.getByRole('button', { name: 'Submit practice', exact: true }).click();

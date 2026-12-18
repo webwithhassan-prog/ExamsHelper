@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import {
-  LayoutDashboard, BookOpen, CheckSquare, Crown, ShieldAlert, Compass, Zap, Bot
+  LayoutDashboard, BookOpen, CheckSquare, Crown, ShieldAlert, Compass, RotateCcw, Bot
 } from 'lucide-react';
 import CheckoutModal from './CheckoutModal';
 
@@ -12,7 +12,7 @@ export const BottomNav = () => {
 
   return (
     <>
-      <nav aria-label="Mobile navigation" className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/95 dark:bg-surface-darkcard/95 backdrop-blur-md border-t border-slate-200 dark:border-surface-darkborder px-1 py-1.5 grid grid-flow-col auto-cols-fr items-center [&>a]:min-w-0 [&>a]:px-0 [&>button]:min-w-0 [&>button]:px-0 [&>a]:text-[9px] [&>button]:text-[9px]">
+      <nav aria-label="Mobile navigation" className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white/95 dark:bg-surface-darkcard/95 backdrop-blur-md border-t border-slate-200 dark:border-surface-darkborder px-1 py-1.5 grid grid-flow-col auto-cols-fr items-center [&>a]:min-w-0 [&>a]:px-0 [&>button]:min-w-0 [&>button]:px-0 [&>a]:text-[10px] [&>button]:text-[10px] [&>a]:min-h-11 [&>button]:min-h-11 [&>a]:justify-center [&>button]:justify-center">
         <NavLink
           to="/dashboard"
           className={({ isActive }) =>
@@ -70,17 +70,11 @@ export const BottomNav = () => {
         </NavLink>
 
         <NavLink
-          to="/blitz"
-          className={({ isActive }) =>
-            `flex flex-col items-center gap-0.5 py-1 px-2 rounded-lg text-[10px] font-semibold transition ${
-              isActive
-                ? 'text-amber-500 font-bold'
-                : 'text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white'
-            }`
-          }
+          to="/simulator?mode=mistakes"
+          className="flex flex-col items-center gap-0.5 py-1 px-2 rounded-lg text-[10px] font-semibold transition text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-white"
         >
-          <Zap className="w-4 h-4 text-amber-500" />
-          <span>Blitz</span>
+          <RotateCcw className="w-4 h-4" />
+          <span>Mistakes</span>
         </NavLink>
 
         <NavLink
