@@ -51,6 +51,10 @@ class StudyPackImportTests(unittest.TestCase):
   self.assertFalse(validate(m,self.bundle['lessons'])['structurally_valid'])
   self.bundle['lessons'][0]['flashcards'][0]['a']=''
   self.assertFalse(validate(self.bundle['manifest'],self.bundle['lessons'])['structurally_valid'])
+ def test_urdu_and_symbol_only_differences_are_not_duplicates(self):
+  q=self.bundle['lessons'][0]['mcqs']
+  for i,stem in enumerate(['نبض کیا ہے؟','بخار کیا ہے؟','Solve x + 1','Solve x - 1']):q[i]['stem']=stem
+  self.assertEqual(validate(self.bundle['manifest'],self.bundle['lessons'])['errors'],[])
  def test_non_admin_rejected(self):
   self.db.get(User,1).role='student';self.db.commit()
   with self.assertRaises(ValueError):import_draft_pack(self.db,1,1,self.bundle)

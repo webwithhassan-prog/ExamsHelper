@@ -1,0 +1,794 @@
+{
+  "format": "bsn-unit-draft-v1",
+  "course_code": "LOCAL-UHS-007",
+  "official_unit": {"sequence": 10, "title": "Activity and Exercise Pattern"},
+  "references": [
+    {"id": "S3", "title": "UHS Nursing Curriculum 2025 (COMPASS) — Fundamental of Nursing I", "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf", "locator": "PDF pp. 72–74"},
+    {"id": "T1", "title": "Kozier & Erb's Fundamentals of Nursing, 11th ed. (Berman, Snyder & Frandsen, 2020)", "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf", "locator": "Recommended reading, PDF p. 74 (textbook not opened by the drafter)"},
+    {"id": "W5", "title": "OpenStax Anatomy & Physiology 2e", "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction", "locator": "Muscle tissue, joints and cardiovascular physiology chapters (general reference)"}
+  ],
+  "items": [
+    {
+      "id": "FON1-U10-Q001",
+      "topic": "Gravity, base of support and balance",
+      "objective": "Identify how a wide base of support improves stability during lifting.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which position best increases a nurse's stability while preparing to move a patient?",
+      "options": {
+        "A": "Standing with the feet close together",
+        "B": "Standing with the feet apart, one slightly forward",
+        "C": "Standing on the toes to gain height",
+        "D": "Standing with both knees locked straight"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Feet together give a narrow base of support, so the body is easily thrown off balance.",
+        "B": "Spacing the feet apart widens the base of support, which keeps the line of gravity within the base and improves balance.",
+        "C": "Standing on the toes shrinks the base of support and raises the centre of gravity, making the nurse less stable.",
+        "D": "Locked knees reduce the ability to shift and absorb weight and do not widen the base."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q002",
+      "topic": "Body mechanics",
+      "objective": "Recognise how to lower the centre of gravity when working at bed level.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which action lowers a nurse's centre of gravity when reaching for a patient lying in a low bed?",
+      "options": {
+        "A": "Bending forward from the waist with straight knees",
+        "B": "Rising onto the toes while stretching the arms",
+        "C": "Leaning the upper body sideways over the bed",
+        "D": "Flexing the hips and knees to squat down"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Bending from the waist keeps the legs straight, loads the back and does not usefully lower the centre of gravity.",
+        "B": "Rising onto the toes raises the centre of gravity and narrows the base of support.",
+        "C": "Leaning sideways shifts the line of gravity outside the base and strains the trunk.",
+        "D": "Flexing the hips and knees brings the body mass closer to the floor, lowering the centre of gravity and increasing stability."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q003",
+      "topic": "Body mechanics",
+      "objective": "Select the muscle groups a nurse should use when lifting or moving a load.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "When lifting or pushing a load, which muscles should the nurse rely on most?",
+      "options": {
+        "A": "The large, strong muscles of the legs",
+        "B": "The small muscles of the lower back",
+        "C": "The muscles of the forearms and wrists",
+        "D": "The muscles of the neck and shoulders"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Large leg muscles can produce more force with less fatigue and strain, so they should do the main work.",
+        "B": "Small back muscles tire quickly and are prone to injury when they take the load.",
+        "C": "Forearm and wrist muscles are small and are not designed to carry whole-body loads.",
+        "D": "Neck and shoulder muscles are smaller and weaker than the leg muscles and are easily strained."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q004",
+      "topic": "Body mechanics",
+      "objective": "Apply the principle of avoiding trunk twisting during a patient transfer.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse is helping a patient pivot from the bed to a bedside chair on the patient's right. Which technique best protects the nurse's back?",
+      "options": {
+        "A": "Keep the feet fixed and twist the trunk toward the chair",
+        "B": "Turn the head and shoulders first, then move the hips",
+        "C": "Move the feet to turn the whole body in one unit",
+        "D": "Lean sideways toward the chair while the hips stay still"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Twisting the trunk with fixed feet places rotational stress on the spine and is the pattern body mechanics tries to avoid.",
+        "B": "Turning the upper body ahead of the hips still twists the spine.",
+        "C": "Moving the feet so that the whole body turns keeps the spine aligned, avoiding twisting and keeping the base of support under the load.",
+        "D": "Leaning sideways with fixed hips shifts the line of gravity outside the base and strains the lateral back muscles."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q005",
+      "topic": "Body mechanics",
+      "objective": "Decide when to request help or a device instead of lifting alone.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student nurse on a district hospital ward must move a heavy patient who cannot bear weight up the bed. Only the student is nearby. What is the best action?",
+      "options": {
+        "A": "Lift the patient quickly to keep the effort short",
+        "B": "Ask a visiting relative to take the patient's weight",
+        "C": "Call a colleague and use the transfer aid on the ward",
+        "D": "Pull the patient by the arms while the patient helps"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Lifting a heavy dependent patient alone risks injury to the nurse and patient, however short the effort.",
+        "B": "A relative is untrained in safe handling and is not covered by the ward's safety arrangements.",
+        "C": "Asking for help and using an assistive device shares the load and follows safe handling practice; students must seek supervision.",
+        "D": "Pulling by the arms can injure the patient's shoulders, and this patient cannot assist."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q006",
+      "topic": "Body alignment",
+      "objective": "Judge whether a standing posture shows good body alignment.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse observes four patients standing at a nursing station. Which patient is showing the best body alignment?",
+      "options": {
+        "A": "Head over the shoulders, shoulders over the hips, weight even on both feet",
+        "B": "Head thrust forward, shoulders rounded, weight on one leg",
+        "C": "Trunk leaning back, knees locked, weight on the heels",
+        "D": "Trunk bent forward, hips pushed back, weight on the toes"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "A vertical line through head, shoulders and hips, with weight even on a stable base, keeps the line of gravity within the base and reduces muscle strain.",
+        "B": "A forward head and weight on one leg shift the line of gravity and overload the neck and one hip.",
+        "C": "Leaning back with locked knees destabilises balance and strains the lower back.",
+        "D": "Bending forward with weight on the toes pulls the line of gravity forward and strains the back."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q007",
+      "topic": "Gravity, base of support and balance",
+      "objective": "Explain why a load is held close to the body.",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Why should a nurse hold a load close to the body when lifting it?",
+      "options": {
+        "A": "The load becomes physically lighter",
+        "B": "The base of support becomes wider",
+        "C": "The back muscles then do most of the work",
+        "D": "The load stays near the nurse's centre of gravity"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "A load's weight does not change with distance; it only feels heavier when held far away because of leverage.",
+        "B": "Holding a load close does not change the width of the base of support, which depends on foot position.",
+        "C": "Using the back for the work is the error body mechanics aims to avoid; holding close lets the legs do the work.",
+        "D": "Keeping the load near the centre of gravity keeps the combined line of gravity within the base and reduces strain on the back."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q008",
+      "topic": "Body mechanics",
+      "objective": "Apply correct use of a cane for a patient with unilateral leg weakness.",
+      "difficulty": "Hard",
+      "cognitive_level": "application",
+      "stem": "A patient with weakness of the left leg is learning to walk with a single-point cane. In which hand should the nurse teach the patient to hold the cane?",
+      "options": {
+        "A": "The left hand, on the same side as the weak leg",
+        "B": "The right hand, on the side of the stronger leg",
+        "C": "Whichever hand feels more comfortable that day",
+        "D": "Both hands, held together in front of the body"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "A cane on the weak side does not reduce load on the weak leg and moves with it wrongly, giving poor support.",
+        "B": "Holding the cane on the stronger side lets the cane and weak leg move together and shifts weight away from the weak leg, widening the base of support.",
+        "C": "Hand choice affects safety here; the side is chosen by the weak leg, not by comfort.",
+        "D": "A single-point cane is held in one hand; holding it with two hands is unnatural and unsafe for walking."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q009",
+      "topic": "Joint mobility and range of motion",
+      "objective": "Define passive range-of-motion exercise.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which description fits passive range-of-motion exercises?",
+      "options": {
+        "A": "Another person moves the patient's joints through their range",
+        "B": "The patient moves the joints through their range unaided",
+        "C": "The patient pushes against a fixed object without joint movement",
+        "D": "The patient lifts weights to build muscle strength"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "In passive ROM the nurse or another person moves the joints while the patient's muscles stay relaxed, so range is maintained.",
+        "B": "This describes active ROM, in which the patient moves the joints using his or her own muscles.",
+        "C": "This describes isometric exercise, which tightens muscle without moving the joint.",
+        "D": "Lifting weights is resistive exercise for strength, not a ROM exercise."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q010",
+      "topic": "Joint mobility and range of motion",
+      "objective": "Name flexion when a patient bends the elbow.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During active range-of-motion exercises, a nurse asks a patient to bend the elbow so the hand moves toward the shoulder. Which joint movement is this?",
+      "options": {
+        "A": "Extension",
+        "B": "Abduction",
+        "C": "Flexion",
+        "D": "Rotation"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Extension straightens the joint and increases the angle between the bones, the opposite of bending the elbow.",
+        "B": "Abduction moves a limb away from the midline of the body, not bending at a hinge joint.",
+        "C": "Flexion decreases the angle between two bones; bringing the forearm toward the upper arm is elbow flexion.",
+        "D": "Rotation turns a bone around its own long axis, as the forearm does in turning the palm."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q011",
+      "topic": "Joint mobility and range of motion",
+      "objective": "Distinguish abduction from adduction.",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "A patient lying supine slides the arm sideways along the bed, away from the body. Which joint movement is this?",
+      "options": {
+        "A": "Adduction",
+        "B": "Abduction",
+        "C": "Circumduction",
+        "D": "Pronation"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Adduction brings a limb toward the midline of the body, the opposite of this movement.",
+        "B": "Abduction moves a limb away from the midline of the body, as in sliding the arm out to the side.",
+        "C": "Circumduction is a circular movement combining several motions, not a straight slide away from the body.",
+        "D": "Pronation turns the forearm so the palm faces down and is not a sideways arm movement."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q012",
+      "topic": "Joint mobility and range of motion",
+      "objective": "Name dorsiflexion of the ankle during a leg exercise.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse teaches a bed-bound patient to pull the toes up toward the shin to exercise the ankle. What is this movement called?",
+      "options": {
+        "A": "Plantar flexion",
+        "B": "Inversion",
+        "C": "Eversion",
+        "D": "Dorsiflexion"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Plantar flexion points the toes downward, the opposite of pulling them toward the shin.",
+        "B": "Inversion turns the sole of the foot inward toward the midline.",
+        "C": "Eversion turns the sole of the foot outward away from the midline.",
+        "D": "Dorsiflexion bends the foot upward at the ankle, bringing the toes toward the shin."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q013",
+      "topic": "Joint mobility and range of motion",
+      "objective": "Respond safely when pain occurs during passive range-of-motion exercise.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "While a student nurse performs passive range of motion on a patient's knee, the patient winces and says it hurts at the end of the movement. What should the student do?",
+      "options": {
+        "A": "Push gently past the pain to stretch the joint",
+        "B": "Speed up the movement so the pain passes quickly",
+        "C": "Ask the patient to tolerate it until finished",
+        "D": "Stop at that point and report the pain to the supervisor"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Forcing a joint past pain risks tearing tissue or causing injury.",
+        "B": "Faster movement does not reduce pain and can increase tissue injury.",
+        "C": "Asking the patient to endure pain ignores a warning sign and can cause harm.",
+        "D": "Movement should stop at the point of resistance or pain; the pain is reported so the cause can be assessed."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q014",
+      "topic": "Benefits of activity",
+      "objective": "Identify a general benefit of regular physical activity.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which is an expected benefit of regular physical activity?",
+      "options": {
+        "A": "Weaker respiratory muscles",
+        "B": "Improved muscle strength and endurance",
+        "C": "Reduced joint flexibility",
+        "D": "Slower blood circulation"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Activity strengthens, not weakens, the respiratory muscles and improves lung function.",
+        "B": "Regular activity increases muscle strength and endurance, helping function and daily tasks.",
+        "C": "Activity helps maintain joint flexibility; lack of activity reduces it.",
+        "D": "Activity improves circulation and venous return, not slows it."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q015",
+      "topic": "Benefits of activity",
+      "objective": "Explain how weight-bearing activity helps bone health in health teaching.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A community nurse is asked by a 58-year-old woman why daily walking is advised for her weak bones. Which explanation is most accurate?",
+      "options": {
+        "A": "Walking removes extra calcium from the blood",
+        "B": "Walking mainly improves the skin's colour",
+        "C": "Weight-bearing activity helps bones keep their mineral content",
+        "D": "Walking replaces the need for a balanced diet"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Walking does not remove calcium; lack of weight-bearing activity is what causes bone mineral loss.",
+        "B": "Skin colour is not the reason; this ignores the musculoskeletal benefit being asked about.",
+        "C": "Weight-bearing activity stresses bone and stimulates it to maintain its mineral content, slowing bone loss.",
+        "D": "Activity does not replace nutrition; bone health needs both."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q016",
+      "topic": "Musculoskeletal anatomy and physiology of movement",
+      "objective": "Identify the structure that joins one bone to another at a joint.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which structure connects one bone to another at a joint?",
+      "options": {
+        "A": "Ligament",
+        "B": "Tendon",
+        "C": "Cartilage",
+        "D": "Skeletal muscle"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Ligaments are bands of connective tissue that join bone to bone and stabilise joints.",
+        "B": "Tendons attach muscle to bone and transmit the pull of the muscle, not bone to bone.",
+        "C": "Cartilage cushions the joint surfaces and does not connect the bones.",
+        "D": "Skeletal muscle produces movement by contracting; it is not the connecting band between bones."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q017",
+      "topic": "Musculoskeletal anatomy and physiology of movement",
+      "objective": "Recognise an isometric muscle contraction.",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "A bed-bound patient tightens the thigh muscle for a few seconds without moving the knee. What type of muscle contraction is this?",
+      "options": {
+        "A": "Isometric",
+        "B": "Isotonic",
+        "C": "Passive",
+        "D": "Involuntary"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Isometric contraction increases muscle tension without changing muscle length or moving the joint, as in quadriceps setting.",
+        "B": "Isotonic contraction shortens the muscle and moves the joint, which does not occur here.",
+        "C": "Passive refers to movement done by another person while the muscle is relaxed; this patient is actively tightening the muscle.",
+        "D": "Involuntary contraction occurs without conscious control, but this patient is tightening voluntarily."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q018",
+      "topic": "Factors affecting mobility",
+      "objective": "Identify a factor that reduces mobility.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which of the following can reduce a client's ability to move?",
+      "options": {
+        "A": "Good nutritional status",
+        "B": "A regular exercise habit",
+        "C": "Normal muscle tone",
+        "D": "Pain and swelling in a joint"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Good nutrition supports muscle and bone and helps mobility rather than limiting it.",
+        "B": "A regular exercise habit maintains strength and range of motion.",
+        "C": "Normal muscle tone supports movement and posture.",
+        "D": "Pain and swelling restrict joint movement and discourage the client from moving, so mobility falls."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q019",
+      "topic": "Nursing process for altered mobility",
+      "objective": "Choose the best response when a recovering patient refuses to mobilise because of pain.",
+      "difficulty": "Hard",
+      "cognitive_level": "application",
+      "stem": "Two days after knee surgery, a patient refuses to walk, saying the knee hurts too much. What is the best nursing action?",
+      "options": {
+        "A": "Insist that he stand now because walking aids healing",
+        "B": "Assess the pain and report it so relief can be arranged before walking",
+        "C": "Accept the refusal and plan no further walking attempts",
+        "D": "Record the refusal and leave him resting for the whole day"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Forcing a patient to walk through unrelieved pain is unsafe and disregards his concerns.",
+        "B": "Pain is a common barrier to early mobilisation; assessing it and reporting so relief can be arranged lets him walk safely and comfortably.",
+        "C": "Dropping the goal risks immobility complications; the barrier should be addressed and mobilisation reattempted.",
+        "D": "Documenting alone without acting leaves the cause untreated and promotes immobility."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q020",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Recall the musculoskeletal effect of prolonged immobility.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which musculoskeletal change results from prolonged bed rest?",
+      "options": {
+        "A": "Muscle enlargement and greater strength",
+        "B": "Increased bone density",
+        "C": "Muscle wasting and weakness",
+        "D": "Wider range of joint movement"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Enlargement and strength come from use; disuse has the opposite effect.",
+        "B": "Without weight-bearing, bone loses mineral content and density falls.",
+        "C": "Muscles that are not used shrink (atrophy) and lose strength within days to weeks.",
+        "D": "Immobile joints stiffen and range of movement decreases, which can lead to contracture."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q021",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Select the measure that prevents footdrop in a bed-bound patient.",
+      "difficulty": "Hard",
+      "cognitive_level": "application",
+      "stem": "A man on prolonged bed rest has feet that rest pointing downward. Which measure best helps prevent footdrop?",
+      "options": {
+        "A": "Place a pillow under the knees at all times",
+        "B": "Tuck the sheets tightly over the toes",
+        "C": "Rest the soles against a footboard in a neutral position",
+        "D": "Keep the feet turned inward on the mattress"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "A pillow under the knees keeps them bent for long periods, which risks flexion contractures and venous problems.",
+        "B": "Tight bedding pushes the toes downward and encourages plantar flexion.",
+        "C": "A footboard or splint keeps the ankle at about a right angle, preventing the plantar flexion contracture that causes footdrop; ROM exercises add to this.",
+        "D": "Inward turning of the feet does not support the ankle and can cause deformity."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q022",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Explain the mechanism of orthostatic hypotension after bed rest.",
+      "difficulty": "Hard",
+      "cognitive_level": "recall",
+      "stem": "Why do some patients develop orthostatic hypotension after several days of bed rest?",
+      "options": {
+        "A": "Retained fluid raises the volume of blood in the heart",
+        "B": "Blood pools in the legs on standing, lowering venous return",
+        "C": "Bone loss makes the blood vessels thicker and stiffer",
+        "D": "Shallow breathing increases carbon dioxide and raises pressure"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Prolonged bed rest tends to reduce blood volume, not increase the volume returning to the heart.",
+        "B": "After bed rest the vascular tone and muscle pump weaken; on standing, blood pools in the legs, so venous return and cardiac output fall and blood pressure drops.",
+        "C": "Bone loss is not a cause of vessel thickening and is unrelated to this postural fall in pressure.",
+        "D": "Shallow breathing may retain carbon dioxide but does not explain a drop in blood pressure on standing."
+      },
+      "reference_ids": ["S3", "T1", "W5"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q023",
+      "topic": "Safe early mobilisation and dangling",
+      "objective": "Order the steps for a patient's first time out of bed after several days of bed rest.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient has been in bed for five days and is to stand for the first time. Which approach best reduces the risk of dizziness and fainting?",
+      "options": {
+        "A": "Raise the head of the bed, let him sit with legs dangling, then help him stand",
+        "B": "Ask him to jump to a standing position for quicker circulation",
+        "C": "Lift him straight to standing while he looks down",
+        "D": "Have him stand alone first, then sit if he feels unwell"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Changing position in stages with a period of dangling lets blood pressure adjust to gravity and reduces orthostatic hypotension.",
+        "B": "Sudden movement worsens the drop in blood pressure and could cause a fall.",
+        "C": "Skipping the sitting stage gives no time to adjust, and looking down does not prevent a pressure drop.",
+        "D": "Standing alone first is unsafe because a faint would occur without help."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q024",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Respond to signs of a possible deep vein thrombosis in a bed-bound patient.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A patient on bed rest for a week complains of left calf pain. The calf is swollen, warm and red, and the right calf looks normal. What is the best nursing action?",
+      "options": {
+        "A": "Massage the calf to improve blood flow",
+        "B": "Ask him to do vigorous leg exercises",
+        "C": "Apply a hot pack and reassess next shift",
+        "D": "Keep the leg at rest and report the findings immediately"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Massage could dislodge a clot, which may travel to the lungs.",
+        "B": "Vigorous exercise could also move a clot and worsen the situation.",
+        "C": "Delaying reassessment until the next shift is unsafe when a clot is possible.",
+        "D": "Unilateral calf pain with swelling, warmth and redness is a warning sign of a clot from venous stasis; the leg is kept at rest and the findings are reported immediately."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q025",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Identify a measure that prevents venous stasis in an immobile patient.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which measure helps prevent venous stasis in a patient on bed rest?",
+      "options": {
+        "A": "Crossing the legs at the knees",
+        "B": "Resting a pillow behind the knees",
+        "C": "Restricting all oral fluids",
+        "D": "Doing ankle and leg exercises regularly"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Crossing the legs compresses veins and slows venous return.",
+        "B": "A pillow behind the knees can compress the vessels and impede blood return.",
+        "C": "Restricting fluids thickens the blood and increases the clotting risk.",
+        "D": "Contracting leg muscles squeezes the veins and pushes blood toward the heart, preventing pooling."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q026",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Explain why prolonged lying increases the risk of respiratory complications.",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Why does prolonged immobility in bed increase the risk of lung infection?",
+      "options": {
+        "A": "Secretions pool in the lungs and chest expansion is reduced",
+        "B": "The cough reflex becomes stronger and loosens secretions",
+        "C": "The airways widen, letting germs move deeper",
+        "D": "Lung tissue receives more blood and swells"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Lying still limits deep breathing and drainage, so secretions collect in dependent areas and become a site for infection.",
+        "B": "A stronger cough would protect the lungs; immobility usually weakens effective coughing.",
+        "C": "There is no airway widening effect that explains the infection risk.",
+        "D": "Immobility does not increase lung blood flow in a way that explains infection."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q027",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Link immobility to constipation in a clinical observation.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient who has been on bed rest has not passed stool for four days and has hard, dry stool. Which immobility effect best explains this?",
+      "options": {
+        "A": "Rapid movement of food through the intestine",
+        "B": "Greater absorption of fats from the intestine",
+        "C": "Reduced intestinal movement and more water absorption from stool",
+        "D": "Overactivity of the abdominal muscles"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Rapid movement would cause loose stool, the opposite of this patient's picture.",
+        "B": "Fat absorption does not explain hard, infrequent stool.",
+        "C": "Reduced activity slows peristalsis, so stool stays longer in the bowel and more water is absorbed, leading to hard stool.",
+        "D": "Immobility weakens, not overactivates, the abdominal muscles, making straining harder."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q028",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Interpret findings suggesting a respiratory complication of immobility.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "An elderly patient confined to bed for ten days develops a new cough with sputum, mild fever and crackles at the lung bases. These findings are most consistent with which immobility-related problem?",
+      "options": {
+        "A": "A flexion contracture of the hip",
+        "B": "A lung complication such as hypostatic pneumonia",
+        "C": "Orthostatic hypotension on standing",
+        "D": "A calculus in the urinary tract"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "A contracture limits joint movement and does not cause cough, fever or crackles.",
+        "B": "Cough with sputum, fever and basal crackles after prolonged lying suggest pooled secretions and infection, so the nurse reports them promptly.",
+        "C": "Orthostatic hypotension presents with dizziness and a pressure drop on standing, not respiratory signs.",
+        "D": "Urinary calculi would produce flank pain or urinary signs, not lung findings."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q029",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Select a nursing measure that lowers urinary complications from immobility.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient is largely bed-bound. To lower the risk of urinary stasis and infection, which measure should the nurse support unless fluids are restricted?",
+      "options": {
+        "A": "Limiting fluids to reduce the need to void",
+        "B": "Encouraging an adequate daily fluid intake",
+        "C": "Advising the patient to hold urine for long periods",
+        "D": "Keeping the patient flat at all times"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Limiting fluids concentrates urine and encourages infection and stone formation.",
+        "B": "Adequate fluids keep urine flowing and diluted, reducing stasis, infection and stone formation.",
+        "C": "Holding urine encourages stasis and raises infection risk.",
+        "D": "Lying flat makes bladder emptying harder; upright positions help drainage."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q030",
+      "topic": "Effects of immobility on body systems",
+      "objective": "Recall the skin effect of immobility.",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "How does prolonged immobility most directly affect the skin?",
+      "options": {
+        "A": "It makes the skin thicker and tougher",
+        "B": "It increases sweating that protects the skin",
+        "C": "Pressure on bony areas reduces blood flow and can damage tissue",
+        "D": "It speeds up healing of any wound"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Immobility does not thicken the skin; it makes it more fragile under pressure.",
+        "B": "Extra moisture can macerate the skin and increase risk; it does not protect it.",
+        "C": "Sustained pressure over bony prominences impairs circulation and may lead to pressure injury (prevention detail is covered in the skin management unit).",
+        "D": "Reduced circulation delays, not speeds up, healing."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q031",
+      "topic": "Effects of immobility on psychology",
+      "objective": "Choose a supportive response to psychological effects of prolonged bed rest.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A patient confined to bed for two weeks has become quiet and tearful and shows little interest in the surroundings. Which nursing action is most appropriate?",
+      "options": {
+        "A": "Limit visitors so he is not over-stimulated",
+        "B": "Keep the room dim to help him rest more",
+        "C": "Complete all his care so he does not tire",
+        "D": "Encourage family visits and let him choose small self-care tasks"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Isolation worsens sensory deprivation and low mood.",
+        "B": "A dim room reduces stimulation and may deepen withdrawal and disorientation.",
+        "C": "Doing everything for him removes control and encourages dependence and apathy.",
+        "D": "Social contact, choice and participation in care restore a sense of control and provide stimulation, which helps counter the psychological effects of immobility."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q032",
+      "topic": "Safe early mobilisation and dangling",
+      "objective": "Identify the first priority before mobilising a patient for the first time after surgery.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A student is about to help a patient out of bed for the first time after surgery. What should be done first?",
+      "options": {
+        "A": "Check vital signs, pain and readiness to move",
+        "B": "Start walking at once to avoid any delay",
+        "C": "Remove the call bell and the bed rails",
+        "D": "Give the patient a large meal beforehand"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Checking vital signs, pain and readiness identifies risks such as low blood pressure so mobilisation can proceed safely.",
+        "B": "Starting without assessing readiness raises the risk of fainting or a fall.",
+        "C": "Removing the call bell reduces patient safety, and rails are not removed as a first step.",
+        "D": "A large meal before mobilising may cause nausea and does not prepare the patient."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q033",
+      "topic": "Safe early mobilisation and dangling",
+      "objective": "Respond correctly to symptoms of orthostatic hypotension while a patient is dangling.",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A patient is dangling at the bedside for the first time. After two minutes he becomes pale, sweaty and dizzy, and his pulse rises. What should the nurse do first?",
+      "options": {
+        "A": "Stand him up to see if the dizziness passes",
+        "B": "Encourage him to take deep breaths and walk",
+        "C": "Help him lie back down and then check his vital signs",
+        "D": "Leave him seated while the nurse fetches a chair"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Standing worsens a fall in blood pressure and risks fainting and falling.",
+        "B": "Walking while pale and dizzy risks collapse.",
+        "C": "Lying flat restores blood flow to the brain; vital signs are then checked and the finding is reported before trying again.",
+        "D": "Leaving a symptomatic patient unattended while seated is unsafe because he may faint and fall."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U10-Q034",
+      "topic": "Nursing process for altered mobility",
+      "objective": "Recognise a measurable patient outcome for impaired physical mobility.",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse is writing an expected outcome for a patient with impaired physical mobility after a stroke. Which statement is a measurable patient outcome?",
+      "options": {
+        "A": "The patient will become more mobile",
+        "B": "The nurse will turn the patient every two hours",
+        "C": "The patient will understand why walking matters",
+        "D": "The patient will walk 10 metres with a walker and one helper by day 5"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "This is vague and gives no measurable criterion or time frame.",
+        "B": "This describes a nursing action (intervention) rather than a patient outcome.",
+        "C": "This is hard to measure as written; no observable behaviour or criterion is stated.",
+        "D": "It states the patient's behaviour, a measurable distance, the assistance level and a time frame, making it measurable."
+      },
+      "reference_ids": ["S3", "T1"],
+      "review_flags": []
+    }
+  ]
+}

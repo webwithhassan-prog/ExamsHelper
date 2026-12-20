@@ -9,6 +9,7 @@ from test_bsn_reasoning_bank import BsnReasoningTests
 from test_depth_expansion import DepthExpansionTests
 from test_study_pack_import import StudyPackImportTests
 from test_official_sources import OfficialSourceTests
+from test_bsn_mcq_bank import BsnMcqBankTests
 
 if __name__ == "__main__":
     unittest.main()

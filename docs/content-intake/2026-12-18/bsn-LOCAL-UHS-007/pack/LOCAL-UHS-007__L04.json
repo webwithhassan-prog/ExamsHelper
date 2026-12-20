@@ -1,0 +1,1040 @@
+{
+ "schema_version": "prepvault-content-v1",
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-007",
+ "lesson_id": "L04",
+ "unit_number": 4,
+ "title": "Unit IV: Communication",
+ "official_unit": {
+  "sequence": 4,
+  "printed_label": "Unit IV",
+  "title": "Communication",
+  "page": 72
+ },
+ "live_unit_id": 4387,
+ "live_unit_fit": "full",
+ "outcome_ids": [
+  "O04"
+ ],
+ "prerequisites": [],
+ "objectives": [
+  "Adjust pace for an anxious older patient.",
+  "Analyse a defensive response.",
+  "Analyse a language barrier and false agreement.",
+  "Analyse a why-question.",
+  "Analyse the duty of honest documentation.",
+  "Apply timing and relevance.",
+  "Choose a concrete, honest response.",
+  "Choose a therapeutic response to fear.",
+  "Consider cultural meaning of touch.",
+  "Correct a charting error correctly.",
+  "Define active listening.",
+  "Define clarity in verbal communication."
+ ],
+ "notes_markdown": "# Unit IV: Communication\n\nReview-only MCQ bank for COMPASS 2025 Fundamental of Nursing I Unit IV (PDF p. 72). Live app lesson 4387 (“Therapeutic communication and factual documentation”, full fit) holds the teaching notes.",
+ "practice_markdown": "33 original practice MCQs awaiting nursing-educator review. Not past-paper questions.",
+ "cheat_sheet_markdown": "Printed topics covered: Characteristics of effective verbal communication; Definition of communication; Elements of the communication process; Factors that facilitate or interfere with communication; Legal aspects of documentation; Non-therapeutic communication techniques and responses; Therapeutic communication techniques and responses; Verbal and non-verbal modes of communication",
+ "flashcards": [],
+ "exercises": [],
+ "mcqs": [
+  {
+   "id": "FON1-U04-Q001",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Which statement best defines communication in nursing practice?",
+   "option_a": "A one-way transfer of instructions from the nurse to the patient.",
+   "option_b": "An ongoing two-way exchange of information, feelings and meaning between people.",
+   "option_c": "The written recording of patient data in the health record.",
+   "option_d": "The use of spoken words to pass a message to a listener.",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Wrong: communication is two-way; one-way instruction ignores the patient's response.",
+    "B": "Correct: communication is a continuous two-way process in which meaning is shared and checked through response.",
+    "C": "Wrong: documentation is one form of communication, not the whole definition.",
+    "D": "Wrong: communication also uses non-verbal cues and writing, not spoken words alone."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Learners need a working definition of communication before studying its parts.",
+   "official_unit_sequence": 4,
+   "topic": "Definition of communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: communication is a continuous two-way process in which meaning is shared and checked through response. A (incorrect): Wrong: communication is two-way; one-way instruction ignores the patient's response. C (incorrect): Wrong: documentation is one form of communication, not the whole definition. D (incorrect): Wrong: communication also uses non-verbal cues and writing, not spoken words alone."
+  },
+  {
+   "id": "FON1-U04-Q002",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "In the communication process, the person who originates and sends the message is called the:",
+   "option_a": "receiver",
+   "option_b": "channel",
+   "option_c": "feedback",
+   "option_d": "sender",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: the receiver gets and interprets the message.",
+    "B": "Wrong: the channel is the route (spoken, written, visual) the message travels by.",
+    "C": "Wrong: feedback is the receiver's response that shows how the message was understood.",
+    "D": "Correct: the sender encodes an idea and starts the message."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify the sender in the communication process.",
+   "official_unit_sequence": 4,
+   "topic": "Elements of the communication process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: the sender encodes an idea and starts the message. A (incorrect): Wrong: the receiver gets and interprets the message. B (incorrect): Wrong: the channel is the route (spoken, written, visual) the message travels by. C (incorrect): Wrong: feedback is the receiver's response that shows how the message was understood."
+  },
+  {
+   "id": "FON1-U04-Q003",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse tells a patient, 'Please take a slow deep breath and hold it.' The patient does so correctly. In the communication process, the patient's action is an example of:",
+   "option_a": "feedback that shows the message was received and understood",
+   "option_b": "the channel through which the message travelled",
+   "option_c": "the sender's original message",
+   "option_d": "noise that distorted the message",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: feedback is the receiver's response and tells the sender the message was understood.",
+    "B": "Wrong: the channel is the means of transmission (here, spoken words), not the reply.",
+    "C": "Wrong: the sender's message was the instruction; the patient's action is a response.",
+    "D": "Wrong: noise would prevent or distort understanding, but the action was correct."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Recognise feedback in a ward scenario.",
+   "official_unit_sequence": 4,
+   "topic": "Elements of the communication process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: feedback is the receiver's response and tells the sender the message was understood. B (incorrect): Wrong: the channel is the means of transmission (here, spoken words), not the reply. C (incorrect): Wrong: the sender's message was the instruction; the patient's action is a response. D (incorrect): Wrong: noise would prevent or distort understanding, but the action was correct."
+  },
+  {
+   "id": "FON1-U04-Q004",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse gives discharge instructions in a crowded corridor beside a loud generator. The patient misses several words. Which element of communication has MOST directly interfered?",
+   "option_a": "the sender's intention",
+   "option_b": "the receiver's feedback",
+   "option_c": "the noise in the environment",
+   "option_d": "the content of the message",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: the nurse's intention was clear; the problem lay in the setting.",
+    "B": "Wrong: feedback is not the cause; it only shows the outcome.",
+    "C": "Correct: noise (sound or other distraction) in the environment distorts the message on its way to the receiver.",
+    "D": "Wrong: the content itself was appropriate; the delivery setting was the problem."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Identify noise as an interfering element.",
+   "official_unit_sequence": 4,
+   "topic": "Elements of the communication process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: noise (sound or other distraction) in the environment distorts the message on its way to the receiver. A (incorrect): Wrong: the nurse's intention was clear; the problem lay in the setting. B (incorrect): Wrong: feedback is not the cause; it only shows the outcome. D (incorrect): Wrong: the content itself was appropriate; the delivery setting was the problem."
+  },
+  {
+   "id": "FON1-U04-Q005",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "In the communication process, encoding means:",
+   "option_a": "interpreting the message that has been received",
+   "option_b": "turning thoughts into words, symbols or gestures to send",
+   "option_c": "the route through which the message passes",
+   "option_d": "the response the receiver gives to the sender",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Wrong: this describes decoding, done by the receiver.",
+    "B": "Correct: encoding is the sender's selection of words, symbols or gestures to express an idea.",
+    "C": "Wrong: this describes the channel.",
+    "D": "Wrong: this describes feedback."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "Define encoding.",
+   "official_unit_sequence": 4,
+   "topic": "Elements of the communication process",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: encoding is the sender's selection of words, symbols or gestures to express an idea. A (incorrect): Wrong: this describes decoding, done by the receiver. C (incorrect): Wrong: this describes the channel. D (incorrect): Wrong: this describes feedback."
+  },
+  {
+   "id": "FON1-U04-Q006",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Which of the following is an example of non-verbal communication?",
+   "option_a": "facial expression and body posture",
+   "option_b": "a written note left for the next shift",
+   "option_c": "a telephone handover report",
+   "option_d": "a spoken explanation of a procedure",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: facial expression, posture, gestures and eye contact convey messages without words.",
+    "B": "Wrong: written words are a form of verbal communication.",
+    "C": "Wrong: a spoken handover uses words and is verbal.",
+    "D": "Wrong: spoken explanation uses words and is verbal."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Recognise non-verbal communication.",
+   "official_unit_sequence": 4,
+   "topic": "Verbal and non-verbal modes of communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: facial expression, posture, gestures and eye contact convey messages without words. B (incorrect): Wrong: written words are a form of verbal communication. C (incorrect): Wrong: a spoken handover uses words and is verbal. D (incorrect): Wrong: spoken explanation uses words and is verbal."
+  },
+  {
+   "id": "FON1-U04-Q007",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A post-operative patient says 'I am fine, no pain' but grimaces, guards the abdomen and avoids moving. What is the most appropriate interpretation by the nurse?",
+   "option_a": "The words are accurate, so no further assessment is needed.",
+   "option_b": "The body language has no meaning and can be ignored.",
+   "option_c": "The patient is probably lying to get attention.",
+   "option_d": "The messages conflict, so the nurse should explore further and assess pain.",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: ignoring the non-verbal cues misses a likely problem.",
+    "B": "Wrong: non-verbal behaviour carries meaning and often shows true feelings.",
+    "C": "Wrong: assuming dishonesty is a judgement without evidence; patients may under-report pain for many reasons.",
+    "D": "Correct: when verbal and non-verbal messages conflict, the nurse clarifies and assesses further, and reports findings."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Interpret conflicting verbal and non-verbal messages.",
+   "official_unit_sequence": 4,
+   "topic": "Verbal and non-verbal modes of communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: when verbal and non-verbal messages conflict, the nurse clarifies and assesses further, and reports findings. A (incorrect): Wrong: ignoring the non-verbal cues misses a likely problem. B (incorrect): Wrong: non-verbal behaviour carries meaning and often shows true feelings. C (incorrect): Wrong: assuming dishonesty is a judgement without evidence; patients may under-report pain for many reasons."
+  },
+  {
+   "id": "FON1-U04-Q008",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse wants to comfort an anxious elderly woman in a female ward by holding her hand. Which consideration is MOST important before doing so?",
+   "option_a": "Touch is welcomed by patients from every background.",
+   "option_b": "Touch should be avoided with every patient to prevent complaints.",
+   "option_c": "Cultural, gender and personal preferences influence how touch is received.",
+   "option_d": "Touch is suitable only for unconscious patients.",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: touch has different meanings; it is not universally welcome.",
+    "B": "Wrong: avoiding touch entirely removes a useful comforting tool; the nurse should judge each patient.",
+    "C": "Correct: acceptability of touch depends on culture, gender, age and individual preference, so the nurse observes cues and asks.",
+    "D": "Wrong: touch is not limited to unconscious patients; awake patients may value it when appropriate."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Consider cultural meaning of touch.",
+   "official_unit_sequence": 4,
+   "topic": "Verbal and non-verbal modes of communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: acceptability of touch depends on culture, gender, age and individual preference, so the nurse observes cues and asks. A (incorrect): Wrong: touch has different meanings; it is not universally welcome. B (incorrect): Wrong: avoiding touch entirely removes a useful comforting tool; the nurse should judge each patient. D (incorrect): Wrong: touch is not limited to unconscious patients; awake patients may value it when appropriate."
+  },
+  {
+   "id": "FON1-U04-Q010",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Clarity in verbal communication means:",
+   "option_a": "saying exactly what is meant in simple, familiar words",
+   "option_b": "using medical terms to show professional knowledge",
+   "option_c": "speaking quickly to save time on a busy ward",
+   "option_d": "giving as much information as possible at once",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: clear messages use simple, direct words that the listener understands, and say exactly what is meant.",
+    "B": "Wrong: jargon confuses lay patients and reduces clarity.",
+    "C": "Wrong: fast speech reduces understanding.",
+    "D": "Wrong: too much information at once overloads the listener and is not clarity."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define clarity in verbal communication.",
+   "official_unit_sequence": 4,
+   "topic": "Characteristics of effective verbal communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: clear messages use simple, direct words that the listener understands, and say exactly what is meant. B (incorrect): Wrong: jargon confuses lay patients and reduces clarity. C (incorrect): Wrong: fast speech reduces understanding. D (incorrect): Wrong: too much information at once overloads the listener and is not clarity."
+  },
+  {
+   "id": "FON1-U04-Q011",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse begins a long explanation about low-salt diet to a patient who has just returned from theatre and is in severe pain. Which characteristic of effective communication has the nurse overlooked?",
+   "option_a": "clarity and simplicity",
+   "option_b": "brevity and conciseness",
+   "option_c": "timing and relevance",
+   "option_d": "credibility and honesty",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: the explanation may have been clear; the problem is that it was not suited to the moment.",
+    "B": "Wrong: brevity is not the main concern here; even a short talk would be badly timed.",
+    "C": "Correct: effective messages are given when the patient is able to listen and are relevant to current needs.",
+    "D": "Wrong: nothing indicates the nurse was dishonest or lacked credibility."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Apply timing and relevance.",
+   "official_unit_sequence": 4,
+   "topic": "Characteristics of effective verbal communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: effective messages are given when the patient is able to listen and are relevant to current needs. A (incorrect): Wrong: the explanation may have been clear; the problem is that it was not suited to the moment. B (incorrect): Wrong: brevity is not the main concern here; even a short talk would be badly timed. D (incorrect): Wrong: nothing indicates the nurse was dishonest or lacked credibility."
+  },
+  {
+   "id": "FON1-U04-Q012",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "An anxious 80-year-old patient looks confused as a nurse explains a new routine rapidly. What is the best adjustment?",
+   "option_a": "Raise the voice so the patient can hear better.",
+   "option_b": "Use more medical terms to sound precise.",
+   "option_c": "Repeat the same sentences at a faster pace.",
+   "option_d": "Slow the speech, pause between points and check understanding.",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: confusion is due to pace and anxiety, not necessarily hearing; a louder voice may seem harsh.",
+    "B": "Wrong: technical terms add to confusion.",
+    "C": "Wrong: faster repetition worsens comprehension.",
+    "D": "Correct: slower pacing, pauses and checking understanding improve comprehension in an anxious older adult."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Adjust pace for an anxious older patient.",
+   "official_unit_sequence": 4,
+   "topic": "Characteristics of effective verbal communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: slower pacing, pauses and checking understanding improve comprehension in an anxious older adult. A (incorrect): Wrong: confusion is due to pace and anxiety, not necessarily hearing; a louder voice may seem harsh. B (incorrect): Wrong: technical terms add to confusion. C (incorrect): Wrong: faster repetition worsens comprehension."
+  },
+  {
+   "id": "FON1-U04-Q013",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Before an injection, a patient asks, 'Will it hurt?' Which response is the most specific and honest?",
+   "option_a": "'Do not worry, it is nothing at all.'",
+   "option_b": "'You will feel a quick sting for a few seconds as the needle goes in.'",
+   "option_c": "'Some people feel some discomfort at times.'",
+   "option_d": "'You should ask the doctor about that.'",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Wrong: this is vague reassurance and may be untrue.",
+    "B": "Correct: a concrete, honest description prepares the patient and builds trust.",
+    "C": "Wrong: this is vague and does not tell the patient what to expect.",
+    "D": "Wrong: this avoids the question; the nurse can answer it within scope."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Choose a concrete, honest response.",
+   "official_unit_sequence": 4,
+   "topic": "Characteristics of effective verbal communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: a concrete, honest description prepares the patient and builds trust. A (incorrect): Wrong: this is vague reassurance and may be untrue. C (incorrect): Wrong: this is vague and does not tell the patient what to expect. D (incorrect): Wrong: this avoids the question; the nurse can answer it within scope."
+  },
+  {
+   "id": "FON1-U04-Q014",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse is about to interview a newly admitted, anxious patient. Which action will best help communication?",
+   "option_a": "Introduce self, ensure privacy and sit at the patient's eye level.",
+   "option_b": "Stand at the foot of the bed while reading the chart.",
+   "option_c": "Hold the interview while other patients and visitors are nearby.",
+   "option_d": "Complete the forms silently before speaking to the patient.",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: introduction, privacy and a comfortable position at eye level build trust and encourage disclosure.",
+    "B": "Wrong: standing away and reading creates distance and shows low interest.",
+    "C": "Wrong: lack of privacy discourages the patient from sharing sensitive information.",
+    "D": "Wrong: silent form filling shows a lack of engagement and misses cues."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Set up an interview to facilitate communication.",
+   "official_unit_sequence": 4,
+   "topic": "Factors that facilitate or interfere with communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: introduction, privacy and a comfortable position at eye level build trust and encourage disclosure. B (incorrect): Wrong: standing away and reading creates distance and shows low interest. C (incorrect): Wrong: lack of privacy discourages the patient from sharing sensitive information. D (incorrect): Wrong: silent form filling shows a lack of engagement and misses cues."
+  },
+  {
+   "id": "FON1-U04-Q015",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Which of the following is a factor that interferes with communication?",
+   "option_a": "a private and quiet room",
+   "option_b": "a shared first language",
+   "option_c": "an unaddressed hearing impairment",
+   "option_d": "an unhurried approach",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: privacy and quiet help communication.",
+    "B": "Wrong: a shared language supports understanding.",
+    "C": "Correct: sensory deficits that are not accommodated prevent the message from being received accurately.",
+    "D": "Wrong: an unhurried approach facilitates communication."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify a barrier to communication.",
+   "official_unit_sequence": 4,
+   "topic": "Factors that facilitate or interfere with communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: sensory deficits that are not accommodated prevent the message from being received accurately. A (incorrect): Wrong: privacy and quiet help communication. B (incorrect): Wrong: a shared language supports understanding. D (incorrect): Wrong: an unhurried approach facilitates communication."
+  },
+  {
+   "id": "FON1-U04-Q016",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse explains post-operative care in Urdu to a patient who speaks mainly Pashto. The patient smiles, nods and says 'yes' repeatedly. What is the best action?",
+   "option_a": "Assume the patient understood because of the agreement.",
+   "option_b": "Record that the patient is uncooperative and move on.",
+   "option_c": "Repeat the same instructions louder and more slowly.",
+   "option_d": "Arrange an interpreter or Pashto-speaking staff member and confirm understanding.",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: nodding and 'yes' can reflect politeness, not understanding.",
+    "B": "Wrong: labelling the patient uncooperative is an unfair judgement caused by a language barrier.",
+    "C": "Wrong: volume and speed do not solve a language gap.",
+    "D": "Correct: using an interpreter and confirming understanding addresses the barrier safely."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Analyse a language barrier and false agreement.",
+   "official_unit_sequence": 4,
+   "topic": "Factors that facilitate or interfere with communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: using an interpreter and confirming understanding addresses the barrier safely. A (incorrect): Wrong: nodding and 'yes' can reflect politeness, not understanding. B (incorrect): Wrong: labelling the patient uncooperative is an unfair judgement caused by a language barrier. C (incorrect): Wrong: volume and speed do not solve a language gap."
+  },
+  {
+   "id": "FON1-U04-Q017",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A student nurse notices that a middle-aged patient avoids eye contact while she speaks to him. Which interpretation is the most appropriate?",
+   "option_a": "It may reflect a cultural norm of respect, so she should observe other cues before judging.",
+   "option_b": "It means the patient is hiding information from the team.",
+   "option_c": "It shows the patient dislikes the student.",
+   "option_d": "It confirms that the patient has a hearing deficit.",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: in some cultures lowered eyes show respect, so the nurse avoids assumptions and checks with other cues.",
+    "B": "Wrong: avoiding eye contact does not prove concealment.",
+    "C": "Wrong: this is an unsupported personal judgement.",
+    "D": "Wrong: eye contact is unrelated to hearing; assessment is needed before concluding anything."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "analysis",
+   "objective": "Interpret eye contact in cultural context.",
+   "official_unit_sequence": 4,
+   "topic": "Factors that facilitate or interfere with communication",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: in some cultures lowered eyes show respect, so the nurse avoids assumptions and checks with other cues. B (incorrect): Wrong: avoiding eye contact does not prove concealment. C (incorrect): Wrong: this is an unsupported personal judgement. D (incorrect): Wrong: eye contact is unrelated to hearing; assessment is needed before concluding anything."
+  },
+  {
+   "id": "FON1-U04-Q018",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Active listening by the nurse includes:",
+   "option_a": "planning a reply while the patient is still speaking",
+   "option_b": "giving full attention with eye contact and acknowledging nods",
+   "option_c": "interrupting to correct any mistakes in the patient's account",
+   "option_d": "looking at the chart to save time during the talk",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Wrong: preparing a reply divides attention and causes missed information.",
+    "B": "Correct: attentive posture, eye contact and nods show interest and help the patient continue.",
+    "C": "Wrong: interrupting blocks expression and may stop the patient sharing.",
+    "D": "Wrong: looking away signals disinterest and misses non-verbal cues."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Define active listening.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: attentive posture, eye contact and nods show interest and help the patient continue. A (incorrect): Wrong: preparing a reply divides attention and causes missed information. C (incorrect): Wrong: interrupting blocks expression and may stop the patient sharing. D (incorrect): Wrong: looking away signals disinterest and misses non-verbal cues."
+  },
+  {
+   "id": "FON1-U04-Q019",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient says, 'I am very scared about my operation tomorrow.' Which response is the most therapeutic?",
+   "option_a": "'There is truly nothing for you to be afraid of.'",
+   "option_b": "'Why are you so scared about it?'",
+   "option_c": "'You are feeling frightened about tomorrow; tell me more about your worries.'",
+   "option_d": "'Other patients here have done well with it.'",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: this dismisses the feeling and gives false reassurance.",
+    "B": "Wrong: 'why' questions can feel like a challenge and may make the patient defensive.",
+    "C": "Correct: acknowledging the feeling and inviting more encourages expression of concerns.",
+    "D": "Wrong: comparing with other patients minimises this patient's own concern."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Choose a therapeutic response to fear.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: acknowledging the feeling and inviting more encourages expression of concerns. A (incorrect): Wrong: this dismisses the feeling and gives false reassurance. B (incorrect): Wrong: 'why' questions can feel like a challenge and may make the patient defensive. D (incorrect): Wrong: comparing with other patients minimises this patient's own concern."
+  },
+  {
+   "id": "FON1-U04-Q020",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient says, 'It is that thing again, you know, in my side.' The nurse replies, 'I am not sure I understand. Can you describe what you mean?' This technique is called:",
+   "option_a": "offering reassurance",
+   "option_b": "reflecting",
+   "option_c": "using silence",
+   "option_d": "seeking clarification",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: no reassurance was offered.",
+    "B": "Wrong: reflecting repeats the patient's feelings or words; here the nurse asks for meaning.",
+    "C": "Wrong: silence is a pause, not a question.",
+    "D": "Correct: seeking clarification confirms meaning when the patient's message is vague."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Use clarification.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: seeking clarification confirms meaning when the patient's message is vague. A (incorrect): Wrong: no reassurance was offered. B (incorrect): Wrong: reflecting repeats the patient's feelings or words; here the nurse asks for meaning. C (incorrect): Wrong: silence is a pause, not a question."
+  },
+  {
+   "id": "FON1-U04-Q021",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient becomes tearful and stops speaking after hearing her diagnosis. What is the best response from the nurse?",
+   "option_a": "Stay quietly with her and allow time before inviting her to speak.",
+   "option_b": "Change the subject to lift her mood quickly.",
+   "option_c": "Fill the quiet with reassurances about recovery.",
+   "option_d": "Ask a series of quick questions to restart the talk.",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: therapeutic silence conveys acceptance and lets the patient gather thoughts and emotions.",
+    "B": "Wrong: changing the subject avoids the patient's feelings.",
+    "C": "Wrong: constant reassurance interrupts reflection and may be false.",
+    "D": "Wrong: rapid questions pressure a patient who is not ready to talk."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Use therapeutic silence.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: therapeutic silence conveys acceptance and lets the patient gather thoughts and emotions. B (incorrect): Wrong: changing the subject avoids the patient's feelings. C (incorrect): Wrong: constant reassurance interrupts reflection and may be false. D (incorrect): Wrong: rapid questions pressure a patient who is not ready to talk."
+  },
+  {
+   "id": "FON1-U04-Q022",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient complains about delay in discharge. The nurse says, 'You sound upset about the delay.' This is an example of:",
+   "option_a": "giving advice about discharge",
+   "option_b": "probing for more details",
+   "option_c": "reflecting the patient's feelings",
+   "option_d": "changing the subject to something else",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: no advice was given.",
+    "B": "Wrong: probing pushes for details; this response names a feeling.",
+    "C": "Correct: reflection mirrors the emotion expressed and shows understanding.",
+    "D": "Wrong: the nurse stays with the patient's topic."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Identify reflecting of feelings.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: reflection mirrors the emotion expressed and shows understanding. A (incorrect): Wrong: no advice was given. B (incorrect): Wrong: probing pushes for details; this response names a feeling. D (incorrect): Wrong: the nurse stays with the patient's topic."
+  },
+  {
+   "id": "FON1-U04-Q023",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Which nurse response is a non-therapeutic communication technique?",
+   "option_a": "asking an open-ended question",
+   "option_b": "offering to sit with the patient",
+   "option_c": "telling a patient, 'Everything will be fine'",
+   "option_d": "summarising what the patient said",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: open-ended questions are therapeutic.",
+    "B": "Wrong: offering presence is therapeutic.",
+    "C": "Correct: false reassurance dismisses feelings and promises an outcome the nurse cannot guarantee.",
+    "D": "Wrong: summarising confirms understanding and is therapeutic."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "Recognise false reassurance.",
+   "official_unit_sequence": 4,
+   "topic": "Non-therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: false reassurance dismisses feelings and promises an outcome the nurse cannot guarantee. A (incorrect): Wrong: open-ended questions are therapeutic. B (incorrect): Wrong: offering presence is therapeutic. D (incorrect): Wrong: summarising confirms understanding and is therapeutic."
+  },
+  {
+   "id": "FON1-U04-Q024",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient says, 'I think I will refuse the surgery.' The nurse replies, 'Why would you think that?' What is the main problem with this response?",
+   "option_a": "It reflects the patient's feelings too strongly.",
+   "option_b": "It gives the nurse's own opinion.",
+   "option_c": "It changes the subject to an unrelated topic.",
+   "option_d": "It can sound accusing and make the patient defensive.",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: no feeling was reflected.",
+    "B": "Wrong: no opinion was stated.",
+    "C": "Wrong: the topic stays the same.",
+    "D": "Correct: 'why' questions can sound like criticism and may stop the patient from sharing reasons openly; open questions such as 'What concerns you most?' are better."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Analyse a why-question.",
+   "official_unit_sequence": 4,
+   "topic": "Non-therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: 'why' questions can sound like criticism and may stop the patient from sharing reasons openly; open questions such as 'What concerns you most?' are better. A (incorrect): Wrong: no feeling was reflected. B (incorrect): Wrong: no opinion was stated. C (incorrect): Wrong: the topic stays the same."
+  },
+  {
+   "id": "FON1-U04-Q025",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient says, 'I am not sure I want to continue this treatment.' The nurse replies, 'You should do whatever the doctor says.' This response is non-therapeutic because it:",
+   "option_a": "gives advice and takes away the patient's own decision making",
+   "option_b": "explores the patient's feelings in a helpful way",
+   "option_c": "clarifies what the patient means",
+   "option_d": "helps the patient focus on one issue",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: giving advice takes away the patient's decision making and blocks discussion of the concern; the nurse should explore the worry and refer it to the team.",
+    "B": "Wrong: no exploration occurred.",
+    "C": "Wrong: no clarifying question was asked.",
+    "D": "Wrong: the response does not help the patient focus; it closes the topic."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "objective": "Identify giving advice.",
+   "official_unit_sequence": 4,
+   "topic": "Non-therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: giving advice takes away the patient's decision making and blocks discussion of the concern; the nurse should explore the worry and refer it to the team. B (incorrect): Wrong: no exploration occurred. C (incorrect): Wrong: no clarifying question was asked. D (incorrect): Wrong: the response does not help the patient focus; it closes the topic."
+  },
+  {
+   "id": "FON1-U04-Q026",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A patient complains, 'The night nurses here are lazy.' The nurse answers, 'They work very hard, so you should not say that.' What technique is this?",
+   "option_a": "exploring the complaint in depth",
+   "option_b": "defending, which shuts down expression",
+   "option_c": "clarifying what the patient meant",
+   "option_d": "reflecting the patient's feelings",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Wrong: the nurse did not explore the complaint.",
+    "B": "Correct: defending others or the institution makes the patient feel unheard and stops them voicing concerns.",
+    "C": "Wrong: no clarifying question was asked.",
+    "D": "Wrong: no feeling was reflected."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Analyse a defensive response.",
+   "official_unit_sequence": 4,
+   "topic": "Non-therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: defending others or the institution makes the patient feel unheard and stops them voicing concerns. A (incorrect): Wrong: the nurse did not explore the complaint. C (incorrect): Wrong: no clarifying question was asked. D (incorrect): Wrong: no feeling was reflected."
+  },
+  {
+   "id": "FON1-U04-Q027",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "At the start of an assessment, which question is the best open-ended opener?",
+   "option_a": "'Do you have any pain at the moment?'",
+   "option_b": "'Are you taking your medicines regularly?'",
+   "option_c": "'Tell me how you have been feeling lately.'",
+   "option_d": "'Is the pain sharp or dull in nature?'",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: this can be answered with yes or no.",
+    "B": "Wrong: this is a closed question.",
+    "C": "Correct: open-ended questions invite the patient to describe the experience in their own words.",
+    "D": "Wrong: this closed question narrows the answer and leads the patient."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Use open-ended questions.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: open-ended questions invite the patient to describe the experience in their own words. A (incorrect): Wrong: this can be answered with yes or no. B (incorrect): Wrong: this is a closed question. D (incorrect): Wrong: this closed question narrows the answer and leads the patient."
+  },
+  {
+   "id": "FON1-U04-Q028",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "The main purpose of therapeutic communication is to:",
+   "option_a": "pass time pleasantly with patients",
+   "option_b": "collect information for the doctor only",
+   "option_c": "persuade patients to accept treatment",
+   "option_d": "build trust and help patients express needs and cope",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: it is purposeful, not social chat.",
+    "B": "Wrong: it serves the patient's needs, not only the physician.",
+    "C": "Wrong: persuasion undermines patient autonomy.",
+    "D": "Correct: therapeutic communication is goal-directed and helps the patient express needs, feel supported and cope."
+   },
+   "difficulty": "Easy",
+   "cognitive_level": "recall",
+   "objective": "State the purpose of therapeutic communication.",
+   "official_unit_sequence": 4,
+   "topic": "Therapeutic communication techniques and responses",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: therapeutic communication is goal-directed and helps the patient express needs, feel supported and cope. A (incorrect): Wrong: it is purposeful, not social chat. B (incorrect): Wrong: it serves the patient's needs, not only the physician. C (incorrect): Wrong: persuasion undermines patient autonomy."
+  },
+  {
+   "id": "FON1-U04-Q029",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Which description fits sound nursing documentation?",
+   "option_a": "factual, accurate, objective and recorded promptly after care",
+   "option_b": "interpretive and based on the nurse's impressions",
+   "option_c": "completed in bulk at the end of the week",
+   "option_d": "written in pencil so entries can be corrected easily",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: records should be factual, accurate, timely and objective so they can be relied on as an account of care.",
+    "B": "Wrong: opinions and impressions are not objective facts.",
+    "C": "Wrong: delayed bulk entries reduce accuracy.",
+    "D": "Wrong: pencil entries can be altered and are not acceptable for records."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "recall",
+   "objective": "List qualities of good documentation.",
+   "official_unit_sequence": 4,
+   "topic": "Legal aspects of documentation",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: records should be factual, accurate, timely and objective so they can be relied on as an account of care. B (incorrect): Wrong: opinions and impressions are not objective facts. C (incorrect): Wrong: delayed bulk entries reduce accuracy. D (incorrect): Wrong: pencil entries can be altered and are not acceptable for records."
+  },
+  {
+   "id": "FON1-U04-Q030",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse realises she wrote a wrong value in the chart. What is the most appropriate way to correct it?",
+   "option_a": "Cover it with correction fluid and then write over it neatly.",
+   "option_b": "Draw a single line through it, mark it as an error, then sign, date and rewrite.",
+   "option_c": "Tear out the page and rewrite the whole note again.",
+   "option_d": "Erase it and write the correct value neatly in its place.",
+   "correct_option": "B",
+   "option_explanations": {
+    "A": "Wrong: correction fluid hides the original entry.",
+    "B": "Correct: a single line keeps the original legible, and the signed, dated correction keeps the record honest and traceable under institutional policy.",
+    "C": "Wrong: destroying pages removes legal evidence.",
+    "D": "Wrong: erasing hides the original and can look like tampering."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Correct a charting error correctly.",
+   "official_unit_sequence": 4,
+   "topic": "Legal aspects of documentation",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "B (correct): Correct: a single line keeps the original legible, and the signed, dated correction keeps the record honest and traceable under institutional policy. A (incorrect): Wrong: correction fluid hides the original entry. C (incorrect): Wrong: destroying pages removes legal evidence. D (incorrect): Wrong: erasing hides the original and can look like tampering."
+  },
+  {
+   "id": "FON1-U04-Q031",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "Which entry is the best example of objective documentation?",
+   "option_a": "'Patient seemed to be in a bad mood and was difficult with staff this morning.'",
+   "option_b": "'Patient was very uncooperative and rude during morning care today.'",
+   "option_c": "'Patient refused morning bath, saying he was too tired. Charge nurse informed at 09:10.'",
+   "option_d": "'Patient appears to have slept well and looks much better today.'",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: 'bad mood' and 'difficult' are subjective judgements.",
+    "B": "Wrong: 'uncooperative' and 'rude' are labels, not observed facts.",
+    "C": "Correct: it records what the patient said and did, the action taken and the time.",
+    "D": "Wrong: 'appears' and 'looks better' are impressions without measurable detail."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Distinguish objective from subjective entries.",
+   "official_unit_sequence": 4,
+   "topic": "Legal aspects of documentation",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: it records what the patient said and did, the action taken and the time. A (incorrect): Wrong: 'bad mood' and 'difficult' are subjective judgements. B (incorrect): Wrong: 'uncooperative' and 'rude' are labels, not observed facts. D (incorrect): Wrong: 'appears' and 'looks better' are impressions without measurable detail."
+  },
+  {
+   "id": "FON1-U04-Q032",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A person who says he is a patient's neighbour asks the nurse in the corridor about the patient's diagnosis. What is the best response?",
+   "option_a": "Share brief information with him because he is clearly concerned.",
+   "option_b": "Give details if he appears to be a very close friend of the patient.",
+   "option_c": "Check the chart quickly and then tell him the diagnosis plainly.",
+   "option_d": "Politely explain that information is confidential and refer him to the patient or team.",
+   "correct_option": "D",
+   "option_explanations": {
+    "A": "Wrong: concern does not give permission to share.",
+    "B": "Wrong: closeness does not replace the patient's consent.",
+    "C": "Wrong: reading the chart to answer is also a breach.",
+    "D": "Correct: patient information is confidential; the nurse can direct the person to the patient or the authorised team."
+   },
+   "difficulty": "Medium",
+   "cognitive_level": "application",
+   "objective": "Protect confidentiality.",
+   "official_unit_sequence": 4,
+   "topic": "Legal aspects of documentation",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "D (correct): Correct: patient information is confidential; the nurse can direct the person to the patient or the authorised team. A (incorrect): Wrong: concern does not give permission to share. B (incorrect): Wrong: closeness does not replace the patient's consent. C (incorrect): Wrong: reading the chart to answer is also a breach."
+  },
+  {
+   "id": "FON1-U04-Q033",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "At the end of shift a nurse finds she did not record a dressing change done at 10:00. What is the best action?",
+   "option_a": "Add a late entry with the current date and time, stating it refers to 10:00.",
+   "option_b": "Insert the note in the 10:00 space as if written then.",
+   "option_c": "Ask the next shift nurse to record it.",
+   "option_d": "Leave it unrecorded because the shift has ended.",
+   "correct_option": "A",
+   "option_explanations": {
+    "A": "Correct: a late entry is clearly labelled with the actual date and time of writing and the time of the care, keeping the record honest.",
+    "B": "Wrong: backdating is falsification.",
+    "C": "Wrong: only the nurse who gave care should record it.",
+    "D": "Wrong: unrecorded care cannot be shown to have been done."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "application",
+   "objective": "Handle a missed entry.",
+   "official_unit_sequence": 4,
+   "topic": "Legal aspects of documentation",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "A (correct): Correct: a late entry is clearly labelled with the actual date and time of writing and the time of the care, keeping the record honest. B (incorrect): Wrong: backdating is falsification. C (incorrect): Wrong: only the nurse who gave care should record it. D (incorrect): Wrong: unrecorded care cannot be shown to have been done."
+  },
+  {
+   "id": "FON1-U04-Q034",
+   "outcome_ids": [
+    "O04"
+   ],
+   "stem": "A nurse is tempted to leave out a missed observation because it might reflect poorly on her. Which reasoning is the most appropriate?",
+   "option_a": "Omit it, because records should only show completed care.",
+   "option_b": "Add the observation later without any note so it looks timely.",
+   "option_c": "Record accurately and completely, since the record is evidence of care and must be truthful.",
+   "option_d": "Report it verbally only, which is enough.",
+   "correct_option": "C",
+   "option_explanations": {
+    "A": "Wrong: omission makes the record incomplete and misleading.",
+    "B": "Wrong: hidden later additions are a form of falsification.",
+    "C": "Correct: honest, complete documentation protects patients and the nurse and is a professional responsibility.",
+    "D": "Wrong: verbal reports are not a substitute for a written record."
+   },
+   "difficulty": "Hard",
+   "cognitive_level": "analysis",
+   "objective": "Analyse the duty of honest documentation.",
+   "official_unit_sequence": 4,
+   "topic": "Legal aspects of documentation",
+   "review_flags": [],
+   "provenance": "original_practice",
+   "source_ids": [
+    "S3",
+    "T1"
+   ],
+   "explanation": "C (correct): Correct: honest, complete documentation protects patients and the nurse and is a professional responsibility. A (incorrect): Wrong: omission makes the record incomplete and misleading. B (incorrect): Wrong: hidden later additions are a form of falsification. D (incorrect): Wrong: verbal reports are not a substitute for a written record."
+  }
+ ],
+ "sources": [],
+ "quality_checks": {
+  "advisor_reviewed": true,
+  "educator_approved": false
+ },
+ "unresolved_items": [
+  "educator_review_required"
+ ],
+ "publication_status": "review_required"
+}

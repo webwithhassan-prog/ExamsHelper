@@ -2,13 +2,98 @@
 
 Usage: python validate_study_pack.py MANIFEST LESSON [LESSON ...]
 Structural validity does not establish factual accuracy or publication approval.
+
+A manifest with "bank_profile": "bsn-mcq-bank-v1" also gets the BSN MCQ-bank
+checks (see bsn_bank_checks): official-unit and live-lesson mapping against the
+course's unit catalog (docs/bsn-mcq-bank/inventory.json by default), a separate
+explanation for every option, difficulty and cognitive-level labels, per-unit
+count targets and a minimum share of application/analysis items.
 """
 import json
+import re
 import sys
+from collections import Counter
 from pathlib import Path
 
+BSN_PROFILE = 'bsn-mcq-bank-v1'
+BSN_DIFFICULTIES = ('Easy', 'Medium', 'Hard')
+COGNITIVE_LEVELS = ('recall', 'application', 'analysis')
+HIGHER_ORDER = ('application', 'analysis')
+DEFAULT_INVENTORY = Path(__file__).resolve().parents[1] / 'docs' / 'bsn-mcq-bank' / 'inventory.json'
+BANNED_OPTIONS = re.compile(r'\b(all|none|both)\s+of\s+the\s+(above|following)\b', re.I)
 
-def validate(manifest, lessons):
+
+def normalize_stem(text):
+    """Case-, whitespace- and punctuation-insensitive stem fingerprint."""
+    return ' '.join(re.sub(r'[^0-9a-z]+', ' ', str(text).casefold()).split())
+
+
+def load_unit_catalog(path=DEFAULT_INVENTORY):
+    """course_code -> {'official_units': {seq: title}, 'live_units': {id: {...}}} from the inventory."""
+    inventory = json.loads(Path(path).read_text(encoding='utf-8'))
+    return {c['course_code']: {
+        'subject_id': c['subject_id'],
+        'official_units': {u['sequence']: u['title'] for u in c['official_units']},
+        'live_units': {l['unit_id']: {'title': l['title'], 'publication_status': l['publication_status']}
+                       for l in c['app_lessons']}} for c in inventory['courses']}
+
+
+def bsn_bank_checks(manifest, lessons, catalog, require):
+    """Extra checks for the BSN MCQ bank; returns a per-unit report."""
+    targets = manifest.get('bank_targets') or {}
+    lo, hi = targets.get('min_per_unit', 30), targets.get('max_per_unit', 50)
+    share = targets.get('min_higher_order_share', 0.4)
+    require(manifest.get('curriculum_id') == 'UHS_BSN_COMPASS_2025', 'BSN bank: curriculum must be UHS_BSN_COMPASS_2025')
+    course = (catalog or {}).get(manifest.get('course_code'))
+    require(course is not None, f"BSN bank: course {manifest.get('course_code')} not in unit catalog")
+    course = course or {'official_units': {}, 'live_units': {}}
+    seen_official, units, all_levels = set(), [], Counter()
+    for lesson in lessons:
+        lid = lesson.get('lesson_id')
+        official = lesson.get('official_unit') or {}
+        seq = official.get('sequence')
+        require(seq in course['official_units'], f'{lid}: official unit {seq} is not a unit of this course')
+        require(course['official_units'].get(seq) == official.get('title'), f'{lid}: official unit title does not match catalog')
+        require(seq not in seen_official, f'{lid}: official unit {seq} mapped twice')
+        seen_official.add(seq)
+        live = lesson.get('live_unit_id')
+        if live is None:
+            require('missing_live_lesson' in lesson.get('unresolved_items', []), f'{lid}: no live lesson and no missing_live_lesson flag')
+        else:
+            row = course['live_units'].get(live)
+            require(row is not None, f'{lid}: live unit {live} does not belong to this course')
+            require(bool(row) and row['publication_status'] == 'published', f'{lid}: live unit {live} is not published')
+            require(lesson.get('live_unit_fit') in ('full', 'partial'), f'{lid}: live_unit_fit must be full or partial')
+        mcqs = lesson.get('mcqs', [])
+        require(lo <= len(mcqs) <= hi, f'{lid}: {len(mcqs)} MCQs, target is {lo}-{hi} per unit')
+        levels, keys, diffs = Counter(), Counter(), Counter()
+        for q in mcqs:
+            qid = q.get('id')
+            require(q.get('difficulty') in BSN_DIFFICULTIES, f'{qid}: difficulty must be Easy, Medium or Hard')
+            require(q.get('cognitive_level') in COGNITIVE_LEVELS, f'{qid}: cognitive_level must be recall, application or analysis')
+            ex = q.get('option_explanations') or {}
+            require(isinstance(ex, dict) and all(isinstance(ex.get(k), str) and ex[k].strip() for k in 'ABCD'),
+                    f'{qid}: needs a separate explanation for each option A-D')
+            require(not any(BANNED_OPTIONS.search(str(q.get('option_' + k, ''))) for k in 'abcd'),
+                    f'{qid}: all/none/both-of-the-above options are not allowed')
+            levels[q.get('cognitive_level')] += 1
+            keys[q.get('correct_option')] += 1
+            diffs[q.get('difficulty')] += 1
+        higher = sum(levels[x] for x in HIGHER_ORDER)
+        require(not mcqs or higher / len(mcqs) >= share, f'{lid}: application/analysis share {higher}/{len(mcqs)} below {share:.0%}')
+        all_levels.update(levels)
+        units.append(dict(lesson_id=lid, official_unit=seq, live_unit_id=live, mcqs=len(mcqs),
+                          cognitive_levels=dict(levels), difficulty=dict(diffs), answer_keys=dict(keys)))
+    total = sum(all_levels.values())
+    higher = sum(all_levels[x] for x in HIGHER_ORDER)
+    require(not total or higher / total >= share, f'course application/analysis share {higher}/{total} below {share:.0%}')
+    return dict(profile=BSN_PROFILE, targets=dict(min_per_unit=lo, max_per_unit=hi, min_higher_order_share=share),
+                units=units, cognitive_levels=dict(all_levels),
+                official_units_covered=sorted(seen_official),
+                official_units_missing=sorted(set(course['official_units']) - seen_official))
+
+
+def validate(manifest, lessons, unit_catalog=None):
     errors = []
     def require(condition, message):
         if not condition:
@@ -51,7 +136,9 @@ def validate(manifest, lessons):
             require(bool(q['source_ids']) and set(q['source_ids']) <= source_ids, f"{q['id']}: unresolved sources")
             options = [str(q.get('option_' + k, '')).strip().casefold() for k in 'abcd']
             require(len(set(options)) == 4, f"{q['id']}: duplicate options")
-            stem = str(q.get('stem', '')).strip().casefold()
+            # The loose fingerprint drops symbols and non-Latin text, so only the English BSN bank uses it.
+            stem = (normalize_stem(q.get('stem', '')) if manifest.get('bank_profile') == BSN_PROFILE
+                    else str(q.get('stem', '')).strip().casefold())
             require(stem not in stems, f"{q['id']}: duplicate question stem")
             stems.add(stem)
             require(q.get('difficulty') in ('Easy', 'Medium', 'Moderate', 'Hard', 'Difficult'), f"{q['id']}: invalid difficulty")
@@ -71,7 +158,14 @@ def validate(manifest, lessons):
     for aid, item in delivered.items():
         for oid in item['outcome_ids']:
             require(oid in outcomes and aid in outcomes[oid]['assessment_ids'], f'{aid}: missing reverse mapping for {oid}')
-    return {
+    bank = None
+    if manifest.get('bank_profile') == BSN_PROFILE:
+        if unit_catalog is None and DEFAULT_INVENTORY.exists():
+            unit_catalog = load_unit_catalog()
+        bank = bsn_bank_checks(manifest, lessons, unit_catalog, require)
+    elif manifest.get('bank_profile') is not None:
+        errors.append(f"Unknown bank_profile {manifest.get('bank_profile')}")
+    result = {
         'structurally_valid': not errors,
         'publication_approved': False,
         'errors': errors,
@@ -81,6 +175,9 @@ def validate(manifest, lessons):
         'exercises': sum(len(x['exercises']) for x in lessons),
         'flashcards': sum(len(x['flashcards']) for x in lessons),
     }
+    if bank is not None:
+        result['bank_report'] = bank
+    return result
 
 
 if __name__ == '__main__':

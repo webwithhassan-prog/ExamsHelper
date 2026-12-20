@@ -7,6 +7,9 @@ import json
 from validate_study_pack import validate
 from app.models import Subject, StudyUnit, MCQQuestion, OutcomeManifest, User
 
+# Optional BSN MCQ-bank metadata preserved in the draft row's quality_note.
+BANK_FIELDS = ('cognitive_level', 'option_explanations', 'objective', 'official_unit_sequence', 'review_flags')
+
 def import_draft_pack(db, subject_id, administrator_id, bundle):
     m, lessons = bundle['manifest'], bundle['lessons']
     report = validate(m, lessons)
@@ -33,7 +36,8 @@ def import_draft_pack(db, subject_id, administrator_id, bundle):
                 cheat_sheet_markdown=l['cheat_sheet_markdown'], viva_flashcards_json=json.dumps(l['flashcards'],ensure_ascii=False),
                 publication_status='review_required', exam_frequency_tag='Original study material — review pending',
                 is_high_yield=False,is_free_preview=False,source_url=sources['S3']['url'],
-                quality_note=json.dumps({'exchange_lesson_id':l['lesson_id'],'exercises':l['exercises'],'sources':l['sources'],'unresolved_items':l['unresolved_items']},ensure_ascii=False))
+                quality_note=json.dumps({'exchange_lesson_id':l['lesson_id'],'exercises':l['exercises'],'sources':l['sources'],'unresolved_items':l['unresolved_items'],
+                    **{k:l[k] for k in ('official_unit','live_unit_id','live_unit_fit') if k in l}},ensure_ascii=False))
             db.add(unit);db.flush();units[l['lesson_id']]=unit.id
             for q in l['mcqs']:
                 row=MCQQuestion(subject_id=subject_id,unit_id=unit.id,
@@ -41,7 +45,8 @@ def import_draft_pack(db, subject_id, administrator_id, bundle):
                     difficulty={'Moderate':'Medium','Difficult':'Hard'}.get(q['difficulty'],q['difficulty']),
                     publication_status='review_required',is_high_yield=False,past_paper_ref='Original practice — not a past paper',
                     source_url=sources[q['source_ids'][0]]['url'],
-                    quality_note=json.dumps({'exchange_id':q['id'],'outcome_ids':q['outcome_ids'],'source_ids':q['source_ids']}))
+                    quality_note=json.dumps({'exchange_id':q['id'],'outcome_ids':q['outcome_ids'],'source_ids':q['source_ids'],
+                        **{k:q[k] for k in BANK_FIELDS if k in q}},ensure_ascii=False))
                 db.add(row);db.flush();questions[q['id']]=row.id
         payload={'scope':'complete','sources':m['sources'],'exchange_manifest':m,'outcomes':[
             {**o,'unit_ids':[units[lid] for lid in o['lesson_ids']],

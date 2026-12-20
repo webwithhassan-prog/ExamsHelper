@@ -1,0 +1,947 @@
+{
+  "format": "bsn-unit-draft-v1",
+  "course_code": "LOCAL-UHS-007",
+  "official_unit": {
+    "sequence": 9,
+    "title": "Oxygenation: Respiratory Function & Cardiovascular"
+  },
+  "references": [
+    {
+      "id": "S3",
+      "title": "UHS Nursing Curriculum 2025 (COMPASS) — Fundamental of Nursing I",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "locator": "PDF pp. 72–74"
+    },
+    {
+      "id": "T1",
+      "title": "Kozier & Erb's Fundamentals of Nursing, 11th ed. (Berman, Snyder & Frandsen, 2020)",
+      "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf",
+      "locator": "Recommended reading, PDF p. 74 (textbook not opened by the drafter)"
+    },
+    {
+      "id": "W3",
+      "title": "CDC Standard precautions",
+      "url": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+      "locator": "Standard precautions overview"
+    },
+    {
+      "id": "W5",
+      "title": "OpenStax Anatomy & Physiology 2e",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-introduction",
+      "locator": "Respiratory and cardiovascular system chapters"
+    }
+  ],
+  "items": [
+    {
+      "id": "FON1-U09-Q001",
+      "topic": "Factors interfering with oxygenation",
+      "objective": "Identify a factor that lowers the oxygen-carrying capacity of blood",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which factor reduces the oxygen-carrying capacity of a client's blood?",
+      "options": {
+        "A": "A high intake of dietary fibre over several months",
+        "B": "A low haemoglobin level caused by iron deficiency",
+        "C": "Regular moderate walking every morning",
+        "D": "A slightly raised room temperature on the ward"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Fibre affects digestion and does not change how much oxygen the blood can carry.",
+        "B": "Correct. Haemoglobin carries most of the oxygen in blood, so a low level means less oxygen is delivered even when the lungs work normally.",
+        "C": "Moderate exercise tends to improve oxygen use and does not lower blood oxygen-carrying capacity.",
+        "D": "A warm room may cause discomfort but does not reduce haemoglobin or the blood's ability to carry oxygen."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q002",
+      "topic": "Factors interfering with oxygenation",
+      "objective": "Link a post-operative scenario to the factor limiting ventilation",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Mr Tariq, 58, is on day one after upper abdominal surgery. He takes only shallow breaths and says deep breaths hurt his incision. Which factor interfering with oxygenation is most directly operating?",
+      "options": {
+        "A": "Reduced oxygen-carrying capacity because of a low haemoglobin level",
+        "B": "Narrowing of the airway by an inhaled foreign object",
+        "C": "Reduced blood pumping caused by a weak heart muscle",
+        "D": "Reduced chest expansion because pain limits deep breathing"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Nothing in the scenario points to anaemia; the problem described is the way he is breathing.",
+        "B": "There is no sign of an obstruction such as choking or noisy airflow; he can breathe, but shallowly.",
+        "C": "No data suggest a cardiac problem; the clue is that breathing hurts the incision.",
+        "D": "Correct. Incisional pain makes clients splint the chest and breathe shallowly, so ventilation falls and secretions may collect."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q003",
+      "topic": "Factors interfering with oxygenation",
+      "objective": "Recall how smoking interferes with airway defences",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which effect of long-term cigarette smoking interferes with oxygenation?",
+      "options": {
+        "A": "Damage to airway cilia, which weakens mucus clearance",
+        "B": "Widening of the bronchi, which lowers airflow resistance",
+        "C": "Thinner mucus, which makes secretions easier to clear",
+        "D": "A stronger cough reflex, which protects the airway"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Smoke damages the cilia that sweep mucus upward, so secretions stay in the airway and gas exchange suffers over time.",
+        "B": "Chronic smoking tends to inflame and narrow airways, not widen them.",
+        "C": "Smoking increases thick mucus; thin, easily cleared mucus is the opposite of the real effect.",
+        "D": "The cough reflex becomes less effective in chronic smokers, not stronger."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q004",
+      "topic": "Factors interfering with oxygenation",
+      "objective": "Separate ventilation problems from oxygen transport problems",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A nurse explains why a client with muscle weakness after a nerve disorder and a client with severe anaemia both have poor oxygenation. Which statement correctly separates the two problems?",
+      "options": {
+        "A": "Muscle weakness limits oxygen carriage, while anaemia limits chest movement",
+        "B": "Both problems arise because the lungs contain too little air",
+        "C": "Muscle weakness limits ventilation, while anaemia limits oxygen carriage",
+        "D": "Muscle weakness limits blood pumping, while anaemia limits airway width"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "This reverses the two mechanisms: weak muscles affect movement of air, and anaemia affects the blood.",
+        "B": "In anaemia the lungs may be filled normally; the shortfall is in the blood's carrying capacity.",
+        "C": "Correct. Weak breathing muscles reduce ventilation (air moving in and out), whereas low haemoglobin reduces how much oxygen the blood can transport.",
+        "D": "Muscle weakness does not mainly affect the heart's pumping here, and anaemia does not narrow the airway."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q005",
+      "topic": "Manifestations of altered respiratory and cardiovascular function",
+      "objective": "Recognise an early sign of reduced oxygen to the brain",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which finding is an early sign that the brain is receiving too little oxygen?",
+      "options": {
+        "A": "Deep, slow sleep that is easy to wake from",
+        "B": "New restlessness and anxiety without another obvious cause",
+        "C": "Warm, flushed skin with a calm manner",
+        "D": "Slow, clear speech with good concentration"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Easily rousable sleep is normal and does not suggest hypoxia.",
+        "B": "Correct. The brain is sensitive to low oxygen, and new restlessness or anxiety is often one of the first signs; it should be reported.",
+        "C": "Flushed skin with calmness does not suggest hypoxia.",
+        "D": "Clear speech and good concentration are reassuring findings, not warning signs."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q006",
+      "topic": "Manifestations of altered respiratory and cardiovascular function",
+      "objective": "Interpret signs of reduced peripheral circulation",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A client's feet and lower legs feel cool and look pale, and the pulse at the foot is hard to feel. What does this most likely indicate?",
+      "options": {
+        "A": "Reduced blood flow to the limb, to be reported promptly",
+        "B": "Normal circulation in a cool room, needing no report",
+        "C": "Raised blood flow from fever, which settles by itself",
+        "D": "Fluid collecting in the tissues, treated by elevation alone"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Cool, pale skin with a weak pulse suggests poor arterial perfusion, so a student reports it to the nurse in charge rather than waiting.",
+        "B": "Dismissing it as the room temperature risks missing a circulation problem; the combination with a weak pulse needs reporting.",
+        "C": "Fever and increased blood flow would give warm, flushed skin, not cool pale skin.",
+        "D": "Fluid collection produces swelling, not pallor and a weak pulse; leg elevation could also be unsuitable if arterial supply is poor."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q007",
+      "topic": "Manifestations of altered respiratory and cardiovascular function",
+      "objective": "Describe cyanosis",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which description matches cyanosis?",
+      "options": {
+        "A": "Yellow colour of the skin and eyes from raised bilirubin",
+        "B": "Redness of the face from widened skin blood vessels",
+        "C": "Pale skin caused by reduced blood flow to the surface",
+        "D": "Bluish colour of the lips or nails from poorly oxygenated blood"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "This describes jaundice, which relates to bilirubin and the liver.",
+        "B": "Facial redness reflects vasodilation or flushing, not oxygen status.",
+        "C": "Pallor describes loss of colour and is not the blue tinge of cyanosis.",
+        "D": "Correct. Cyanosis is a bluish discolouration of the lips, nail beds or skin from poorly oxygenated blood; it is a late sign and should be escalated at once."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q008",
+      "topic": "Manifestations of altered respiratory and cardiovascular function",
+      "objective": "Interpret a cluster of cardiovascular signs and report",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Mrs Shamim, 67, reports swollen ankles, needing extra pillows to breathe comfortably at night, and recent weight gain. Which interpretation is most appropriate for a first-semester student?",
+      "options": {
+        "A": "Tight footwear and a poor diet, with no report needed",
+        "B": "Dehydration, so she should be asked to drink more at once",
+        "C": "Possible fluid build-up linked to reduced heart function, to be reported",
+        "D": "A normal ageing change that needs no further attention"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Footwear does not explain breathlessness when lying flat or weight gain, so the data should not be dismissed.",
+        "B": "Swelling and weight gain suggest too much fluid, not too little; urging more fluids could make it worse.",
+        "C": "Correct. Ankle swelling, breathlessness lying flat and weight gain together suggest fluid retention linked to cardiac function, and the student reports it rather than diagnosing.",
+        "D": "Ageing does not make this cluster normal; calling it normal could delay care."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q009",
+      "topic": "Manifestations of altered respiratory and cardiovascular function",
+      "objective": "Identify the observation pattern showing worsening respiratory function",
+      "difficulty": "Medium",
+      "cognitive_level": "analysis",
+      "stem": "A nurse compares two sets of observations on a client with a chest infection. Which change over the shift most strongly suggests worsening respiratory function?",
+      "options": {
+        "A": "Respiratory rate steady, relaxed shoulders and speaking in full sentences",
+        "B": "Rising respiratory rate with shoulder lifting and speech in short phrases",
+        "C": "Pulse slightly higher after the client walked to the toilet",
+        "D": "A dry cough that is unchanged since admission"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "These findings suggest stable breathing with no extra effort.",
+        "B": "Correct. A rising rate, use of accessory muscles and difficulty finishing sentences together show increasing work of breathing and should be reported.",
+        "C": "A small rise in pulse after activity is expected and explained by the walk.",
+        "D": "An unchanged cough is not a change in the client's condition."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q010",
+      "topic": "Lifespan changes affecting oxygenation",
+      "objective": "Explain an expected respiratory change in late pregnancy",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "A woman in the third trimester of an uncomplicated pregnancy reports mild breathlessness when climbing stairs. Which physiological change helps explain this?",
+      "options": {
+        "A": "Upward pressure from the enlarged uterus and higher oxygen demand",
+        "B": "Permanent loss of lung elasticity caused by pregnancy hormones",
+        "C": "A falling maternal heart rate that lowers oxygen delivery",
+        "D": "Narrowing of the airways by thick mucus plugs from infection"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. The enlarged uterus pushes up on the diaphragm and the body needs more oxygen, so mild exertional breathlessness can be physiological; sudden or severe breathlessness would still be reported.",
+        "B": "Pregnancy does not cause permanent loss of lung elasticity.",
+        "C": "Maternal heart rate normally rises somewhat during pregnancy, not falls.",
+        "D": "The scenario describes no infection or mucus plugging."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q011",
+      "topic": "Lifespan changes affecting oxygenation",
+      "objective": "Recall age-related respiratory changes in older adults",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which age-related change makes older adults less able to cope with respiratory illness?",
+      "options": {
+        "A": "Increased number of alveoli available for gas exchange",
+        "B": "A more flexible chest wall that expands easily",
+        "C": "Reduced lung elasticity and weaker breathing muscles",
+        "D": "A stronger cough that clears secretions quickly"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Ageing reduces, not increases, the alveolar surface available for gas exchange.",
+        "B": "The chest wall becomes stiffer with age, not more flexible.",
+        "C": "Correct. Loss of lung elasticity and weaker respiratory muscles reduce reserve and make it harder to clear secretions during illness.",
+        "D": "The cough usually becomes weaker with age, which makes secretion clearance harder."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q012",
+      "topic": "Lifespan changes affecting oxygenation",
+      "objective": "Apply the fact that infants breathe mainly through the nose",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "A mother brings her 4-month-old to the BHU with a blocked nose from a cold; the baby feeds poorly and breathes with effort. Which fact about infants best explains this?",
+      "options": {
+        "A": "Infant airways are wider than adult airways, so mucus drains easily away",
+        "B": "Infants breathe mainly through the mouth, so a blocked nose matters little",
+        "C": "Infant lungs are fully mature, so a cold rarely affects breathing",
+        "D": "Infants breathe mainly through the nose, so blockage affects breathing quickly"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Infant airways are narrower, so small amounts of mucus matter more.",
+        "B": "Young infants rely on nasal breathing, so the nose does matter.",
+        "C": "Infant lungs and airways are still developing and are easily affected by respiratory infection.",
+        "D": "Correct. Young infants are largely nose breathers, so a blocked nose can quickly make breathing and feeding difficult, and the nurse reports the infant promptly."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q013",
+      "topic": "Nursing measures to maintain a patent airway",
+      "objective": "Choose a position that eases breathing",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "A conscious client with a breathing difficulty is lying flat. Which position would a nurse usually help the client into to ease breathing?",
+      "options": {
+        "A": "Flat on the back with the bed lowered",
+        "B": "Sitting upright or in high Fowler's position",
+        "C": "Head-down position with the foot end raised",
+        "D": "Lying prone with a pillow under the hips"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Lying flat pushes abdominal contents against the diaphragm and usually makes breathing harder.",
+        "B": "Correct. Sitting upright lets the diaphragm descend and the chest expand more fully, so lung expansion improves.",
+        "C": "A head-down position crowds the diaphragm and worsens breathing effort.",
+        "D": "Lying prone with hips raised restricts chest movement and is not a comfort position for a breathless client."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q014",
+      "topic": "Nursing measures to maintain a patent airway",
+      "objective": "Teach splinting while coughing after surgery",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A client two days after abdominal surgery avoids coughing because it hurts the incision. Which teaching helps most?",
+      "options": {
+        "A": "Hold a folded pillow firmly over the incision while coughing",
+        "B": "Hold back the cough to protect the wound until it heals",
+        "C": "Take short shallow breaths so the incision is not stretched",
+        "D": "Stay flat in bed with the head low to rest the abdomen"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Splinting supports the incision, reduces pain during the cough and lets the client clear secretions; ongoing pain is also reported so it can be managed.",
+        "B": "Suppressing the cough allows secretions to collect and raises the risk of chest infection.",
+        "C": "Shallow breathing leads to poor lung expansion and retained secretions.",
+        "D": "A flat head-low position reduces lung expansion and makes coughing harder."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q015",
+      "topic": "Nursing measures to maintain a patent airway",
+      "objective": "Explain why adequate fluids help airway clearance",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "A client with a chest infection has no fluid restriction. Why does the nurse encourage adequate oral fluids?",
+      "options": {
+        "A": "Fluids shrink the airway lining so the airway opens wider",
+        "B": "Fluids stop the airways from producing any mucus at all",
+        "C": "Fluids keep secretions thin so they are easier to cough up",
+        "D": "Fluids increase the number of air sacs in the lungs"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Fluids do not change the size of the airway lining.",
+        "B": "Airways keep producing mucus; fluids change its thickness, not production.",
+        "C": "Correct. Good hydration keeps mucus thin and less sticky, so the cough can move it out; fluid intake still follows any restriction in the plan.",
+        "D": "Fluid intake cannot change the number of alveoli."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q016",
+      "topic": "Nursing measures to maintain a patent airway",
+      "objective": "Teach a correct deep-breathing technique",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A nurse teaches a client the deep-breathing technique used after surgery. Which instruction is correct?",
+      "options": {
+        "A": "Take quick, shallow breaths through the mouth several times in a row",
+        "B": "Breathe in sharply, then blow out as hard as possible",
+        "C": "Breathe in deeply and hold the breath until it hurts",
+        "D": "Breathe in slowly and deeply, hold briefly, then breathe out slowly"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Quick shallow breaths do not expand the lower lung areas and may cause dizziness.",
+        "B": "Sharp, forceful breathing tires the client and does not give the slow, full expansion needed.",
+        "C": "Holding the breath until it hurts is unsafe and unnecessary; only a brief hold is taught.",
+        "D": "Correct. A slow deep breath expands the lungs fully, a brief hold helps open the air sacs, and a slow exhale avoids tiring the client."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q017",
+      "topic": "Nursing measures to maintain a patent airway",
+      "objective": "Respond to a possible airway threat in a semi-conscious client",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A semi-conscious client after a stroke lies on his back, drooling, with a weak cough and gurgling breath sounds. A student nurse is alone with him for a moment. Which response is most appropriate?",
+      "options": {
+        "A": "Give small sips of water to clear the throat, then tell the nurse after",
+        "B": "Stay with him, call the nurse in charge, and if trained turn him on his side",
+        "C": "Lower the bed flat so he rests easily and wait for the nurse's round",
+        "D": "Go and find the suction machine and use it on your own at once"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Oral fluids in a semi-conscious client with a weak cough risk aspiration and block the airway further.",
+        "B": "Correct. Gurgling and drooling with a weak cough signal that secretions may block the airway; the student stays, calls for help, and uses a side-lying position only within training.",
+        "C": "Lying flat on the back lets secretions pool in the throat and delays help for a possible airway problem.",
+        "D": "Using suction without training or direction is outside student scope and leaves the client unobserved while help is sought."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q018",
+      "topic": "Nursing process and teaching for altered oxygenation",
+      "objective": "Differentiate subjective from objective respiratory data",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which finding is subjective data in a respiratory assessment?",
+      "options": {
+        "A": "Respiratory rate counted as 22 breaths per minute",
+        "B": "Bluish colour noted on the client's nail beds",
+        "C": "Client states he feels short of breath on climbing stairs",
+        "D": "Wet crackling sounds heard over the lower lung areas"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "A counted rate is measured by the nurse, so it is objective.",
+        "B": "A colour change seen by the nurse is observable, so it is objective.",
+        "C": "Correct. Subjective data are what the client reports, such as a feeling of breathlessness.",
+        "D": "Sounds heard on listening are objective findings by the nurse."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q019",
+      "topic": "Nursing process and teaching for altered oxygenation",
+      "objective": "Recognise a well-written expected outcome",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Which expected outcome is written correctly for a client with ineffective airway clearance?",
+      "options": {
+        "A": "The client will cough up secretions and have clearer breath sounds in 24 hours",
+        "B": "The nurse will teach and supervise coughing exercises during every shift change",
+        "C": "The client will feel much better about his breathing very soon",
+        "D": "The client will have improved breathing as the days go on"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. It is client-centred, observable and time-bound, so progress can be checked.",
+        "B": "This describes a nursing action, not what the client will achieve.",
+        "C": "'Feel much better' and 'very soon' are vague and cannot be measured.",
+        "D": "'Improved' with no measure or time frame cannot be evaluated."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q020",
+      "topic": "Nursing process and teaching for altered oxygenation",
+      "objective": "Teach energy conservation for chronic breathlessness",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Mr Gul has chronic breathlessness. A nurse teaches him ways to save energy. Which advice fits?",
+      "options": {
+        "A": "Do all the daily activities in one block to finish early",
+        "B": "Stay in bed all day so that breathlessness does not occur",
+        "C": "Hold the breath while lifting objects to stay strong",
+        "D": "Pace activities with rest breaks and sit down for tasks"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Doing everything at once raises oxygen demand and worsens breathlessness.",
+        "B": "Prolonged bed rest weakens muscles and lowers tolerance over time.",
+        "C": "Holding the breath during effort raises strain and breathlessness.",
+        "D": "Correct. Pacing, rest breaks and sitting for tasks reduce oxygen demand so activity can continue with less breathlessness."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q021",
+      "topic": "Nursing process and teaching for altered oxygenation",
+      "objective": "Evaluate whether a goal was met and revise the plan",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A care plan goal reads: client will walk to the bathroom without stopping because of breathlessness within 48 hours. At 48 hours he reaches the bathroom but stops twice and reports breathlessness. What should the nurse do?",
+      "options": {
+        "A": "Record the goal as met because the client reached the bathroom",
+        "B": "Record the goal as not met and review the plan with the nurse in charge",
+        "C": "Delete the goal from the plan because it was too difficult",
+        "D": "Keep the same plan without reassessing the client"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "The goal included no stopping, so reaching the bathroom alone does not meet it.",
+        "B": "Correct. Evaluation compares findings with the stated criteria; an unmet goal is documented and the plan is reviewed and revised with the senior nurse.",
+        "C": "Removing a goal to hide a gap is not evaluation; goals are revised, not erased.",
+        "D": "Repeating an ineffective plan without reassessment misses the purpose of evaluation."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q022",
+      "topic": "Recognising respiratory and cardiovascular emergencies and escalating",
+      "objective": "First response to a suspected choking client",
+      "difficulty": "Easy",
+      "cognitive_level": "application",
+      "stem": "While feeding a client, a student sees him suddenly grasp his throat, unable to speak or cough. What is the best first response?",
+      "options": {
+        "A": "Fetch a glass of water so he can wash the food down",
+        "B": "Ask him to lie down and rest while you search for the nurse",
+        "C": "Call for help, stay with him, and start the first aid you were trained in",
+        "D": "Leave quickly to read the choking procedure in the book"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Water could worsen a complete obstruction and wastes time.",
+        "B": "Lying down and leaving him alone delays help in an airway emergency.",
+        "C": "Correct. A complete airway obstruction needs immediate help, and the student stays and applies the basic measures learned in training.",
+        "D": "Leaving to read delays action and leaves the client unattended."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q023",
+      "topic": "Recognising respiratory and cardiovascular emergencies and escalating",
+      "objective": "Respond to possible cardiac chest pain",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A client suddenly reports crushing chest pain spreading to the left arm, and he looks pale and sweaty. What is the student's best action?",
+      "options": {
+        "A": "Stay with him, keep him calm, and call the nurse in charge immediately",
+        "B": "Repeat his blood pressure twice and wait to see if the pain settles",
+        "C": "Give him tablets from his own locker that he says he uses at home",
+        "D": "Walk him to the corridor for fresh air and then report to the nurse"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. These signs may indicate a cardiac emergency; the student stays, keeps him calm and escalates immediately without delay.",
+        "B": "Waiting to see if the pain settles delays urgent help.",
+        "C": "Giving medicines is outside student scope and should happen only on an order.",
+        "D": "Walking increases the heart's workload and delays reporting."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q024",
+      "topic": "Recognising respiratory and cardiovascular emergencies and escalating",
+      "objective": "Respond to sudden breathlessness with cyanosis",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A client lying flat becomes suddenly breathless with bluish lips and looks frightened. What should the student do first?",
+      "options": {
+        "A": "Reassure him briefly and go back to the station to get the chart",
+        "B": "Start oxygen from the wall outlet using a rate that seems suitable",
+        "C": "Record the observations first and report at the end of the shift",
+        "D": "Stay, help him sit up, and call for help as per ward protocol"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Leaving to get the chart abandons him during a possible emergency.",
+        "B": "Oxygen is a prescribed therapy; starting it without an order or training is outside student scope.",
+        "C": "Delayed reporting could cost valuable time in an unstable client.",
+        "D": "Correct. Sudden breathlessness with cyanosis is an emergency; the student stays, helps him sit up if able, and calls for help by protocol."
+      },
+      "reference_ids": [
+        "S3",
+        "T1"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q025",
+      "topic": "Recognising respiratory and cardiovascular emergencies and escalating",
+      "objective": "Prioritise which client needs urgent escalation",
+      "difficulty": "Medium",
+      "cognitive_level": "analysis",
+      "stem": "As a student nurse you hear about four clients at handover. Which client most urgently needs you to alert the nurse in charge?",
+      "options": {
+        "A": "A client with a dry cough since admission who is eating and chatting",
+        "B": "A client with mild ankle swelling noticed at the end of the day",
+        "C": "A client who has become pale, sweaty and breathless within ten minutes",
+        "D": "A client who asks for a drink and has a steady, regular pulse"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "A long-standing cough without distress is a stable finding.",
+        "B": "Mild evening ankle swelling alone is less urgent than an acute change.",
+        "C": "Correct. Sudden pallor, sweating and breathlessness suggest an acute cardiorespiratory problem that needs immediate escalation.",
+        "D": "Thirst with a steady pulse shows no sign of acute deterioration."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q026",
+      "topic": "Recognising respiratory and cardiovascular emergencies and escalating",
+      "objective": "Escalate subtle deterioration in an older client",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "An 80-year-old man with a chest infection becomes newly confused, restless and is breathing faster than before. A relative says it is just old age. What is the best response?",
+      "options": {
+        "A": "Agree with the relative, since confusion is a normal ageing change",
+        "B": "Stay nearby and report the change to the nurse in charge promptly",
+        "C": "Record it and recheck the observations at the next scheduled time",
+        "D": "Give him a drink and ask him to rest quietly until he improves"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "New confusion with faster breathing is not normal ageing; it may signal poor oxygen supply and should not be dismissed.",
+        "B": "Correct. Older adults often show new confusion rather than obvious distress, so the student stays and reports promptly.",
+        "C": "Waiting for the next scheduled check could delay help in a changing client.",
+        "D": "A drink and rest do not address a possible deterioration and may delay reporting."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W5"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q027",
+      "topic": "Reducing clients' exposure to infection",
+      "objective": "Identify the most effective measure to limit spread of microorganisms",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which single practice most effectively reduces the spread of microorganisms between clients?",
+      "options": {
+        "A": "Cleaning hands before and after contact with each client",
+        "B": "Wearing the same pair of gloves for several clients in a row",
+        "C": "Wearing a mask during every client contact in every setting",
+        "D": "Wiping the bedside locker once a week with a dry cloth"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. Hand hygiene breaks the commonest route of transmission, which is contaminated hands.",
+        "B": "Reusing gloves between clients spreads organisms on the glove surface.",
+        "C": "A mask is for specific situations and does not replace hand hygiene.",
+        "D": "Infrequent dry wiping does not remove or kill microorganisms."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q028",
+      "topic": "Reducing clients' exposure to infection",
+      "objective": "Apply the chain of infection to a clinical scenario",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "A client with a productive cough is in a six-bed ward. Which action breaks the chain of infection at the portal of exit?",
+      "options": {
+        "A": "Encouraging the client to rest for long periods in bed",
+        "B": "Moving the client's bed closer to the nurses' station",
+        "C": "Offering the other clients extra fluids at mealtimes",
+        "D": "Teaching the client to cover the nose and mouth when coughing"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Rest does not stop organisms leaving the client's respiratory tract.",
+        "B": "Bed location does not stop organisms leaving the client.",
+        "C": "Fluids for others do not prevent release of organisms.",
+        "D": "Correct. Covering the nose and mouth with a tissue or elbow contains droplets at the portal of exit."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q029",
+      "topic": "Reducing clients' exposure to infection",
+      "objective": "Recall the principle of standard precautions",
+      "difficulty": "Medium",
+      "cognitive_level": "recall",
+      "stem": "Which practice reflects standard precautions?",
+      "options": {
+        "A": "Using gloves only with clients who are known to have infection",
+        "B": "Recapping used needles by hand to prevent needle loss",
+        "C": "Treating every client's blood and body fluids as possibly infectious",
+        "D": "Sharing equipment between clients if the clients look healthy"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "Infection is often unrecognised, so precautions cannot depend on a known diagnosis.",
+        "B": "Hand recapping is a common cause of needle-stick injury.",
+        "C": "Correct. Standard precautions treat every client's blood and body fluids as potentially infectious so protection applies to all care.",
+        "D": "Healthy appearance does not make equipment safe; shared items need cleaning between clients."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q030",
+      "topic": "Reducing clients' exposure to infection",
+      "objective": "Protect vulnerable clients from a staff member's illness",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "A student nurse has a runny nose and sore throat on the morning of a posting in a newborn ward. What is the most appropriate action?",
+      "options": {
+        "A": "Wear gloves for all care and attend as usual",
+        "B": "Inform the supervisor and follow ward policy on contact with vulnerable clients",
+        "C": "Attend and wash hands only when leaving the ward at the end",
+        "D": "Skip the posting and tell no one about the reason"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Gloves do not stop respiratory droplets; newborns are highly susceptible to infection.",
+        "B": "Correct. Staff illness is a source of infection for vulnerable clients, so the student informs the supervisor and follows ward policy.",
+        "C": "Hand hygiene is needed throughout care, not just at the end.",
+        "D": "Absence without telling anyone is unprofessional and prevents the ward from making a safe plan."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q031",
+      "topic": "Medical versus surgical asepsis",
+      "objective": "Define medical asepsis",
+      "difficulty": "Easy",
+      "cognitive_level": "recall",
+      "stem": "Which statement defines medical asepsis?",
+      "options": {
+        "A": "Practices that keep an area completely free of all microorganisms",
+        "B": "Practices used only inside the operating theatre during surgery",
+        "C": "The use of sterile gloves for every nursing procedure",
+        "D": "Clean technique that reduces the number and spread of microorganisms"
+      },
+      "correct_option": "D",
+      "option_explanations": {
+        "A": "Complete freedom from all microorganisms describes surgical asepsis (sterile technique).",
+        "B": "Asepsis applies on wards and in the community too, not just in theatre.",
+        "C": "Sterile gloves are for sterile procedures; medical asepsis relies on clean technique, including hand hygiene.",
+        "D": "Correct. Medical asepsis (clean technique) reduces and contains microorganisms but does not make an area sterile."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q032",
+      "topic": "Medical versus surgical asepsis",
+      "objective": "Choose a procedure that needs surgical asepsis",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "Which procedure requires surgical asepsis?",
+      "options": {
+        "A": "Inserting an indwelling urinary catheter into a client",
+        "B": "Giving a complete bed bath to a client in bed",
+        "C": "Helping a client to walk to the toilet on the ward",
+        "D": "Measuring a client's temperature with a clean thermometer"
+      },
+      "correct_option": "A",
+      "option_explanations": {
+        "A": "Correct. A catheter enters a normally sterile body area, so sterile technique is needed to prevent infection.",
+        "B": "A bed bath involves intact skin and uses clean technique.",
+        "C": "Helping a client to walk requires clean practice but not sterile technique.",
+        "D": "Measuring temperature uses clean technique and does not enter a sterile body area."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q033",
+      "topic": "Medical versus surgical asepsis",
+      "objective": "Manage contamination of a sterile glove",
+      "difficulty": "Medium",
+      "cognitive_level": "application",
+      "stem": "During a sterile dressing change, the nurse's sterile gloved hand brushes the unsterile bedside table. What should the nurse do?",
+      "options": {
+        "A": "Continue, since the gloves were sterile when put on",
+        "B": "Wipe the glove with an alcohol swab and continue the dressing",
+        "C": "Treat the glove as contaminated and change to a new sterile pair",
+        "D": "Rinse the glove with tap water and go on with the procedure"
+      },
+      "correct_option": "C",
+      "option_explanations": {
+        "A": "A sterile item becomes contaminated once it touches a non-sterile surface.",
+        "B": "Wiping with alcohol does not restore sterility to a contaminated glove.",
+        "C": "Correct. Contact with an unsterile surface contaminates the glove, so it is replaced before continuing, and the student tells her supervisor.",
+        "D": "Tap water is not sterile and adds contamination."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    },
+    {
+      "id": "FON1-U09-Q034",
+      "topic": "Medical versus surgical asepsis",
+      "objective": "Judge the effect of moisture on a sterile field",
+      "difficulty": "Hard",
+      "cognitive_level": "analysis",
+      "stem": "While a sterile field is being prepared, a spill soaks the table surface under a sterile pack. How should the nurse interpret this?",
+      "options": {
+        "A": "The pack stays sterile if the table is dried afterwards",
+        "B": "Moisture can carry microbes in, so the field is contaminated and replaced",
+        "C": "Only the outer wrapper is affected, so the contents remain usable",
+        "D": "Sterility holds as long as the pack is used within an hour"
+      },
+      "correct_option": "B",
+      "option_explanations": {
+        "A": "Drying afterwards does not undo wicking of microorganisms through the wrapper.",
+        "B": "Correct. A wet barrier lets microorganisms travel through to the sterile contents, so the field is treated as contaminated and replaced.",
+        "C": "Moisture can penetrate the wrapper to reach the contents, so the contents cannot be assumed sterile.",
+        "D": "Sterility depends on keeping the package dry and intact, not on short time limits."
+      },
+      "reference_ids": [
+        "S3",
+        "T1",
+        "W3"
+      ],
+      "review_flags": []
+    }
+  ]
+}

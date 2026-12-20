@@ -1,0 +1,126 @@
+{
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-007",
+ "course_name": "Fundamental of Nursing I",
+ "subject_id": 382,
+ "semester": 1,
+ "batch": "UHS COMPASS 2025 BSN, semester 1 — MCQ bank pilot drafted 2026-12-18",
+ "bank_targets": {
+  "min_per_unit": 30,
+  "max_per_unit": 50,
+  "min_higher_order_share": 0.4
+ },
+ "sources_checked_on": {
+  "S3": "2026-12-18"
+ },
+ "source_note": "S3 opened and pages 72-74 read on 2026-12-18 (text layer via pypdf). Other references were named in the worker brief and not opened by the drafters; checked_on stays null.",
+ "units": [
+  {
+   "sequence": 1,
+   "printed_label": "Unit I",
+   "title": "History of Nursing",
+   "page": 72,
+   "printed_mcq": 2.0,
+   "printed_seq": 0.0,
+   "live_unit_id": null
+  },
+  {
+   "sequence": 2,
+   "printed_label": "Unit II",
+   "title": "Role of nurse in health care",
+   "page": 72,
+   "printed_mcq": 1.0,
+   "printed_seq": 1.0,
+   "live_unit_id": 4386,
+   "live_unit_title": "Professional nursing roles and accountability",
+   "live_unit_fit": "full"
+  },
+  {
+   "sequence": 3,
+   "printed_label": "Unit III",
+   "title": "Goals of nursing and related concepts",
+   "page": 72,
+   "printed_mcq": 2.0,
+   "printed_seq": 1.0,
+   "live_unit_id": 4543,
+   "live_unit_title": "Human needs and prioritizing safety",
+   "live_unit_fit": "partial"
+  },
+  {
+   "sequence": 4,
+   "printed_label": "Unit IV",
+   "title": "Communication",
+   "page": 72,
+   "printed_mcq": 3.0,
+   "printed_seq": 1.0,
+   "live_unit_id": 4387,
+   "live_unit_title": "Therapeutic communication and factual documentation",
+   "live_unit_fit": "full"
+  },
+  {
+   "sequence": 5,
+   "printed_label": "Unit V",
+   "title": "Nursing skills",
+   "page": 73,
+   "printed_mcq": 6.0,
+   "printed_seq": 1.0,
+   "live_unit_id": null
+  },
+  {
+   "sequence": 6,
+   "printed_label": "Unit VI",
+   "title": "Skin management",
+   "page": 73,
+   "printed_mcq": 3.0,
+   "printed_seq": 1.0,
+   "live_unit_id": null
+  },
+  {
+   "sequence": 7,
+   "printed_label": "Unit VII",
+   "title": "Concept of safety: risk management",
+   "page": 73,
+   "printed_mcq": 2.0,
+   "printed_seq": 0.0,
+   "live_unit_id": 4543,
+   "live_unit_title": "Human needs and prioritizing safety",
+   "live_unit_fit": "partial"
+  },
+  {
+   "sequence": 8,
+   "printed_label": "Unit VIII",
+   "title": "Concept of Teaching Learning",
+   "page": 73,
+   "printed_mcq": 2.0,
+   "printed_seq": 0.0,
+   "live_unit_id": null
+  },
+  {
+   "sequence": 9,
+   "printed_label": "Unit IX",
+   "title": "Oxygenation: Respiratory Function & Cardiovascular",
+   "page": 73,
+   "printed_mcq": 5.0,
+   "printed_seq": 1.0,
+   "live_unit_id": null
+  },
+  {
+   "sequence": 10,
+   "printed_label": "Unit X",
+   "title": "Activity and Exercise Pattern",
+   "page": 74,
+   "printed_mcq": 2.0,
+   "printed_seq": 0.0,
+   "live_unit_id": null
+  },
+  {
+   "sequence": 11,
+   "printed_label": "Unit XI",
+   "title": "Process of Hospitalization",
+   "page": 74,
+   "printed_mcq": 2.0,
+   "printed_seq": 0.0,
+   "live_unit_id": null
+  }
+ ]
+}
