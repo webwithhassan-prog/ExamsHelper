@@ -9,7 +9,8 @@ Reads pack/ and COURSE_FOLDER/release/unit-NN.json:
    "lesson": {"title", "notes_markdown", "practice_markdown", "cheat_sheet_markdown", "flashcards": [{"q","a"}],
               "read_time", "checks": [CHECK]},
    "mcqs": {"ITEM_ID": {"checks": [CHECK], "set": {"stem" | "options.A" | "option_explanations.A" | "correct_option": text},
-                        "hold": "reason", "risk_cleared": "reason"}}}
+                        "hold": "reason", "risk_cleared": "reason"}},
+   "new_mcqs": [{"id", "stem", "options", "correct_option", "option_explanations", "difficulty", "checks"}]}   (optional extra items)
   CHECK = {"source_id", "locator", "evidence"}
 "evidence" is a short exact passage. It must be found in SOURCE_TEXT_FOLDER/<source_id>.txt, the saved text of the
 opened source, so a citation cannot be made up. Evidence stays in the repo's review files and is not shown to students.
@@ -24,6 +25,7 @@ from pathlib import Path
 BACKEND = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(BACKEND))
 from app.seeds.source_checked_releases import FORMAT, hold_reason, item_text  # noqa: E402
+from validate_study_pack import MAX_LONGEST_KEY_SHARE, key_is_longest  # noqa: E402
 
 MIN_NOTES_WORDS, MIN_FLASHCARDS = 600, 10
 REQUIRED_HEADINGS = ['What you will learn', 'Key words', 'Common mistakes', 'Quick summary', 'Roman Urdu']
@@ -101,6 +103,17 @@ def build_unit(course, folder, number, texts):
             item['open_flags'] = q['review_flags']
         check_evidence(q['id'], item['checks'], sources, texts, folder, errors)
         items.append(item)
+    for item in work.get('new_mcqs', []):
+        if item['id'] in {q['id'] for q in items} or item['id'] in {q['id'] for q in pack['mcqs']}:
+            errors.append(f"{item['id']}: ID already used")
+        if set(item['options']) != set('ABCD') or set(item['option_explanations']) != set('ABCD') or item['correct_option'] not in item['options'] \
+                or len({plain(v) for v in item['options'].values()}) < 4:
+            errors.append(f"{item['id']}: needs four different options with explanations")
+        check_evidence(item['id'], item.get('checks'), sources, texts, folder, errors)
+        items.append(dict(item))
+    longest = [q['id'] for q in items if key_is_longest(q['options'], q['correct_option'])]
+    if len(longest) > MAX_LONGEST_KEY_SHARE * len(items):
+        errors.append(f'correct answer is the longest option in {len(longest)} of {len(items)} items')
     unit = dict(sequence=number, title=lesson['title'],
                 lesson={k: v for k, v in lesson.items() if k != 'title'}, mcqs=items)
     return unit, sources, errors

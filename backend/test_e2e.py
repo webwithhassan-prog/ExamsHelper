@@ -10,7 +10,7 @@ from test_depth_expansion import DepthExpansionTests
 from test_study_pack_import import StudyPackImportTests
 from test_official_sources import OfficialSourceTests
 from test_bsn_mcq_bank import BsnMcqBankTests
-from test_source_checked_releases import SourceCheckedReleaseTests
+from test_source_checked_releases import SourceCheckedReleaseTests, ShippedReleaseTests
 
 if __name__ == "__main__":
     unittest.main()

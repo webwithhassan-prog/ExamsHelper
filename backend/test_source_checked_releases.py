@@ -1,12 +1,15 @@
 """Release gate: only source-checked, low-risk nursing content reaches students."""
 import copy
+import json
+import os
 import unittest
+from pathlib import Path
 from sqlalchemy import create_engine, text
 from sqlalchemy.orm import Session
 from app.content_migrations import migrate_content_schema
 from app.database import Base
 from app.models import AcademicCategory, ProgramTrack, Subject, StudyUnit, MCQQuestion, REVIEW_LABELS
-from app.seeds.source_checked_releases import apply_release, explanation
+from app.seeds.source_checked_releases import RELEASES, apply_release, explanation
 from app.services.content_quality import quarantine_legacy, validate_publication
 
 CHECK = [{'source_id': 'S1', 'locator': 'Section 1'}]
@@ -111,6 +114,30 @@ class SourceCheckedReleaseTests(unittest.TestCase):
         migrate_content_schema(self.engine)
         apply_release(self.db, release([item(1)]))
         self.assertEqual(self.published(), {'T-U01-Q001'})
+
+
+class ShippedReleaseTests(unittest.TestCase):
+    """Every release file in the repo must publish cleanly, twice, with a lesson and 30 or more questions in each unit."""
+    MIN_QUESTIONS = 30
+
+    def test_every_release_file_publishes(self):
+        for path in sorted(Path(os.getenv('RELEASE_FOLDER', RELEASES)).glob('*.json')):
+            data = json.loads(path.read_text(encoding='utf-8'))
+            with self.subTest(path.name):
+                engine = create_engine('sqlite://')
+                Base.metadata.create_all(engine)
+                with Session(engine) as db:
+                    db.add_all([AcademicCategory(id=1, name='T', slug='t'), ProgramTrack(id=6, category_id=1, title='BSN', slug='bsn'),
+                                Subject(id=1, track_id=6, curriculum_id=data['curriculum_id'], code=data['course_code'], name='Test', publication_status='published')])
+                    db.commit()
+                    first, second = apply_release(db, data), apply_release(db, data)
+                    self.assertEqual(first, second)
+                    validate_publication(db)
+                    self.assertEqual(first['lessons_published'], len(data['units']))
+                    for unit in db.query(StudyUnit):
+                        count = db.query(MCQQuestion).filter_by(unit_id=unit.id, publication_status='published').count()
+                        self.assertGreaterEqual(count, self.MIN_QUESTIONS, unit.title)
+                engine.dispose()
 
 
 if __name__ == '__main__':
