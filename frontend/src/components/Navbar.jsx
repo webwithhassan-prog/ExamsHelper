@@ -3,10 +3,9 @@ import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import {
-  Sun, Moon, Shield, LogOut, Search, Flame, Zap, ShieldCheck, Calculator, Award, UserCheck
+  Sun, Moon, Shield, LogOut, Search, Flame, ShieldCheck, Calculator, Award, UserCheck, Timer
 } from 'lucide-react';
 import GlobalSearchModal from './GlobalSearchModal';
-import UniversityWarsModal from './UniversityWarsModal';
 import PocketToolsModal from './PocketToolsModal';
 import StudyBackupAndCertModal from './StudyBackupAndCertModal';
 import { gamificationAPI } from '../api/client';
@@ -15,7 +14,6 @@ export const Navbar = () => {
   const { user, activeTrack, switchTrack, logout } = useAuth();
   const { isDark, toggleTheme } = useTheme();
   const [isSearchOpen, setIsSearchOpen] = useState(false);
-  const [isWarsOpen, setIsWarsOpen] = useState(false);
   const [isPocketToolsOpen, setIsPocketToolsOpen] = useState(false);
   const [pocketToolsTab, setPocketToolsTab] = useState('kmap');
   const [isCertModalOpen, setIsCertModalOpen] = useState(false);
@@ -176,44 +174,38 @@ export const Navbar = () => {
               }}
               title="Open study calculators"
               aria-label="Pocket Solvers"
-              className="p-2 text-slate-500 hover:text-brand-600 dark:text-slate-400 dark:hover:text-brand-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
+              className={`${user ? '' : 'hidden sm:block '}p-2 text-slate-500 hover:text-brand-600 dark:text-slate-400 dark:hover:text-brand-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0`}
             >
               <Calculator className="w-4 h-4" />
             </button>
 
-            {/* Verified Certificate & Cross-Device Backup Modal */}
-            <button
+            {/* Focus timer (signed-in only); the widget itself appears only while open or running */}
+            {user && <button
+              onClick={() => window.dispatchEvent(new CustomEvent('prepvault-open-focus-timer'))}
+              title="Focus timer"
+              aria-label="Focus timer"
+              className="hidden sm:block p-2 text-slate-500 hover:text-brand-600 dark:text-slate-400 dark:hover:text-brand-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
+            >
+              <Timer className="w-4 h-4" />
+            </button>}
+
+            {/* Personal study report & local notes backup (signed-in only) */}
+            {user && <button
               onClick={() => setIsCertModalOpen(true)}
               title="Personal study report and local notes backup"
               aria-label="Study report & notes backup"
               className="p-2 text-slate-500 hover:text-amber-500 dark:text-slate-400 dark:hover:text-amber-400 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
             >
               <Award className="w-4 h-4" />
-            </button>
+            </button>}
 
             {user ? (
               <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
                 {/* Streak Pill */}
-                <div className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 text-xs font-bold whitespace-nowrap shrink-0">
+                <div title="Days in a row with study activity" aria-label={`Study streak: ${gamification?.streak_days ?? 0} days`} className="hidden sm:flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-600 dark:text-amber-400 text-xs font-bold whitespace-nowrap shrink-0">
                   <Flame className="w-4 h-4 fill-amber-500 text-amber-500 shrink-0" />
                   <span>{gamification?.streak_days ?? 0}d</span>
                 </div>
-
-                {/* XP & Rank Pill (Opens University Wars Modal) */}
-                <button
-                  onClick={() => setIsWarsOpen(true)}
-                  className="hidden lg:flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 hover:border-brand-500/50 transition text-xs font-bold whitespace-nowrap shrink-0"
-                  title="View University Wars Standings"
-                >
-                  <span className="text-brand-600 dark:text-brand-400 font-mono font-black flex items-center gap-1">
-                    <Zap className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400 fill-current shrink-0" />
-                    <span>{(gamification?.xp_points ?? 0).toLocaleString()} XP</span>
-                  </span>
-                  <span className="hidden xl:inline w-1 h-1 rounded-full bg-slate-300 dark:bg-slate-600"></span>
-                  <span className="hidden xl:inline text-[11px] text-slate-700 dark:text-slate-300 font-semibold truncate max-w-[120px]">
-                    {gamification?.rank_title || 'Hostel Survivor'}
-                  </span>
-                </button>
 
                 {/* Admin Studio Quick Link for Admin */}
                 {user.role === 'admin' && (
@@ -250,6 +242,7 @@ export const Navbar = () => {
                 <button
                   onClick={handleLogout}
                   title="Logout from device"
+                  aria-label="Log out"
                   className="p-2 text-slate-400 hover:text-red-500 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0"
                 >
                   <LogOut className="w-4 h-4" />
@@ -261,7 +254,7 @@ export const Navbar = () => {
                   to="/login"
                   className="px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition whitespace-nowrap"
                 >
-                  Student Login
+                  Log in
                 </Link>
                 <Link
                   to="/register"
@@ -277,13 +270,6 @@ export const Navbar = () => {
 
       {/* Global Search Modal */}
       <GlobalSearchModal isOpen={isSearchOpen} onClose={() => setIsSearchOpen(false)} />
-
-      {/* University Wars Modal */}
-      <UniversityWarsModal
-        isOpen={isWarsOpen}
-        onClose={() => setIsWarsOpen(false)}
-        onProfileUpdated={fetchGamification}
-      />
 
       {/* CS & Clinical Pocket Solvers Modal */}
       <PocketToolsModal

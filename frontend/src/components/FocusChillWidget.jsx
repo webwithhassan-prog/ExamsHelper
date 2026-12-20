@@ -81,6 +81,13 @@ const DESI_HUMOR_CARDS = [
 
 export default function FocusChillWidget() {
   const [isOpen, setIsOpen] = useState(false);
+
+  // Opened from the header's timer button or the reader's Study Tools menu.
+  useEffect(() => {
+    const open = () => { soundSynth.init(); setIsOpen(true); };
+    window.addEventListener('prepvault-open-focus-timer', open);
+    return () => window.removeEventListener('prepvault-open-focus-timer', open);
+  }, []);
   const [activeTab, setActiveTab] = useState('pomodoro'); // 'pomodoro' | 'ambient' | 'break'
 
   // Pomodoro State
@@ -174,8 +181,8 @@ export default function FocusChillWidget() {
 
   return (
     <div className="fixed bottom-20 sm:bottom-6 left-4 sm:left-6 z-30 select-none">
-      {/* Floating Collapsible Trigger Pill */}
-      {!isOpen && (
+      {/* Floating pill: only while a timer or ambient sound is running, so it never covers content otherwise */}
+      {!isOpen && (isRunning || isPlayingAmbient) && (
         <button
           onClick={() => {
             soundSynth.init();
@@ -216,6 +223,7 @@ export default function FocusChillWidget() {
             </div>
             <button
               onClick={() => setIsOpen(false)}
+              aria-label="Close focus timer"
               className="p-1 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
             >
               <X className="w-4 h-4" />

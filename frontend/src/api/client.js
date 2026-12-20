@@ -138,7 +138,6 @@ export const catalogAPI = {
 // Study Reader APIs
 export const studyAPI = {
   getUnit: (id) => swrGet(`/study/units/${id}`),
-  getExamPredictor: (subjectId) => client.get(`/study/subjects/${subjectId}/exam-predictor`),
   getFullOutline: (subjectId) => client.get(`/study/subjects/${subjectId}/full-outline`),
   getCompendium: (subjectId) => swrGet(`/study/subjects/${subjectId}/compendium`),
   toggleBookmark: async (itemType, itemId) => {

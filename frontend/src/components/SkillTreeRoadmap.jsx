@@ -249,18 +249,18 @@ export default function SkillTreeRoadmap({ subjects = [], activeTrack = 'BSN' })
           </div>
           <div>
             <h4 className="text-xs font-bold text-slate-900 dark:text-white font-heading">
-              Final Milestone: UHS / FAST Exam Mock
+              Final step: timed practice
             </h4>
             <p className="text-[11px] text-slate-500 dark:text-slate-400">
-              Complete all units in this subject to unlock the External Examiner Boss Battle.
+              After the units, try a timed MCQ set and review the questions you miss.
             </p>
           </div>
         </div>
         <Link
-          to="/boss-battle"
+          to="/simulator?mode=exam"
           className="px-3.5 py-1.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-bold hover:bg-indigo-600 dark:hover:bg-indigo-400 dark:hover:text-white transition whitespace-nowrap"
         >
-          Boss Arena →
+          Timed practice →
         </Link>
       </div>
     </div>

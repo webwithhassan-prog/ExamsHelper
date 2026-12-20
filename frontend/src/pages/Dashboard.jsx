@@ -4,71 +4,19 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useAuth } from '../context/AuthContext';
 import { catalogAPI, paymentsAPI, gamificationAPI } from '../api/client';
 import {
-  BookOpen, CheckSquare, Crown, ShieldCheck,
-  Award, Clock, ArrowUpRight, Zap, Flame, Trophy,
-  ChevronDown, ChevronUp, Play, FileText, HelpCircle,
-  Building2, Pin, RotateCcw, FolderSymlink,
-  Scale, Calendar, Target, Sliders, PlayCircle,
-  Briefcase, GraduationCap, FileSpreadsheet, Activity, Search,
-  Gift, Sparkles, CheckCircle2, Swords, ThumbsUp, Moon, Binary, Stethoscope, UserCheck,
-  FileCode, FlaskConical, Layers
+  BookOpen, CheckSquare, Award, Clock, Zap, ChevronDown, ChevronUp, Play, FileText, HelpCircle, Building2, RotateCcw, Scale, Calendar, Target, Sliders, GraduationCap, Activity, Search, Stethoscope, FileCode, FlaskConical, Layers
 } from 'lucide-react';
 import OfficialAuthorityModal from '../components/OfficialAuthorityModal';
 import CheckoutModal from '../components/CheckoutModal';
-import UniversityWarsModal from '../components/UniversityWarsModal';
 import SpotlightCard from '../components/SpotlightCard';
-import RankUpModal from '../components/RankUpModal';
 import DailyMemoryModal from '../components/DailyMemoryModal';
 import CareerFypModal from '../components/CareerFypModal';
 import HandoutConverterModal from '../components/HandoutConverterModal';
-import ExamPredictorModal from '../components/ExamPredictorModal';
 import ClinicalAndDbWorkbenchModal from '../components/ClinicalAndDbWorkbenchModal';
 import StudyBackupAndCertModal from '../components/StudyBackupAndCertModal';
 import CourseOutlineAndLabModal from '../components/CourseOutlineAndLabModal';
 import { DashboardSkeleton, SubjectCardSkeleton } from '../components/Skeleton';
-import { playLevelUpChime, playSuccessChime, triggerConfettiBurst } from '../utils/audioSynth';
-
-const DAILY_EXAM_SECRETS = [
-  {
-    topic: "UHS Anatomy & Physiology (Active Transport)",
-    secret: "UHS recurrent SEQ: Na+/K+ ATPase is electrogenic (3 Na+ out, 2 K+ in). Cardiac glycosides (Digoxin/Ouabain) inhibit it directly. Always draw the phosphorylation cycle for 5/5 marks!",
-    source: "Illustrative practice example"
-  },
-  {
-    topic: "PU / FAST Digital Logic Design (K-Maps)",
-    secret: "K-Map corner grouping trap: Cells m0, m2, m8, and m10 combine into B'D'. Missing corner wrap-arounds costs an average of 4 marks in PU & FAST midterms!",
-    source: "PU & FAST Examiner Warning"
-  },
-  {
-    topic: "UHS Nursing Biochemistry (Acid-Base Balance)",
-    secret: "R-O-M-E Clinical Shortcut: Respiratory Opposite (pH & PaCO2 opposite), Metabolic Equal (pH & HCO3- move together). Golden high-yield viva question for UHS boards.",
-    source: "UHS Board Viva Favorite"
-  },
-  {
-    topic: "FAST / NUST Data Structures & Algorithms",
-    secret: "In a 0-indexed binary heap array: Parent of node i is floor((i-1)/2), Left Child is 2i+1, Right Child is 2i+2. Write these indexing formulas on tree questions for instant credit.",
-    source: "FAST/NUST Exam Shortcut"
-  }
-];
-
-const CAMPUS_PULSE_ITEMS = [
-  { id: 1, student: "Bilal", campus: "FAST Lahore", feat: "just scored 100% on CS-102 K-Map Quiz", tag: "CS-102" },
-  { id: 2, student: "Fatima", campus: "UHS Allied Health", feat: "stabilized Anaphylactic Shock in Virtual Ward", tag: "ANAT-101" },
-  { id: 3, student: "Zainab", campus: "PU CIT", feat: "defeated Dr. Logic in Final Boss Battle!", tag: "Boss Slain" },
-  { id: 4, student: "Hamza", campus: "NUST SEECS", feat: "mastered 12 Data Structures viva flashcards", tag: "CS-202" },
-  { id: 5, student: "Ayesha", campus: "Dow University", feat: "unlocked 7-Day Study Streak (+150 XP)", tag: "Streak" },
-];
-
-const TROPHIES = [
-  { id: 'first_blood', title: 'First Blood Quiz', desc: 'Score 100% on your first topic quiz', xp: '+50 XP', icon: CheckCircle2, progress: 100, unlocked: true },
-  { id: 'ninja_2s', title: "2's Complement Ninja", desc: 'Solve hardware binary subtraction', xp: '+75 XP', icon: Binary, progress: 100, unlocked: true },
-  { id: 'care_architect', title: 'Clinical Care Architect', desc: 'Stabilize a patient in Virtual Ward Sim', xp: '+100 XP', icon: Stethoscope, progress: 100, unlocked: true },
-  { id: 'combo_sniper', title: '5x Combo Sniper', desc: 'Achieve 5x consecutive correct answers', xp: '+100 XP', icon: Flame, progress: 100, unlocked: true },
-  { id: 'boss_slayer', title: 'Boss Slayer', desc: 'Defeat an External Examiner in Boss Battle', xp: '+250 XP', icon: Swords, progress: 80, unlocked: false },
-  { id: 'night_owl', title: 'Night Owl 3AM Scholar', desc: 'Complete 3 deep study sessions after 11 PM', xp: '+60 XP', icon: Moon, progress: 100, unlocked: true },
-  { id: 'deans_list', title: "Dean's List Elite", desc: 'Surpass 2,500 total XP milestone', xp: '+150 XP', icon: Award, progress: 100, unlocked: true },
-  { id: 'gold_medalist', title: 'Gold Medalist', desc: 'Attain top rank in University Wars', xp: '+500 XP', icon: Crown, progress: 70, unlocked: false },
-];
+import { playSuccessChime } from '../utils/audioSynth';
 
 const BSN_PRESETS = [
   { id: 'UHS_COMPASS', name: 'UHS Lahore COMPASS', badge: 'UHS Official' },
@@ -87,8 +35,6 @@ export const Dashboard = () => {
   const [subjects, setSubjects] = useState([]);
   const [recentPayments, setRecentPayments] = useState([]);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
-  const [isWarsOpen, setIsWarsOpen] = useState(false);
-  const [isRankModalOpen, setIsRankModalOpen] = useState(false);
   const [gamification, setGamification] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
 
@@ -146,9 +92,6 @@ export const Dashboard = () => {
 
   // Daily Memory Queue & Streak Shield
   const todayKey = new Date().toISOString().slice(0, 10);
-  const [dailyDropClaimed, setDailyDropClaimed] = useState(false);
-  const [isShaking, setIsShaking] = useState(false);
-  const [secretIndex, setSecretIndex] = useState(0);
   const [isDailyMemoryOpen, setIsDailyMemoryOpen] = useState(false);
   const [isShieldActive, setIsShieldActive] = useState(() => {
     try {
@@ -208,8 +151,6 @@ export const Dashboard = () => {
   const [isCareerModalOpen, setIsCareerModalOpen] = useState(false);
   const [isHandoutModalOpen, setIsHandoutModalOpen] = useState(false);
   const [isWorkbenchOpen, setIsWorkbenchOpen] = useState(false);
-  const [isPredictorModalOpen, setIsPredictorModalOpen] = useState(false);
-  const [predictorSubject, setPredictorSubject] = useState(null);
   const [isCertModalOpen, setIsCertModalOpen] = useState(false);
   const [isOutlineModalOpen, setIsOutlineModalOpen] = useState(false);
   const [outlineSubject, setOutlineSubject] = useState(null);
@@ -218,13 +159,10 @@ export const Dashboard = () => {
   // Prevent Modal Stacking
   const closeAllModals = useCallback(() => {
     setIsCheckoutOpen(false);
-    setIsWarsOpen(false);
-    setIsRankModalOpen(false);
     setIsDailyMemoryOpen(false);
     setIsAuthorityModalOpen(false);
     setIsCareerModalOpen(false);
     setIsHandoutModalOpen(false);
-    setIsPredictorModalOpen(false);
     setIsWorkbenchOpen(false);
     setIsCertModalOpen(false);
     setIsOutlineModalOpen(false);
@@ -297,24 +235,6 @@ export const Dashboard = () => {
       });
     }
 
-    if (items.length < 3) {
-      const candidates = activeTrack === 'BSN' ? [
-        { unitId: 1, subjectId: 1, subjectCode: 'ANAT-101', unitTitle: 'Unit 1: Cellular Membrane Transport & Action Potential', hoursAgo: 16, retention: 89, status: 'fresh' },
-        { unitId: 2, subjectId: 1, subjectCode: 'ANAT-101', unitTitle: 'Unit 2: Cardiac Conduction Cycle & Blood Pressure Regulation', hoursAgo: 46, retention: 65, status: 'fading' },
-        { unitId: 3, subjectId: 1, subjectCode: 'ANAT-101', unitTitle: 'Unit 3: Renal Clearance, GFR & Acid-Base Equilibrium', hoursAgo: 94, retention: 36, status: 'critical' },
-      ] : [
-        { unitId: 7, subjectId: 29, subjectCode: 'CS-101', unitTitle: 'Unit 1: Boolean Algebra, Logic Gates & De Morgan Theorems', hoursAgo: 14, retention: 91, status: 'fresh' },
-        { unitId: 8, subjectId: 29, subjectCode: 'CS-101', unitTitle: 'Unit 2: 4-Variable Karnaugh Map SOP & Don\'t Cares', hoursAgo: 44, retention: 67, status: 'fading' },
-        { unitId: 9, subjectId: 29, subjectCode: 'CS-101', unitTitle: 'Unit 3: SR/JK Flip-Flops, Registers & Binary Counters', hoursAgo: 110, retention: 32, status: 'critical' },
-      ];
-
-      candidates.forEach((cand) => {
-        if (!items.some((it) => it.unitId === cand.unitId)) {
-          items.push(cand);
-        }
-      });
-    }
-
     return items;
   }, [subjects, activeTrack]);
 
@@ -327,33 +247,6 @@ export const Dashboard = () => {
       return null;
     }
   });
-
-  useEffect(() => {
-    const isClaimed = localStorage.getItem(`prepvault_daily_drop_${todayKey}`) === 'true';
-    setDailyDropClaimed(isClaimed);
-    const dayNum = new Date().getDate();
-    setSecretIndex(dayNum % DAILY_EXAM_SECRETS.length);
-  }, [todayKey]);
-
-  const handleUnlockDailyDrop = async () => {
-    if (dailyDropClaimed || isShaking) return;
-    setIsShaking(true);
-
-    setTimeout(async () => {
-      try {
-        playLevelUpChime();
-        triggerConfettiBurst();
-        await gamificationAPI.awardXP(50, 'daily_exam_drop', 'Unlocked Daily Examiner Secret');
-        localStorage.setItem(`prepvault_daily_drop_${todayKey}`, 'true');
-        setDailyDropClaimed(true);
-        fetchGamification();
-      } catch {
-        setDailyDropClaimed(true);
-      } finally {
-        setIsShaking(false);
-      }
-    }, 550);
-  };
 
   const fetchGamification = () => {
     gamificationAPI.getProfile().then((res) => setGamification(res.data)).catch(() => { });
@@ -452,81 +345,71 @@ export const Dashboard = () => {
     };
   }, [lastStudied, subjects, activeTrack]);
 
-  const activeSecret = DAILY_EXAM_SECRETS[secretIndex];
 
   if (isLoading && subjects.length === 0) {
     return <DashboardSkeleton />;
   }
 
   return (
-    <div className="space-y-6 max-w-7xl mx-auto pb-24 px-4 sm:px-6">
-      {/* 1. TOP HEADER & RESUME HERO BAR */}
-      <div className="p-5 sm:p-6 rounded-3xl bg-linear-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border border-slate-800 shadow-md">
+    <div className="space-y-6 max-w-7xl mx-auto pb-24">
+      {/* 1. GREETING + RESUME */}
+      <section aria-labelledby="dashboard-greeting" className="p-5 sm:p-6 rounded-3xl bg-linear-to-r from-slate-900 via-indigo-950 to-slate-900 text-white border border-slate-800">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="space-y-1 min-w-0">
-            <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-brand-500/25 border border-brand-400/30 text-brand-300">
-                {activeTrack === 'BSN' ? 'BS Nursing (Generic)' : 'BS Computer Science'} • {subjects.length} Total Courses
-              </span>
-              <span className="text-[11px] text-slate-300 font-medium hidden sm:inline">
-                {activeTrack === 'BSN' ? 'UHS & PNC Curriculum' : 'HEC & FAST/PU Curriculum'}
-              </span>
-            </div>
-
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-white font-heading truncate">
-              Assalam-o-Alaikum, {user?.full_name?.split('(')[0]?.trim() || user?.full_name || 'Student'}!
+          <div className="space-y-1.5 min-w-0">
+            <p className="text-xs font-semibold text-slate-300">
+              {activeTrack === 'BSN' ? 'BS Nursing · UHS & PNC curriculum' : 'BS Computer Science · HEC, FAST & PU curriculum'} · {subjects.length} courses
+            </p>
+            <h1 id="dashboard-greeting" className="text-xl sm:text-2xl font-bold tracking-tight text-white font-heading truncate">
+              Assalam-o-Alaikum, {user?.full_name?.split('(')[0]?.trim() || user?.full_name || 'Student'}
             </h1>
-            <p className="text-xs text-slate-300 truncate max-w-2xl">
-              Next Up: <strong className="text-brand-300">{resumeItem.subjectCode}</strong> — {resumeItem.unitTitle}
+            <p className="text-sm text-slate-300 truncate max-w-2xl">
+              {lastStudied ? 'Last studied' : 'Start with'}: <strong className="text-white">{resumeItem.subjectCode}</strong> — {resumeItem.unitTitle}
             </p>
           </div>
-
-          <div className="flex flex-wrap items-center gap-3 self-start md:self-auto">
-            <Link
-              to="/profile"
-              className="px-4 py-3 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-bold text-xs border border-white/20 transition flex items-center justify-center gap-2 whitespace-nowrap active:scale-95 shrink-0"
-            >
-              <UserCheck className="w-4 h-4 text-indigo-300" />
-              <span>My Profile &amp; Vault</span>
-            </Link>
-
-            {/* Quick Continue Action Button */}
-            <Link
-              to={`/study/${resumeItem.subjectId}/unit/${resumeItem.unitId}`}
-              className="px-5 py-3 rounded-2xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-xs shadow-lg shadow-brand-600/30 transition flex items-center justify-center gap-2 whitespace-nowrap active:scale-95 shrink-0"
-            >
-              <Play className="w-4 h-4 fill-current" />
-              <span>Continue Where You Left Off →</span>
-            </Link>
-          </div>
+          <Link
+            to={`/study/${resumeItem.subjectId}/unit/${resumeItem.unitId}`}
+            className="min-h-11 px-5 py-3 rounded-xl bg-white text-slate-900 hover:bg-brand-50 font-bold text-sm transition flex items-center justify-center gap-2 whitespace-nowrap shrink-0 self-start md:self-auto focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            <Play className="w-4 h-4 fill-current" aria-hidden="true" />
+            <span>{lastStudied ? 'Continue lesson' : 'Start first lesson'}</span>
+          </Link>
         </div>
-      </div>
+      </section>
+
+      {/* 1b. THE STUDY LOOP: lesson -> MCQs -> mistakes -> plan */}
+      <nav aria-label="Your study loop" className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+        {[
+          activeTrack === 'BSN'
+            ? { to: '/bsn-mcqs', icon: Stethoscope, title: 'BSN MCQ practice', text: 'Tutor or timed sets by semester', accent: 'text-bsn' }
+            : { to: '/simulator', icon: CheckSquare, title: 'Practise MCQs', text: 'Tutor or timed sets by course', accent: 'text-brand-500' },
+          { to: '/simulator?mode=mistakes', icon: RotateCcw, title: 'Review mistakes', text: 'Questions you got wrong', accent: 'text-rose-500' },
+          { to: '/learning-plan', icon: Calendar, title: "Today's plan", text: 'What fits before your exam', accent: 'text-indigo-500' },
+          { to: '/explore', icon: BookOpen, title: 'Find a lesson', text: 'Every semester and course', accent: 'text-slate-500' },
+        ].map(({ to, icon: Icon, title, text, accent }) => (
+          <Link
+            key={to}
+            to={to}
+            className="group p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500 dark:hover:border-brand-500 transition flex flex-col gap-1 min-h-11 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+          >
+            <Icon className={`w-5 h-5 ${accent}`} aria-hidden="true" />
+            <span className="mt-1 text-sm font-bold text-slate-900 dark:text-white">{title}</span>
+            <span className="text-xs text-slate-500 dark:text-slate-400">{text}</span>
+          </Link>
+        ))}
+      </nav>
 
       {/* Pending Payment Alert if applicable */}
       {recentPayments.length > 0 && recentPayments[0].status === 'pending' && (
-        <div className="p-3.5 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-3">
-            <div className="p-2 bg-amber-500 text-white rounded-lg shrink-0">
-              <Clock className="w-4 h-4 animate-spin" />
-            </div>
-            <div>
-              <h4 className="text-xs font-bold text-amber-900 dark:text-amber-200">
-                Payment Verification Pending (TID: {recentPayments[0].transaction_tid})
-              </h4>
-              <p className="text-[11px] text-amber-700 dark:text-amber-400">
-                PKR {recentPayments[0].amount_pkr} submission via {recentPayments[0].payment_method} is in review.
-              </p>
-            </div>
+        <div role="status" className="p-4 rounded-2xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800 flex items-start gap-3">
+          <Clock className="w-5 h-5 text-amber-600 shrink-0 mt-0.5" aria-hidden="true" />
+          <div>
+            <h2 className="text-sm font-bold text-amber-900 dark:text-amber-200">
+              Payment being checked (TID: {recentPayments[0].transaction_tid})
+            </h2>
+            <p className="text-xs text-amber-800 dark:text-amber-300">
+              PKR {recentPayments[0].amount_pkr} via {recentPayments[0].payment_method}. Access opens once the transaction is confirmed by hand.
+            </p>
           </div>
-          <a
-            href={`https://wa.me/923018765432?text=Assalam-o-Alaikum%20PrepVault!%20My%20TID%20is%20${recentPayments[0].transaction_tid}%20for%20${user?.full_name}.%20Please%20verify%20my%20pass.`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="px-3 py-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold rounded-xl shadow-xs transition shrink-0 flex items-center gap-1.5"
-          >
-            <span>Verify on WhatsApp</span>
-            <ArrowUpRight className="w-3.5 h-3.5" />
-          </a>
         </div>
       )}
 
@@ -708,7 +591,6 @@ export const Dashboard = () => {
           {displayedSubjects.map((sub) => {
             const safeUnits = Array.isArray(sub?.units) ? sub.units : [];
             const hasUnits = safeUnits.length > 0;
-            const progressPercent = hasUnits ? Math.min(100, Math.round(((sub.id * 17) % 70) + 25)) : 0;
             const firstUnitId = hasUnits ? safeUnits[0].id : null;
             const effectiveSem = customSubjectLevels[sub.id] || sub.level_number || 1;
 
@@ -772,22 +654,12 @@ export const Dashboard = () => {
                       </span>
                       <span className="flex items-center gap-1 font-mono text-[10px] bg-slate-100 dark:bg-slate-800/80 px-2 py-0.5 rounded-md">
                         <HelpCircle className="w-3 h-3 text-indigo-500 shrink-0" />
-                        {sub.mcq_count || (safeUnits.length * 15) || 100} MCQs
+                        {sub.mcq_count ?? 0} MCQs
                       </span>
                     </div>
-                    <span className="font-mono text-[11px] font-bold text-brand-600 dark:text-brand-400">
-                      {progressPercent}%
-                    </span>
+
                   </div>
 
-                  {/* Progress Line */}
-                  <div className="w-full h-1.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                    <div
-                      className={`h-full rounded-full transition-all duration-500 ${activeTrack === 'BSN' ? 'bg-bsn' : 'bg-brand-500'
-                        }`}
-                      style={{ width: `${progressPercent}%` }}
-                    />
-                  </div>
                 </div>
 
                 {/* Card Actions */}
@@ -856,11 +728,11 @@ export const Dashboard = () => {
               <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white font-heading flex items-center gap-2">
                 <span>Smart Study Tools &amp; Exam Hub</span>
                 <span className="text-[10px] px-2 py-0.5 rounded-full font-mono font-bold bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300">
-                  4 Advanced Toolkits
+                  4 tools
                 </span>
               </h3>
               <p className="text-xs text-slate-500 mt-0.5">
-                Exam Countdown Target, Ebbinghaus Memory Retention Radar, FYP &amp; Licensure Blueprints, Trophies &amp; Standings
+                Exam countdown, recently studied units, career and slide tools, study report
               </p>
             </div>
           </div>
@@ -938,7 +810,7 @@ export const Dashboard = () => {
                       <div className="flex items-center gap-2.5">
                         <Activity className="w-4 h-4 text-emerald-500" />
                         <h4 className="text-xs font-extrabold text-slate-900 dark:text-white uppercase font-mono tracking-wider">
-                          Ebbinghaus Memory Radar
+                          Recently studied
                         </h4>
                       </div>
                       <span className="text-[10px] font-mono font-bold text-slate-400">
@@ -947,6 +819,9 @@ export const Dashboard = () => {
                     </div>
 
                     <div className="space-y-2">
+                      {memoryDecayItems.length === 0 && (
+                        <p className="text-xs text-slate-500">Units you study will appear here so you can revisit the oldest first.</p>
+                      )}
                       {memoryDecayItems.slice(0, 2).map((item) => (
                         <div key={item.unitId} className="flex items-center justify-between gap-2 text-xs bg-white dark:bg-slate-800 p-2.5 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
                           <div className="truncate">
@@ -961,7 +836,7 @@ export const Dashboard = () => {
                             to={`/study/${item.subjectId}/unit/${item.unitId}?crash=1`}
                             className="px-2 py-1 rounded-lg text-[10px] font-bold bg-amber-500/10 text-amber-600 dark:text-amber-400 hover:bg-amber-500/20 transition shrink-0"
                           >
-                            {item.retention}% Retention
+                            Studied {item.hoursAgo}h ago
                           </Link>
                         </div>
                       ))}
@@ -1023,50 +898,25 @@ export const Dashboard = () => {
                   </div>
                 </div>
 
-                {/* 4. Gamification, Trophies & Daily Drop */}
+                {/* 4. Personal study report */}
                 <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/50 border border-slate-200 dark:border-slate-700/80 space-y-4 flex flex-col justify-between">
                   <div className="space-y-3">
-                    <div className="flex items-center justify-between pb-3 border-b border-slate-200/60 dark:border-slate-700/60">
-                      <div className="flex items-center gap-2.5">
-                        <Trophy className="w-4 h-4 text-amber-500" />
-                        <h4 className="text-xs font-extrabold text-slate-900 dark:text-white uppercase font-mono tracking-wider">
-                          Rank, Trophies &amp; Daily Drop
-                        </h4>
-                      </div>
-                      <span className="text-[10px] font-mono font-bold text-amber-600">
-                        {gamification?.xp_points || 0} XP
-                      </span>
+                    <div className="flex items-center gap-2.5 pb-3 border-b border-slate-200/60 dark:border-slate-700/60">
+                      <Award className="w-4 h-4 text-amber-500" />
+                      <h4 className="text-xs font-extrabold text-slate-900 dark:text-white uppercase font-mono tracking-wider">
+                        Study report &amp; notes backup
+                      </h4>
                     </div>
-
-                    <div className="flex items-center justify-between text-xs bg-white dark:bg-slate-800 p-2.5 rounded-xl border border-slate-200/60 dark:border-slate-700/60">
-                      <div>
-                        <p className="font-bold text-slate-900 dark:text-white">{activeSecret.topic}</p>
-                        <p className="text-[11px] text-slate-500 line-clamp-1">{activeSecret.secret}</p>
-                      </div>
-                      <button
-                        onClick={handleUnlockDailyDrop}
-                        disabled={dailyDropClaimed || isShaking}
-                        className="px-2.5 py-1 rounded-lg bg-amber-500 text-white font-bold text-[10px] transition shrink-0 ml-2"
-                      >
-                        {dailyDropClaimed ? 'Claimed' : '+50 XP'}
-                      </button>
-                    </div>
+                    <p className="text-xs text-slate-600 dark:text-slate-300">
+                      Lessons you marked complete and questions you practised, plus an export of notes saved in this browser. Personal activity only, not a certificate.
+                    </p>
                   </div>
-
-                  <div className="grid grid-cols-2 gap-2 pt-2">
-                    <button
-                      onClick={() => openModal(setIsWarsOpen)}
-                      className="py-2 px-3 bg-white dark:bg-slate-800 hover:bg-slate-100 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold text-xs rounded-xl transition text-center"
-                    >
-                      Campus Leaderboard
-                    </button>
-                    <button
-                      onClick={() => openModal(setIsCertModalOpen)}
-                      className="py-2 px-3 bg-white dark:bg-slate-800 hover:bg-slate-100 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold text-xs rounded-xl transition text-center"
-                    >
-                      Certificate &amp; Backup
-                    </button>
-                  </div>
+                  <button
+                    onClick={() => openModal(setIsCertModalOpen)}
+                    className="w-full py-2 px-3 bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-200 font-bold text-xs rounded-xl transition"
+                  >
+                    Open study report
+                  </button>
                 </div>
               </div>
             </motion.div>
@@ -1079,18 +929,6 @@ export const Dashboard = () => {
         isOpen={isCheckoutOpen}
         onClose={() => setIsCheckoutOpen(false)}
         defaultTrack={activeTrack}
-      />
-
-      <UniversityWarsModal
-        isOpen={isWarsOpen}
-        onClose={() => setIsWarsOpen(false)}
-        onProfileUpdated={fetchGamification}
-      />
-
-      <RankUpModal
-        isOpen={isRankModalOpen}
-        onClose={() => setIsRankModalOpen(false)}
-        user={{ ...user, ...gamification }}
       />
 
       <DailyMemoryModal
@@ -1119,15 +957,6 @@ export const Dashboard = () => {
         isOpen={isHandoutModalOpen}
         onClose={() => setIsHandoutModalOpen(false)}
         defaultTrack={activeTrack}
-      />
-
-      <ExamPredictorModal
-        isOpen={isPredictorModalOpen}
-        onClose={() => setIsPredictorModalOpen(false)}
-        subjectId={predictorSubject?.id || 1}
-        subjectName={predictorSubject?.name || 'Anatomy & Physiology I'}
-        subjectCode={predictorSubject?.code || 'ANAT-101'}
-        track={activeTrack}
       />
 
       <ClinicalAndDbWorkbenchModal

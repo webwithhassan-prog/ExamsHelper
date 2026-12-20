@@ -43,8 +43,6 @@ export const ExplorePage = () => {
   const [exploreView, setExploreView] = useState('grid'); // 'grid' | 'tree'
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [isPaperModalOpen, setIsPaperModalOpen] = useState(false);
-  const [isPredictorModalOpen, setIsPredictorModalOpen] = useState(false);
-  const [, setPredictorSubject] = useState(null);
   const [isCompendiumOpen, setIsCompendiumOpen] = useState(false);
   const [, setCompendiumData] = useState(null);
   const [, setSelectedCompendiumSubject] = useState(null);
@@ -83,7 +81,6 @@ export const ExplorePage = () => {
     setIsCheckoutOpen(false);
     setIsAuthorityModalOpen(false);
     setIsPaperModalOpen(false);
-    setIsPredictorModalOpen(false);
     setIsCompendiumOpen(false);
     setIsOutlineModalOpen(false);
     setStudyPlanSubject(null);

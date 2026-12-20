@@ -286,10 +286,6 @@ Kindly verify and unlock my portal. Thank you!`;
                     <p className="text-xs font-bold text-slate-900 dark:text-white mt-1">
                       Matric & FSc Board Pass
                     </p>
-                    <div className="flex items-center justify-between mt-1 text-[11px]">
-                      <span className="text-slate-500 line-through">Rs. 1,000</span>
-                      <span className="text-emerald-600 font-bold">50% OFF</span>
-                    </div>
                   </div>
 
                   {/* BS Semester Pass */}
@@ -312,10 +308,6 @@ Kindly verify and unlock my portal. Thank you!`;
                     <p className="text-xs font-bold text-slate-900 dark:text-white mt-1">
                       BS Semester Pass (BSN / BS CS)
                     </p>
-                    <div className="flex items-center justify-between mt-1 text-[11px]">
-                      <span className="text-slate-500 line-through">Rs. 1,999</span>
-                      <span className="text-emerald-600 font-bold">60% OFF</span>
-                    </div>
                   </div>
 
                   {/* Entry Test Pass */}
@@ -338,10 +330,6 @@ Kindly verify and unlock my portal. Thank you!`;
                     <p className="text-xs font-bold text-slate-900 dark:text-white mt-1">
                       Entry Tests Season Pass
                     </p>
-                    <div className="flex items-center justify-between mt-1 text-[11px]">
-                      <span className="text-slate-500 line-through">Rs. 3,000</span>
-                      <span className="text-emerald-600 font-bold">57% OFF</span>
-                    </div>
                   </div>
 
                   {/* All-Access Pro Pass */}
@@ -367,10 +355,6 @@ Kindly verify and unlock my portal. Thank you!`;
                     <p className="text-xs font-bold text-slate-900 dark:text-white mt-1">
                       All-Access Pro Pass
                     </p>
-                    <div className="flex items-center justify-between mt-1 text-[11px]">
-                      <span className="text-slate-500 line-through">Rs. 6,000</span>
-                      <span className="text-emerald-600 font-bold">Unlocks All 8 Semesters</span>
-                    </div>
                   </div>
                 </div>
 

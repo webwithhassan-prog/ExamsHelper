@@ -9,14 +9,12 @@ import CrashModeSurvivalSheet from '../components/CrashModeSurvivalSheet';
 import VideoStudyGuideView from '../components/VideoStudyGuideView';
 import ExamMorningSurvivalSheetModal from '../components/ExamMorningSurvivalSheetModal';
 import HandoutConverterModal from '../components/HandoutConverterModal';
-import ExamPredictorModal from '../components/ExamPredictorModal';
 import ClinicalAndDbWorkbenchModal from '../components/ClinicalAndDbWorkbenchModal';
 import SubjectCompendiumModal from '../components/SubjectCompendiumModal';
-import FingertipSuperDock from '../components/FingertipSuperDock';
 import StickyNotesLayer from '../components/StickyNotesLayer';
 import { ReaderSkeleton } from '../components/Skeleton';
 import {
-  BookOpen, FileText, Sparkles, Flame, CheckSquare, CheckCircle2, ChevronDown, Table, Award, X, SlidersHorizontal, StickyNote, DownloadCloud, Calculator, FileSpreadsheet, BookMarked
+  BookOpen, FileText, Sparkles, Timer, CheckSquare, CheckCircle2, ChevronDown, Table, Award, X, SlidersHorizontal, StickyNote, DownloadCloud, Calculator, FileSpreadsheet, BookMarked
 } from 'lucide-react';
 import {
   playLevelUpChime,
@@ -89,7 +87,6 @@ export const ReaderPage = () => {
   const [isRibbonOpen, setIsRibbonOpen] = useState(true);
   const [isSurvivalModalOpen, setIsSurvivalModalOpen] = useState(false);
   const [isHandoutModalOpen, setIsHandoutModalOpen] = useState(false);
-  const [isPredictorModalOpen, setIsPredictorModalOpen] = useState(false);
   const [isWorkbenchOpen, setIsWorkbenchOpen] = useState(false);
   const [isCompendiumOpen, setIsCompendiumOpen] = useState(false);
   const [compendiumData, setCompendiumData] = useState(null);
@@ -101,7 +98,6 @@ export const ReaderPage = () => {
   const closeAllModals = useCallback(() => {
     setIsSurvivalModalOpen(false);
     setIsHandoutModalOpen(false);
-    setIsPredictorModalOpen(false);
     setIsWorkbenchOpen(false);
     setIsCompendiumOpen(false);
     setIsCheckoutOpen(false);
@@ -120,7 +116,6 @@ export const ReaderPage = () => {
         if (
           isSurvivalModalOpen ||
           isHandoutModalOpen ||
-          isPredictorModalOpen ||
           isWorkbenchOpen ||
           isCompendiumOpen ||
           isCheckoutOpen ||
@@ -135,7 +130,6 @@ export const ReaderPage = () => {
   }, [
     isSurvivalModalOpen,
     isHandoutModalOpen,
-    isPredictorModalOpen,
     isWorkbenchOpen,
     isCompendiumOpen,
     isCheckoutOpen,
@@ -673,12 +667,12 @@ export const ReaderPage = () => {
                         <button
                           onClick={() => {
                             setShowExtraTools(false);
-                            openModal(setIsPredictorModalOpen);
+                            window.dispatchEvent(new CustomEvent('prepvault-open-focus-timer'));
                           }}
                           className="p-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 font-bold flex items-center gap-1.5 hover:bg-slate-100 text-left"
                         >
-                          <Flame className="w-3.5 h-3.5 text-amber-500 shrink-0" />
-                          <span className="truncate">Guess Paper</span>
+                          <Timer className="w-3.5 h-3.5 text-brand-500 shrink-0" />
+                          <span className="truncate">Focus timer</span>
                         </button>
 
                         <button
@@ -770,18 +764,7 @@ export const ReaderPage = () => {
             onCopy={handleCopyNotes}
             className={`p-6 sm:p-10 md:p-12 rounded-3xl shadow-sm border transition-colors min-h-[550px] relative overflow-hidden ${getSurfaceClass()}`}
           >
-            {/* Subtle Diagonal Forensic Anti-Piracy Watermark Grid */}
-            <div
-              className="absolute inset-0 pointer-events-none select-none overflow-hidden opacity-[0.03] dark:opacity-[0.04] z-0 flex flex-wrap gap-12 p-6 rotate-[-18deg] scale-125 items-center justify-center content-center"
-              aria-hidden="true"
-            >
-              {Array.from({ length: 24 }).map((_, idx) => (
-                <div key={idx} className="font-mono text-xs sm:text-sm font-bold tracking-widest text-slate-900 dark:text-white whitespace-nowrap">
-                  {user?.full_name || 'PrepVault PK Student'} • {user?.phone_number || 'PK-LICENSED'} • PrepVault PK
-                </div>
-              ))}
-            </div>
-
+            {/* The page-wide watermark comes from AntiCopyGuard; a second grid here made text harder to read. */}
             <div className="relative z-10">
               {isCrashMode ? (
                 <CrashModeSurvivalSheet
@@ -905,16 +888,6 @@ export const ReaderPage = () => {
         onClose={() => setIsHandoutModalOpen(false)}
       />
 
-      {/* 5-Year Past-Paper Guess Paper & Heatmap Modal */}
-      <ExamPredictorModal
-        isOpen={isPredictorModalOpen}
-        onClose={() => setIsPredictorModalOpen(false)}
-        subjectId={unit?.subject_id || 1}
-        subjectName={unit?.subject_name || 'Subject'}
-        subjectCode={unit?.subject_code || 'ANAT-101'}
-        track={unit?.subject_code?.startsWith('CS') || unit?.subject_code?.startsWith('EE') ? 'BSCS' : 'BSN'}
-      />
-
       {/* Hospital Care Plan & DBMS Normalization Workbench */}
       <ClinicalAndDbWorkbenchModal
         isOpen={isWorkbenchOpen}
@@ -930,32 +903,6 @@ export const ReaderPage = () => {
         subjectName={unit?.subject_name}
       />
 
-      {/* Floating Everything-At-Your-Fingertips Super-Dock (Phase 42) */}
-      <FingertipSuperDock
-        onToggleVisualMode={() => {
-          const next = !isVisualMode;
-          setIsVisualMode(next);
-          if (next) {
-            document.getElementById('encyclopedic-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }
-        }}
-        isVisualMode={isVisualMode}
-        onToggleSplitMode={() => setSplitMode((s) => !s)}
-        isSplitMode={splitMode}
-        onOpenSolvers={handleOpenPocketTools}
-        onOpenCompendium={handleOpenCompendium}
-        onOpenGuessPaper={() => openModal(setIsPredictorModalOpen)}
-        onOpenSlideConverter={() => openModal(setIsHandoutModalOpen)}
-        onOpenWorkbench={() => openModal(setIsWorkbenchOpen)}
-        onOpenSurvivalSheet={() => openModal(setIsSurvivalModalOpen)}
-        onOpenCognitiveTools={() => {
-          setActiveTab('notes');
-          setTimeout(() => {
-            document.getElementById('cognitive-study-pack-section')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          }, 60);
-        }}
-        unitTitle={unit?.title}
-      />
     </AntiCopyGuard>
   );
 };

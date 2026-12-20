@@ -20,7 +20,6 @@ const McqSimulatorPage = React.lazy(() => import('./pages/McqSimulatorPage'));
 const AdminDashboardPage = React.lazy(() => import('./pages/AdminDashboardPage'));
 const ExamBlitzPage = React.lazy(() => import('./pages/ExamBlitzPage'));
 const AiLabPage = React.lazy(() => import('./pages/AiLabPage'));
-const BossBattlePage = React.lazy(() => import('./pages/BossBattlePage'));
 const StudentProfilePage = React.lazy(() => import('./pages/StudentProfilePage'));
 const LearningPlanPage = React.lazy(() => import('./pages/LearningPlanPage'));
 const StudyPackPreviewPage = React.lazy(() => import('./pages/StudyPackPreviewPage'));
@@ -255,18 +254,6 @@ export function App() {
                 <ProtectedRoute>
                   <AppLayout>
                     <ExamBlitzPage />
-                  </AppLayout>
-                </ProtectedRoute>
-              }
-            />
-
-            {/* RPG Final Exam Boss Battle Arena */}
-            <Route
-              path="/boss-battle"
-              element={
-                <ProtectedRoute>
-                  <AppLayout>
-                    <BossBattlePage />
                   </AppLayout>
                 </ProtectedRoute>
               }
