@@ -79,6 +79,12 @@ def apply_release(db, release):
     questions = {q.release_key: q for q in db.query(MCQQuestion).filter(MCQQuestion.release_key.startswith(prefix, autoescape=True))}
     stems = {' '.join(q.stem.split()).casefold() for q in db.query(MCQQuestion).filter_by(subject_id=subject.id, publication_status='published')
              if q.release_key not in questions}
+    # Lesson numbers follow the printed syllabus; older lessons move after them and keep their IDs.
+    reserved = max([release.get('unit_count', 0), *(s['sequence'] for s in release['units'])])
+    older = [u for u in db.query(StudyUnit).filter_by(subject_id=subject.id).order_by(StudyUnit.unit_number, StudyUnit.id) if u.release_key not in units]
+    clashes = [u for u in older if u.unit_number <= reserved]
+    for number, unit in enumerate(clashes, max([reserved, *(u.unit_number for u in older)]) + 1):
+        unit.unit_number = number
     live = set()
     for spec in release['units']:
         unit_key = f"{prefix}unit-{spec['sequence']:02}"
@@ -90,13 +96,12 @@ def apply_release(db, release):
             continue
         unit = units.get(unit_key)
         if not unit:
-            last = max([n for (n,) in db.query(StudyUnit.unit_number).filter_by(subject_id=subject.id)] or [0])
-            unit = StudyUnit(subject_id=subject.id, unit_number=last + 1, release_key=unit_key, is_free_preview=bool(spec.get('free_preview')))
+            unit = StudyUnit(subject_id=subject.id, unit_number=spec['sequence'], release_key=unit_key, is_free_preview=bool(spec.get('free_preview')))
             db.add(unit)
         cited = list(dict.fromkeys(c['source_id'] for c in lesson['checks']))
         links = '\n'.join(f"- [{release['sources'][s]['title']}]({release['sources'][s]['url']})"
                           + (f" — {release['sources'][s]['licence']}" if release['sources'][s].get('licence') else '') for s in cited)
-        put(unit, title=spec['title'], notes_markdown=f"{lesson['notes_markdown']}\n\n## Sources\n{links}",
+        put(unit, unit_number=spec['sequence'], title=spec['title'], notes_markdown=f"{lesson['notes_markdown']}\n\n## Sources\n{links}",
             past_papers_markdown=f"# Original practice — not a past paper\n\n{lesson['practice_markdown']}",
             cheat_sheet_markdown=lesson['cheat_sheet_markdown'], viva_flashcards_json=json.dumps(lesson['flashcards'], ensure_ascii=False),
             source_url=release['sources'][release['syllabus_source']]['url'], publication_status='published', review_status=STATUS,

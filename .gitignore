@@ -58,3 +58,7 @@ htmlcov/
 # Temporary files
 *.tmp
 *.temp
+
+# Source-check working files: they quote third-party sources, so they stay local.
+# The published text is in backend/app/content_releases/.
+docs/content-intake/**/release/

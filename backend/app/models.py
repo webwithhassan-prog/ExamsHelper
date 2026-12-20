@@ -117,7 +117,7 @@ class StudyUnit(ContentQuality, Base):
     unit_number = Column(Integer, nullable=False)
     title = Column(String(200), nullable=False)
     estimated_read_time = Column(String(50), default="30 mins")
-    exam_frequency_tag = Column(String(150), default="Repeated 5x in UHS / PU Exams")
+    exam_frequency_tag = Column(String(150), default="Original study material")
     is_high_yield = Column(Boolean, default=True)
     is_free_preview = Column(Boolean, default=False)
     

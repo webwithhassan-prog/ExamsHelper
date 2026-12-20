@@ -85,10 +85,10 @@ All tools are in `backend/scripts/bsn_mcq_bank/`. Run them from `backend/`.
 
 ### What publishing will need later
 
-Neither of these exists yet:
+The importer exists; the lessons still have to be written course by course:
 - **A live lesson for every unit.** Items with `missing_live_lesson` cannot be published until a reviewed lesson exists for their unit. In FON I, 7 of 11 units have no live lesson.
 - **An append importer (built: `app/seeds/source_checked_releases.py`).** `import_draft_pack` only imports into an empty subject. The release importer:
-  - adds MCQs to existing units, matched by `live_unit_id`
+  - adds one new lesson per printed unit with its MCQs, matched by `release_key`, and leaves existing lessons alone
   - dedupes against existing stems
   - publishes only source-checked items with the label, and hides dose, emergency, flagged or unchecked items
 

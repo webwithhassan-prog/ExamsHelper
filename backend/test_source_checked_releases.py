@@ -24,7 +24,7 @@ def release(items):
                 sources=dict(S1=dict(title='Open source', url='https://example.org/a', opened_on='2026-12-20', licence='CC BY 4.0'),
                              S2=dict(title='Never opened', url='https://example.org/b', opened_on=None),
                              S3=dict(title='Syllabus', url='https://example.org/s', opened_on='2026-12-20')),
-                units=[dict(sequence=1, title='Unit I: Clean hands', mcqs=items,
+                units=[dict(sequence=1, title='Clean hands', mcqs=items,
                             lesson=dict(notes_markdown='# Clean hands\n\nWash your hands.', practice_markdown='Show the steps.',
                                         cheat_sheet_markdown='Wash first.', flashcards=[{'q': 'Why wash?', 'a': 'To remove germs'}], checks=CHECK))])
 
@@ -84,6 +84,19 @@ class SourceCheckedReleaseTests(unittest.TestCase):
         quarantine_legacy(self.db)
         self.assertEqual({q.quality_note for q in self.db.query(MCQQuestion).filter_by(publication_status='review_required')},
                          {'Hidden by the current content release.'})
+
+    def test_lessons_take_printed_numbers_and_older_lessons_move_after_them(self):
+        for number in (1, 2, 15):
+            self.db.add(StudyUnit(id=100 + number, subject_id=1, unit_number=number, title=f'Old {number}', notes_markdown='x', past_papers_markdown='x', cheat_sheet_markdown='x', viva_flashcards_json='[]',
+                                  publication_status='published'))
+        self.db.commit()
+        data = release([item(1)])
+        data['unit_count'] = 11
+        for _ in range(2):
+            apply_release(self.db, data)
+            self.assertEqual([(u.title, u.unit_number) for u in self.db.query(StudyUnit).order_by(StudyUnit.unit_number)],
+                             [('Clean hands', 1), ('Old 15', 15), ('Old 1', 16), ('Old 2', 17)])
+        self.assertEqual(self.db.get(StudyUnit, 101).title, 'Old 1')
 
     def test_explanations_have_one_clear_verdict(self):
         self.assertEqual(explanation(item(1)).splitlines()[:2], ['A (correct): Washing removes germs.', 'B (incorrect): Warmth is not the aim.'])

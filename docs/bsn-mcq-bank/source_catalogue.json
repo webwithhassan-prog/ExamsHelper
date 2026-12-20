@@ -1,0 +1,284 @@
+{
+ "NA02": {
+  "title": "Open RN Nursing Assistant: Chapter 2, Demonstrate professionalism in the workplace",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA03": {
+  "title": "Open RN Nursing Assistant: Chapter 3, Maintain a safe health care environment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA05": {
+  "title": "Open RN Nursing Assistant: Chapter 5, Provide for personal care needs of clients",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA06": {
+  "title": "Open RN Nursing Assistant: Chapter 6, Provide for basic nursing care needs",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA07": {
+  "title": "Open RN Nursing Assistant: Chapter 7, Demonstrate reporting and documentation of client data",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA08": {
+  "title": "Open RN Nursing Assistant: Chapter 8, Utilize principles of mobility to assist clients",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA09": {
+  "title": "Open RN Nursing Assistant: Chapter 9, Promote independence through rehabilitation/restorative care",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA10": {
+  "title": "Open RN Nursing Assistant: Chapter 10, Provide care for clients experiencing acute and chronic health conditions",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NA11": {
+  "title": "Open RN Nursing Assistant: Chapter 11, Apply knowledge of body systems to client care",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK599384/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF01": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 1, Scope of practice",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF02": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 2, Communication",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF03": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 3, Diverse patients",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF04": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 4, Nursing process",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF05": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 5, Safety",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF06": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 6, Cognitive impairments",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF07": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 7, Sensory impairments",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF08": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 8, Oxygenation",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF09": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 9, Infection",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF10": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 10, Integumentary",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF11": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 11, Comfort",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF12": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 12, Sleep and rest",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF13": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 13, Mobility",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF14": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 14, Nutrition",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF15": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 15, Fluids and electrolytes",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF16": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 16, Elimination",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF17": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 17, Grief and loss",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF18": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 18, Spirituality",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF19": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Chapter 19, Care of the older adult",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NF99": {
+  "title": "Open RN Nursing Fundamentals, 2nd edition: Glossary",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK610815/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS02": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 2, Health history",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS04": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 4, Aseptic technique",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS05": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 5, Math calculations",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS06": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 6, Neurological assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS07": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 7, Head and neck assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS08": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 8, Eye and ear assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS09": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 9, Cardiovascular assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS11": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 11, Oxygen therapy",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS12": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 12, Abdominal assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS13": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 13, Musculoskeletal assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS14": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 14, Integumentary assessment",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS15": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 15, Administration of enteral medications",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS17": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 17, Enteral tube management",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS19": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 19, Specimen collection",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS20": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 20, Wound care",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS21": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 21, Facilitation of elimination",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS22": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 22, Tracheostomy care & suctioning",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ },
+ "NS23": {
+  "title": "Open RN Nursing Skills, 2nd edition: Chapter 23, Iv therapy management",
+  "url": "https://www.ncbi.nlm.nih.gov/books/NBK596735/",
+  "opened_on": "2026-12-20",
+  "licence": "CC BY 4.0"
+ }
+}
