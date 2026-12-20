@@ -1,6 +1,7 @@
 """BSN practice inventory; policy evidence is separate from a paper blueprint."""
 from app.models import Subject, StudyUnit, MCQQuestion
 from app.services.entitlements import accessible_mcqs
+from app.services.official_updates import updates_for
 
 CURRICULUM = 'UHS_BSN_COMPASS_2025'
 SOURCE = 'https://www.uhs.edu.pk/downloads/UHSNewsletter%2CNovember2025.pdf#page=10'
@@ -32,6 +33,9 @@ def bsn_preparation(db, user):
             summary='UHS announces a move to MCQ-only written examinations from 2026 and reports MCQ assessment training for nursing faculty.',
             bsn_paper_blueprint_verified=False, question_count=None, duration_minutes=None,
             negative_marking=None, pass_mark=None,
-            note='Batch-specific implementation and paper parameters remain unverified. MCQ practice does not replace supervised practical assessment.'),
+            note='Batch-specific implementation and paper parameters remain unverified. MCQ practice does not replace supervised practical assessment.',
+            rechecked_at='2026-12-19',
+            recheck_note='UHS newsletters to October 2026 and the nursing date-sheet portal were re-checked; no BSN MCQ paper structure is published. UHS semester final-term exams for session 2024-25 match the COMPASS semester-3 courses.',
+            source_updates=updates_for(CURRICULUM)),
         courses=rows, practice_scope='Original revision questions; availability is not full syllabus coverage or independent academic approval.',
         full_official_mock_available=False)

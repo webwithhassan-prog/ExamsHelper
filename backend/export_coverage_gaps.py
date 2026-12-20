@@ -23,6 +23,16 @@ def main():
                len(course['questions']), scope, coverage['listed_outcomes'] - coverage['mapped_outcomes'],
                coverage['review_status']]
         lines.append('| ' + ' | '.join(map(cell, row)) + ' |')
+    from app.services.official_updates import UPDATES, CHECKED
+    lines += ['', f'## Official-source flags (refresh checked {CHECKED})', '',
+              'Unconfirmed items stay unknown until an official document is found. '
+              'Owner decisions are changes not applied automatically. Details: docs/official-sources/REFRESH_2026-12.md.', '',
+              '| Curriculum | Finding | Status | Owner decision |', '| --- | --- | --- | --- |']
+    for version, rows in UPDATES.items():
+        for row in rows:
+            if row['status'] == 'unconfirmed' or row['owner_decision']:
+                lines.append('| ' + ' | '.join(map(cell, [version, row['summary'], row['status'],
+                                                          row['owner_decision'] or '-'])) + ' |')
     target = root / 'docs/ACADEMIC_REVIEW_QUEUE.md'
     target.write_text('\n'.join(lines) + '\n', encoding='utf-8')
     print(f'Wrote {len(courses)} courses: {target}')
