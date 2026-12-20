@@ -11,7 +11,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from validate_study_pack import normalize_stem, BANNED_OPTIONS, COGNITIVE_LEVELS, BSN_DIFFICULTIES  # noqa: E402
+from validate_study_pack import normalize_stem, key_is_longest, MAX_LONGEST_KEY_SHARE, BANNED_OPTIONS, COGNITIVE_LEVELS, BSN_DIFFICULTIES  # noqa: E402
 
 ID = re.compile(r'^[A-Z0-9]+-U\d{2}-Q\d{3}$')
 
@@ -55,6 +55,9 @@ def check(draft, lo=30, hi=60):
     n = len(items) or 1
     higher = levels['application'] + levels['analysis']
     req(higher / n >= 0.4, f'application/analysis share {higher}/{len(items)} below 40%')
+    longest = [q.get('id') for q in items if key_is_longest(q.get('options') or {}, q.get('correct_option'))]
+    req(len(longest) / n <= MAX_LONGEST_KEY_SHARE,
+        f"correct option is the longest in {len(longest)}/{len(items)} items (limit {MAX_LONGEST_KEY_SHARE:.0%}): {', '.join(map(str, longest))}")
     for k in 'ABCD':
         if not 0.15 <= keys[k] / n <= 0.35:
             warnings.append(f'answer key {k} used {keys[k]}/{len(items)} times (aim 20-30%)')

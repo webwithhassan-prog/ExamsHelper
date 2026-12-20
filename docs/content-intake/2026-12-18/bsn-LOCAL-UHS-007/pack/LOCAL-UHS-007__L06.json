@@ -43,7 +43,7 @@
    ],
    "stem": "Which statement best defines a pressure (decubitus) ulcer?",
    "option_a": "A superficial skin rash that appears after the skin contacts an irritating soap or bed linen",
-   "option_b": "Localised injury to the skin and underlying tissue, usually over a bony prominence, caused by pressure or by pressure combined with shear",
+   "option_b": "Local injury to skin and deeper tissue over bone, caused by pressure or shear",
    "option_c": "A skin wound that develops only when bacteria invade previously intact and well-nourished skin",
    "option_d": "A dry, flaking skin change caused by loss of surface oils in older adults who bathe too often",
    "correct_option": "B",
@@ -75,7 +75,7 @@
    "option_a": "Pressure stretches the skin, which tears the epidermis and lets bacteria enter, causing local tissue death",
    "option_b": "Pressure raises skin temperature, which dries the epidermis and makes the skin crack open over a bone",
    "option_c": "Pressure damages nerve endings, which stops sweat production and causes the surface layers to peel away",
-   "option_d": "Pressure compresses small vessels, which reduces blood flow, so tissue is starved of oxygen and nutrients and begins to die",
+   "option_d": "Pressure compresses small vessels, so blood flow falls and tissue is starved of oxygen and begins to die",
    "correct_option": "D",
    "option_explanations": {
     "A": "Tearing of the epidermis and bacterial entry describe a skin tear or infection, not the primary ischaemic mechanism of pressure injury.",
@@ -133,7 +133,7 @@
     "O06"
    ],
    "stem": "Why does prolonged skin moisture from sweat or urine increase the risk of a pressure ulcer?",
-   "option_a": "It softens and weakens the outer skin, so it breaks down more easily under pressure and friction",
+   "option_a": "It softens and weakens the skin, so it breaks down more easily under pressure",
    "option_b": "It makes the skin thicker, so blood vessels are compressed more strongly",
    "option_c": "It raises the blood supply to the skin, so more tissue is damaged by pressure",
    "option_d": "It removes all bacteria from the surface, so the skin cannot heal normally",
@@ -163,10 +163,10 @@
     "O06"
    ],
    "stem": "Which group of areas is most at risk for pressure when a patient lies supine (on the back)?",
-   "option_a": "Knees, ankles and the front of the shins",
-   "option_b": "Hips, shoulders and ears",
+   "option_a": "Knees, ankles, toes and the front of the shins",
+   "option_b": "Ears, shoulders, hips and the outer side of the knee and ankle",
    "option_c": "Palms, forearms and the abdomen",
-   "option_d": "Back of the head, shoulder blades, elbows, sacrum and heels",
+   "option_d": "Back of the head, shoulder blades, elbows, sacrum, heels",
    "correct_option": "D",
    "option_explanations": {
     "A": "These areas bear weight mainly when the patient lies prone (face down).",
@@ -193,10 +193,10 @@
     "O06"
    ],
    "stem": "A patient is lying on the right side. Which area is most at risk of pressure injury in this position?",
-   "option_a": "The back of the head and the shoulder blades",
-   "option_b": "The front of the knees and the toes",
-   "option_c": "The right greater trochanter of the hip, the shoulder and the ear",
-   "option_d": "The sacrum and the heels",
+   "option_a": "The back of the head, shoulder blades and the elbows",
+   "option_b": "The front of the knees, toes and the front of the hips",
+   "option_c": "The right hip (trochanter), shoulder and ear",
+   "option_d": "The sacrum, the tailbone and both heels",
    "correct_option": "C",
    "option_explanations": {
     "A": "These areas carry weight in supine lying, not in side-lying.",
@@ -223,7 +223,7 @@
     "O06"
    ],
    "stem": "An older man spends most of the day sitting upright in a chair beside his bed. Which area should the nurse inspect most carefully for pressure damage?",
-   "option_a": "The skin over the ischial tuberosities and the sacrum or coccyx",
+   "option_a": "The skin over the ischial tuberosities and coccyx",
    "option_b": "The skin over the front of the thighs and the abdomen",
    "option_c": "The skin over the upper chest and collarbones",
    "option_d": "The skin over the palms and fingertips",
@@ -253,7 +253,7 @@
     "O06"
    ],
    "stem": "Which patient has the highest risk of developing a pressure ulcer because of mobility?",
-   "option_a": "A patient with a spinal injury who cannot move the lower body or change position without help",
+   "option_a": "A patient with a spinal injury who cannot change position without help",
    "option_b": "A patient who walks to the toilet and the corridor several times a day",
    "option_c": "A patient who sits in a chair for meals and then returns to walk",
    "option_d": "A patient who changes position freely and sleeps in a comfortable posture",
@@ -286,7 +286,7 @@
    "option_a": "Nerve damage increases the blood supply to the feet, so tissue swells",
    "option_b": "Nerve damage makes the skin thicker, so pressure is spread over a larger area",
    "option_c": "Nerve damage lowers body temperature, so the skin heals more slowly after injury",
-   "option_d": "The patient does not feel discomfort that normally prompts a change of position, so pressure continues unrelieved",
+   "option_d": "The patient cannot feel discomfort, so does not move and pressure continues",
    "correct_option": "D",
    "option_explanations": {
     "A": "Neuropathy does not raise blood supply; in diabetes, circulation is often reduced.",
@@ -316,7 +316,7 @@
    "option_a": "It increases the thickness of fat over bony prominences, which traps heat",
    "option_b": "It causes skin to produce excess oil, which attracts bacteria to the surface",
    "option_c": "It raises the blood pressure, which then increases the pressure on the skin",
-   "option_d": "It weakens tissue and slows repair, so the skin tolerates pressure less and heals more slowly",
+   "option_d": "It weakens tissue and slows repair, so skin tolerates pressure poorly",
    "correct_option": "D",
    "option_explanations": {
     "A": "Undernutrition tends to reduce, not increase, padding over bony prominences.",
@@ -406,7 +406,7 @@
    "option_a": "Only the patient's age, body weight and height, measured at admission",
    "option_b": "Only the depth and width of any wound that is already present on the skin",
    "option_c": "Only the patient's pain score, mood and level of anxiety on the day",
-   "option_d": "Sensory perception, moisture, activity, mobility, nutrition and friction or shear",
+   "option_d": "Sensation, moisture, activity, mobility, nutrition, and friction or shear",
    "correct_option": "D",
    "option_explanations": {
     "A": "Age and weight alone do not capture the main risk areas that these scales score.",
@@ -495,7 +495,7 @@
    "stem": "A nurse positions a patient in side-lying for pressure relief. Which position best reduces load on the trochanter of the hip?",
    "option_a": "Lying directly at ninety degrees on the side with the legs stacked on each other",
    "option_b": "Lying flat on the back with the head of the bed fully raised",
-   "option_c": "A tilted side-lying position of about thirty degrees, supported with pillows behind the back and between the knees and ankles",
+   "option_c": "Tilting about thirty degrees, with pillows behind the back and between the knees",
    "option_d": "Lying on the side with a firm ring placed under the hip",
    "correct_option": "C",
    "option_explanations": {
@@ -526,7 +526,7 @@
    "option_a": "Place it under the patient because the hole will take pressure off the sore area",
    "option_b": "Fill it with extra water so it feels softer",
    "option_c": "Use it only for patients who weigh more than the average adult",
-   "option_d": "Explain that ring cushions are not advised and use a pressure-redistributing device after informing the senior nurse",
+   "option_d": "Explain that ring cushions are not advised and use a pressure-relieving device",
    "correct_option": "D",
    "option_explanations": {
     "A": "The hole seems helpful, but the ring concentrates pressure on the surrounding tissue and can restrict blood flow, so damage may worsen.",
@@ -583,10 +583,10 @@
     "O06"
    ],
    "stem": "What is the purpose of a pressure-redistributing mattress or overlay for an at-risk patient?",
-   "option_a": "To keep the patient warm so that fewer blankets are used",
-   "option_b": "To spread body weight over a larger area and lower pressure on bony prominences",
-   "option_c": "To remove the need for repositioning the patient",
-   "option_d": "To make the patient sleep for longer periods",
+   "option_a": "To keep the patient warm so that fewer blankets are needed",
+   "option_b": "To spread weight over a wider area and lower pressure on bone",
+   "option_c": "To replace turning, so the patient does not need repositioning",
+   "option_d": "To help the patient sleep for longer periods at night",
    "correct_option": "B",
    "option_explanations": {
     "A": "Warmth is not the purpose; excess heat can even increase sweating and moisture.",
@@ -673,9 +673,9 @@
     "O06"
    ],
    "stem": "A nurse presses a finger lightly on a red area over a patient's heel and the redness stays when pressure is released and the colour does not pale. What does this finding most likely indicate?",
-   "option_a": "Early pressure-related tissue damage that needs pressure relief and reporting",
+   "option_a": "Early pressure damage; relieve pressure and report it",
    "option_b": "A normal short-term reaction that needs no action",
-   "option_c": "A sign of excessive skin dryness only",
+   "option_c": "A sign of skin dryness that needs only moisturiser applied",
    "option_d": "A sign that the skin has been well hydrated",
    "correct_option": "A",
    "option_explanations": {
@@ -766,7 +766,7 @@
    "option_a": "Reduce fluids so that the patient needs fewer position changes",
    "option_b": "Limit all protein foods to protect the kidneys of every patient",
    "option_c": "Allow the patient to skip meals so that the stomach can rest",
-   "option_d": "Encourage adequate food and fluids, and report poor intake so a dietitian or doctor can review it",
+   "option_d": "Encourage food and fluids, and report poor intake to the nurse",
    "correct_option": "D",
    "option_explanations": {
     "A": "Dehydration reduces skin resilience and does not reduce the need for repositioning.",
@@ -793,7 +793,7 @@
     "O06"
    ],
    "stem": "Two nurses need to move a weak patient higher in the bed. Which method best lowers shear and friction on the skin?",
-   "option_a": "Lift the patient on a draw sheet or use a slide sheet, with the patient's skin not dragged across the linen",
+   "option_a": "Lift on a draw sheet or use a slide sheet so skin is not dragged",
    "option_b": "Hold the patient under the arms and drag the patient up the bed",
    "option_c": "Ask the patient to pull up using the bed rail without assistance",
    "option_d": "Raise the head of the bed fully and let gravity slide the patient up",
@@ -945,7 +945,7 @@
    "stem": "A community nurse visits the home of a frail older woman who stays in bed most of the day and is cared for by her daughter. Which advice best prevents pressure ulcers?",
    "option_a": "Let the patient lie on her back all day so that the daughter does not disturb her sleep",
    "option_b": "Place the patient on a ring cushion and rub the sacrum each morning with lotion",
-   "option_c": "Teach the daughter to reposition her regularly, check bony areas, keep skin clean and dry, and encourage food and fluids",
+   "option_c": "Teach the daughter to reposition her often, check bony areas, and keep skin clean and dry",
    "option_d": "Advise the daughter to wait for a skin wound to appear before contacting the health centre",
    "correct_option": "C",
    "option_explanations": {

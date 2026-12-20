@@ -353,7 +353,8 @@ def submit_exam_simulator(
             is_correct=is_correct,
             marks_awarded=marks,
             explanation=mcq.explanation,
-            past_paper_ref=mcq.past_paper_ref
+            past_paper_ref=mcq.past_paper_ref,
+            review_label=mcq.review_label
         ))
 
     total_q = len(results)
@@ -405,6 +406,7 @@ def get_mistake_notebook(
                 correct_option=mcq.correct_option,
                 explanation=mcq.explanation,
                 past_paper_ref=mcq.past_paper_ref,
+                review_label=mcq.review_label,
                 times_wrong=it.times_wrong,
                 last_attempted_at=it.last_attempted_at
             ))

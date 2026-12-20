@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { Buffer } from 'node:buffer';
 import fs from 'node:fs';
 import path from 'node:path';
 const bundlePath = path.resolve('../docs/content-intake/2026-11-25/review-bundle/bundle.json');

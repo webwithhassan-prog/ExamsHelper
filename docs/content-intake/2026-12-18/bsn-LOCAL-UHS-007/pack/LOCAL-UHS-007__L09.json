@@ -165,10 +165,10 @@
     "O09"
    ],
    "stem": "Which finding is an early sign that the brain is receiving too little oxygen?",
-   "option_a": "Deep, slow sleep that is easy to wake from",
-   "option_b": "New restlessness and anxiety without another obvious cause",
-   "option_c": "Warm, flushed skin with a calm manner",
-   "option_d": "Slow, clear speech with good concentration",
+   "option_a": "Deep, slow sleep that he wakes from easily when called",
+   "option_b": "New restlessness and anxiety without another cause",
+   "option_c": "Warm, flushed skin with a calm and relaxed manner",
+   "option_d": "Slow, clear speech with good concentration and memory",
    "correct_option": "B",
    "option_explanations": {
     "A": "Easily rousable sleep is normal and does not suggest hypoxia.",
@@ -229,7 +229,7 @@
    "option_a": "Yellow colour of the skin and eyes from raised bilirubin",
    "option_b": "Redness of the face from widened skin blood vessels",
    "option_c": "Pale skin caused by reduced blood flow to the surface",
-   "option_d": "Bluish colour of the lips or nails from poorly oxygenated blood",
+   "option_d": "Bluish colour of lips or nails from low blood oxygen",
    "correct_option": "D",
    "option_explanations": {
     "A": "This describes jaundice, which relates to bilirubin and the liver.",
@@ -257,10 +257,10 @@
     "O09"
    ],
    "stem": "Mrs Shamim, 67, reports swollen ankles, needing extra pillows to breathe comfortably at night, and recent weight gain. Which interpretation is most appropriate for a first-semester student?",
-   "option_a": "Tight footwear and a poor diet, with no report needed",
-   "option_b": "Dehydration, so she should be asked to drink more at once",
-   "option_c": "Possible fluid build-up linked to reduced heart function, to be reported",
-   "option_d": "A normal ageing change that needs no further attention",
+   "option_a": "Tight footwear and a poor diet, with no need to report anything",
+   "option_b": "Dehydration, so she should be asked to drink more fluids at once",
+   "option_c": "Possible fluid build-up from reduced heart function, report it",
+   "option_d": "A normal ageing change that needs no further attention or report",
    "correct_option": "C",
    "option_explanations": {
     "A": "Footwear does not explain breathlessness when lying flat or weight gain, so the data should not be dismissed.",
@@ -319,7 +319,7 @@
     "O09"
    ],
    "stem": "A woman in the third trimester of an uncomplicated pregnancy reports mild breathlessness when climbing stairs. Which physiological change helps explain this?",
-   "option_a": "Upward pressure from the enlarged uterus and higher oxygen demand",
+   "option_a": "Upward push from the enlarged uterus and higher oxygen demand",
    "option_b": "Permanent loss of lung elasticity caused by pregnancy hormones",
    "option_c": "A falling maternal heart rate that lowers oxygen delivery",
    "option_d": "Narrowing of the airways by thick mucus plugs from infection",
@@ -384,7 +384,7 @@
    "option_a": "Infant airways are wider than adult airways, so mucus drains easily away",
    "option_b": "Infants breathe mainly through the mouth, so a blocked nose matters little",
    "option_c": "Infant lungs are fully mature, so a cold rarely affects breathing",
-   "option_d": "Infants breathe mainly through the nose, so blockage affects breathing quickly",
+   "option_d": "Infants breathe mainly through the nose, so a block affects breathing",
    "correct_option": "D",
    "option_explanations": {
     "A": "Infant airways are narrower, so small amounts of mucus matter more.",
@@ -442,7 +442,7 @@
     "O09"
    ],
    "stem": "A client two days after abdominal surgery avoids coughing because it hurts the incision. Which teaching helps most?",
-   "option_a": "Hold a folded pillow firmly over the incision while coughing",
+   "option_a": "Hold a pillow firmly over the incision while coughing",
    "option_b": "Hold back the cough to protect the wound until it heals",
    "option_c": "Take short shallow breaths so the incision is not stretched",
    "option_d": "Stay flat in bed with the head low to rest the abdomen",
@@ -536,7 +536,7 @@
    ],
    "stem": "A semi-conscious client after a stroke lies on his back, drooling, with a weak cough and gurgling breath sounds. A student nurse is alone with him for a moment. Which response is most appropriate?",
    "option_a": "Give small sips of water to clear the throat, then tell the nurse after",
-   "option_b": "Stay with him, call the nurse in charge, and if trained turn him on his side",
+   "option_b": "Stay with him, call the nurse, and if trained turn him on his side",
    "option_c": "Lower the bed flat so he rests easily and wait for the nurse's round",
    "option_d": "Go and find the suction machine and use it on your own at once",
    "correct_option": "B",
@@ -567,7 +567,7 @@
    "stem": "Which finding is subjective data in a respiratory assessment?",
    "option_a": "Respiratory rate counted as 22 breaths per minute",
    "option_b": "Bluish colour noted on the client's nail beds",
-   "option_c": "Client states he feels short of breath on climbing stairs",
+   "option_c": "Client says he is short of breath on climbing stairs",
    "option_d": "Wet crackling sounds heard over the lower lung areas",
    "correct_option": "C",
    "option_explanations": {
@@ -690,7 +690,7 @@
    "stem": "While feeding a client, a student sees him suddenly grasp his throat, unable to speak or cough. What is the best first response?",
    "option_a": "Fetch a glass of water so he can wash the food down",
    "option_b": "Ask him to lie down and rest while you search for the nurse",
-   "option_c": "Call for help, stay with him, and start the first aid you were trained in",
+   "option_c": "Call for help, stay with him and start first aid you know",
    "option_d": "Leave quickly to read the choking procedure in the book",
    "correct_option": "C",
    "option_explanations": {
@@ -875,7 +875,7 @@
    "option_a": "Encouraging the client to rest for long periods in bed",
    "option_b": "Moving the client's bed closer to the nurses' station",
    "option_c": "Offering the other clients extra fluids at mealtimes",
-   "option_d": "Teaching the client to cover the nose and mouth when coughing",
+   "option_d": "Teaching him to cover his nose and mouth when coughing",
    "correct_option": "D",
    "option_explanations": {
     "A": "Rest does not stop organisms leaving the client's respiratory tract.",
@@ -905,7 +905,7 @@
    "stem": "Which practice reflects standard precautions?",
    "option_a": "Using gloves only with clients who are known to have infection",
    "option_b": "Recapping used needles by hand to prevent needle loss",
-   "option_c": "Treating every client's blood and body fluids as possibly infectious",
+   "option_c": "Treating all clients' blood and body fluids as infectious",
    "option_d": "Sharing equipment between clients if the clients look healthy",
    "correct_option": "C",
    "option_explanations": {
@@ -934,8 +934,8 @@
     "O09"
    ],
    "stem": "A student nurse has a runny nose and sore throat on the morning of a posting in a newborn ward. What is the most appropriate action?",
-   "option_a": "Wear gloves for all care and attend as usual",
-   "option_b": "Inform the supervisor and follow ward policy on contact with vulnerable clients",
+   "option_a": "Wear gloves for all care and attend the posting as usual",
+   "option_b": "Tell the supervisor and follow ward policy about newborns",
    "option_c": "Attend and wash hands only when leaving the ward at the end",
    "option_d": "Skip the posting and tell no one about the reason",
    "correct_option": "B",
@@ -1029,7 +1029,7 @@
    "stem": "During a sterile dressing change, the nurse's sterile gloved hand brushes the unsterile bedside table. What should the nurse do?",
    "option_a": "Continue, since the gloves were sterile when put on",
    "option_b": "Wipe the glove with an alcohol swab and continue the dressing",
-   "option_c": "Treat the glove as contaminated and change to a new sterile pair",
+   "option_c": "Treat the glove as contaminated and put on a sterile pair",
    "option_d": "Rinse the glove with tap water and go on with the procedure",
    "correct_option": "C",
    "option_explanations": {
@@ -1059,7 +1059,7 @@
    ],
    "stem": "While a sterile field is being prepared, a spill soaks the table surface under a sterile pack. How should the nurse interpret this?",
    "option_a": "The pack stays sterile if the table is dried afterwards",
-   "option_b": "Moisture can carry microbes in, so the field is contaminated and replaced",
+   "option_b": "Moisture carries microbes in, so the field must be replaced",
    "option_c": "Only the outer wrapper is affected, so the contents remain usable",
    "option_d": "Sterility holds as long as the pack is used within an hour",
    "correct_option": "B",

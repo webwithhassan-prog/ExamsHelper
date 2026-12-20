@@ -178,6 +178,7 @@ class VideoAndStudyGuide(BaseModel):
 
 class StudyUnitDetailResponse(BaseModel):
     source_url: Optional[str] = None
+    review_label: Optional[str] = None
     coverage_status: str = "partial"
     id: int
     subject_id: int
@@ -256,6 +257,7 @@ class MCQQuestionResponse(BaseModel):
     correct_option: str
     explanation: str
     past_paper_ref: str
+    review_label: Optional[str] = None
     difficulty: str
     is_high_yield: bool
 
@@ -272,6 +274,7 @@ class MCQExamQuestion(BaseModel):
     option_c: str
     option_d: str
     past_paper_ref: str
+    review_label: Optional[str] = None
     difficulty: str
     is_high_yield: bool
 
@@ -317,6 +320,7 @@ class SimulatorQuestionResult(BaseModel):
     marks_awarded: float
     explanation: str
     past_paper_ref: str
+    review_label: Optional[str] = None
 
 class SimulatorResultResponse(BaseModel):
     attempt_id: Optional[str] = None
@@ -340,6 +344,7 @@ class MistakeItemResponse(BaseModel):
     correct_option: str
     explanation: str
     past_paper_ref: str
+    review_label: Optional[str] = None
     times_wrong: int
     last_attempted_at: datetime
 

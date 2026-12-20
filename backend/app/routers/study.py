@@ -86,6 +86,7 @@ def get_study_unit_content(
             "is_high_yield": unit.is_high_yield,
             "is_free_preview": unit.is_free_preview,
             "source_url": unit.source_url,
+            "review_label": unit.review_label,
             "coverage_status": "partial",
             "notes_markdown": unit.notes_markdown,
             "past_papers_markdown": unit.past_papers_markdown,

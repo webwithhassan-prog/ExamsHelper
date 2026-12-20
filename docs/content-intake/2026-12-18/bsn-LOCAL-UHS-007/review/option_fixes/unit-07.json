@@ -1,0 +1,80 @@
+{
+  "FON1-U07-Q007": {
+    "options.A": "Spread of organisms between patients on her hands",
+    "options.B": "Needle-stick injury to the staff member from a used needle",
+    "options.C": "Slipping injury from a wet floor in the corridor",
+    "options.D": "Electrical shock from a damaged socket beside the bed"
+  },
+  "FON1-U07-Q008": {
+    "options.B": "Take the lamp out of use, label it unsafe and report it"
+  },
+  "FON1-U07-Q009": {
+    "options.C": "Oxygen makes fires start and spread very quickly",
+    "options.D": "Flames make the cylinder too cold to deliver oxygen"
+  },
+  "FON1-U07-Q010": {
+    "options.D": "Store it in its original labelled container, out of reach"
+  },
+  "FON1-U07-Q014": {
+    "options.D": "Checking two identifiers against the wristband and chart",
+    "options.A": "Asking 'Are you Mr Khan?' and accepting a nod or a yes",
+    "options.B": "Relying on the bed number written on the chart at the bedside"
+  },
+  "FON1-U07-Q016": {
+    "options.B": "To record facts so causes can be found and repeat falls prevented",
+    "options.A": "To find which nurse on duty should be blamed and punished",
+    "options.C": "To replace the nurse's entry in the patient's clinical record",
+    "options.D": "To show the family has no grounds for any complaint later"
+  },
+  "FON1-U07-Q017": {
+    "options.C": "To find hazards in the setting so they can be removed",
+    "options.A": "To decide the patient's medical diagnosis and treatment",
+    "options.B": "To calculate the cost of the care for the whole family"
+  },
+  "FON1-U07-Q018": {
+    "options.D": "A dark staircase with no handrail that she uses daily",
+    "options.A": "A frayed mat in a guest room that nobody ever uses",
+    "options.B": "A stack of old magazines in the rarely used store room",
+    "options.C": "A kitchen tap that drips slowly into the sink at night"
+  },
+  "FON1-U07-Q020": {
+    "options.B": "Stop the smoking and move the cylinder away from flames"
+  },
+  "FON1-U07-Q021": {
+    "options.C": "Wearing protective equipment suited to the expected contact"
+  },
+  "FON1-U07-Q023": {
+    "options.A": "Look for causes like pain, reorient him and tell the nurse",
+    "options.B": "Tie both wrists to the bed rails until the morning round begins",
+    "options.C": "Ask a relative to hold his hands for the whole night shift"
+  },
+  "FON1-U07-Q026": {
+    "options.A": "Respectfully speak up at once and tell the supervisor if needed"
+  },
+  "FON1-U07-Q027": {
+    "options.D": "An 82-year-old who is confused, sees poorly and passes urine at night"
+  },
+  "FON1-U07-Q028": {
+    "options.B": "Orient him often and keep him where staff can see him"
+  },
+  "FON1-U07-Q029": {
+    "options.C": "Explain the room layout and keep furniture in the same places"
+  },
+  "FON1-U07-Q030": {
+    "options.D": "Choking on small objects and swallowing poisons",
+    "options.A": "Pressure damage from lying in one position for many days",
+    "options.B": "Falls caused by age-related changes in balance and strength"
+  },
+  "FON1-U07-Q032": {
+    "options.C": "Help her sit or lie down, stay with her and call for help"
+  },
+  "FON1-U07-Q033": {
+    "options.B": "To identify who needs precautions and reassess if needed"
+  },
+  "FON1-U07-Q034": {
+    "options.D": "Reassess risk now, update precautions and tell the senior nurse",
+    "options.A": "Keep the low admission score because a validated tool produced it",
+    "options.B": "Wait for the routine reassessment due on the morning round",
+    "options.C": "Document the new confusion and take no further action today"
+  }
+}

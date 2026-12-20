@@ -54,6 +54,8 @@ def run_all_seeds(db, force=False):
     seed_foundation_layers(db)
     from app.seeds.bsn_reasoning_bank import seed_bsn_reasoning_bank
     seed_bsn_reasoning_bank(db)
+    from app.seeds.source_checked_releases import seed_source_checked_releases
+    seed_source_checked_releases(db)
     validate_publication(db)
     db.commit()
     from app.utils.cache import ttl_cache

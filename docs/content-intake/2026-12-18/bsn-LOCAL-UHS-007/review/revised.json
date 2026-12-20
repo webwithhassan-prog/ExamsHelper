@@ -1,10 +1,44 @@
 [
  {
+  "id": "FON1-U01-Q001",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q003",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q004",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q005",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
   "id": "FON1-U01-Q006",
   "unit": 1,
   "reason": "Options B and D were the same distractor (care restricted to one group). Replaced D with a distinct misconception.",
   "fields": [
    "option_explanations.D",
+   "options.A",
    "options.D"
   ]
  },
@@ -13,7 +47,48 @@
   "unit": 1,
   "reason": "Item rests on the general ethic of compassionate, non-discriminatory care, not a specific quotation. Flag resolved by advisor.",
   "fields": [
+   "options.D",
    "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q008",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q010",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q011",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q012",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q013",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
   ]
  },
  {
@@ -21,6 +96,7 @@
   "unit": 1,
   "reason": "Post-Reformation decline ('dark period') is standard fundamentals-text history. Flag resolved by advisor.",
   "fields": [
+   "options.C",
    "review_flags"
   ]
  },
@@ -29,7 +105,25 @@
   "unit": 1,
   "reason": "Nightingale's training at Kaiserswerth is well established. Flag resolved by advisor.",
   "fields": [
+   "options.A",
+   "options.B",
    "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q016",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q019",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
   ]
  },
  {
@@ -41,11 +135,204 @@
   ]
  },
  {
+  "id": "FON1-U01-Q023",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q024",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q029",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U01-Q033",
+  "unit": 1,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
   "id": "FON1-U01-Q034",
   "unit": 1,
   "reason": "Lillian Wald and Henry Street Settlement are standard nursing history. Flag resolved by advisor.",
   "fields": [
    "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q001",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q002",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q003",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q004",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q005",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q006",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q007",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q008",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q009",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q010",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q011",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q012",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q013",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q014",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q015",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q016",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q018",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
   ]
  },
  {
@@ -61,6 +348,231 @@
   ]
  },
  {
+  "id": "FON1-U02-Q021",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q022",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q023",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q024",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q025",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q026",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q027",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q028",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q029",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q030",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q031",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q032",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q033",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U02-Q034",
+  "unit": 2,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q001",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q002",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q004",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q005",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q006",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q007",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q008",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q009",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q010",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q011",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q012",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q013",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
   "id": "FON1-U03-Q014",
   "unit": 3,
   "reason": "Person-environment-health-nursing metaparadigm is standard textbook content; item does not claim a UHS framework. Flag resolved by advisor.",
@@ -69,10 +581,65 @@
   ]
  },
  {
+  "id": "FON1-U03-Q015",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q016",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q017",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q020",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q021",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q023",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C"
+  ]
+ },
+ {
   "id": "FON1-U03-Q024",
   "unit": 3,
   "reason": "Four-phase process later expanded to five with nursing diagnosis is the standard fundamentals-text account. Flag resolved by advisor.",
   "fields": [
+   "options.B",
+   "options.D",
    "review_flags"
   ]
  },
@@ -81,7 +648,34 @@
   "unit": 3,
   "reason": "Nursing process as an adaptation of problem-solving is standard. Flag resolved by advisor.",
   "fields": [
+   "options.D",
    "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q026",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q027",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U03-Q029",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
   ]
  },
  {
@@ -93,11 +687,532 @@
   ]
  },
  {
+  "id": "FON1-U03-Q032",
+  "unit": 3,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q001",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q003",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q004",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q005",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q007",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q008",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q010",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q012",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q013",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q014",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q015",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q016",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q017",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q019",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q020",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q021",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q023",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q024",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q025",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q026",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q027",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q028",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q029",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q030",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q031",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q032",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q033",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U04-Q034",
+  "unit": 4,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q001",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q005",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q008",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q013",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q015",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q019",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q022",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q024",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q027",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q030",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q033",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U05-Q034",
+  "unit": 5,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q001",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q002",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q006",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q007",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q008",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q009",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q010",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q011",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q012",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q016",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q019",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
   "id": "FON1-U06-Q020",
   "unit": 6,
   "reason": "Ring/donut devices not recommended is the established position in current pressure-injury prevention guidance; verify_fact flag resolved by advisor, educator still reviews.",
   "fields": [
+   "options.D",
    "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q022",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q025",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q028",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q029",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U06-Q034",
+  "unit": 6,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q007",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q008",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q009",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q010",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
   ]
  },
  {
@@ -106,6 +1221,810 @@
   "reason": "R = Rescue is the usual teaching form and the stem already states local policy governs. Flag resolved by advisor.",
   "fields": [
    "review_flags"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q014",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q016",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q017",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q018",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q020",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q021",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q023",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q026",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q027",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q028",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q029",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q030",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q032",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q033",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U07-Q034",
+  "unit": 7,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q001",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q002",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q004",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q005",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q006",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q008",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q010",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q015",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q016",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q018",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q019",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q022",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q023",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q024",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q025",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q026",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q027",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q029",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q030",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q031",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q032",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U08-Q033",
+  "unit": 8,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q005",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q007",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q008",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q010",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q012",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q014",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q017",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q018",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q022",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q028",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q029",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q030",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q033",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U09-Q034",
+  "unit": 9,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q006",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q007",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q013",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q015",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q019",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q021",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q023",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q024",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q027",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q030",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q031",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q033",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U10-Q034",
+  "unit": 10,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q003",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q004",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q005",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q006",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q009",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q012",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q013",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q014",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q016",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q018",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q019",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q021",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q022",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q024",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q025",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q026",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q027",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q029",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B",
+   "options.C",
+   "options.D"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q031",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A",
+   "options.B",
+   "options.C"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q032",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q033",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.B"
+  ]
+ },
+ {
+  "id": "FON1-U11-Q034",
+  "unit": 11,
+  "reason": "Option lengths balanced (length cue).",
+  "fields": [
+   "options.A"
   ]
  }
 ]

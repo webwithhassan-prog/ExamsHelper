@@ -1,0 +1,62 @@
+{
+ "FON1-U06-Q001": {
+  "options.B": "Local injury to skin and deeper tissue over bone, caused by pressure or shear"
+ },
+ "FON1-U06-Q002": {
+  "options.D": "Pressure compresses small vessels, so blood flow falls and tissue is starved of oxygen and begins to die"
+ },
+ "FON1-U06-Q006": {
+  "options.A": "It softens and weakens the skin, so it breaks down more easily under pressure"
+ },
+ "FON1-U06-Q007": {
+  "options.D": "Back of the head, shoulder blades, elbows, sacrum, heels",
+  "options.A": "Knees, ankles, toes and the front of the shins",
+  "options.B": "Ears, shoulders, hips and the outer side of the knee and ankle"
+ },
+ "FON1-U06-Q008": {
+  "options.C": "The right hip (trochanter), shoulder and ear",
+  "options.A": "The back of the head, shoulder blades and the elbows",
+  "options.B": "The front of the knees, toes and the front of the hips",
+  "options.D": "The sacrum, the tailbone and both heels"
+ },
+ "FON1-U06-Q009": {
+  "options.A": "The skin over the ischial tuberosities and coccyx"
+ },
+ "FON1-U06-Q010": {
+  "options.A": "A patient with a spinal injury who cannot change position without help"
+ },
+ "FON1-U06-Q011": {
+  "options.D": "The patient cannot feel discomfort, so does not move and pressure continues"
+ },
+ "FON1-U06-Q012": {
+  "options.D": "It weakens tissue and slows repair, so skin tolerates pressure poorly"
+ },
+ "FON1-U06-Q016": {
+  "options.D": "Sensation, moisture, activity, mobility, nutrition, and friction or shear"
+ },
+ "FON1-U06-Q019": {
+  "options.C": "Tilting about thirty degrees, with pillows behind the back and between the knees"
+ },
+ "FON1-U06-Q020": {
+  "options.D": "Explain that ring cushions are not advised and use a pressure-relieving device"
+ },
+ "FON1-U06-Q022": {
+  "options.B": "To spread weight over a wider area and lower pressure on bone",
+  "options.A": "To keep the patient warm so that fewer blankets are needed",
+  "options.C": "To replace turning, so the patient does not need repositioning",
+  "options.D": "To help the patient sleep for longer periods at night"
+ },
+ "FON1-U06-Q025": {
+  "options.A": "Early pressure damage; relieve pressure and report it",
+  "options.C": "A sign of skin dryness that needs only moisturiser applied"
+ },
+ "FON1-U06-Q028": {
+  "options.D": "Encourage food and fluids, and report poor intake to the nurse"
+ },
+ "FON1-U06-Q029": {
+  "options.A": "Lift on a draw sheet or use a slide sheet so skin is not dragged"
+ },
+ "FON1-U06-Q034": {
+  "options.C": "Teach the daughter to reposition her often, check bony areas, and keep skin clean and dry"
+ }
+}

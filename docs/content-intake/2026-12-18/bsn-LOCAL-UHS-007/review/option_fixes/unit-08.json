@@ -1,0 +1,105 @@
+{
+ "FON1-U08-Q001": {
+  "options.C": "The gap between what the patient knows or can do and what he needs",
+  "options.D": "Any skill listed in the printed ward leaflet for that particular disease"
+ },
+ "FON1-U08-Q002": {
+  "options.A": "Willingness and ability to take in and use information now"
+ },
+ "FON1-U08-Q004": {
+  "options.B": "Demonstrate the steps, then let him practise with guidance"
+ },
+ "FON1-U08-Q005": {
+  "options.C": "Listen, accept his feelings and let him share his worries",
+  "options.B": "Start a pouch-change demonstration for his wife straight away",
+  "options.D": "Show him a video on the diet to follow after stoma surgery"
+ },
+ "FON1-U08-Q006": {
+  "options.A": "By discharge the patient will state three signs of infection",
+  "options.B": "The patient will understand how to care for the wound at home",
+  "options.C": "The nurse will teach the patient about wound care during the visit",
+  "options.D": "The patient will appreciate why wound care is so important"
+ },
+ "FON1-U08-Q008": {
+  "options.D": "the content is relevant to their lives and respects experience",
+  "options.B": "the topic order follows what is easiest and quickest for the teacher",
+  "options.C": "they are treated as passive recipients of advice from the expert"
+ },
+ "FON1-U08-Q010": {
+  "options.B": "The ability to find, understand and use health information",
+  "options.A": "The ability to write one's own name and sign a consent form",
+  "options.C": "The number of school years a person has completed in total",
+  "options.D": "Familiarity with the medical terms doctors use in their notes"
+ },
+ "FON1-U08-Q015": {
+  "options.A": "Check his aids, reduce noise, face him and use large print"
+ },
+ "FON1-U08-Q016": {
+  "options.D": "Assessing his literacy before choosing the teaching material",
+  "options.B": "Asking about his religion and family before starting the session",
+  "options.C": "Writing in the register that the leaflet was given to him"
+ },
+ "FON1-U08-Q018": {
+  "options.C": "Offer support, give only key information now and teach more later",
+  "options.A": "Give full teaching immediately to prove that the result is correct"
+ },
+ "FON1-U08-Q019": {
+  "options.A": "A demonstration with mothers taking part and discussion",
+  "options.B": "A pamphlet in English given out to mothers at the clinic gate",
+  "options.C": "A formal lecture using medical terms and a few slides"
+ },
+ "FON1-U08-Q022": {
+  "options.C": "Ask him to do the whole test with the nurse watching",
+  "options.A": "Ask him to write down the steps of the test in order",
+  "options.B": "Ask whether he feels confident enough to do it alone",
+  "options.D": "Review how he manages at the clinic after one month"
+ },
+ "FON1-U08-Q023": {
+  "options.D": "Include her, with his consent, and check her learning needs",
+  "options.A": "Teach only the patient, since the plan is meant for him alone",
+  "options.B": "Teach only the daughter and avoid involving him in any way",
+  "options.C": "Give the daughter a leaflet with no demonstration or practice"
+ },
+ "FON1-U08-Q024": {
+  "options.A": "What was taught, how, to whom and how well it worked",
+  "options.B": "Only that a leaflet was handed over to the patient",
+  "options.C": "Only the time the teaching session started and ended",
+  "options.D": "The nurse's personal opinion of the patient's intelligence"
+ },
+ "FON1-U08-Q025": {
+  "options.B": "It does not say what was taught, how, or what the patient learned",
+  "options.A": "It should record how long the nurse spent with other patients that day",
+  "options.C": "It should be written in English only, not in Urdu"
+ },
+ "FON1-U08-Q026": {
+  "options.C": "Write measurable objectives based on the needs found",
+  "options.A": "Document that the teaching is complete and sign the record",
+  "options.B": "Evaluate whether the patient has met all the outcomes",
+  "options.D": "Hand over a leaflet and ask him to read it at home"
+ },
+ "FON1-U08-Q027": {
+  "options.D": "Recognising very low blood sugar and when to seek help",
+  "options.A": "A routine schedule for daily foot care in the long term",
+  "options.B": "Details of yearly eye screening and clinic appointments",
+  "options.C": "How diabetes tends to run in families over generations"
+ },
+ "FON1-U08-Q029": {
+  "options.B": "Keep the wound clean and dry. Return if it turns red, swollen or leaks pus."
+ },
+ "FON1-U08-Q030": {
+  "options.C": "Use simple words, play and a demonstration, then let him try"
+ },
+ "FON1-U08-Q031": {
+  "options.A": "Ask the patient and family what they already know",
+  "options.B": "Review only the doctor's order sheet and the drug chart"
+ },
+ "FON1-U08-Q032": {
+  "options.D": "Respect norms, include him, and teach her with teach-back",
+  "options.A": "Teach only the husband, since he already speaks for her at all times",
+  "options.B": "Ask him to leave the ward right away and not come back",
+  "options.C": "Record that she refuses to learn anything from the nurse"
+ },
+ "FON1-U08-Q033": {
+  "options.B": "Record the results and reinforce the unmet objective"
+ }
+}

@@ -192,10 +192,10 @@
     "O10"
    ],
    "stem": "A nurse observes four patients standing at a nursing station. Which patient is showing the best body alignment?",
-   "option_a": "Head over the shoulders, shoulders over the hips, weight even on both feet",
-   "option_b": "Head thrust forward, shoulders rounded, weight on one leg",
-   "option_c": "Trunk leaning back, knees locked, weight on the heels",
-   "option_d": "Trunk bent forward, hips pushed back, weight on the toes",
+   "option_a": "Head, shoulders and hips in line, weight even on both feet",
+   "option_b": "Head thrust forward, shoulders rounded, weight on one leg only",
+   "option_c": "Trunk leaning back, knees locked, weight resting on the heels",
+   "option_d": "Trunk bent forward, hips pushed back, weight resting on the toes",
    "correct_option": "A",
    "option_explanations": {
     "A": "A vertical line through head, shoulders and hips, with weight even on a stable base, keeps the line of gravity within the base and reduces muscle strain.",
@@ -222,9 +222,9 @@
     "O10"
    ],
    "stem": "Why should a nurse hold a load close to the body when lifting it?",
-   "option_a": "The load becomes physically lighter",
-   "option_b": "The base of support becomes wider",
-   "option_c": "The back muscles then do most of the work",
+   "option_a": "The load actually becomes lighter in weight for the nurse",
+   "option_b": "The base of support becomes much wider for the nurse",
+   "option_c": "The back muscles then do most of the lifting work",
    "option_d": "The load stays near the nurse's centre of gravity",
    "correct_option": "D",
    "option_explanations": {
@@ -402,9 +402,9 @@
     "O10"
    ],
    "stem": "While a student nurse performs passive range of motion on a patient's knee, the patient winces and says it hurts at the end of the movement. What should the student do?",
-   "option_a": "Push gently past the pain to stretch the joint",
-   "option_b": "Speed up the movement so the pain passes quickly",
-   "option_c": "Ask the patient to tolerate it until finished",
+   "option_a": "Push gently past the pain to stretch the joint further",
+   "option_b": "Speed up the movement so that the pain passes more quickly",
+   "option_c": "Ask the patient to tolerate it until the movement is finished",
    "option_d": "Stop at that point and report the pain to the supervisor",
    "correct_option": "D",
    "option_explanations": {
@@ -462,10 +462,10 @@
     "O10"
    ],
    "stem": "A community nurse is asked by a 58-year-old woman why daily walking is advised for her weak bones. Which explanation is most accurate?",
-   "option_a": "Walking removes extra calcium from the blood",
-   "option_b": "Walking mainly improves the skin's colour",
-   "option_c": "Weight-bearing activity helps bones keep their mineral content",
-   "option_d": "Walking replaces the need for a balanced diet",
+   "option_a": "Walking removes extra calcium from the blood and bones",
+   "option_b": "Walking mainly improves the skin's colour and tone",
+   "option_c": "Weight-bearing activity helps bones keep their minerals",
+   "option_d": "Walking replaces the need for a balanced diet and calcium",
    "correct_option": "C",
    "option_explanations": {
     "A": "Walking does not remove calcium; lack of weight-bearing activity is what causes bone mineral loss.",
@@ -585,9 +585,9 @@
     "O10"
    ],
    "stem": "Two days after knee surgery, a patient refuses to walk, saying the knee hurts too much. What is the best nursing action?",
-   "option_a": "Insist that he stand now because walking aids healing",
-   "option_b": "Assess the pain and report it so relief can be arranged before walking",
-   "option_c": "Accept the refusal and plan no further walking attempts",
+   "option_a": "Insist that he stand up now because walking will aid healing",
+   "option_b": "Assess the pain and report it so relief comes before walking",
+   "option_c": "Accept the refusal and plan no more walking attempts this week",
    "option_d": "Record the refusal and leave him resting for the whole day",
    "correct_option": "B",
    "option_explanations": {
@@ -645,10 +645,10 @@
     "O10"
    ],
    "stem": "A man on prolonged bed rest has feet that rest pointing downward. Which measure best helps prevent footdrop?",
-   "option_a": "Place a pillow under the knees at all times",
-   "option_b": "Tuck the sheets tightly over the toes",
-   "option_c": "Rest the soles against a footboard in a neutral position",
-   "option_d": "Keep the feet turned inward on the mattress",
+   "option_a": "Place a pillow under the knees to keep them bent",
+   "option_b": "Tuck the sheets tightly over the toes to keep them warm",
+   "option_c": "Rest the soles against a footboard at a right angle",
+   "option_d": "Keep the feet turned inward on the mattress for support",
    "correct_option": "C",
    "option_explanations": {
     "A": "A pillow under the knees keeps them bent for long periods, which risks flexion contractures and venous problems.",
@@ -706,7 +706,7 @@
     "O10"
    ],
    "stem": "A patient has been in bed for five days and is to stand for the first time. Which approach best reduces the risk of dizziness and fainting?",
-   "option_a": "Raise the head of the bed, let him sit with legs dangling, then help him stand",
+   "option_a": "Sit him up with legs dangling first, then help him stand",
    "option_b": "Ask him to jump to a standing position for quicker circulation",
    "option_c": "Lift him straight to standing while he looks down",
    "option_d": "Have him stand alone first, then sit if he feels unwell",
@@ -736,10 +736,10 @@
     "O10"
    ],
    "stem": "A patient on bed rest for a week complains of left calf pain. The calf is swollen, warm and red, and the right calf looks normal. What is the best nursing action?",
-   "option_a": "Massage the calf to improve blood flow",
-   "option_b": "Ask him to do vigorous leg exercises",
-   "option_c": "Apply a hot pack and reassess next shift",
-   "option_d": "Keep the leg at rest and report the findings immediately",
+   "option_a": "Massage the calf firmly to improve the blood flow",
+   "option_b": "Ask him to do vigorous leg exercises to help circulation",
+   "option_c": "Apply a hot pack and reassess on the next shift",
+   "option_d": "Keep the leg at rest and report the findings now",
    "correct_option": "D",
    "option_explanations": {
     "A": "Massage could dislodge a clot, which may travel to the lungs.",
@@ -826,10 +826,10 @@
     "O10"
    ],
    "stem": "A patient who has been on bed rest has not passed stool for four days and has hard, dry stool. Which immobility effect best explains this?",
-   "option_a": "Rapid movement of food through the intestine",
-   "option_b": "Greater absorption of fats from the intestine",
-   "option_c": "Reduced intestinal movement and more water absorption from stool",
-   "option_d": "Overactivity of the abdominal muscles",
+   "option_a": "Rapid movement of food through the whole intestine",
+   "option_b": "Greater absorption of fats and sugars from the intestine",
+   "option_c": "Slower gut movement and more water absorbed from stool",
+   "option_d": "Overactivity of the abdominal muscles during rest",
    "correct_option": "C",
    "option_explanations": {
     "A": "Rapid movement would cause loose stool, the opposite of this patient's picture.",
@@ -916,10 +916,10 @@
     "O10"
    ],
    "stem": "How does prolonged immobility most directly affect the skin?",
-   "option_a": "It makes the skin thicker and tougher",
-   "option_b": "It increases sweating that protects the skin",
-   "option_c": "Pressure on bony areas reduces blood flow and can damage tissue",
-   "option_d": "It speeds up healing of any wound",
+   "option_a": "It makes the skin thicker and tougher than before",
+   "option_b": "It increases sweating that protects the skin from damage",
+   "option_c": "Pressure on bony areas cuts blood flow and harms tissue",
+   "option_d": "It speeds up healing of any wound on the skin",
    "correct_option": "C",
    "option_explanations": {
     "A": "Immobility does not thicken the skin; it makes it more fragile under pressure.",
@@ -946,10 +946,10 @@
     "O10"
    ],
    "stem": "A patient confined to bed for two weeks has become quiet and tearful and shows little interest in the surroundings. Which nursing action is most appropriate?",
-   "option_a": "Limit visitors so he is not over-stimulated",
-   "option_b": "Keep the room dim to help him rest more",
-   "option_c": "Complete all his care so he does not tire",
-   "option_d": "Encourage family visits and let him choose small self-care tasks",
+   "option_a": "Limit all visitors so that he does not become over-stimulated",
+   "option_b": "Keep the room dim and quiet to help him rest more",
+   "option_c": "Complete all his care for him so he does not tire",
+   "option_d": "Encourage family visits and let him choose small tasks",
    "correct_option": "D",
    "option_explanations": {
     "A": "Isolation worsens sensory deprivation and low mood.",
@@ -1008,7 +1008,7 @@
    "stem": "A patient is dangling at the bedside for the first time. After two minutes he becomes pale, sweaty and dizzy, and his pulse rises. What should the nurse do first?",
    "option_a": "Stand him up to see if the dizziness passes",
    "option_b": "Encourage him to take deep breaths and walk",
-   "option_c": "Help him lie back down and then check his vital signs",
+   "option_c": "Help him lie back and then check his vital signs",
    "option_d": "Leave him seated while the nurse fetches a chair",
    "correct_option": "C",
    "option_explanations": {
@@ -1036,10 +1036,10 @@
     "O10"
    ],
    "stem": "A nurse is writing an expected outcome for a patient with impaired physical mobility after a stroke. Which statement is a measurable patient outcome?",
-   "option_a": "The patient will become more mobile",
-   "option_b": "The nurse will turn the patient every two hours",
-   "option_c": "The patient will understand why walking matters",
-   "option_d": "The patient will walk 10 metres with a walker and one helper by day 5",
+   "option_a": "The patient will become more mobile over time",
+   "option_b": "The nurse will turn the patient every two hours each shift",
+   "option_c": "The patient will understand why walking matters so much",
+   "option_d": "The patient will walk 10 metres with a walker by day 5",
    "correct_option": "D",
    "option_explanations": {
     "A": "This is vague and gives no measurable criterion or time frame.",

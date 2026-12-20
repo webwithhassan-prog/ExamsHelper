@@ -44,7 +44,7 @@
    ],
    "stem": "Which statement best defines communication in nursing practice?",
    "option_a": "A one-way transfer of instructions from the nurse to the patient.",
-   "option_b": "An ongoing two-way exchange of information, feelings and meaning between people.",
+   "option_b": "An ongoing two-way exchange of information and feelings.",
    "option_c": "The written recording of patient data in the health record.",
    "option_d": "The use of spoken words to pass a message to a listener.",
    "correct_option": "B",
@@ -103,7 +103,7 @@
     "O04"
    ],
    "stem": "A nurse tells a patient, 'Please take a slow deep breath and hold it.' The patient does so correctly. In the communication process, the patient's action is an example of:",
-   "option_a": "feedback that shows the message was received and understood",
+   "option_a": "feedback that shows the message was understood",
    "option_b": "the channel through which the message travelled",
    "option_c": "the sender's original message",
    "option_d": "noise that distorted the message",
@@ -133,8 +133,8 @@
     "O04"
    ],
    "stem": "A nurse gives discharge instructions in a crowded corridor beside a loud generator. The patient misses several words. Which element of communication has MOST directly interfered?",
-   "option_a": "the sender's intention",
-   "option_b": "the receiver's feedback",
+   "option_a": "the sender's intention to explain",
+   "option_b": "the receiver's feedback to the nurse",
    "option_c": "the noise in the environment",
    "option_d": "the content of the message",
    "correct_option": "C",
@@ -164,7 +164,7 @@
    ],
    "stem": "In the communication process, encoding means:",
    "option_a": "interpreting the message that has been received",
-   "option_b": "turning thoughts into words, symbols or gestures to send",
+   "option_b": "turning thoughts into words or symbols to send",
    "option_c": "the route through which the message passes",
    "option_d": "the response the receiver gives to the sender",
    "correct_option": "B",
@@ -226,7 +226,7 @@
    "option_a": "The words are accurate, so no further assessment is needed.",
    "option_b": "The body language has no meaning and can be ignored.",
    "option_c": "The patient is probably lying to get attention.",
-   "option_d": "The messages conflict, so the nurse should explore further and assess pain.",
+   "option_d": "The messages conflict, so assess the pain further.",
    "correct_option": "D",
    "option_explanations": {
     "A": "Wrong: ignoring the non-verbal cues misses a likely problem.",
@@ -255,7 +255,7 @@
    "stem": "A nurse wants to comfort an anxious elderly woman in a female ward by holding her hand. Which consideration is MOST important before doing so?",
    "option_a": "Touch is welcomed by patients from every background.",
    "option_b": "Touch should be avoided with every patient to prevent complaints.",
-   "option_c": "Cultural, gender and personal preferences influence how touch is received.",
+   "option_c": "Culture, gender and preference shape how touch is received.",
    "option_d": "Touch is suitable only for unconscious patients.",
    "correct_option": "C",
    "option_explanations": {
@@ -283,7 +283,7 @@
     "O04"
    ],
    "stem": "Clarity in verbal communication means:",
-   "option_a": "saying exactly what is meant in simple, familiar words",
+   "option_a": "saying exactly what is meant, in simple words",
    "option_b": "using medical terms to show professional knowledge",
    "option_c": "speaking quickly to save time on a busy ward",
    "option_d": "giving as much information as possible at once",
@@ -343,10 +343,10 @@
     "O04"
    ],
    "stem": "An anxious 80-year-old patient looks confused as a nurse explains a new routine rapidly. What is the best adjustment?",
-   "option_a": "Raise the voice so the patient can hear better.",
-   "option_b": "Use more medical terms to sound precise.",
-   "option_c": "Repeat the same sentences at a faster pace.",
-   "option_d": "Slow the speech, pause between points and check understanding.",
+   "option_a": "Raise the voice so that the patient can hear better.",
+   "option_b": "Use more medical terms so the explanation sounds precise.",
+   "option_c": "Repeat the same sentences again at a faster pace.",
+   "option_d": "Slow down, pause between points and check understanding.",
    "correct_option": "D",
    "option_explanations": {
     "A": "Wrong: confusion is due to pace and anxiety, not necessarily hearing; a louder voice may seem harsh.",
@@ -373,10 +373,10 @@
     "O04"
    ],
    "stem": "Before an injection, a patient asks, 'Will it hurt?' Which response is the most specific and honest?",
-   "option_a": "'Do not worry, it is nothing at all.'",
-   "option_b": "'You will feel a quick sting for a few seconds as the needle goes in.'",
-   "option_c": "'Some people feel some discomfort at times.'",
-   "option_d": "'You should ask the doctor about that.'",
+   "option_a": "'Do not worry, it is nothing at all to be afraid of.'",
+   "option_b": "'You will feel a quick sting as the needle goes in.'",
+   "option_c": "'Some people feel some discomfort at times, but it varies.'",
+   "option_d": "'You should ask the doctor about that question.'",
    "correct_option": "B",
    "option_explanations": {
     "A": "Wrong: this is vague reassurance and may be untrue.",
@@ -403,7 +403,7 @@
     "O04"
    ],
    "stem": "A nurse is about to interview a newly admitted, anxious patient. Which action will best help communication?",
-   "option_a": "Introduce self, ensure privacy and sit at the patient's eye level.",
+   "option_a": "Introduce herself, ensure privacy and sit at eye level.",
    "option_b": "Stand at the foot of the bed while reading the chart.",
    "option_c": "Hold the interview while other patients and visitors are nearby.",
    "option_d": "Complete the forms silently before speaking to the patient.",
@@ -433,10 +433,10 @@
     "O04"
    ],
    "stem": "Which of the following is a factor that interferes with communication?",
-   "option_a": "a private and quiet room",
-   "option_b": "a shared first language",
+   "option_a": "a private and quiet room for the talk",
+   "option_b": "a shared first language between them",
    "option_c": "an unaddressed hearing impairment",
-   "option_d": "an unhurried approach",
+   "option_d": "an unhurried, patient approach",
    "correct_option": "C",
    "option_explanations": {
     "A": "Wrong: privacy and quiet help communication.",
@@ -466,7 +466,7 @@
    "option_a": "Assume the patient understood because of the agreement.",
    "option_b": "Record that the patient is uncooperative and move on.",
    "option_c": "Repeat the same instructions louder and more slowly.",
-   "option_d": "Arrange an interpreter or Pashto-speaking staff member and confirm understanding.",
+   "option_d": "Arrange a Pashto interpreter and confirm understanding.",
    "correct_option": "D",
    "option_explanations": {
     "A": "Wrong: nodding and 'yes' can reflect politeness, not understanding.",
@@ -493,7 +493,7 @@
     "O04"
    ],
    "stem": "A student nurse notices that a middle-aged patient avoids eye contact while she speaks to him. Which interpretation is the most appropriate?",
-   "option_a": "It may reflect a cultural norm of respect, so she should observe other cues before judging.",
+   "option_a": "It may show respect in his culture; check other cues.",
    "option_b": "It means the patient is hiding information from the team.",
    "option_c": "It shows the patient dislikes the student.",
    "option_d": "It confirms that the patient has a hearing deficit.",
@@ -553,10 +553,10 @@
     "O04"
    ],
    "stem": "A patient says, 'I am very scared about my operation tomorrow.' Which response is the most therapeutic?",
-   "option_a": "'There is truly nothing for you to be afraid of.'",
+   "option_a": "'There is truly nothing at all for you to be afraid of.'",
    "option_b": "'Why are you so scared about it?'",
-   "option_c": "'You are feeling frightened about tomorrow; tell me more about your worries.'",
-   "option_d": "'Other patients here have done well with it.'",
+   "option_c": "'You sound frightened; tell me more about your worries.'",
+   "option_d": "'Other patients here have done well with that operation.'",
    "correct_option": "C",
    "option_explanations": {
     "A": "Wrong: this dismisses the feeling and gives false reassurance.",
@@ -583,9 +583,9 @@
     "O04"
    ],
    "stem": "A patient says, 'It is that thing again, you know, in my side.' The nurse replies, 'I am not sure I understand. Can you describe what you mean?' This technique is called:",
-   "option_a": "offering reassurance",
+   "option_a": "offering false reassurance",
    "option_b": "reflecting",
-   "option_c": "using silence",
+   "option_c": "using therapeutic silence",
    "option_d": "seeking clarification",
    "correct_option": "D",
    "option_explanations": {
@@ -613,7 +613,7 @@
     "O04"
    ],
    "stem": "A patient becomes tearful and stops speaking after hearing her diagnosis. What is the best response from the nurse?",
-   "option_a": "Stay quietly with her and allow time before inviting her to speak.",
+   "option_a": "Stay quietly with her and give her time to speak.",
    "option_b": "Change the subject to lift her mood quickly.",
    "option_c": "Fill the quiet with reassurances about recovery.",
    "option_d": "Ask a series of quick questions to restart the talk.",
@@ -675,7 +675,7 @@
    "stem": "Which nurse response is a non-therapeutic communication technique?",
    "option_a": "asking an open-ended question",
    "option_b": "offering to sit with the patient",
-   "option_c": "telling a patient, 'Everything will be fine'",
+   "option_c": "saying 'Everything will be fine'",
    "option_d": "summarising what the patient said",
    "correct_option": "C",
    "option_explanations": {
@@ -706,7 +706,7 @@
    "option_a": "It reflects the patient's feelings too strongly.",
    "option_b": "It gives the nurse's own opinion.",
    "option_c": "It changes the subject to an unrelated topic.",
-   "option_d": "It can sound accusing and make the patient defensive.",
+   "option_d": "It can sound accusing and make people defensive.",
    "correct_option": "D",
    "option_explanations": {
     "A": "Wrong: no feeling was reflected.",
@@ -733,10 +733,10 @@
     "O04"
    ],
    "stem": "A patient says, 'I am not sure I want to continue this treatment.' The nurse replies, 'You should do whatever the doctor says.' This response is non-therapeutic because it:",
-   "option_a": "gives advice and takes away the patient's own decision making",
+   "option_a": "gives advice and takes away the patient's choice",
    "option_b": "explores the patient's feelings in a helpful way",
-   "option_c": "clarifies what the patient means",
-   "option_d": "helps the patient focus on one issue",
+   "option_c": "clarifies what the patient really means to say",
+   "option_d": "helps the patient focus on one main issue",
    "correct_option": "A",
    "option_explanations": {
     "A": "Correct: giving advice takes away the patient's decision making and blocks discussion of the concern; the nurse should explore the worry and refer it to the team.",
@@ -763,10 +763,10 @@
     "O04"
    ],
    "stem": "A patient complains, 'The night nurses here are lazy.' The nurse answers, 'They work very hard, so you should not say that.' What technique is this?",
-   "option_a": "exploring the complaint in depth",
+   "option_a": "exploring the complaint in more depth",
    "option_b": "defending, which shuts down expression",
-   "option_c": "clarifying what the patient meant",
-   "option_d": "reflecting the patient's feelings",
+   "option_c": "clarifying what the patient really meant",
+   "option_d": "reflecting the patient's feelings back",
    "correct_option": "B",
    "option_explanations": {
     "A": "Wrong: the nurse did not explore the complaint.",
@@ -795,7 +795,7 @@
    "stem": "At the start of an assessment, which question is the best open-ended opener?",
    "option_a": "'Do you have any pain at the moment?'",
    "option_b": "'Are you taking your medicines regularly?'",
-   "option_c": "'Tell me how you have been feeling lately.'",
+   "option_c": "'Tell me about how you have been feeling.'",
    "option_d": "'Is the pain sharp or dull in nature?'",
    "correct_option": "C",
    "option_explanations": {
@@ -823,10 +823,10 @@
     "O04"
    ],
    "stem": "The main purpose of therapeutic communication is to:",
-   "option_a": "pass time pleasantly with patients",
+   "option_a": "pass time pleasantly with patients on the ward",
    "option_b": "collect information for the doctor only",
    "option_c": "persuade patients to accept treatment",
-   "option_d": "build trust and help patients express needs and cope",
+   "option_d": "build trust and help patients express needs",
    "correct_option": "D",
    "option_explanations": {
     "A": "Wrong: it is purposeful, not social chat.",
@@ -853,7 +853,7 @@
     "O04"
    ],
    "stem": "Which description fits sound nursing documentation?",
-   "option_a": "factual, accurate, objective and recorded promptly after care",
+   "option_a": "factual, accurate, objective and recorded promptly",
    "option_b": "interpretive and based on the nurse's impressions",
    "option_c": "completed in bulk at the end of the week",
    "option_d": "written in pencil so entries can be corrected easily",
@@ -884,7 +884,7 @@
    ],
    "stem": "A nurse realises she wrote a wrong value in the chart. What is the most appropriate way to correct it?",
    "option_a": "Cover it with correction fluid and then write over it neatly.",
-   "option_b": "Draw a single line through it, mark it as an error, then sign, date and rewrite.",
+   "option_b": "Draw one line through it, mark it error, then sign and date.",
    "option_c": "Tear out the page and rewrite the whole note again.",
    "option_d": "Erase it and write the correct value neatly in its place.",
    "correct_option": "B",
@@ -915,7 +915,7 @@
    "stem": "Which entry is the best example of objective documentation?",
    "option_a": "'Patient seemed to be in a bad mood and was difficult with staff this morning.'",
    "option_b": "'Patient was very uncooperative and rude during morning care today.'",
-   "option_c": "'Patient refused morning bath, saying he was too tired. Charge nurse informed at 09:10.'",
+   "option_c": "'Patient refused bath, saying he was too tired. Charge nurse told at 09:10.'",
    "option_d": "'Patient appears to have slept well and looks much better today.'",
    "correct_option": "C",
    "option_explanations": {
@@ -944,9 +944,9 @@
    ],
    "stem": "A person who says he is a patient's neighbour asks the nurse in the corridor about the patient's diagnosis. What is the best response?",
    "option_a": "Share brief information with him because he is clearly concerned.",
-   "option_b": "Give details if he appears to be a very close friend of the patient.",
+   "option_b": "Give details if he appears to be a very close and trusted friend of the patient.",
    "option_c": "Check the chart quickly and then tell him the diagnosis plainly.",
-   "option_d": "Politely explain that information is confidential and refer him to the patient or team.",
+   "option_d": "Politely say it is confidential and refer him to the patient or team.",
    "correct_option": "D",
    "option_explanations": {
     "A": "Wrong: concern does not give permission to share.",
@@ -973,7 +973,7 @@
     "O04"
    ],
    "stem": "At the end of shift a nurse finds she did not record a dressing change done at 10:00. What is the best action?",
-   "option_a": "Add a late entry with the current date and time, stating it refers to 10:00.",
+   "option_a": "Add a late entry and state that care was at 10:00.",
    "option_b": "Insert the note in the 10:00 space as if written then.",
    "option_c": "Ask the next shift nurse to record it.",
    "option_d": "Leave it unrecorded because the shift has ended.",
@@ -1005,7 +1005,7 @@
    "stem": "A nurse is tempted to leave out a missed observation because it might reflect poorly on her. Which reasoning is the most appropriate?",
    "option_a": "Omit it, because records should only show completed care.",
    "option_b": "Add the observation later without any note so it looks timely.",
-   "option_c": "Record accurately and completely, since the record is evidence of care and must be truthful.",
+   "option_c": "Record accurately and completely, since records must be true.",
    "option_d": "Report it verbally only, which is enough.",
    "correct_option": "C",
    "option_explanations": {

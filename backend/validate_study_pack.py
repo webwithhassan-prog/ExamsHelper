@@ -19,6 +19,7 @@ BSN_PROFILE = 'bsn-mcq-bank-v1'
 BSN_DIFFICULTIES = ('Easy', 'Medium', 'Hard')
 COGNITIVE_LEVELS = ('recall', 'application', 'analysis')
 HIGHER_ORDER = ('application', 'analysis')
+MAX_LONGEST_KEY_SHARE = 0.35  # chance is about 25%
 DEFAULT_INVENTORY = Path(__file__).resolve().parents[1] / 'docs' / 'bsn-mcq-bank' / 'inventory.json'
 BANNED_OPTIONS = re.compile(r'\b(all|none|both)\s+of\s+the\s+(above|following)\b', re.I)
 
@@ -26,6 +27,11 @@ BANNED_OPTIONS = re.compile(r'\b(all|none|both)\s+of\s+the\s+(above|following)\b
 def normalize_stem(text):
     """Case-, whitespace- and punctuation-insensitive stem fingerprint."""
     return ' '.join(re.sub(r'[^0-9a-z]+', ' ', str(text).casefold()).split())
+
+
+def key_is_longest(options, key):
+    """True when the correct option is strictly longer than every distractor (a guessing cue)."""
+    return key in options and all(len(str(options[key]).strip()) > len(str(v).strip()) for k, v in options.items() if k != key)
 
 
 def load_unit_catalog(path=DEFAULT_INVENTORY):
@@ -79,11 +85,14 @@ def bsn_bank_checks(manifest, lessons, catalog, require):
             levels[q.get('cognitive_level')] += 1
             keys[q.get('correct_option')] += 1
             diffs[q.get('difficulty')] += 1
+        longest = sum(key_is_longest({k: q.get('option_' + k.lower(), '') for k in 'ABCD'}, q.get('correct_option')) for q in mcqs)
+        require(not mcqs or longest / len(mcqs) <= MAX_LONGEST_KEY_SHARE,
+                f'{lid}: correct option is the longest in {longest}/{len(mcqs)} items, limit {MAX_LONGEST_KEY_SHARE:.0%}')
         higher = sum(levels[x] for x in HIGHER_ORDER)
         require(not mcqs or higher / len(mcqs) >= share, f'{lid}: application/analysis share {higher}/{len(mcqs)} below {share:.0%}')
         all_levels.update(levels)
         units.append(dict(lesson_id=lid, official_unit=seq, live_unit_id=live, mcqs=len(mcqs),
-                          cognitive_levels=dict(levels), difficulty=dict(diffs), answer_keys=dict(keys)))
+                          cognitive_levels=dict(levels), difficulty=dict(diffs), answer_keys=dict(keys), longest_key_items=longest))
     total = sum(all_levels.values())
     higher = sum(all_levels[x] for x in HIGHER_ORDER)
     require(not total or higher / total >= share, f'course application/analysis share {higher}/{total} below {share:.0%}')

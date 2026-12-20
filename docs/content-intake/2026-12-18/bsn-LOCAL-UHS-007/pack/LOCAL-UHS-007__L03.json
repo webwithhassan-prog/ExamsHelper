@@ -44,7 +44,7 @@
    ],
    "stem": "According to Maslow's hierarchy of needs, which group of needs forms the base that must be reasonably met before a person can attend to safety and security?",
    "option_a": "Esteem needs such as recognition and respect",
-   "option_b": "Physiological needs such as oxygen, food and water",
+   "option_b": "Physiological needs such as oxygen and water",
    "option_c": "Love and belonging needs such as family ties",
    "option_d": "Self-actualization needs such as personal growth",
    "correct_option": "B",
@@ -76,7 +76,7 @@
    "option_a": "Begin the teaching because the session is on the ward timetable",
    "option_b": "Tell him that learning will make him feel more respected",
    "option_c": "Ask his family to listen to the teaching in his place",
-   "option_d": "Report the pain to the nurse in charge, help with a meal, and teach later",
+   "option_d": "Report the pain, help with a meal, then teach him later",
    "correct_option": "D",
    "option_explanations": {
     "A": "Unmet physiological needs such as pain and hunger reduce readiness to learn, so teaching now would be ineffective.",
@@ -135,7 +135,7 @@
    "stem": "On the surgical ward, a student nurse identifies four concerns for a post-operative patient: he wants to know the visiting hours, he is embarrassed about his scar, he asks for a chaplain visit, and his breathing has become fast and laboured. Which concern should be dealt with first, by alerting the nurse in charge immediately?",
    "option_a": "Providing the visiting hours so he feels secure",
    "option_b": "Giving reassurance about the scar to protect his self-esteem",
-   "option_c": "The laboured breathing, because oxygen is a life-sustaining need",
+   "option_c": "The laboured breathing, because oxygen is life-sustaining",
    "option_d": "Arranging the chaplain visit to support his spiritual needs",
    "correct_option": "C",
    "option_explanations": {
@@ -166,7 +166,7 @@
    "option_a": "Esteem, because she wants to be respected by staff",
    "option_b": "Love and belonging, because she misses her family",
    "option_c": "Physiological, because she is worried about her appetite",
-   "option_d": "Safety and security, because she needs predictability and protection",
+   "option_d": "Safety and security, because she needs to feel protected",
    "correct_option": "D",
    "option_explanations": {
     "A": "She is not asking for recognition or status; her questions are about protection and information.",
@@ -193,9 +193,9 @@
     "O03"
    ],
    "stem": "Which statement best describes the highest level of Maslow's hierarchy, self-actualization?",
-   "option_a": "Being free from physical discomfort and hunger",
-   "option_b": "Striving to realise one's full potential and personal growth",
-   "option_c": "Being accepted as a member of a family or group",
+   "option_a": "Being free from physical discomfort, pain and hunger",
+   "option_b": "Striving to realise one's full potential and growth",
+   "option_c": "Being accepted as a valued member of a family or group",
    "option_d": "Gaining recognition and respect from other people",
    "correct_option": "B",
    "option_explanations": {
@@ -223,7 +223,7 @@
     "O03"
    ],
    "stem": "A nursing instructor discusses how to use Maslow's hierarchy when planning care. Which statement shows the most accurate understanding?",
-   "option_a": "Threatened lower-level needs usually come first, yet needs overlap and several may be active together",
+   "option_a": "Lower needs that are threatened usually come first, but needs overlap",
    "option_b": "A higher need can appear only after every lower need has been fully satisfied",
    "option_c": "The levels are unrelated, so the order in which needs are met has no value",
    "option_d": "The hierarchy applies only to sick patients and not to healthy people",
@@ -253,10 +253,10 @@
     "O03"
    ],
    "stem": "Which statement best defines a basic human need?",
-   "option_a": "A preference that depends on culture and income",
+   "option_a": "A preference that depends on culture and income level",
    "option_b": "A task that is written in the nursing care plan",
-   "option_c": "A requirement that must be met for survival and well-being",
-   "option_d": "A symptom that appears when a disease is present",
+   "option_c": "A requirement for survival, health and well-being",
+   "option_d": "A symptom that appears whenever a disease is present",
    "correct_option": "C",
    "option_explanations": {
     "A": "Preferences are wants; needs are required for survival and health, whatever the person's culture or income.",
@@ -284,8 +284,8 @@
    ],
    "stem": "Which combination best forms the basis of safe professional nursing practice?",
    "option_a": "Ward tradition and the instructions of senior colleagues alone",
-   "option_b": "Nursing knowledge, research evidence, ethical values and practice standards",
-   "option_c": "Personal habits that the nurse has built over several years",
+   "option_b": "Nursing knowledge, evidence, ethical values and standards",
+   "option_c": "Personal habits built up over several years",
    "option_d": "Printed task lists that are applied identically for all patients",
    "correct_option": "B",
    "option_explanations": {
@@ -316,7 +316,7 @@
    "option_a": "Keep following the routine because it has always been done that way",
    "option_b": "Change the routine alone on the next shift without telling anyone",
    "option_c": "Ignore the review because research from other places cannot apply here",
-   "option_d": "Raise the question with the nurse in charge so the team can review the evidence",
+   "option_d": "Raise it with the nurse in charge so the team can review the evidence",
    "correct_option": "D",
    "option_explanations": {
     "A": "Tradition alone is not a sound basis for practice when better evidence is available.",
@@ -343,8 +343,8 @@
     "O03"
    ],
    "stem": "Which statement matches the World Health Organization definition of health?",
-   "option_a": "A state of complete physical, mental and social well-being, not only the absence of disease",
-   "option_b": "The absence of disease or infirmity as confirmed by a medical examination",
+   "option_a": "Complete physical, mental and social well-being, not just absence of disease",
+   "option_b": "The absence of disease or infirmity as confirmed by a full medical examination",
    "option_c": "The ability to carry out daily work without needing any medical treatment",
    "option_d": "A state of physical fitness that is measured by laboratory test results",
    "correct_option": "A",
@@ -375,7 +375,7 @@
    "stem": "Which description of the World Health Organization is correct?",
    "option_a": "A charity run by nurses to supply hospital equipment",
    "option_b": "A body that registers and licenses nurses in each country",
-   "option_c": "A United Nations agency that coordinates international public health work",
+   "option_c": "A United Nations agency that coordinates global health work",
    "option_d": "A private company that funds hospital construction projects",
    "correct_option": "C",
    "option_explanations": {
@@ -403,8 +403,8 @@
     "O03"
    ],
    "stem": "A young man has no physical illness on examination, but for months he has felt constantly anxious, avoids people and cannot go to work. Using the WHO definition of health, which statement is most accurate?",
-   "option_a": "He is healthy because no physical disease has been found",
-   "option_b": "He lacks complete well-being because mental and social aspects are affected",
+   "option_a": "He is healthy because no physical disease has been found on examination",
+   "option_b": "He lacks complete well-being; his mental and social health suffer",
    "option_c": "Health covers only the body, so his anxiety is a separate issue",
    "option_d": "Only a physician can say whether someone is healthy or not",
    "correct_option": "B",
@@ -464,9 +464,9 @@
    ],
    "stem": "A nurse at a basic health unit plans care for a child with repeated diarrhoea. She asks about the family's drinking-water source, household crowding and sanitation. Which metaparadigm concept is she mainly considering?",
    "option_a": "Environment",
-   "option_b": "Nursing",
-   "option_c": "Health",
-   "option_d": "Person",
+   "option_b": "Nursing role",
+   "option_c": "Health status",
+   "option_d": "The person",
    "correct_option": "A",
    "option_explanations": {
     "A": "Water source, crowding and sanitation are external surroundings that influence health, so this is the environment concept.",
@@ -495,7 +495,7 @@
    "stem": "What is the main purpose of a conceptual framework in a nursing educational programme?",
    "option_a": "To list the drugs that students are allowed to give",
    "option_b": "To fix the fees and timetable for each academic year",
-   "option_c": "To give a consistent set of beliefs and concepts that guides teaching and practice",
+   "option_c": "To guide teaching and practice with shared beliefs",
    "option_d": "To replace clinical practice with classroom learning",
    "correct_option": "C",
    "option_explanations": {
@@ -526,7 +526,7 @@
    "option_a": "Diagnose disease, prescribe treatment, perform surgery and cure illness",
    "option_b": "Admit, discharge, document and supervise staff",
    "option_c": "Research, teach, manage and lead",
-   "option_d": "Promote health, prevent illness, restore health and facilitate coping with disability or death",
+   "option_d": "Promote health, prevent illness, restore health and support coping",
    "correct_option": "D",
    "option_explanations": {
     "A": "These functions belong to medical practice, not to the stated goals of nursing.",
@@ -615,7 +615,7 @@
    "stem": "What is the overall purpose of using the nursing process?",
    "option_a": "To reduce the amount of time spent with each patient",
    "option_b": "To replace the physician's medical diagnosis",
-   "option_c": "To deliver organised, individualised, goal-directed care that meets patient needs",
+   "option_c": "To give organised, individualised, goal-directed care",
    "option_d": "To give every patient the same standard set of interventions",
    "correct_option": "C",
    "option_explanations": {
@@ -643,9 +643,9 @@
     "O03"
    ],
    "stem": "Two patients on the same ward both have pneumonia. One is a frail widow living alone and the other a young father with a large supportive family. Their nursing care plans differ. Which feature of the nursing process explains this?",
-   "option_a": "It standardises care by the medical diagnosis",
-   "option_b": "It individualises care according to each person's needs and circumstances",
-   "option_c": "It depends only on the physician's written orders",
+   "option_a": "It standardises care by the medical diagnosis for all patients",
+   "option_b": "It individualises care to each person's needs and situation",
+   "option_c": "It depends only on the physician's written orders for treatment",
    "option_d": "It targets the disease rather than the whole person",
    "correct_option": "B",
    "option_explanations": {
@@ -703,9 +703,9 @@
     "O03"
    ],
    "stem": "Which statement describes a characteristic of the nursing process?",
-   "option_a": "Each phase is completed once and never revisited",
+   "option_a": "Each phase is completed once and never revisited later",
    "option_b": "It is physician-centred and limited to hospital wards",
-   "option_c": "It is client-centred, goal-oriented and uses critical thinking",
+   "option_c": "It is client-centred and uses critical thinking skills",
    "option_d": "It is a fixed list of tasks that cannot be modified",
    "correct_option": "C",
    "option_explanations": {
@@ -734,9 +734,9 @@
    ],
    "stem": "The nursing process was first widely taught as four phases: assessing, planning, implementing and evaluating. Which step was later separated out as its own phase, giving the five-step version?",
    "option_a": "Nursing diagnosis",
-   "option_b": "Documentation",
+   "option_b": "Documentation of care",
    "option_c": "Discharge",
-   "option_d": "Referral",
+   "option_d": "Referral to a doctor",
    "correct_option": "A",
    "option_explanations": {
     "A": "Nursing diagnosis was later identified as a distinct step between assessment and planning.",
@@ -766,7 +766,7 @@
    "option_a": "The medical model of diagnosis followed by treatment",
    "option_b": "The routine of ward rounds and shift handovers",
    "option_c": "The sequence of hospital admission procedures",
-   "option_d": "A general problem-solving approach used in science and management",
+   "option_d": "A general problem-solving approach used in science",
    "correct_option": "D",
    "option_explanations": {
     "A": "The nursing process addresses human responses and needs, which differs from the medical diagnosis-and-treatment model.",
@@ -793,10 +793,10 @@
     "O03"
    ],
    "stem": "A new graduate says she plans to follow only the ward task list for each shift. Her educator explains that the nursing process moved nursing practice away from task-oriented care. Which change best describes this shift?",
-   "option_a": "Care based on the physician's daily instructions",
-   "option_b": "Care based on an assessment of each patient's needs and planned reasoning",
+   "option_a": "Care based on the physician's daily instructions alone",
+   "option_b": "Care based on the assessment of each patient's needs",
    "option_c": "Care carried out according to the nurse's seniority",
-   "option_d": "Care that follows the same routine every day",
+   "option_d": "Care that follows the same routine every day of the week",
    "correct_option": "B",
    "option_explanations": {
     "A": "Following physicians' instructions alone remains task-based and is not the shift described.",
@@ -825,7 +825,7 @@
    "stem": "Which statement best defines homeostasis?",
    "option_a": "A disease state caused by an imbalance of body fluids",
    "option_b": "A medicine-based method for correcting abnormal laboratory values",
-   "option_c": "The body's tendency to keep a relatively stable internal environment",
+   "option_c": "The body's tendency to keep a stable internal environment",
    "option_d": "The process by which a person learns to accept illness",
    "correct_option": "C",
    "option_explanations": {
@@ -886,7 +886,7 @@
    "option_a": "Staying exactly the same when conditions around a person change",
    "option_b": "A short reflex response that is not repeated",
    "option_c": "A change that occurs only when a person is hospitalised",
-   "option_d": "A continuing process of adjusting to changes in internal or external conditions",
+   "option_d": "A continuing process of adjusting to changing conditions",
    "correct_option": "D",
    "option_explanations": {
     "A": "Adaptation involves change; remaining unchanged would mean failure to adjust.",
@@ -974,7 +974,7 @@
     "O03"
    ],
    "stem": "A child with severe diarrhoea has a rising heart rate and passes less urine, but his blood pressure is still within the expected range. The student nurse reports this to the nurse in charge. Which interpretation is most accurate?",
-   "option_a": "Compensation is protecting circulating volume, so the child needs prompt attention",
+   "option_a": "Compensation protects circulation, so the child needs prompt attention",
    "option_b": "Homeostasis has failed completely and nothing more can be done for him",
    "option_c": "The child has adapted well and requires no further monitoring at all",
    "option_d": "The findings are normal and are unrelated to the fluid he has lost",

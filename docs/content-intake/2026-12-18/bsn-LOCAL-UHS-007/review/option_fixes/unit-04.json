@@ -1,0 +1,105 @@
+{
+ "FON1-U04-Q001": {
+  "options.B": "An ongoing two-way exchange of information and feelings."
+ },
+ "FON1-U04-Q003": {
+  "options.A": "feedback that shows the message was understood"
+ },
+ "FON1-U04-Q004": {
+  "options.A": "the sender's intention to explain",
+  "options.B": "the receiver's feedback to the nurse"
+ },
+ "FON1-U04-Q005": {
+  "options.B": "turning thoughts into words or symbols to send"
+ },
+ "FON1-U04-Q007": {
+  "options.D": "The messages conflict, so assess the pain further."
+ },
+ "FON1-U04-Q008": {
+  "options.C": "Culture, gender and preference shape how touch is received."
+ },
+ "FON1-U04-Q010": {
+  "options.A": "saying exactly what is meant, in simple words"
+ },
+ "FON1-U04-Q012": {
+  "options.D": "Slow down, pause between points and check understanding.",
+  "options.A": "Raise the voice so that the patient can hear better.",
+  "options.B": "Use more medical terms so the explanation sounds precise.",
+  "options.C": "Repeat the same sentences again at a faster pace."
+ },
+ "FON1-U04-Q013": {
+  "options.B": "'You will feel a quick sting as the needle goes in.'",
+  "options.A": "'Do not worry, it is nothing at all to be afraid of.'",
+  "options.C": "'Some people feel some discomfort at times, but it varies.'",
+  "options.D": "'You should ask the doctor about that question.'"
+ },
+ "FON1-U04-Q014": {
+  "options.A": "Introduce herself, ensure privacy and sit at eye level."
+ },
+ "FON1-U04-Q015": {
+  "options.A": "a private and quiet room for the talk",
+  "options.B": "a shared first language between them",
+  "options.D": "an unhurried, patient approach"
+ },
+ "FON1-U04-Q016": {
+  "options.D": "Arrange a Pashto interpreter and confirm understanding."
+ },
+ "FON1-U04-Q017": {
+  "options.A": "It may show respect in his culture; check other cues."
+ },
+ "FON1-U04-Q019": {
+  "options.C": "'You sound frightened; tell me more about your worries.'",
+  "options.A": "'There is truly nothing at all for you to be afraid of.'",
+  "options.D": "'Other patients here have done well with that operation.'"
+ },
+ "FON1-U04-Q020": {
+  "options.A": "offering false reassurance",
+  "options.C": "using therapeutic silence"
+ },
+ "FON1-U04-Q021": {
+  "options.A": "Stay quietly with her and give her time to speak."
+ },
+ "FON1-U04-Q023": {
+  "options.C": "saying 'Everything will be fine'"
+ },
+ "FON1-U04-Q024": {
+  "options.D": "It can sound accusing and make people defensive."
+ },
+ "FON1-U04-Q025": {
+  "options.C": "clarifies what the patient really means to say",
+  "options.D": "helps the patient focus on one main issue",
+  "options.A": "gives advice and takes away the patient's choice"
+ },
+ "FON1-U04-Q026": {
+  "options.B": "defending, which shuts down expression",
+  "options.A": "exploring the complaint in more depth",
+  "options.C": "clarifying what the patient really meant",
+  "options.D": "reflecting the patient's feelings back"
+ },
+ "FON1-U04-Q027": {
+  "options.C": "'Tell me about how you have been feeling.'"
+ },
+ "FON1-U04-Q028": {
+  "options.D": "build trust and help patients express needs",
+  "options.A": "pass time pleasantly with patients on the ward"
+ },
+ "FON1-U04-Q029": {
+  "options.A": "factual, accurate, objective and recorded promptly"
+ },
+ "FON1-U04-Q030": {
+  "options.B": "Draw one line through it, mark it error, then sign and date."
+ },
+ "FON1-U04-Q031": {
+  "options.C": "'Patient refused bath, saying he was too tired. Charge nurse told at 09:10.'"
+ },
+ "FON1-U04-Q032": {
+  "options.D": "Politely say it is confidential and refer him to the patient or team.",
+  "options.B": "Give details if he appears to be a very close and trusted friend of the patient."
+ },
+ "FON1-U04-Q033": {
+  "options.A": "Add a late entry and state that care was at 10:00."
+ },
+ "FON1-U04-Q034": {
+  "options.C": "Record accurately and completely, since records must be true."
+ }
+}

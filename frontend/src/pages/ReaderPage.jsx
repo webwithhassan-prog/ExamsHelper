@@ -11,6 +11,7 @@ import ExamMorningSurvivalSheetModal from '../components/ExamMorningSurvivalShee
 import HandoutConverterModal from '../components/HandoutConverterModal';
 import ClinicalAndDbWorkbenchModal from '../components/ClinicalAndDbWorkbenchModal';
 import SubjectCompendiumModal from '../components/SubjectCompendiumModal';
+import ReviewLabel from '../components/ReviewLabel';
 import StickyNotesLayer from '../components/StickyNotesLayer';
 import { ReaderSkeleton } from '../components/Skeleton';
 import {
@@ -522,6 +523,7 @@ export const ReaderPage = () => {
       <div className="p-3 mb-4 border rounded-xl text-sm bg-amber-50 text-amber-900">
         Original revision material. Full course coverage and authenticated past papers are still under review.
         {unit.source_url && <a className="ml-2 underline" href={unit.source_url} target="_blank" rel="noreferrer">Official syllabus source</a>}
+        <ReviewLabel label={unit.review_label} />
       </div>
       {/* Top Viewport Reading Progress Bar */}
       <motion.div

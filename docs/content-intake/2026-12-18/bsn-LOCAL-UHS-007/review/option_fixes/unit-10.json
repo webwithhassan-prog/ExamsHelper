@@ -1,0 +1,71 @@
+{
+ "FON1-U10-Q006": {
+  "options.B": "Head thrust forward, shoulders rounded, weight on one leg only",
+  "options.C": "Trunk leaning back, knees locked, weight resting on the heels",
+  "options.D": "Trunk bent forward, hips pushed back, weight resting on the toes",
+  "options.A": "Head, shoulders and hips in line, weight even on both feet"
+ },
+ "FON1-U10-Q007": {
+  "options.A": "The load actually becomes lighter in weight for the nurse",
+  "options.B": "The base of support becomes much wider for the nurse",
+  "options.C": "The back muscles then do most of the lifting work"
+ },
+ "FON1-U10-Q013": {
+  "options.A": "Push gently past the pain to stretch the joint further",
+  "options.B": "Speed up the movement so that the pain passes more quickly",
+  "options.C": "Ask the patient to tolerate it until the movement is finished"
+ },
+ "FON1-U10-Q015": {
+  "options.C": "Weight-bearing activity helps bones keep their minerals",
+  "options.A": "Walking removes extra calcium from the blood and bones",
+  "options.B": "Walking mainly improves the skin's colour and tone",
+  "options.D": "Walking replaces the need for a balanced diet and calcium"
+ },
+ "FON1-U10-Q019": {
+  "options.B": "Assess the pain and report it so relief comes before walking",
+  "options.A": "Insist that he stand up now because walking will aid healing",
+  "options.C": "Accept the refusal and plan no more walking attempts this week"
+ },
+ "FON1-U10-Q021": {
+  "options.C": "Rest the soles against a footboard at a right angle",
+  "options.A": "Place a pillow under the knees to keep them bent",
+  "options.B": "Tuck the sheets tightly over the toes to keep them warm",
+  "options.D": "Keep the feet turned inward on the mattress for support"
+ },
+ "FON1-U10-Q023": {
+  "options.A": "Sit him up with legs dangling first, then help him stand"
+ },
+ "FON1-U10-Q024": {
+  "options.D": "Keep the leg at rest and report the findings now",
+  "options.A": "Massage the calf firmly to improve the blood flow",
+  "options.B": "Ask him to do vigorous leg exercises to help circulation",
+  "options.C": "Apply a hot pack and reassess on the next shift"
+ },
+ "FON1-U10-Q027": {
+  "options.C": "Slower gut movement and more water absorbed from stool",
+  "options.A": "Rapid movement of food through the whole intestine",
+  "options.B": "Greater absorption of fats and sugars from the intestine",
+  "options.D": "Overactivity of the abdominal muscles during rest"
+ },
+ "FON1-U10-Q030": {
+  "options.C": "Pressure on bony areas cuts blood flow and harms tissue",
+  "options.A": "It makes the skin thicker and tougher than before",
+  "options.B": "It increases sweating that protects the skin from damage",
+  "options.D": "It speeds up healing of any wound on the skin"
+ },
+ "FON1-U10-Q031": {
+  "options.D": "Encourage family visits and let him choose small tasks",
+  "options.A": "Limit all visitors so that he does not become over-stimulated",
+  "options.B": "Keep the room dim and quiet to help him rest more",
+  "options.C": "Complete all his care for him so he does not tire"
+ },
+ "FON1-U10-Q033": {
+  "options.C": "Help him lie back and then check his vital signs"
+ },
+ "FON1-U10-Q034": {
+  "options.D": "The patient will walk 10 metres with a walker by day 5",
+  "options.A": "The patient will become more mobile over time",
+  "options.B": "The nurse will turn the patient every two hours each shift",
+  "options.C": "The patient will understand why walking matters so much"
+ }
+}

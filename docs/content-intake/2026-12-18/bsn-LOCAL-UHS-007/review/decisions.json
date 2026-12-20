@@ -30,7 +30,8 @@
    "action": "revise",
    "reason": "Ring/donut devices not recommended is the established position in current pressure-injury prevention guidance; verify_fact flag resolved by advisor, educator still reviews.",
    "set": {
-    "review_flags": []
+    "review_flags": [],
+    "options.D": "Explain that ring cushions are not advised and use a pressure-relieving device"
    }
   },
   "FON1-U04-Q009": {
@@ -71,14 +72,17 @@
    "action": "revise",
    "reason": "Four-phase process later expanded to five with nursing diagnosis is the standard fundamentals-text account. Flag resolved by advisor.",
    "set": {
-    "review_flags": []
+    "review_flags": [],
+    "options.B": "Documentation of care",
+    "options.D": "Referral to a doctor"
    }
   },
   "FON1-U03-Q025": {
    "action": "revise",
    "reason": "Nursing process as an adaptation of problem-solving is standard. Flag resolved by advisor.",
    "set": {
-    "review_flags": []
+    "review_flags": [],
+    "options.D": "A general problem-solving approach used in science"
    }
   },
   "FON1-U03-Q031": {
@@ -105,28 +109,33 @@
    "reason": "Options B and D were the same distractor (care restricted to one group). Replaced D with a distinct misconception.",
    "set": {
     "options.D": "Keeping supplies at home and visiting the wounded only when called",
-    "option_explanations.D": "Waiting to be called and keeping supplies at home is the opposite of the organised, ready care area she is described as setting up."
+    "option_explanations.D": "Waiting to be called and keeping supplies at home is the opposite of the organised, ready care area she is described as setting up.",
+    "options.A": "Setting up a stocked care area and teaching helpers"
    }
   },
   "FON1-U01-Q007": {
    "action": "revise",
    "reason": "Item rests on the general ethic of compassionate, non-discriminatory care, not a specific quotation. Flag resolved by advisor.",
    "set": {
-    "review_flags": []
+    "review_flags": [],
+    "options.D": "Give kind, attentive care to the patient as to anyone"
    }
   },
   "FON1-U01-Q014": {
    "action": "revise",
    "reason": "Post-Reformation decline ('dark period') is standard fundamentals-text history. Flag resolved by advisor.",
    "set": {
-    "review_flags": []
+    "review_flags": [],
+    "options.C": "Untrained women gave care and standards declined"
    }
   },
   "FON1-U01-Q015": {
    "action": "revise",
    "reason": "Nightingale's training at Kaiserswerth is well established. Flag resolved by advisor.",
    "set": {
-    "review_flags": []
+    "review_flags": [],
+    "options.A": "The Kaiserswerth institute in Germany",
+    "options.B": "The barrack hospital at Scutari, Turkey"
    }
   },
   "FON1-U01-Q021": {
@@ -169,6 +178,1702 @@
   "FON1-U11-Q008": {
    "action": "reject",
    "reason": "Third version of the same scenario (Pashto-speaking patient: interpreter plus repeat-back); already covered by Unit IV Q016."
+  },
+  "FON1-U01-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "A punishment by spirits, treated by a priest or healer"
+   }
+  },
+  "FON1-U01-Q003": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Valetudinarium, a hospital beside a Roman army camp",
+    "options.B": "Asclepieion, a healing temple in ancient Greece"
+   }
+  },
+  "FON1-U01-Q004": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Ayurveda, the traditional medicine of India"
+   }
+  },
+  "FON1-U01-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "set up a care tent for the wounded and trained helpers"
+   }
+  },
+  "FON1-U01-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Care for all classes, with trained staff and wards"
+   }
+  },
+  "FON1-U01-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Improve fresh air, cleanliness and light in the ward"
+   }
+  },
+  "FON1-U01-Q011": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Lowering deaths through sanitation and statistics"
+   }
+  },
+  "FON1-U01-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "became a model for organised nurse training"
+   }
+  },
+  "FON1-U01-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "She said nurses need training and clean surroundings"
+   }
+  },
+  "FON1-U01-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Henri Dunant's call for neutral care after Solferino"
+   }
+  },
+  "FON1-U01-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Hakims gave much care and nursing was mostly informal"
+   }
+  },
+  "FON1-U01-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Autonomous, collaborative care in all settings"
+   }
+  },
+  "FON1-U01-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Nursing now covers health promotion, not only sickness"
+   }
+  },
+  "FON1-U01-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "It is hospital-based and awards a diploma, not a degree",
+    "options.A": "It is awarded after a research thesis at a university school"
+   }
+  },
+  "FON1-U01-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Nursing training has moved from hospitals to universities"
+   }
+  },
+  "FON1-U02-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Specialised knowledge gained by long higher education",
+    "options.D": "Work carried out mainly inside large hospital buildings"
+   }
+  },
+  "FON1-U02-Q002": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Deciding within scope of practice and answering for it",
+    "options.D": "Choosing personal duty hours without regard to ward needs"
+   }
+  },
+  "FON1-U02-Q003": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "To give nurses shared standards that protect the public",
+    "options.B": "To define the medical treatments that nurses may prescribe"
+   }
+  },
+  "FON1-U02-Q004": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Commitment to lifelong learning and evidence",
+    "options.A": "Obedience to a strict chain of command at work",
+    "options.C": "Payment that rises with each year of service"
+   }
+  },
+  "FON1-U02-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "The nurse has met required standards and is accountable",
+    "options.C": "The nurse may prescribe therapy on routine ward rounds",
+    "options.D": "The nurse is protected from legal responsibility for errors"
+   }
+  },
+  "FON1-U02-Q006": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Practice rests on theory, is regulated, and follows an ethical code"
+   }
+  },
+  "FON1-U02-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Bathing a dependent patient and checking vital signs",
+    "options.A": "Preparing the monthly duty roster for the whole ward",
+    "options.C": "Collecting data for a study on infections in the ward"
+   }
+  },
+  "FON1-U02-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Tell the doctor he needs an explanation before consent is taken"
+   }
+  },
+  "FON1-U02-Q009": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Planning and coordinating care and resources for patients",
+    "options.B": "Diagnosing medical conditions to guide treatment plans",
+    "options.C": "Performing laboratory analysis of patient blood specimens",
+    "options.D": "Prescribing therapy for the patients assigned to her"
+   }
+  },
+  "FON1-U02-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Delegating a task while keeping accountability for it"
+   }
+  },
+  "FON1-U02-Q011": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Using published studies to change a ward practice",
+    "options.D": "Recording every procedure in the patient's file"
+   }
+  },
+  "FON1-U02-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Preparing the weekly duty roster of the ward: care provider",
+    "options.B": "Giving a bed bath to a dependent patient: manager",
+    "options.C": "Explaining a diet plan to a patient's family: researcher"
+   }
+  },
+  "FON1-U02-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Influencing others toward shared patient-care goals",
+    "options.B": "Holding the highest senior post in the hospital",
+    "options.C": "Giving orders that staff must follow without question",
+    "options.D": "Performing the most technical procedures on the ward"
+   }
+  },
+  "FON1-U02-Q014": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Collaborator working with doctors and dietitians",
+    "options.A": "Researcher testing a new feeding method on patients",
+    "options.C": "Case finder screening people in the community",
+    "options.D": "Manager allocating ward staff and supplies"
+   }
+  },
+  "FON1-U02-Q015": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Helping a community spot risks and adopt healthy habits"
+   }
+  },
+  "FON1-U02-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Nurse educator at a college",
+    "options.B": "Nurse manager of a hospital unit"
+   }
+  },
+  "FON1-U02-Q018": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Nurse manager of a unit",
+    "options.A": "Nurse researcher in a hospital",
+    "options.C": "Nurse educator in a college"
+   }
+  },
+  "FON1-U02-Q021": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "It gathers and shares information with the team",
+    "options.B": "It allows nurses to avoid direct contact with patients",
+    "options.C": "It replaces the need for written records in the chart"
+   }
+  },
+  "FON1-U02-Q022": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Accurate, concise information about the pain change and concerns"
+   }
+  },
+  "FON1-U02-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "It shares accurate information with the team for continuity of care"
+   }
+  },
+  "FON1-U02-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Acknowledge his concern and find the facts"
+   }
+  },
+  "FON1-U02-Q025": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Report his statement to the prescriber and record it"
+   }
+  },
+  "FON1-U02-Q026": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "To help patients and families learn skills for health"
+   }
+  },
+  "FON1-U02-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Showing a skill and watching the learner do it",
+    "options.A": "Delegating dressing duties to a relative of the patient",
+    "options.B": "Advocating against the patient's discharge from hospital",
+    "options.C": "Collecting data for a nursing study on wounds"
+   }
+  },
+  "FON1-U02-Q028": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "During routine care, like explaining a procedure"
+   }
+  },
+  "FON1-U02-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Checking that the patient understood the leaflet",
+    "options.A": "Recording the printing date of the leaflet used",
+    "options.D": "Choosing the cheapest leaflet available at the store"
+   }
+  },
+  "FON1-U02-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Please show me how you will check your sugar and I will help"
+   }
+  },
+  "FON1-U02-Q031": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Helping patients face problems and cope with stress",
+    "options.D": "Making decisions for patients to spare them all worry"
+   }
+  },
+  "FON1-U02-Q032": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Sit with her and invite her to share her worries"
+   }
+  },
+  "FON1-U02-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Help him weigh his options and support his own decision"
+   }
+  },
+  "FON1-U02-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Report it promptly to the doctor or senior nurse",
+    "options.C": "Wait until the next scheduled counseling session",
+    "options.D": "Tell him to avoid such thoughts and stay positive"
+   }
+  },
+  "FON1-U03-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Physiological needs such as oxygen and water"
+   }
+  },
+  "FON1-U03-Q002": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Report the pain, help with a meal, then teach him later"
+   }
+  },
+  "FON1-U03-Q004": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "The laboured breathing, because oxygen is life-sustaining"
+   }
+  },
+  "FON1-U03-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Safety and security, because she needs to feel protected"
+   }
+  },
+  "FON1-U03-Q006": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Striving to realise one's full potential and growth",
+    "options.A": "Being free from physical discomfort, pain and hunger",
+    "options.C": "Being accepted as a valued member of a family or group"
+   }
+  },
+  "FON1-U03-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Lower needs that are threatened usually come first, but needs overlap"
+   }
+  },
+  "FON1-U03-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "A requirement for survival, health and well-being",
+    "options.A": "A preference that depends on culture and income level",
+    "options.D": "A symptom that appears whenever a disease is present"
+   }
+  },
+  "FON1-U03-Q009": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Nursing knowledge, evidence, ethical values and standards",
+    "options.C": "Personal habits built up over several years"
+   }
+  },
+  "FON1-U03-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Raise it with the nurse in charge so the team can review the evidence"
+   }
+  },
+  "FON1-U03-Q011": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Complete physical, mental and social well-being, not just absence of disease",
+    "options.B": "The absence of disease or infirmity as confirmed by a full medical examination"
+   }
+  },
+  "FON1-U03-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "A United Nations agency that coordinates global health work"
+   }
+  },
+  "FON1-U03-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "He lacks complete well-being; his mental and social health suffer",
+    "options.A": "He is healthy because no physical disease has been found on examination"
+   }
+  },
+  "FON1-U03-Q015": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Nursing role",
+    "options.C": "Health status",
+    "options.D": "The person"
+   }
+  },
+  "FON1-U03-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "To guide teaching and practice with shared beliefs"
+   }
+  },
+  "FON1-U03-Q017": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Promote health, prevent illness, restore health and support coping"
+   }
+  },
+  "FON1-U03-Q020": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "To give organised, individualised, goal-directed care"
+   }
+  },
+  "FON1-U03-Q021": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "It individualises care to each person's needs and situation",
+    "options.A": "It standardises care by the medical diagnosis for all patients",
+    "options.C": "It depends only on the physician's written orders for treatment"
+   }
+  },
+  "FON1-U03-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "It is client-centred and uses critical thinking skills",
+    "options.A": "Each phase is completed once and never revisited later"
+   }
+  },
+  "FON1-U03-Q026": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Care based on the assessment of each patient's needs",
+    "options.A": "Care based on the physician's daily instructions alone",
+    "options.D": "Care that follows the same routine every day of the week"
+   }
+  },
+  "FON1-U03-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "The body's tendency to keep a stable internal environment"
+   }
+  },
+  "FON1-U03-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "A continuing process of adjusting to changing conditions"
+   }
+  },
+  "FON1-U03-Q032": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Compensation protects circulation, so the child needs prompt attention"
+   }
+  },
+  "FON1-U04-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "An ongoing two-way exchange of information and feelings."
+   }
+  },
+  "FON1-U04-Q003": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "feedback that shows the message was understood"
+   }
+  },
+  "FON1-U04-Q004": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "the sender's intention to explain",
+    "options.B": "the receiver's feedback to the nurse"
+   }
+  },
+  "FON1-U04-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "turning thoughts into words or symbols to send"
+   }
+  },
+  "FON1-U04-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "The messages conflict, so assess the pain further."
+   }
+  },
+  "FON1-U04-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Culture, gender and preference shape how touch is received."
+   }
+  },
+  "FON1-U04-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "saying exactly what is meant, in simple words"
+   }
+  },
+  "FON1-U04-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Slow down, pause between points and check understanding.",
+    "options.A": "Raise the voice so that the patient can hear better.",
+    "options.B": "Use more medical terms so the explanation sounds precise.",
+    "options.C": "Repeat the same sentences again at a faster pace."
+   }
+  },
+  "FON1-U04-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "'You will feel a quick sting as the needle goes in.'",
+    "options.A": "'Do not worry, it is nothing at all to be afraid of.'",
+    "options.C": "'Some people feel some discomfort at times, but it varies.'",
+    "options.D": "'You should ask the doctor about that question.'"
+   }
+  },
+  "FON1-U04-Q014": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Introduce herself, ensure privacy and sit at eye level."
+   }
+  },
+  "FON1-U04-Q015": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "a private and quiet room for the talk",
+    "options.B": "a shared first language between them",
+    "options.D": "an unhurried, patient approach"
+   }
+  },
+  "FON1-U04-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Arrange a Pashto interpreter and confirm understanding."
+   }
+  },
+  "FON1-U04-Q017": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "It may show respect in his culture; check other cues."
+   }
+  },
+  "FON1-U04-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "'You sound frightened; tell me more about your worries.'",
+    "options.A": "'There is truly nothing at all for you to be afraid of.'",
+    "options.D": "'Other patients here have done well with that operation.'"
+   }
+  },
+  "FON1-U04-Q020": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "offering false reassurance",
+    "options.C": "using therapeutic silence"
+   }
+  },
+  "FON1-U04-Q021": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Stay quietly with her and give her time to speak."
+   }
+  },
+  "FON1-U04-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "saying 'Everything will be fine'"
+   }
+  },
+  "FON1-U04-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "It can sound accusing and make people defensive."
+   }
+  },
+  "FON1-U04-Q025": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "clarifies what the patient really means to say",
+    "options.D": "helps the patient focus on one main issue",
+    "options.A": "gives advice and takes away the patient's choice"
+   }
+  },
+  "FON1-U04-Q026": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "defending, which shuts down expression",
+    "options.A": "exploring the complaint in more depth",
+    "options.C": "clarifying what the patient really meant",
+    "options.D": "reflecting the patient's feelings back"
+   }
+  },
+  "FON1-U04-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "'Tell me about how you have been feeling.'"
+   }
+  },
+  "FON1-U04-Q028": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "build trust and help patients express needs",
+    "options.A": "pass time pleasantly with patients on the ward"
+   }
+  },
+  "FON1-U04-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "factual, accurate, objective and recorded promptly"
+   }
+  },
+  "FON1-U04-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Draw one line through it, mark it error, then sign and date."
+   }
+  },
+  "FON1-U04-Q031": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "'Patient refused bath, saying he was too tired. Charge nurse told at 09:10.'"
+   }
+  },
+  "FON1-U04-Q032": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Politely say it is confidential and refer him to the patient or team.",
+    "options.B": "Give details if he appears to be a very close and trusted friend of the patient."
+   }
+  },
+  "FON1-U04-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Add a late entry and state that care was at 10:00."
+   }
+  },
+  "FON1-U04-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Record accurately and completely, since records must be true."
+   }
+  },
+  "FON1-U05-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Basic body measurements such as temperature, pulse and blood pressure"
+   }
+  },
+  "FON1-U05-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Core temperature stays fairly steady, but skin temperature varies with the room"
+   }
+  },
+  "FON1-U05-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "To make heat through involuntary muscle activity"
+   }
+  },
+  "FON1-U05-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Heat gain has overwhelmed heat loss and the set point is unchanged"
+   }
+  },
+  "FON1-U05-Q015": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "69.48°F"
+   }
+  },
+  "FON1-U05-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "It rises because peripheral resistance to flow increases"
+   }
+  },
+  "FON1-U05-Q022": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Likely a training effect, but record and report it per policy"
+   }
+  },
+  "FON1-U05-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Let him sit quietly for about five minutes, then repeat it"
+   }
+  },
+  "FON1-U05-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "18 beats/min; some heartbeats give no palpable radial pulse"
+   }
+  },
+  "FON1-U05-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Breathing is partly voluntary, so awareness can change it"
+   }
+  },
+  "FON1-U05-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "A falsely high reading because the artery needs more pressure"
+   }
+  },
+  "FON1-U05-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Help her sit or lie down at once and report the findings"
+   }
+  },
+  "FON1-U06-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Local injury to skin and deeper tissue over bone, caused by pressure or shear"
+   }
+  },
+  "FON1-U06-Q002": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Pressure compresses small vessels, so blood flow falls and tissue is starved of oxygen and begins to die"
+   }
+  },
+  "FON1-U06-Q006": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "It softens and weakens the skin, so it breaks down more easily under pressure"
+   }
+  },
+  "FON1-U06-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Back of the head, shoulder blades, elbows, sacrum, heels",
+    "options.A": "Knees, ankles, toes and the front of the shins",
+    "options.B": "Ears, shoulders, hips and the outer side of the knee and ankle"
+   }
+  },
+  "FON1-U06-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "The right hip (trochanter), shoulder and ear",
+    "options.A": "The back of the head, shoulder blades and the elbows",
+    "options.B": "The front of the knees, toes and the front of the hips",
+    "options.D": "The sacrum, the tailbone and both heels"
+   }
+  },
+  "FON1-U06-Q009": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "The skin over the ischial tuberosities and coccyx"
+   }
+  },
+  "FON1-U06-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "A patient with a spinal injury who cannot change position without help"
+   }
+  },
+  "FON1-U06-Q011": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "The patient cannot feel discomfort, so does not move and pressure continues"
+   }
+  },
+  "FON1-U06-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "It weakens tissue and slows repair, so skin tolerates pressure poorly"
+   }
+  },
+  "FON1-U06-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Sensation, moisture, activity, mobility, nutrition, and friction or shear"
+   }
+  },
+  "FON1-U06-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Tilting about thirty degrees, with pillows behind the back and between the knees"
+   }
+  },
+  "FON1-U06-Q022": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "To spread weight over a wider area and lower pressure on bone",
+    "options.A": "To keep the patient warm so that fewer blankets are needed",
+    "options.C": "To replace turning, so the patient does not need repositioning",
+    "options.D": "To help the patient sleep for longer periods at night"
+   }
+  },
+  "FON1-U06-Q025": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Early pressure damage; relieve pressure and report it",
+    "options.C": "A sign of skin dryness that needs only moisturiser applied"
+   }
+  },
+  "FON1-U06-Q028": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Encourage food and fluids, and report poor intake to the nurse"
+   }
+  },
+  "FON1-U06-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Lift on a draw sheet or use a slide sheet so skin is not dragged"
+   }
+  },
+  "FON1-U06-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Teach the daughter to reposition her often, check bony areas, and keep skin clean and dry"
+   }
+  },
+  "FON1-U07-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Spread of organisms between patients on her hands",
+    "options.B": "Needle-stick injury to the staff member from a used needle",
+    "options.C": "Slipping injury from a wet floor in the corridor",
+    "options.D": "Electrical shock from a damaged socket beside the bed"
+   }
+  },
+  "FON1-U07-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Take the lamp out of use, label it unsafe and report it"
+   }
+  },
+  "FON1-U07-Q009": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Oxygen makes fires start and spread very quickly",
+    "options.D": "Flames make the cylinder too cold to deliver oxygen"
+   }
+  },
+  "FON1-U07-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Store it in its original labelled container, out of reach"
+   }
+  },
+  "FON1-U07-Q014": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Checking two identifiers against the wristband and chart",
+    "options.A": "Asking 'Are you Mr Khan?' and accepting a nod or a yes",
+    "options.B": "Relying on the bed number written on the chart at the bedside"
+   }
+  },
+  "FON1-U07-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "To record facts so causes can be found and repeat falls prevented",
+    "options.A": "To find which nurse on duty should be blamed and punished",
+    "options.C": "To replace the nurse's entry in the patient's clinical record",
+    "options.D": "To show the family has no grounds for any complaint later"
+   }
+  },
+  "FON1-U07-Q017": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "To find hazards in the setting so they can be removed",
+    "options.A": "To decide the patient's medical diagnosis and treatment",
+    "options.B": "To calculate the cost of the care for the whole family"
+   }
+  },
+  "FON1-U07-Q018": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "A dark staircase with no handrail that she uses daily",
+    "options.A": "A frayed mat in a guest room that nobody ever uses",
+    "options.B": "A stack of old magazines in the rarely used store room",
+    "options.C": "A kitchen tap that drips slowly into the sink at night"
+   }
+  },
+  "FON1-U07-Q020": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Stop the smoking and move the cylinder away from flames"
+   }
+  },
+  "FON1-U07-Q021": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Wearing protective equipment suited to the expected contact"
+   }
+  },
+  "FON1-U07-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Look for causes like pain, reorient him and tell the nurse",
+    "options.B": "Tie both wrists to the bed rails until the morning round begins",
+    "options.C": "Ask a relative to hold his hands for the whole night shift"
+   }
+  },
+  "FON1-U07-Q026": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Respectfully speak up at once and tell the supervisor if needed"
+   }
+  },
+  "FON1-U07-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "An 82-year-old who is confused, sees poorly and passes urine at night"
+   }
+  },
+  "FON1-U07-Q028": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Orient him often and keep him where staff can see him"
+   }
+  },
+  "FON1-U07-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Explain the room layout and keep furniture in the same places"
+   }
+  },
+  "FON1-U07-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Choking on small objects and swallowing poisons",
+    "options.A": "Pressure damage from lying in one position for many days",
+    "options.B": "Falls caused by age-related changes in balance and strength"
+   }
+  },
+  "FON1-U07-Q032": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Help her sit or lie down, stay with her and call for help"
+   }
+  },
+  "FON1-U07-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "To identify who needs precautions and reassess if needed"
+   }
+  },
+  "FON1-U07-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Reassess risk now, update precautions and tell the senior nurse",
+    "options.A": "Keep the low admission score because a validated tool produced it",
+    "options.B": "Wait for the routine reassessment due on the morning round",
+    "options.C": "Document the new confusion and take no further action today"
+   }
+  },
+  "FON1-U08-Q001": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "The gap between what the patient knows or can do and what he needs",
+    "options.D": "Any skill listed in the printed ward leaflet for that particular disease"
+   }
+  },
+  "FON1-U08-Q002": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Willingness and ability to take in and use information now"
+   }
+  },
+  "FON1-U08-Q004": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Demonstrate the steps, then let him practise with guidance"
+   }
+  },
+  "FON1-U08-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Listen, accept his feelings and let him share his worries",
+    "options.B": "Start a pouch-change demonstration for his wife straight away",
+    "options.D": "Show him a video on the diet to follow after stoma surgery"
+   }
+  },
+  "FON1-U08-Q006": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "By discharge the patient will state three signs of infection",
+    "options.B": "The patient will understand how to care for the wound at home",
+    "options.C": "The nurse will teach the patient about wound care during the visit",
+    "options.D": "The patient will appreciate why wound care is so important"
+   }
+  },
+  "FON1-U08-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "the content is relevant to their lives and respects experience",
+    "options.B": "the topic order follows what is easiest and quickest for the teacher",
+    "options.C": "they are treated as passive recipients of advice from the expert"
+   }
+  },
+  "FON1-U08-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "The ability to find, understand and use health information",
+    "options.A": "The ability to write one's own name and sign a consent form",
+    "options.C": "The number of school years a person has completed in total",
+    "options.D": "Familiarity with the medical terms doctors use in their notes"
+   }
+  },
+  "FON1-U08-Q015": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Check his aids, reduce noise, face him and use large print"
+   }
+  },
+  "FON1-U08-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Assessing his literacy before choosing the teaching material",
+    "options.B": "Asking about his religion and family before starting the session",
+    "options.C": "Writing in the register that the leaflet was given to him"
+   }
+  },
+  "FON1-U08-Q018": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Offer support, give only key information now and teach more later",
+    "options.A": "Give full teaching immediately to prove that the result is correct"
+   }
+  },
+  "FON1-U08-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "A demonstration with mothers taking part and discussion",
+    "options.B": "A pamphlet in English given out to mothers at the clinic gate",
+    "options.C": "A formal lecture using medical terms and a few slides"
+   }
+  },
+  "FON1-U08-Q022": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Ask him to do the whole test with the nurse watching",
+    "options.A": "Ask him to write down the steps of the test in order",
+    "options.B": "Ask whether he feels confident enough to do it alone",
+    "options.D": "Review how he manages at the clinic after one month"
+   }
+  },
+  "FON1-U08-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Include her, with his consent, and check her learning needs",
+    "options.A": "Teach only the patient, since the plan is meant for him alone",
+    "options.B": "Teach only the daughter and avoid involving him in any way",
+    "options.C": "Give the daughter a leaflet with no demonstration or practice"
+   }
+  },
+  "FON1-U08-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "What was taught, how, to whom and how well it worked",
+    "options.B": "Only that a leaflet was handed over to the patient",
+    "options.C": "Only the time the teaching session started and ended",
+    "options.D": "The nurse's personal opinion of the patient's intelligence"
+   }
+  },
+  "FON1-U08-Q025": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "It does not say what was taught, how, or what the patient learned",
+    "options.A": "It should record how long the nurse spent with other patients that day",
+    "options.C": "It should be written in English only, not in Urdu"
+   }
+  },
+  "FON1-U08-Q026": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Write measurable objectives based on the needs found",
+    "options.A": "Document that the teaching is complete and sign the record",
+    "options.B": "Evaluate whether the patient has met all the outcomes",
+    "options.D": "Hand over a leaflet and ask him to read it at home"
+   }
+  },
+  "FON1-U08-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Recognising very low blood sugar and when to seek help",
+    "options.A": "A routine schedule for daily foot care in the long term",
+    "options.B": "Details of yearly eye screening and clinic appointments",
+    "options.C": "How diabetes tends to run in families over generations"
+   }
+  },
+  "FON1-U08-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Keep the wound clean and dry. Return if it turns red, swollen or leaks pus."
+   }
+  },
+  "FON1-U08-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Use simple words, play and a demonstration, then let him try"
+   }
+  },
+  "FON1-U08-Q031": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Ask the patient and family what they already know",
+    "options.B": "Review only the doctor's order sheet and the drug chart"
+   }
+  },
+  "FON1-U08-Q032": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Respect norms, include him, and teach her with teach-back",
+    "options.A": "Teach only the husband, since he already speaks for her at all times",
+    "options.B": "Ask him to leave the ward right away and not come back",
+    "options.C": "Record that she refuses to learn anything from the nurse"
+   }
+  },
+  "FON1-U08-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Record the results and reinforce the unmet objective"
+   }
+  },
+  "FON1-U09-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "New restlessness and anxiety without another cause",
+    "options.A": "Deep, slow sleep that he wakes from easily when called",
+    "options.C": "Warm, flushed skin with a calm and relaxed manner",
+    "options.D": "Slow, clear speech with good concentration and memory"
+   }
+  },
+  "FON1-U09-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Bluish colour of lips or nails from low blood oxygen"
+   }
+  },
+  "FON1-U09-Q008": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Possible fluid build-up from reduced heart function, report it",
+    "options.A": "Tight footwear and a poor diet, with no need to report anything",
+    "options.B": "Dehydration, so she should be asked to drink more fluids at once",
+    "options.D": "A normal ageing change that needs no further attention or report"
+   }
+  },
+  "FON1-U09-Q010": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Upward push from the enlarged uterus and higher oxygen demand"
+   }
+  },
+  "FON1-U09-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Infants breathe mainly through the nose, so a block affects breathing"
+   }
+  },
+  "FON1-U09-Q014": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Hold a pillow firmly over the incision while coughing"
+   }
+  },
+  "FON1-U09-Q017": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Stay with him, call the nurse, and if trained turn him on his side"
+   }
+  },
+  "FON1-U09-Q018": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Client says he is short of breath on climbing stairs"
+   }
+  },
+  "FON1-U09-Q022": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Call for help, stay with him and start first aid you know"
+   }
+  },
+  "FON1-U09-Q028": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Teaching him to cover his nose and mouth when coughing"
+   }
+  },
+  "FON1-U09-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Treating all clients' blood and body fluids as infectious"
+   }
+  },
+  "FON1-U09-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Tell the supervisor and follow ward policy about newborns",
+    "options.A": "Wear gloves for all care and attend the posting as usual"
+   }
+  },
+  "FON1-U09-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Treat the glove as contaminated and put on a sterile pair"
+   }
+  },
+  "FON1-U09-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Moisture carries microbes in, so the field must be replaced"
+   }
+  },
+  "FON1-U10-Q006": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Head thrust forward, shoulders rounded, weight on one leg only",
+    "options.C": "Trunk leaning back, knees locked, weight resting on the heels",
+    "options.D": "Trunk bent forward, hips pushed back, weight resting on the toes",
+    "options.A": "Head, shoulders and hips in line, weight even on both feet"
+   }
+  },
+  "FON1-U10-Q007": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "The load actually becomes lighter in weight for the nurse",
+    "options.B": "The base of support becomes much wider for the nurse",
+    "options.C": "The back muscles then do most of the lifting work"
+   }
+  },
+  "FON1-U10-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Push gently past the pain to stretch the joint further",
+    "options.B": "Speed up the movement so that the pain passes more quickly",
+    "options.C": "Ask the patient to tolerate it until the movement is finished"
+   }
+  },
+  "FON1-U10-Q015": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Weight-bearing activity helps bones keep their minerals",
+    "options.A": "Walking removes extra calcium from the blood and bones",
+    "options.B": "Walking mainly improves the skin's colour and tone",
+    "options.D": "Walking replaces the need for a balanced diet and calcium"
+   }
+  },
+  "FON1-U10-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Assess the pain and report it so relief comes before walking",
+    "options.A": "Insist that he stand up now because walking will aid healing",
+    "options.C": "Accept the refusal and plan no more walking attempts this week"
+   }
+  },
+  "FON1-U10-Q021": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Rest the soles against a footboard at a right angle",
+    "options.A": "Place a pillow under the knees to keep them bent",
+    "options.B": "Tuck the sheets tightly over the toes to keep them warm",
+    "options.D": "Keep the feet turned inward on the mattress for support"
+   }
+  },
+  "FON1-U10-Q023": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Sit him up with legs dangling first, then help him stand"
+   }
+  },
+  "FON1-U10-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Keep the leg at rest and report the findings now",
+    "options.A": "Massage the calf firmly to improve the blood flow",
+    "options.B": "Ask him to do vigorous leg exercises to help circulation",
+    "options.C": "Apply a hot pack and reassess on the next shift"
+   }
+  },
+  "FON1-U10-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Slower gut movement and more water absorbed from stool",
+    "options.A": "Rapid movement of food through the whole intestine",
+    "options.B": "Greater absorption of fats and sugars from the intestine",
+    "options.D": "Overactivity of the abdominal muscles during rest"
+   }
+  },
+  "FON1-U10-Q030": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Pressure on bony areas cuts blood flow and harms tissue",
+    "options.A": "It makes the skin thicker and tougher than before",
+    "options.B": "It increases sweating that protects the skin from damage",
+    "options.D": "It speeds up healing of any wound on the skin"
+   }
+  },
+  "FON1-U10-Q031": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Encourage family visits and let him choose small tasks",
+    "options.A": "Limit all visitors so that he does not become over-stimulated",
+    "options.B": "Keep the room dim and quiet to help him rest more",
+    "options.C": "Complete all his care for him so he does not tire"
+   }
+  },
+  "FON1-U10-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Help him lie back and then check his vital signs"
+   }
+  },
+  "FON1-U10-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "The patient will walk 10 metres with a walker by day 5",
+    "options.A": "The patient will become more mobile over time",
+    "options.B": "The nurse will turn the patient every two hours each shift",
+    "options.C": "The patient will understand why walking matters so much"
+   }
+  },
+  "FON1-U11-Q003": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "The call bell, toilet and bed controls, and visiting times"
+   }
+  },
+  "FON1-U11-Q004": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "It gives reference data to spot later changes in her condition"
+   }
+  },
+  "FON1-U11-Q005": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Record the allergy, flag it as policy says, and tell the doctor",
+    "options.B": "Make a note only if the doctor asks about any allergies later on",
+    "options.C": "Tell him to refuse that medicine himself if a nurse offers it"
+   }
+  },
+  "FON1-U11-Q006": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "List the items with a second staff member and store them per policy"
+   }
+  },
+  "FON1-U11-Q009": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Moving a patient from one ward or facility to another",
+    "options.B": "Formally ending hospital care so that the patient goes home",
+    "options.C": "Registering a new patient and allotting a bed in the ward"
+   }
+  },
+  "FON1-U11-Q012": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Time of transfer, condition, who handed over and received, belongings",
+    "options.A": "Only the new bed number and the name of the ward porter on duty",
+    "options.B": "The patient's diet preferences and the ward visiting timetable"
+   }
+  },
+  "FON1-U11-Q013": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "The record, medicine chart, test reports and belongings list",
+    "options.A": "Only the identification band and the bed tag for the patient",
+    "options.B": "Only the nursing student's own personal learning notes and diary",
+    "options.C": "The visitor list and the receipt for the bed charges paid"
+   }
+  },
+  "FON1-U11-Q014": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Confirm the receiving hospital has accepted and send records with an escort",
+    "options.C": "Send the patient with the driver alone and phone the hospital afterwards",
+    "options.D": "Wait until the family finds a vehicle before preparing any records or summary"
+   }
+  },
+  "FON1-U11-Q016": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "The formal end of hospital care when the patient leaves for home",
+    "options.A": "Accepting a patient for care and giving him a bed in the ward",
+    "options.B": "Moving a patient from the general ward to the intensive care unit"
+   }
+  },
+  "FON1-U11-Q018": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Demonstrate, then ask him and his wife to show the steps back",
+    "options.A": "Give a leaflet to read at home and ask whether he has questions",
+    "options.C": "Explain it briefly at the door while he is leaving the ward",
+    "options.D": "Teach his son and leave the patient out of the whole session"
+   }
+  },
+  "FON1-U11-Q019": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Teach each medicine's purpose and timing, check her understanding"
+   }
+  },
+  "FON1-U11-Q021": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Listen to his reasons, inform the doctor and nurse in charge promptly"
+   }
+  },
+  "FON1-U11-Q022": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "Check the items against the admission list and get him to sign",
+    "options.A": "Hand over the sealed packet without opening or checking it at all",
+    "options.B": "Give it to the nearest relative without telling the patient first"
+   }
+  },
+  "FON1-U11-Q024": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.D": "They often give care at home and need skills to do it safely",
+    "options.A": "They are responsible for the full hospital bill after discharge",
+    "options.B": "The patient is not permitted to receive any instructions himself",
+    "options.C": "They take over the hospital's legal duty of care for the patient"
+   }
+  },
+  "FON1-U11-Q025": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Tell the nurse in charge and teach her with return demonstration"
+   }
+  },
+  "FON1-U11-Q026": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Find the main caregiver, teach that person and explain visiting rules"
+   }
+  },
+  "FON1-U11-Q027": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Their willingness and ability to give care, and home support"
+   }
+  },
+  "FON1-U11-Q029": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.C": "Acknowledge his feelings, explain why and offer him choices",
+    "options.B": "Record him as uncooperative and avoid him afterwards",
+    "options.D": "Ask his relatives to make him wear it by force"
+   }
+  },
+  "FON1-U11-Q031": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Let the mother stay or visit often and be honest with the child",
+    "options.B": "Advise the mother to slip away quietly while the child is distracted",
+    "options.C": "Ignore the crying so that the child learns to cope alone"
+   }
+  },
+  "FON1-U11-Q032": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Respect her modesty, offer a female nurse and include her mother"
+   }
+  },
+  "FON1-U11-Q033": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.B": "Ask the doctor and nurse in charge to discuss what he wants to know"
+   }
+  },
+  "FON1-U11-Q034": {
+   "action": "revise",
+   "reason": "Option lengths balanced (length cue).",
+   "set": {
+    "options.A": "Listen, acknowledge his concern, then tell the nurse in charge"
+   }
   }
  }
 }

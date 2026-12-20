@@ -66,10 +66,19 @@ class ProgramTrack(Base):
     category = relationship("AcademicCategory", back_populates="tracks")
     subjects = relationship("Subject", back_populates="track", cascade="all, delete-orphan", order_by="Subject.level_number")
 
+REVIEW_LABELS = {"source_checked": "Checked against sources, not yet reviewed by a nursing educator"}
+
+
 class ContentQuality:
     publication_status = Column(String(30), nullable=False, default="review_required", server_default="review_required")
     quality_note = Column(Text, nullable=True)
     source_url = Column(Text, nullable=True)
+    review_status = Column(String(30), nullable=True)  # "source_checked": shown to students as a label
+    release_key = Column(String(120), nullable=True, index=True)  # stable ID from a content release file
+
+    @property
+    def review_label(self):
+        return REVIEW_LABELS.get(self.review_status)
 
 
 class Subject(ContentQuality, Base):

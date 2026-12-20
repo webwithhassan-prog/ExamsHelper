@@ -39,7 +39,7 @@ def quarantine_legacy(db):
     """Never delete IDs, notes, questions, progress or mistake-notebook records."""
     known = set()
     for q in db.scalars(select(MCQQuestion).order_by(MCQQuestion.id)):
-        if q.publication_status == "published":
+        if q.publication_status == "published" or q.release_key:  # release rows keep their own metadata
             continue
         problem = question_problem(q)
         fingerprint = (q.subject_id, re.sub(r"\s+", " ", q.stem).strip().casefold(),

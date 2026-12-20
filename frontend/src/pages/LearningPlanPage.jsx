@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import client from '../api/client';
 import { useAuth } from '../context/AuthContext';
+import ReviewLabel from '../components/ReviewLabel';
 
 const field = 'w-full rounded-lg border border-slate-300 bg-white p-3 text-slate-900 dark:border-slate-600 dark:bg-slate-800 dark:text-white';
 const button = 'rounded-lg border border-indigo-400 px-4 py-2 font-medium disabled:opacity-50';
@@ -149,7 +150,7 @@ export default function LearningPlanPage() {
     {result && <section className="space-y-3 rounded-xl border p-4" aria-live="polite">
       <h2 className="text-lg font-bold">{result.correct_count}/{result.total_questions} correct on this sample</h2>
       <p>Review dates update from verified results: 1, 3, 7, 14, then 30 days for correct answers on separate days. Incorrect or skipped answers return in one day. This is a practice schedule, not proof of mastery.</p>
-      {result.results.map(q => <div key={q.mcq_id} className="border-t pt-3"><p className="font-medium">{q.is_correct ? 'Correct' : 'Review'}: {q.stem}</p><p>Your answer: {q.selected_option || 'Skipped'} · Correct: {q.correct_option} — {q[`option_${q.correct_option.toLowerCase()}`]}</p><p className="mt-1 whitespace-pre-line">{q.explanation}</p>
+      {result.results.map(q => <div key={q.mcq_id} className="border-t pt-3"><p className="font-medium">{q.is_correct ? 'Correct' : 'Review'}: {q.stem}</p><p>Your answer: {q.selected_option || 'Skipped'} · Correct: {q.correct_option} — {q[`option_${q.correct_option.toLowerCase()}`]}</p><p className="mt-1 whitespace-pre-line">{q.explanation}</p><ReviewLabel label={q.review_label} />
         {!q.is_correct && q.unit_id && q.subject_id && <div className="mt-3 flex flex-wrap gap-2"><Link className={button} to={`/study/${q.subject_id}/unit/${q.unit_id}`}>Study this explanation</Link><button disabled={busy} className={button} onClick={() => start(q.subject_id, 'followup', q.mcq_id)}>Try a different question</button></div>}
       </div>)}
     </section>}

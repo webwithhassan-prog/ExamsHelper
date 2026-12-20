@@ -637,7 +637,7 @@
    "official_units": 11,
    "items": 359,
    "rejected": 15,
-   "revised": 13
+   "revised": 227
   },
   "continuation": {
    "next_ids": {
@@ -701,7 +701,7 @@
      ],
      "stem": "Which belief about the cause of illness was most typical in early primitive societies?",
      "option_a": "A result of germs spreading between crowded households",
-     "option_b": "A punishment or possession by spirits, treated by a priest or medicine man",
+     "option_b": "A punishment by spirits, treated by a priest or healer",
      "option_c": "A failure of the ruler to provide clean public water",
      "option_d": "A disorder that a trained nurse should diagnose and treat alone",
      "correct_option": "B",
@@ -758,8 +758,8 @@
       "O01"
      ],
      "stem": "Which facility, built beside army camps in ancient Rome, cared for sick and wounded soldiers?",
-     "option_a": "Valetudinarium, a military hospital attached to a camp",
-     "option_b": "Asclepieion, a temple of healing in Greece",
+     "option_a": "Valetudinarium, a hospital beside a Roman army camp",
+     "option_b": "Asclepieion, a healing temple in ancient Greece",
      "option_c": "Bimaristan, a hospital of the early Islamic world",
      "option_d": "Xenodochium, a hostel for pilgrims and travellers",
      "correct_option": "A",
@@ -789,7 +789,7 @@
      "stem": "The names Charaka and Sushruta are associated with which tradition of the ancient Indian subcontinent?",
      "option_a": "Unani medicine of Greek and Arab origin",
      "option_b": "Hippocratic medicine of ancient Greece",
-     "option_c": "Ayurveda, the traditional medical system of India",
+     "option_c": "Ayurveda, the traditional medicine of India",
      "option_d": "Temple medicine of ancient Egypt under Imhotep",
      "correct_option": "C",
      "option_explanations": {
@@ -817,7 +817,7 @@
      ],
      "stem": "Rufaida Al-Aslamia is remembered in the history of nursing in early Islam mainly because she",
      "option_a": "wrote the first Arabic textbook on drug preparation",
-     "option_b": "arranged a care tent for the wounded in Madinah and trained others to help",
+     "option_b": "set up a care tent for the wounded and trained helpers",
      "option_c": "founded the Red Crescent society in the twentieth century",
      "option_d": "served as a physician in a Byzantine royal court",
      "correct_option": "B",
@@ -847,7 +847,7 @@
       "O01"
      ],
      "stem": "A lecturer asks the class which action best reflects the example attributed to Rufaida Al-Aslamia. Which answer is most appropriate?",
-     "option_a": "Preparing an organised, stocked care area near the scene and teaching others to give care",
+     "option_a": "Setting up a stocked care area and teaching helpers",
      "option_b": "Treating only the members of her own tribe",
      "option_c": "Waiting until a senior physician arrives before any care starts",
      "option_d": "Keeping supplies at home and visiting the wounded only when called",
@@ -881,7 +881,7 @@
      "option_a": "Give care only after the family arranges payment for her time",
      "option_b": "Ask a nurse of the patient's own sect to take over all care",
      "option_c": "Complete the tasks but avoid emotional involvement",
-     "option_d": "Give attentive, compassionate care to the patient as she would to anyone",
+     "option_d": "Give kind, attentive care to the patient as to anyone",
      "correct_option": "D",
      "option_explanations": {
       "A": "Making care conditional on payment contradicts the ethic of service to the sick.",
@@ -909,7 +909,7 @@
      "stem": "Large hospitals called bimaristans developed in the early Islamic world. Which feature best describes them?",
      "option_a": "Care limited to soldiers of the ruling army",
      "option_b": "Management only by monastic orders in monasteries",
-     "option_c": "Care for the sick of all classes, with trained staff and separate wards",
+     "option_c": "Care for all classes, with trained staff and wards",
      "option_d": "Services limited to surgical operations for the wealthy",
      "correct_option": "C",
      "option_explanations": {
@@ -969,7 +969,7 @@
      "stem": "A ward at a busy district hospital is crowded, stuffy and dirty, and many patients develop infections. Which action best applies Nightingale's principles?",
      "option_a": "Keep all windows shut so patients stay warm and quiet",
      "option_b": "Add more beds so every patient is closer to a nurse",
-     "option_c": "Improve fresh air, cleanliness and light, and record the effect on patients",
+     "option_c": "Improve fresh air, cleanliness and light in the ward",
      "option_d": "Limit visiting hours but leave the ward conditions unchanged",
      "correct_option": "C",
      "option_explanations": {
@@ -996,7 +996,7 @@
       "O01"
      ],
      "stem": "Which contribution is credited to Florence Nightingale during the Crimean War?",
-     "option_a": "Cutting deaths by improving sanitation and using statistics",
+     "option_a": "Lowering deaths through sanitation and statistics",
      "option_b": "Founding the international Red Cross movement",
      "option_c": "Introducing the first general anaesthetic for surgery",
      "option_d": "Proving that micro-organisms cause infection",
@@ -1028,7 +1028,7 @@
      "option_a": "trained only army surgeons for field duty",
      "option_b": "was run by a religious order and trained nuns only",
      "option_c": "taught nursing entirely through lectures with no ward practice",
-     "option_d": "set a model of organised nurse training with supervised ward experience",
+     "option_d": "became a model for organised nurse training",
      "correct_option": "D",
      "option_explanations": {
       "A": "It trained nurses, not surgeons.",
@@ -1055,7 +1055,7 @@
      ],
      "stem": "A student writes four statements about Florence Nightingale. Which statement is accurate?",
      "option_a": "She founded the Red Cross after the battle of Solferino",
-     "option_b": "She argued that nurses need training and that the environment affects recovery",
+     "option_b": "She said nurses need training and clean surroundings",
      "option_c": "She created the five-step nursing process used today",
      "option_d": "She was the first nurse to hold a university degree",
      "correct_option": "B",
@@ -1085,7 +1085,7 @@
      "stem": "In parts of Europe, religious houses that had provided nursing were closed after the Reformation. What was the main effect on nursing care for many years?",
      "option_a": "Nursing became a university-based profession",
      "option_b": "Trained salaried nurses replaced religious sisters",
-     "option_c": "Care fell to untrained, poorly regarded women and standards declined",
+     "option_c": "Untrained women gave care and standards declined",
      "option_d": "All hospitals disappeared and care ended",
      "correct_option": "C",
      "option_explanations": {
@@ -1112,8 +1112,8 @@
       "O01"
      ],
      "stem": "Where did Florence Nightingale receive part of her formal nursing instruction before going to the Crimean War?",
-     "option_a": "The deaconess institute at Kaiserswerth in Germany",
-     "option_b": "The barrack hospital at Scutari",
+     "option_a": "The Kaiserswerth institute in Germany",
+     "option_b": "The barrack hospital at Scutari, Turkey",
      "option_c": "The training school at St Thomas' Hospital",
      "option_d": "The Johns Hopkins hospital school",
      "correct_option": "A",
@@ -1144,7 +1144,7 @@
      "option_a": "Nightingale's sanitary reforms at Scutari",
      "option_b": "The first meeting of the World Health Assembly",
      "option_c": "The founding of the first university school of nursing",
-     "option_d": "Henri Dunant's call for neutral care of wounded soldiers after Solferino",
+     "option_d": "Henri Dunant's call for neutral care after Solferino",
      "correct_option": "D",
      "option_explanations": {
       "A": "Nightingale's reforms improved hospitals but did not found the Red Cross.",
@@ -1228,7 +1228,7 @@
       "O01"
      ],
      "stem": "Which statement about care of the sick in the Mughal period of India is most consistent with the general history of the period?",
-     "option_a": "Hakims and traditional healers gave much care, and nursing was largely informal",
+     "option_a": "Hakims gave much care and nursing was mostly informal",
      "option_b": "University degree courses prepared nurses for hospitals",
      "option_c": "A national council registered all nurses",
      "option_d": "Nurses worked in Nightingale-style ward systems",
@@ -1320,7 +1320,7 @@
      "option_a": "Carrying out tasks delegated by the physician",
      "option_b": "Care limited to sick people in hospitals",
      "option_c": "Technical procedures only, without health promotion",
-     "option_d": "Autonomous and collaborative care for people of all ages in all settings",
+     "option_d": "Autonomous, collaborative care in all settings",
      "correct_option": "D",
      "option_explanations": {
       "A": "Nursing includes independent functions, so it is not only delegated tasks.",
@@ -1348,7 +1348,7 @@
       "O01"
      ],
      "stem": "A definition from the 1860s stresses fresh air and cleanliness, while a modern definition stresses health promotion in all settings. What does this difference mainly show?",
-     "option_a": "The scope of nursing has widened from caring for the sick to promoting health in communities",
+     "option_a": "Nursing now covers health promotion, not only sickness",
      "option_b": "Nursing has become less important to health care",
      "option_c": "Nurses no longer need knowledge of the patient's environment",
      "option_d": "Definitions are written only to satisfy legal requirements",
@@ -1435,9 +1435,9 @@
       "O01"
      ],
      "stem": "What best distinguishes a hospital-based diploma programme from a degree programme?",
-     "option_a": "It is awarded after a research thesis at a university",
+     "option_a": "It is awarded after a research thesis at a university school",
      "option_b": "It is offered only at the postgraduate level",
-     "option_c": "It is based in a hospital school and awards a diploma, not a degree",
+     "option_c": "It is hospital-based and awards a diploma, not a degree",
      "option_d": "It has no clinical practice component",
      "correct_option": "C",
      "option_explanations": {
@@ -1556,7 +1556,7 @@
      "stem": "A first-semester student asks why her college offers a four-year BSN while her aunt trained in a hospital school. Which explanation is best?",
      "option_a": "Hospital schools were always awarding degree qualifications",
      "option_b": "Degrees were introduced mainly to remove clinical practice",
-     "option_c": "Hospital training has given way to university degrees as roles expanded",
+     "option_c": "Nursing training has moved from hospitals to universities",
      "option_d": "Registration has been stopped for all diploma nurses",
      "correct_option": "C",
      "option_explanations": {
@@ -1668,8 +1668,8 @@
      "stem": "Which feature most clearly distinguishes a profession from an ordinary occupation?",
      "option_a": "A fixed monthly salary paid by one employer",
      "option_b": "A distinctive uniform that the public recognises",
-     "option_c": "A specialised body of knowledge gained through lengthy higher education",
-     "option_d": "Work carried out mainly inside hospital buildings",
+     "option_c": "Specialised knowledge gained by long higher education",
+     "option_d": "Work carried out mainly inside large hospital buildings",
      "correct_option": "C",
      "option_explanations": {
       "A": "A salary is common to many jobs and does not separate a profession from other occupations.",
@@ -1696,10 +1696,10 @@
       "O02"
      ],
      "stem": "In the context of a profession, what does autonomy mean for a nurse?",
-     "option_a": "Making decisions within the scope of practice and answering for them",
+     "option_a": "Deciding within scope of practice and answering for it",
      "option_b": "Practising freely without any licence or regulation",
      "option_c": "Changing medical orders whenever the nurse is uncertain",
-     "option_d": "Choosing personal duty hours without ward needs",
+     "option_d": "Choosing personal duty hours without regard to ward needs",
      "correct_option": "A",
      "option_explanations": {
       "A": "Professional autonomy is self-direction within a defined scope of practice, combined with accountability for the decisions made.",
@@ -1727,9 +1727,9 @@
      ],
      "stem": "What is the main purpose of a code of ethics in nursing?",
      "option_a": "To list the salary scale for each nursing grade",
-     "option_b": "To define the medical treatments nurses may prescribe",
+     "option_b": "To define the medical treatments that nurses may prescribe",
      "option_c": "To fix the entry marks for nursing schools",
-     "option_d": "To give nurses shared standards of conduct that protect the public",
+     "option_d": "To give nurses shared standards that protect the public",
      "correct_option": "D",
      "option_explanations": {
       "A": "Pay scales are decided by employers and governments, not by an ethical code.",
@@ -1757,9 +1757,9 @@
       "O02"
      ],
      "stem": "Nurse Saima regularly attends workshops, reads journals and updates her ward practice when new evidence appears. Which characteristic of a profession does this best show?",
-     "option_a": "Obedience to a strict chain of command",
-     "option_b": "Commitment to lifelong learning and a growing knowledge base",
-     "option_c": "Payment that rises with years of service",
+     "option_a": "Obedience to a strict chain of command at work",
+     "option_b": "Commitment to lifelong learning and evidence",
+     "option_c": "Payment that rises with each year of service",
      "option_d": "Reliance on physicians for clinical knowledge",
      "correct_option": "B",
      "option_explanations": {
@@ -1787,10 +1787,10 @@
       "O02"
      ],
      "stem": "What does a nurse's registration with the national nursing regulatory council mainly indicate?",
-     "option_a": "The nurse has met minimum standards and is accountable to the council",
+     "option_a": "The nurse has met required standards and is accountable",
      "option_b": "The nurse is guaranteed a post in a public hospital",
-     "option_c": "The nurse may prescribe therapy on ward rounds",
-     "option_d": "The nurse is protected from legal responsibility",
+     "option_c": "The nurse may prescribe therapy on routine ward rounds",
+     "option_d": "The nurse is protected from legal responsibility for errors",
      "correct_option": "A",
      "option_explanations": {
       "A": "Registration or licensure shows that a nurse has met required standards, and it places the nurse under the regulator's oversight for safe, ethical practice.",
@@ -1820,7 +1820,7 @@
      "stem": "A colleague argues that nursing is just a job. Which statement best supports the view that nursing is a profession?",
      "option_a": "Hospitals employ large numbers of nurses in every district each year",
      "option_b": "Nursing needs physical stamina and very long working hours on wards",
-     "option_c": "Practice rests on theory-based knowledge, is regulated by a council and follows an ethical code",
+     "option_c": "Practice rests on theory, is regulated, and follows an ethical code",
      "option_d": "Patients and families value nursing care highly in most communities",
      "correct_option": "C",
      "option_explanations": {
@@ -1849,9 +1849,9 @@
       "O02"
      ],
      "stem": "Which activity best reflects the nurse's role as a care provider?",
-     "option_a": "Preparing the monthly duty roster for the ward",
-     "option_b": "Bathing a dependent patient and monitoring his vital signs",
-     "option_c": "Collecting data for a study on ward infections",
+     "option_a": "Preparing the monthly duty roster for the whole ward",
+     "option_b": "Bathing a dependent patient and checking vital signs",
+     "option_c": "Collecting data for a study on infections in the ward",
      "option_d": "Orienting newly joined nurses to ward routines",
      "correct_option": "B",
      "option_explanations": {
@@ -1882,7 +1882,7 @@
      "option_a": "Encourage him to sign because the doctor knows best",
      "option_b": "Explain the surgical risks in detail herself and take the consent",
      "option_c": "Record his fear in the notes and proceed as scheduled",
-     "option_d": "Tell the doctor that he needs an explanation and make sure he gets it before consent",
+     "option_d": "Tell the doctor he needs an explanation before consent is taken",
      "correct_option": "D",
      "option_explanations": {
       "A": "Persuading him to sign denies his right to informed consent.",
@@ -1910,10 +1910,10 @@
       "O02"
      ],
      "stem": "Which description best fits the nurse in the role of manager or coordinator?",
-     "option_a": "Planning, organising and coordinating care and resources for a group of patients",
-     "option_b": "Diagnosing medical conditions to guide treatment",
-     "option_c": "Performing laboratory analysis of patient specimens",
-     "option_d": "Prescribing therapy for assigned patients",
+     "option_a": "Planning and coordinating care and resources for patients",
+     "option_b": "Diagnosing medical conditions to guide treatment plans",
+     "option_c": "Performing laboratory analysis of patient blood specimens",
+     "option_d": "Prescribing therapy for the patients assigned to her",
      "correct_option": "A",
      "option_explanations": {
       "A": "Managers and coordinators organise care, staff and supplies so that patients receive safe and timely care.",
@@ -1942,7 +1942,7 @@
      "stem": "A staff nurse responsible for six patients asks a trained healthcare assistant to record the temperature of stable patients and then checks the readings. Which principle does this illustrate?",
      "option_a": "Handing both the task and the accountability to the assistant",
      "option_b": "Referring the patients to another health discipline",
-     "option_c": "Delegating a task while keeping accountability for the outcome",
+     "option_c": "Delegating a task while keeping accountability for it",
      "option_d": "Acting as the assistant's patient advocate",
      "correct_option": "C",
      "option_explanations": {
@@ -1971,9 +1971,9 @@
      ],
      "stem": "Which nurse action best reflects the role of researcher in everyday practice?",
      "option_a": "Repeating a procedure the same way as done for years",
-     "option_b": "Reviewing published studies and using the findings to change a ward practice",
+     "option_b": "Using published studies to change a ward practice",
      "option_c": "Asking senior colleagues which method they like best",
-     "option_d": "Recording every procedure in the patient file",
+     "option_d": "Recording every procedure in the patient's file",
      "correct_option": "B",
      "option_explanations": {
       "A": "Continuing unchanged habits ignores evidence and is not research use.",
@@ -2000,9 +2000,9 @@
       "O02"
      ],
      "stem": "Which pairing of nurse action and role is correct?",
-     "option_a": "Preparing the duty roster: care provider",
-     "option_b": "Giving a bed bath: manager",
-     "option_c": "Explaining a diet plan: researcher",
+     "option_a": "Preparing the weekly duty roster of the ward: care provider",
+     "option_b": "Giving a bed bath to a dependent patient: manager",
+     "option_c": "Explaining a diet plan to a patient's family: researcher",
      "option_d": "Reporting a patient's unmet needs to the team: advocate",
      "correct_option": "D",
      "option_explanations": {
@@ -2030,10 +2030,10 @@
       "O02"
      ],
      "stem": "In nursing, leadership mainly involves which of the following?",
-     "option_a": "Influencing others to work toward shared patient-care goals",
-     "option_b": "Holding the highest post in the hospital",
-     "option_c": "Giving orders that staff must not question",
-     "option_d": "Performing the most technical procedures",
+     "option_a": "Influencing others toward shared patient-care goals",
+     "option_b": "Holding the highest senior post in the hospital",
+     "option_c": "Giving orders that staff must follow without question",
+     "option_d": "Performing the most technical procedures on the ward",
      "correct_option": "A",
      "option_explanations": {
       "A": "Leadership is the ability to influence and guide others toward common goals, and any nurse can show it.",
@@ -2060,10 +2060,10 @@
       "O02"
      ],
      "stem": "A nurse notices that a patient with a foot ulcer is eating poorly. She shares her observations with the doctor and dietitian and the three agree on a joint plan. Which role does this best show?",
-     "option_a": "Researcher testing a new feeding method",
-     "option_b": "Collaborator working with other members of the health team",
-     "option_c": "Case finder screening the community",
-     "option_d": "Manager allocating ward staff",
+     "option_a": "Researcher testing a new feeding method on patients",
+     "option_b": "Collaborator working with doctors and dietitians",
+     "option_c": "Case finder screening people in the community",
+     "option_d": "Manager allocating ward staff and supplies",
      "correct_option": "B",
      "option_explanations": {
       "A": "No study or testing of a method is taking place, so this is not the researcher role.",
@@ -2092,7 +2092,7 @@
      "stem": "Which action best reflects the nurse's role in promoting health?",
      "option_a": "Waiting for symptoms to appear and then giving care",
      "option_b": "Referring all well people to hospital for check-ups",
-     "option_c": "Helping a community identify risks and adopt healthy practices before illness occurs",
+     "option_c": "Helping a community spot risks and adopt healthy habits",
      "option_d": "Providing care to patients already admitted to the ward",
      "correct_option": "C",
      "option_explanations": {
@@ -2120,8 +2120,8 @@
       "O02"
      ],
      "stem": "Which career role describes a nurse with advanced expertise in a clinical specialty who gives direct care and advises colleagues?",
-     "option_a": "Nurse educator",
-     "option_b": "Nurse manager",
+     "option_a": "Nurse educator at a college",
+     "option_b": "Nurse manager of a hospital unit",
      "option_c": "Nurse researcher",
      "option_d": "Clinical nurse specialist",
      "correct_option": "D",
@@ -2180,9 +2180,9 @@
       "O02"
      ],
      "stem": "A staff nurse enjoys planning staffing, budgets and quality standards for her ward and wants a career built on this. Which role fits best?",
-     "option_a": "Nurse researcher",
-     "option_b": "Nurse manager or administrator",
-     "option_c": "Nurse educator",
+     "option_a": "Nurse researcher in a hospital",
+     "option_b": "Nurse manager of a unit",
+     "option_c": "Nurse educator in a college",
      "option_d": "Community health nurse",
      "correct_option": "B",
      "option_explanations": {
@@ -2240,9 +2240,9 @@
       "O02"
      ],
      "stem": "Why is communication considered central to every role of the professional nurse?",
-     "option_a": "It is used to gather and share information with patients and the team",
-     "option_b": "It allows nurses to avoid direct patient contact",
-     "option_c": "It replaces the need for written records",
+     "option_a": "It gathers and shares information with the team",
+     "option_b": "It allows nurses to avoid direct contact with patients",
+     "option_c": "It replaces the need for written records in the chart",
      "option_d": "It is needed only when patients are anxious",
      "correct_option": "A",
      "option_explanations": {
@@ -2271,7 +2271,7 @@
      ],
      "stem": "At shift change, a nurse hands over a patient whose pain has increased overnight. What should her handover include as part of the communicator role?",
      "option_a": "Only the patient's name, bed number and the diagnosis on the chart",
-     "option_b": "Accurate, concise information including the pain change and pending concerns",
+     "option_b": "Accurate, concise information about the pain change and concerns",
      "option_c": "Her personal opinion of the patient's character and family",
      "option_d": "A list of routine tasks that the day nurse may safely skip",
      "correct_option": "B",
@@ -2303,7 +2303,7 @@
      "stem": "Why does the nurse record observations and care in the patient's chart as part of the communicator role?",
      "option_a": "It removes the need to report urgent changes to the senior nurse verbally",
      "option_b": "It is required only when something goes wrong with the patient's care",
-     "option_c": "It shares accurate information with the whole team and supports continuity of care",
+     "option_c": "It shares accurate information with the team for continuity of care",
      "option_d": "It replaces asking the patient directly how he is feeling today",
      "correct_option": "C",
      "option_explanations": {
@@ -2334,7 +2334,7 @@
      "option_a": "Explain the likely diagnosis to calm him",
      "option_b": "Avoid talking to him until the doctor arrives",
      "option_c": "Tell him hospital routines are not open to questions",
-     "option_d": "Acknowledge his concern, find the facts and refer clinical questions to the doctor",
+     "option_d": "Acknowledge his concern and find the facts",
      "correct_option": "D",
      "option_explanations": {
       "A": "Giving a diagnosis goes beyond the nurse's role and may be inaccurate.",
@@ -2362,7 +2362,7 @@
      ],
      "stem": "A patient tells the nurse that he has stopped taking his tablets because of unpleasant side effects. What is the nurse's best action?",
      "option_a": "Advise him to keep taking them since doctors know best",
-     "option_b": "Report his statement accurately to the prescriber and document it",
+     "option_b": "Report his statement to the prescriber and record it",
      "option_c": "Suggest he changes the timing by himself",
      "option_d": "Say nothing because it is not a nursing matter",
      "correct_option": "B",
@@ -2391,7 +2391,7 @@
       "O02"
      ],
      "stem": "What is the main purpose of the nurse's role as a teacher?",
-     "option_a": "To help patients and families gain knowledge and skills for health",
+     "option_a": "To help patients and families learn skills for health",
      "option_b": "To prepare nursing students for their final examinations",
      "option_c": "To replace the instructions that the physician has given",
      "option_d": "To frighten patients into strictly following advice",
@@ -2421,10 +2421,10 @@
       "O02"
      ],
      "stem": "Before discharge, a nurse shows a patient's daughter how to change a wound dressing and then watches her do it. Which part of the teacher role does this show?",
-     "option_a": "Delegating dressing duties to a relative",
-     "option_b": "Advocating against the patient's discharge",
-     "option_c": "Collecting data for a nursing study",
-     "option_d": "Demonstrating a skill and checking the learner's performance",
+     "option_a": "Delegating dressing duties to a relative of the patient",
+     "option_b": "Advocating against the patient's discharge from hospital",
+     "option_c": "Collecting data for a nursing study on wounds",
+     "option_d": "Showing a skill and watching the learner do it",
      "correct_option": "D",
      "option_explanations": {
       "A": "The nurse is preparing the daughter, not delegating her own duty to her.",
@@ -2453,7 +2453,7 @@
      "stem": "When does the nurse act as a teacher?",
      "option_a": "During formal classes organised by the hospital",
      "option_b": "After a doctor writes an order for teaching",
-     "option_c": "During routine care, such as explaining a procedure while performing it",
+     "option_c": "During routine care, like explaining a procedure",
      "option_d": "When the patient is able to read written material",
      "correct_option": "C",
      "option_explanations": {
@@ -2481,10 +2481,10 @@
       "O02"
      ],
      "stem": "A nurse hands a leaflet to a patient who cannot read and walks away. Which teacher-role responsibility has she neglected?",
-     "option_a": "Recording the leaflet's printing date",
-     "option_b": "Making sure the information is understood by the learner",
+     "option_a": "Recording the printing date of the leaflet used",
+     "option_b": "Checking that the patient understood the leaflet",
      "option_c": "Obtaining a doctor's approval for each leaflet",
-     "option_d": "Choosing the cheapest leaflet available",
+     "option_d": "Choosing the cheapest leaflet available at the store",
      "correct_option": "B",
      "option_explanations": {
       "A": "The printing date has no bearing on whether the patient learned.",
@@ -2511,7 +2511,7 @@
       "O02"
      ],
      "stem": "Which nurse statement best shows a teaching approach rather than simply giving instructions?",
-     "option_a": "Please show me how you will check your sugar and I will help with any step",
+     "option_a": "Please show me how you will check your sugar and I will help",
      "option_b": "You must follow the diet chart exactly or you will return to hospital",
      "option_c": "Here is your medicine list, so please read it at home",
      "option_d": "Do not worry, the doctor will tell your family everything",
@@ -2543,8 +2543,8 @@
      "stem": "Which statement best describes the nurse's role as a counselor?",
      "option_a": "Telling patients what to do to solve their problems",
      "option_b": "Diagnosing emotional disorders and prescribing therapy",
-     "option_c": "Helping patients identify problems, cope with stress and reach their own decisions",
-     "option_d": "Making decisions for patients to spare them worry",
+     "option_c": "Helping patients face problems and cope with stress",
+     "option_d": "Making decisions for patients to spare them all worry",
      "correct_option": "C",
      "option_explanations": {
       "A": "Giving solutions removes the patient's own role in decision-making.",
@@ -2575,7 +2575,7 @@
      "option_a": "Assure her that everything will be fine and change the subject",
      "option_b": "Advise her to cope the way her sister did",
      "option_c": "Tell her other patients have it worse so she should be grateful",
-     "option_d": "Sit with her, invite her to share her worries and help her explore ways to cope",
+     "option_d": "Sit with her and invite her to share her worries",
      "correct_option": "D",
      "option_explanations": {
       "A": "False reassurance and changing the subject block expression of feelings.",
@@ -2602,7 +2602,7 @@
       "O02"
      ],
      "stem": "A man with a severely infected leg asks the nurse to decide for him whether he should accept amputation. What is the nurse's best response as counselor?",
-     "option_a": "Help him weigh options, support his decision and ensure the doctor explains details",
+     "option_a": "Help him weigh his options and support his own decision",
      "option_b": "Recommend the option that she herself would choose in his place",
      "option_c": "Tell him to decide quickly so that he can stop worrying soon",
      "option_d": "Tell him the decision belongs to the family elders to make",
@@ -2634,9 +2634,9 @@
      ],
      "stem": "During a counseling talk, a patient mentions thoughts of harming himself. What is the nurse's most appropriate action?",
      "option_a": "Promise to keep it secret and continue counseling alone",
-     "option_b": "Report it promptly to the doctor or senior nurse so he is assessed by a specialist",
-     "option_c": "Wait until the next scheduled session",
-     "option_d": "Tell him to avoid such thoughts",
+     "option_b": "Report it promptly to the doctor or senior nurse",
+     "option_c": "Wait until the next scheduled counseling session",
+     "option_d": "Tell him to avoid such thoughts and stay positive",
      "correct_option": "B",
      "option_explanations": {
       "A": "A secrecy promise puts the patient at risk and exceeds the nurse's scope.",
@@ -2715,7 +2715,7 @@
      ],
      "stem": "According to Maslow's hierarchy of needs, which group of needs forms the base that must be reasonably met before a person can attend to safety and security?",
      "option_a": "Esteem needs such as recognition and respect",
-     "option_b": "Physiological needs such as oxygen, food and water",
+     "option_b": "Physiological needs such as oxygen and water",
      "option_c": "Love and belonging needs such as family ties",
      "option_d": "Self-actualization needs such as personal growth",
      "correct_option": "B",
@@ -2747,7 +2747,7 @@
      "option_a": "Begin the teaching because the session is on the ward timetable",
      "option_b": "Tell him that learning will make him feel more respected",
      "option_c": "Ask his family to listen to the teaching in his place",
-     "option_d": "Report the pain to the nurse in charge, help with a meal, and teach later",
+     "option_d": "Report the pain, help with a meal, then teach him later",
      "correct_option": "D",
      "option_explanations": {
       "A": "Unmet physiological needs such as pain and hunger reduce readiness to learn, so teaching now would be ineffective.",
@@ -2806,7 +2806,7 @@
      "stem": "On the surgical ward, a student nurse identifies four concerns for a post-operative patient: he wants to know the visiting hours, he is embarrassed about his scar, he asks for a chaplain visit, and his breathing has become fast and laboured. Which concern should be dealt with first, by alerting the nurse in charge immediately?",
      "option_a": "Providing the visiting hours so he feels secure",
      "option_b": "Giving reassurance about the scar to protect his self-esteem",
-     "option_c": "The laboured breathing, because oxygen is a life-sustaining need",
+     "option_c": "The laboured breathing, because oxygen is life-sustaining",
      "option_d": "Arranging the chaplain visit to support his spiritual needs",
      "correct_option": "C",
      "option_explanations": {
@@ -2837,7 +2837,7 @@
      "option_a": "Esteem, because she wants to be respected by staff",
      "option_b": "Love and belonging, because she misses her family",
      "option_c": "Physiological, because she is worried about her appetite",
-     "option_d": "Safety and security, because she needs predictability and protection",
+     "option_d": "Safety and security, because she needs to feel protected",
      "correct_option": "D",
      "option_explanations": {
       "A": "She is not asking for recognition or status; her questions are about protection and information.",
@@ -2864,9 +2864,9 @@
       "O03"
      ],
      "stem": "Which statement best describes the highest level of Maslow's hierarchy, self-actualization?",
-     "option_a": "Being free from physical discomfort and hunger",
-     "option_b": "Striving to realise one's full potential and personal growth",
-     "option_c": "Being accepted as a member of a family or group",
+     "option_a": "Being free from physical discomfort, pain and hunger",
+     "option_b": "Striving to realise one's full potential and growth",
+     "option_c": "Being accepted as a valued member of a family or group",
      "option_d": "Gaining recognition and respect from other people",
      "correct_option": "B",
      "option_explanations": {
@@ -2894,7 +2894,7 @@
       "O03"
      ],
      "stem": "A nursing instructor discusses how to use Maslow's hierarchy when planning care. Which statement shows the most accurate understanding?",
-     "option_a": "Threatened lower-level needs usually come first, yet needs overlap and several may be active together",
+     "option_a": "Lower needs that are threatened usually come first, but needs overlap",
      "option_b": "A higher need can appear only after every lower need has been fully satisfied",
      "option_c": "The levels are unrelated, so the order in which needs are met has no value",
      "option_d": "The hierarchy applies only to sick patients and not to healthy people",
@@ -2924,10 +2924,10 @@
       "O03"
      ],
      "stem": "Which statement best defines a basic human need?",
-     "option_a": "A preference that depends on culture and income",
+     "option_a": "A preference that depends on culture and income level",
      "option_b": "A task that is written in the nursing care plan",
-     "option_c": "A requirement that must be met for survival and well-being",
-     "option_d": "A symptom that appears when a disease is present",
+     "option_c": "A requirement for survival, health and well-being",
+     "option_d": "A symptom that appears whenever a disease is present",
      "correct_option": "C",
      "option_explanations": {
       "A": "Preferences are wants; needs are required for survival and health, whatever the person's culture or income.",
@@ -2955,8 +2955,8 @@
      ],
      "stem": "Which combination best forms the basis of safe professional nursing practice?",
      "option_a": "Ward tradition and the instructions of senior colleagues alone",
-     "option_b": "Nursing knowledge, research evidence, ethical values and practice standards",
-     "option_c": "Personal habits that the nurse has built over several years",
+     "option_b": "Nursing knowledge, evidence, ethical values and standards",
+     "option_c": "Personal habits built up over several years",
      "option_d": "Printed task lists that are applied identically for all patients",
      "correct_option": "B",
      "option_explanations": {
@@ -2987,7 +2987,7 @@
      "option_a": "Keep following the routine because it has always been done that way",
      "option_b": "Change the routine alone on the next shift without telling anyone",
      "option_c": "Ignore the review because research from other places cannot apply here",
-     "option_d": "Raise the question with the nurse in charge so the team can review the evidence",
+     "option_d": "Raise it with the nurse in charge so the team can review the evidence",
      "correct_option": "D",
      "option_explanations": {
       "A": "Tradition alone is not a sound basis for practice when better evidence is available.",
@@ -3014,8 +3014,8 @@
       "O03"
      ],
      "stem": "Which statement matches the World Health Organization definition of health?",
-     "option_a": "A state of complete physical, mental and social well-being, not only the absence of disease",
-     "option_b": "The absence of disease or infirmity as confirmed by a medical examination",
+     "option_a": "Complete physical, mental and social well-being, not just absence of disease",
+     "option_b": "The absence of disease or infirmity as confirmed by a full medical examination",
      "option_c": "The ability to carry out daily work without needing any medical treatment",
      "option_d": "A state of physical fitness that is measured by laboratory test results",
      "correct_option": "A",
@@ -3046,7 +3046,7 @@
      "stem": "Which description of the World Health Organization is correct?",
      "option_a": "A charity run by nurses to supply hospital equipment",
      "option_b": "A body that registers and licenses nurses in each country",
-     "option_c": "A United Nations agency that coordinates international public health work",
+     "option_c": "A United Nations agency that coordinates global health work",
      "option_d": "A private company that funds hospital construction projects",
      "correct_option": "C",
      "option_explanations": {
@@ -3074,8 +3074,8 @@
       "O03"
      ],
      "stem": "A young man has no physical illness on examination, but for months he has felt constantly anxious, avoids people and cannot go to work. Using the WHO definition of health, which statement is most accurate?",
-     "option_a": "He is healthy because no physical disease has been found",
-     "option_b": "He lacks complete well-being because mental and social aspects are affected",
+     "option_a": "He is healthy because no physical disease has been found on examination",
+     "option_b": "He lacks complete well-being; his mental and social health suffer",
      "option_c": "Health covers only the body, so his anxiety is a separate issue",
      "option_d": "Only a physician can say whether someone is healthy or not",
      "correct_option": "B",
@@ -3135,9 +3135,9 @@
      ],
      "stem": "A nurse at a basic health unit plans care for a child with repeated diarrhoea. She asks about the family's drinking-water source, household crowding and sanitation. Which metaparadigm concept is she mainly considering?",
      "option_a": "Environment",
-     "option_b": "Nursing",
-     "option_c": "Health",
-     "option_d": "Person",
+     "option_b": "Nursing role",
+     "option_c": "Health status",
+     "option_d": "The person",
      "correct_option": "A",
      "option_explanations": {
       "A": "Water source, crowding and sanitation are external surroundings that influence health, so this is the environment concept.",
@@ -3166,7 +3166,7 @@
      "stem": "What is the main purpose of a conceptual framework in a nursing educational programme?",
      "option_a": "To list the drugs that students are allowed to give",
      "option_b": "To fix the fees and timetable for each academic year",
-     "option_c": "To give a consistent set of beliefs and concepts that guides teaching and practice",
+     "option_c": "To guide teaching and practice with shared beliefs",
      "option_d": "To replace clinical practice with classroom learning",
      "correct_option": "C",
      "option_explanations": {
@@ -3197,7 +3197,7 @@
      "option_a": "Diagnose disease, prescribe treatment, perform surgery and cure illness",
      "option_b": "Admit, discharge, document and supervise staff",
      "option_c": "Research, teach, manage and lead",
-     "option_d": "Promote health, prevent illness, restore health and facilitate coping with disability or death",
+     "option_d": "Promote health, prevent illness, restore health and support coping",
      "correct_option": "D",
      "option_explanations": {
       "A": "These functions belong to medical practice, not to the stated goals of nursing.",
@@ -3286,7 +3286,7 @@
      "stem": "What is the overall purpose of using the nursing process?",
      "option_a": "To reduce the amount of time spent with each patient",
      "option_b": "To replace the physician's medical diagnosis",
-     "option_c": "To deliver organised, individualised, goal-directed care that meets patient needs",
+     "option_c": "To give organised, individualised, goal-directed care",
      "option_d": "To give every patient the same standard set of interventions",
      "correct_option": "C",
      "option_explanations": {
@@ -3314,9 +3314,9 @@
       "O03"
      ],
      "stem": "Two patients on the same ward both have pneumonia. One is a frail widow living alone and the other a young father with a large supportive family. Their nursing care plans differ. Which feature of the nursing process explains this?",
-     "option_a": "It standardises care by the medical diagnosis",
-     "option_b": "It individualises care according to each person's needs and circumstances",
-     "option_c": "It depends only on the physician's written orders",
+     "option_a": "It standardises care by the medical diagnosis for all patients",
+     "option_b": "It individualises care to each person's needs and situation",
+     "option_c": "It depends only on the physician's written orders for treatment",
      "option_d": "It targets the disease rather than the whole person",
      "correct_option": "B",
      "option_explanations": {
@@ -3374,9 +3374,9 @@
       "O03"
      ],
      "stem": "Which statement describes a characteristic of the nursing process?",
-     "option_a": "Each phase is completed once and never revisited",
+     "option_a": "Each phase is completed once and never revisited later",
      "option_b": "It is physician-centred and limited to hospital wards",
-     "option_c": "It is client-centred, goal-oriented and uses critical thinking",
+     "option_c": "It is client-centred and uses critical thinking skills",
      "option_d": "It is a fixed list of tasks that cannot be modified",
      "correct_option": "C",
      "option_explanations": {
@@ -3405,9 +3405,9 @@
      ],
      "stem": "The nursing process was first widely taught as four phases: assessing, planning, implementing and evaluating. Which step was later separated out as its own phase, giving the five-step version?",
      "option_a": "Nursing diagnosis",
-     "option_b": "Documentation",
+     "option_b": "Documentation of care",
      "option_c": "Discharge",
-     "option_d": "Referral",
+     "option_d": "Referral to a doctor",
      "correct_option": "A",
      "option_explanations": {
       "A": "Nursing diagnosis was later identified as a distinct step between assessment and planning.",
@@ -3437,7 +3437,7 @@
      "option_a": "The medical model of diagnosis followed by treatment",
      "option_b": "The routine of ward rounds and shift handovers",
      "option_c": "The sequence of hospital admission procedures",
-     "option_d": "A general problem-solving approach used in science and management",
+     "option_d": "A general problem-solving approach used in science",
      "correct_option": "D",
      "option_explanations": {
       "A": "The nursing process addresses human responses and needs, which differs from the medical diagnosis-and-treatment model.",
@@ -3464,10 +3464,10 @@
       "O03"
      ],
      "stem": "A new graduate says she plans to follow only the ward task list for each shift. Her educator explains that the nursing process moved nursing practice away from task-oriented care. Which change best describes this shift?",
-     "option_a": "Care based on the physician's daily instructions",
-     "option_b": "Care based on an assessment of each patient's needs and planned reasoning",
+     "option_a": "Care based on the physician's daily instructions alone",
+     "option_b": "Care based on the assessment of each patient's needs",
      "option_c": "Care carried out according to the nurse's seniority",
-     "option_d": "Care that follows the same routine every day",
+     "option_d": "Care that follows the same routine every day of the week",
      "correct_option": "B",
      "option_explanations": {
       "A": "Following physicians' instructions alone remains task-based and is not the shift described.",
@@ -3496,7 +3496,7 @@
      "stem": "Which statement best defines homeostasis?",
      "option_a": "A disease state caused by an imbalance of body fluids",
      "option_b": "A medicine-based method for correcting abnormal laboratory values",
-     "option_c": "The body's tendency to keep a relatively stable internal environment",
+     "option_c": "The body's tendency to keep a stable internal environment",
      "option_d": "The process by which a person learns to accept illness",
      "correct_option": "C",
      "option_explanations": {
@@ -3557,7 +3557,7 @@
      "option_a": "Staying exactly the same when conditions around a person change",
      "option_b": "A short reflex response that is not repeated",
      "option_c": "A change that occurs only when a person is hospitalised",
-     "option_d": "A continuing process of adjusting to changes in internal or external conditions",
+     "option_d": "A continuing process of adjusting to changing conditions",
      "correct_option": "D",
      "option_explanations": {
       "A": "Adaptation involves change; remaining unchanged would mean failure to adjust.",
@@ -3645,7 +3645,7 @@
       "O03"
      ],
      "stem": "A child with severe diarrhoea has a rising heart rate and passes less urine, but his blood pressure is still within the expected range. The student nurse reports this to the nurse in charge. Which interpretation is most accurate?",
-     "option_a": "Compensation is protecting circulating volume, so the child needs prompt attention",
+     "option_a": "Compensation protects circulation, so the child needs prompt attention",
      "option_b": "Homeostasis has failed completely and nothing more can be done for him",
      "option_c": "The child has adapted well and requires no further monitoring at all",
      "option_d": "The findings are normal and are unrelated to the fluid he has lost",
@@ -3726,7 +3726,7 @@
      ],
      "stem": "Which statement best defines communication in nursing practice?",
      "option_a": "A one-way transfer of instructions from the nurse to the patient.",
-     "option_b": "An ongoing two-way exchange of information, feelings and meaning between people.",
+     "option_b": "An ongoing two-way exchange of information and feelings.",
      "option_c": "The written recording of patient data in the health record.",
      "option_d": "The use of spoken words to pass a message to a listener.",
      "correct_option": "B",
@@ -3785,7 +3785,7 @@
       "O04"
      ],
      "stem": "A nurse tells a patient, 'Please take a slow deep breath and hold it.' The patient does so correctly. In the communication process, the patient's action is an example of:",
-     "option_a": "feedback that shows the message was received and understood",
+     "option_a": "feedback that shows the message was understood",
      "option_b": "the channel through which the message travelled",
      "option_c": "the sender's original message",
      "option_d": "noise that distorted the message",
@@ -3815,8 +3815,8 @@
       "O04"
      ],
      "stem": "A nurse gives discharge instructions in a crowded corridor beside a loud generator. The patient misses several words. Which element of communication has MOST directly interfered?",
-     "option_a": "the sender's intention",
-     "option_b": "the receiver's feedback",
+     "option_a": "the sender's intention to explain",
+     "option_b": "the receiver's feedback to the nurse",
      "option_c": "the noise in the environment",
      "option_d": "the content of the message",
      "correct_option": "C",
@@ -3846,7 +3846,7 @@
      ],
      "stem": "In the communication process, encoding means:",
      "option_a": "interpreting the message that has been received",
-     "option_b": "turning thoughts into words, symbols or gestures to send",
+     "option_b": "turning thoughts into words or symbols to send",
      "option_c": "the route through which the message passes",
      "option_d": "the response the receiver gives to the sender",
      "correct_option": "B",
@@ -3908,7 +3908,7 @@
      "option_a": "The words are accurate, so no further assessment is needed.",
      "option_b": "The body language has no meaning and can be ignored.",
      "option_c": "The patient is probably lying to get attention.",
-     "option_d": "The messages conflict, so the nurse should explore further and assess pain.",
+     "option_d": "The messages conflict, so assess the pain further.",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong: ignoring the non-verbal cues misses a likely problem.",
@@ -3937,7 +3937,7 @@
      "stem": "A nurse wants to comfort an anxious elderly woman in a female ward by holding her hand. Which consideration is MOST important before doing so?",
      "option_a": "Touch is welcomed by patients from every background.",
      "option_b": "Touch should be avoided with every patient to prevent complaints.",
-     "option_c": "Cultural, gender and personal preferences influence how touch is received.",
+     "option_c": "Culture, gender and preference shape how touch is received.",
      "option_d": "Touch is suitable only for unconscious patients.",
      "correct_option": "C",
      "option_explanations": {
@@ -3965,7 +3965,7 @@
       "O04"
      ],
      "stem": "Clarity in verbal communication means:",
-     "option_a": "saying exactly what is meant in simple, familiar words",
+     "option_a": "saying exactly what is meant, in simple words",
      "option_b": "using medical terms to show professional knowledge",
      "option_c": "speaking quickly to save time on a busy ward",
      "option_d": "giving as much information as possible at once",
@@ -4025,10 +4025,10 @@
       "O04"
      ],
      "stem": "An anxious 80-year-old patient looks confused as a nurse explains a new routine rapidly. What is the best adjustment?",
-     "option_a": "Raise the voice so the patient can hear better.",
-     "option_b": "Use more medical terms to sound precise.",
-     "option_c": "Repeat the same sentences at a faster pace.",
-     "option_d": "Slow the speech, pause between points and check understanding.",
+     "option_a": "Raise the voice so that the patient can hear better.",
+     "option_b": "Use more medical terms so the explanation sounds precise.",
+     "option_c": "Repeat the same sentences again at a faster pace.",
+     "option_d": "Slow down, pause between points and check understanding.",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong: confusion is due to pace and anxiety, not necessarily hearing; a louder voice may seem harsh.",
@@ -4055,10 +4055,10 @@
       "O04"
      ],
      "stem": "Before an injection, a patient asks, 'Will it hurt?' Which response is the most specific and honest?",
-     "option_a": "'Do not worry, it is nothing at all.'",
-     "option_b": "'You will feel a quick sting for a few seconds as the needle goes in.'",
-     "option_c": "'Some people feel some discomfort at times.'",
-     "option_d": "'You should ask the doctor about that.'",
+     "option_a": "'Do not worry, it is nothing at all to be afraid of.'",
+     "option_b": "'You will feel a quick sting as the needle goes in.'",
+     "option_c": "'Some people feel some discomfort at times, but it varies.'",
+     "option_d": "'You should ask the doctor about that question.'",
      "correct_option": "B",
      "option_explanations": {
       "A": "Wrong: this is vague reassurance and may be untrue.",
@@ -4085,7 +4085,7 @@
       "O04"
      ],
      "stem": "A nurse is about to interview a newly admitted, anxious patient. Which action will best help communication?",
-     "option_a": "Introduce self, ensure privacy and sit at the patient's eye level.",
+     "option_a": "Introduce herself, ensure privacy and sit at eye level.",
      "option_b": "Stand at the foot of the bed while reading the chart.",
      "option_c": "Hold the interview while other patients and visitors are nearby.",
      "option_d": "Complete the forms silently before speaking to the patient.",
@@ -4115,10 +4115,10 @@
       "O04"
      ],
      "stem": "Which of the following is a factor that interferes with communication?",
-     "option_a": "a private and quiet room",
-     "option_b": "a shared first language",
+     "option_a": "a private and quiet room for the talk",
+     "option_b": "a shared first language between them",
      "option_c": "an unaddressed hearing impairment",
-     "option_d": "an unhurried approach",
+     "option_d": "an unhurried, patient approach",
      "correct_option": "C",
      "option_explanations": {
       "A": "Wrong: privacy and quiet help communication.",
@@ -4148,7 +4148,7 @@
      "option_a": "Assume the patient understood because of the agreement.",
      "option_b": "Record that the patient is uncooperative and move on.",
      "option_c": "Repeat the same instructions louder and more slowly.",
-     "option_d": "Arrange an interpreter or Pashto-speaking staff member and confirm understanding.",
+     "option_d": "Arrange a Pashto interpreter and confirm understanding.",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong: nodding and 'yes' can reflect politeness, not understanding.",
@@ -4175,7 +4175,7 @@
       "O04"
      ],
      "stem": "A student nurse notices that a middle-aged patient avoids eye contact while she speaks to him. Which interpretation is the most appropriate?",
-     "option_a": "It may reflect a cultural norm of respect, so she should observe other cues before judging.",
+     "option_a": "It may show respect in his culture; check other cues.",
      "option_b": "It means the patient is hiding information from the team.",
      "option_c": "It shows the patient dislikes the student.",
      "option_d": "It confirms that the patient has a hearing deficit.",
@@ -4235,10 +4235,10 @@
       "O04"
      ],
      "stem": "A patient says, 'I am very scared about my operation tomorrow.' Which response is the most therapeutic?",
-     "option_a": "'There is truly nothing for you to be afraid of.'",
+     "option_a": "'There is truly nothing at all for you to be afraid of.'",
      "option_b": "'Why are you so scared about it?'",
-     "option_c": "'You are feeling frightened about tomorrow; tell me more about your worries.'",
-     "option_d": "'Other patients here have done well with it.'",
+     "option_c": "'You sound frightened; tell me more about your worries.'",
+     "option_d": "'Other patients here have done well with that operation.'",
      "correct_option": "C",
      "option_explanations": {
       "A": "Wrong: this dismisses the feeling and gives false reassurance.",
@@ -4265,9 +4265,9 @@
       "O04"
      ],
      "stem": "A patient says, 'It is that thing again, you know, in my side.' The nurse replies, 'I am not sure I understand. Can you describe what you mean?' This technique is called:",
-     "option_a": "offering reassurance",
+     "option_a": "offering false reassurance",
      "option_b": "reflecting",
-     "option_c": "using silence",
+     "option_c": "using therapeutic silence",
      "option_d": "seeking clarification",
      "correct_option": "D",
      "option_explanations": {
@@ -4295,7 +4295,7 @@
       "O04"
      ],
      "stem": "A patient becomes tearful and stops speaking after hearing her diagnosis. What is the best response from the nurse?",
-     "option_a": "Stay quietly with her and allow time before inviting her to speak.",
+     "option_a": "Stay quietly with her and give her time to speak.",
      "option_b": "Change the subject to lift her mood quickly.",
      "option_c": "Fill the quiet with reassurances about recovery.",
      "option_d": "Ask a series of quick questions to restart the talk.",
@@ -4357,7 +4357,7 @@
      "stem": "Which nurse response is a non-therapeutic communication technique?",
      "option_a": "asking an open-ended question",
      "option_b": "offering to sit with the patient",
-     "option_c": "telling a patient, 'Everything will be fine'",
+     "option_c": "saying 'Everything will be fine'",
      "option_d": "summarising what the patient said",
      "correct_option": "C",
      "option_explanations": {
@@ -4388,7 +4388,7 @@
      "option_a": "It reflects the patient's feelings too strongly.",
      "option_b": "It gives the nurse's own opinion.",
      "option_c": "It changes the subject to an unrelated topic.",
-     "option_d": "It can sound accusing and make the patient defensive.",
+     "option_d": "It can sound accusing and make people defensive.",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong: no feeling was reflected.",
@@ -4415,10 +4415,10 @@
       "O04"
      ],
      "stem": "A patient says, 'I am not sure I want to continue this treatment.' The nurse replies, 'You should do whatever the doctor says.' This response is non-therapeutic because it:",
-     "option_a": "gives advice and takes away the patient's own decision making",
+     "option_a": "gives advice and takes away the patient's choice",
      "option_b": "explores the patient's feelings in a helpful way",
-     "option_c": "clarifies what the patient means",
-     "option_d": "helps the patient focus on one issue",
+     "option_c": "clarifies what the patient really means to say",
+     "option_d": "helps the patient focus on one main issue",
      "correct_option": "A",
      "option_explanations": {
       "A": "Correct: giving advice takes away the patient's decision making and blocks discussion of the concern; the nurse should explore the worry and refer it to the team.",
@@ -4445,10 +4445,10 @@
       "O04"
      ],
      "stem": "A patient complains, 'The night nurses here are lazy.' The nurse answers, 'They work very hard, so you should not say that.' What technique is this?",
-     "option_a": "exploring the complaint in depth",
+     "option_a": "exploring the complaint in more depth",
      "option_b": "defending, which shuts down expression",
-     "option_c": "clarifying what the patient meant",
-     "option_d": "reflecting the patient's feelings",
+     "option_c": "clarifying what the patient really meant",
+     "option_d": "reflecting the patient's feelings back",
      "correct_option": "B",
      "option_explanations": {
       "A": "Wrong: the nurse did not explore the complaint.",
@@ -4477,7 +4477,7 @@
      "stem": "At the start of an assessment, which question is the best open-ended opener?",
      "option_a": "'Do you have any pain at the moment?'",
      "option_b": "'Are you taking your medicines regularly?'",
-     "option_c": "'Tell me how you have been feeling lately.'",
+     "option_c": "'Tell me about how you have been feeling.'",
      "option_d": "'Is the pain sharp or dull in nature?'",
      "correct_option": "C",
      "option_explanations": {
@@ -4505,10 +4505,10 @@
       "O04"
      ],
      "stem": "The main purpose of therapeutic communication is to:",
-     "option_a": "pass time pleasantly with patients",
+     "option_a": "pass time pleasantly with patients on the ward",
      "option_b": "collect information for the doctor only",
      "option_c": "persuade patients to accept treatment",
-     "option_d": "build trust and help patients express needs and cope",
+     "option_d": "build trust and help patients express needs",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong: it is purposeful, not social chat.",
@@ -4535,7 +4535,7 @@
       "O04"
      ],
      "stem": "Which description fits sound nursing documentation?",
-     "option_a": "factual, accurate, objective and recorded promptly after care",
+     "option_a": "factual, accurate, objective and recorded promptly",
      "option_b": "interpretive and based on the nurse's impressions",
      "option_c": "completed in bulk at the end of the week",
      "option_d": "written in pencil so entries can be corrected easily",
@@ -4566,7 +4566,7 @@
      ],
      "stem": "A nurse realises she wrote a wrong value in the chart. What is the most appropriate way to correct it?",
      "option_a": "Cover it with correction fluid and then write over it neatly.",
-     "option_b": "Draw a single line through it, mark it as an error, then sign, date and rewrite.",
+     "option_b": "Draw one line through it, mark it error, then sign and date.",
      "option_c": "Tear out the page and rewrite the whole note again.",
      "option_d": "Erase it and write the correct value neatly in its place.",
      "correct_option": "B",
@@ -4597,7 +4597,7 @@
      "stem": "Which entry is the best example of objective documentation?",
      "option_a": "'Patient seemed to be in a bad mood and was difficult with staff this morning.'",
      "option_b": "'Patient was very uncooperative and rude during morning care today.'",
-     "option_c": "'Patient refused morning bath, saying he was too tired. Charge nurse informed at 09:10.'",
+     "option_c": "'Patient refused bath, saying he was too tired. Charge nurse told at 09:10.'",
      "option_d": "'Patient appears to have slept well and looks much better today.'",
      "correct_option": "C",
      "option_explanations": {
@@ -4626,9 +4626,9 @@
      ],
      "stem": "A person who says he is a patient's neighbour asks the nurse in the corridor about the patient's diagnosis. What is the best response?",
      "option_a": "Share brief information with him because he is clearly concerned.",
-     "option_b": "Give details if he appears to be a very close friend of the patient.",
+     "option_b": "Give details if he appears to be a very close and trusted friend of the patient.",
      "option_c": "Check the chart quickly and then tell him the diagnosis plainly.",
-     "option_d": "Politely explain that information is confidential and refer him to the patient or team.",
+     "option_d": "Politely say it is confidential and refer him to the patient or team.",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong: concern does not give permission to share.",
@@ -4655,7 +4655,7 @@
       "O04"
      ],
      "stem": "At the end of shift a nurse finds she did not record a dressing change done at 10:00. What is the best action?",
-     "option_a": "Add a late entry with the current date and time, stating it refers to 10:00.",
+     "option_a": "Add a late entry and state that care was at 10:00.",
      "option_b": "Insert the note in the 10:00 space as if written then.",
      "option_c": "Ask the next shift nurse to record it.",
      "option_d": "Leave it unrecorded because the shift has ended.",
@@ -4687,7 +4687,7 @@
      "stem": "A nurse is tempted to leave out a missed observation because it might reflect poorly on her. Which reasoning is the most appropriate?",
      "option_a": "Omit it, because records should only show completed care.",
      "option_b": "Add the observation later without any note so it looks timely.",
-     "option_c": "Record accurately and completely, since the record is evidence of care and must be truthful.",
+     "option_c": "Record accurately and completely, since records must be true.",
      "option_d": "Report it verbally only, which is enough.",
      "correct_option": "C",
      "option_explanations": {
@@ -4765,7 +4765,7 @@
      ],
      "stem": "Which statement best defines the term vital signs in nursing practice?",
      "option_a": "Laboratory results that doctors use to confirm a medical diagnosis",
-     "option_b": "Basic body measurements such as temperature, pulse, respiration and blood pressure",
+     "option_b": "Basic body measurements such as temperature, pulse and blood pressure",
      "option_c": "Symptoms that the patient describes in his or her own words to the nurse",
      "option_d": "Height, weight and body mass index measured when a patient is admitted",
      "correct_option": "B",
@@ -4885,7 +4885,7 @@
      ],
      "stem": "Which statement correctly distinguishes core temperature from surface temperature?",
      "option_a": "Both change by the same amount whenever the room temperature changes",
-     "option_b": "Core temperature of deep tissues stays fairly constant while skin temperature varies with the environment",
+     "option_b": "Core temperature stays fairly steady, but skin temperature varies with the room",
      "option_c": "Surface temperature is tightly regulated while core temperature follows the surroundings",
      "option_d": "Core temperature is the temperature measured only on the skin of the forehead",
      "correct_option": "B",
@@ -4979,7 +4979,7 @@
      "stem": "A patient waiting in a cold air-conditioned corridor starts to shiver. What is the physiological purpose of shivering?",
      "option_a": "To increase heat loss from the skin surface",
      "option_b": "To increase sweat production in the skin",
-     "option_c": "To increase heat production through involuntary muscle activity",
+     "option_c": "To make heat through involuntary muscle activity",
      "option_d": "To widen blood vessels so more blood reaches the skin",
      "correct_option": "C",
      "option_explanations": {
@@ -5130,7 +5130,7 @@
      ],
      "stem": "A farm labourer is found collapsed after working for hours in direct summer sun, with hot dry skin and a markedly raised body temperature. Which statement best explains why this is classified as hyperthermia rather than fever due to infection?",
      "option_a": "Pyrogens have raised the hypothalamic set point to a higher level",
-     "option_b": "Heat gain has overwhelmed heat loss while the hypothalamic set point is unchanged",
+     "option_b": "Heat gain has overwhelmed heat loss and the set point is unchanged",
      "option_c": "The body is deliberately raising its set point to destroy microorganisms",
      "option_d": "Heat production has dropped below the rate of heat loss from the skin",
      "correct_option": "B",
@@ -5191,7 +5191,7 @@
      ],
      "stem": "A thermometer reads 38.6°C. Using the formula °F = (°C × 9/5) + 32, what is this temperature in °F?",
      "option_a": "101.5°F",
-     "option_b": "69.5°F",
+     "option_b": "69.48°F",
      "option_c": "70.6°F",
      "option_d": "53.4°F",
      "correct_option": "A",
@@ -5314,7 +5314,7 @@
      "option_a": "It falls because blood pools in the narrowed skin vessels",
      "option_b": "It stays the same because cardiac output has not changed",
      "option_c": "It falls because the narrowed vessels carry less blood volume",
-     "option_d": "It rises because peripheral resistance to blood flow increases",
+     "option_d": "It rises because peripheral resistance to flow increases",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong. Constricted vessels hold less blood, and the main effect is increased resistance rather than pooling.",
@@ -5403,7 +5403,7 @@
       "O05"
      ],
      "stem": "A fit 25-year-old marathon runner has a resting radial pulse of 54 beats/min (adult resting reference range 60–100). She is alert, free of dizziness and her blood pressure is within her usual range. Which interpretation is most appropriate?",
-     "option_a": "Likely a conditioning effect, but the reading is still documented and reported per policy",
+     "option_a": "Likely a training effect, but record and report it per policy",
      "option_b": "A sign of heart failure that needs emergency transfer to the hospital",
      "option_c": "A sign of heavy blood loss that must be treated at once",
      "option_d": "A measuring error, since values below 60 cannot occur in healthy adults",
@@ -5467,7 +5467,7 @@
      "stem": "At 8 am a patient arrives at the ward clinic breathless after climbing two flights of stairs, and the first blood pressure is higher than his usual readings. What is the best nursing action?",
      "option_a": "Record the reading as his baseline blood pressure",
      "option_b": "Declare an emergency and call for the doctor straight away",
-     "option_c": "Let him sit quietly for about five minutes and then repeat the measurement",
+     "option_c": "Let him sit quietly for about five minutes, then repeat it",
      "option_d": "Measure the other arm immediately without waiting",
      "correct_option": "C",
      "option_explanations": {
@@ -5557,7 +5557,7 @@
      ],
      "stem": "Two nurses count at the same time for one full minute: one counts the apical pulse as 96 beats/min and the other counts the radial pulse as 78 beats/min. What is the pulse deficit and what does it mean?",
      "option_a": "18 beats/min; the radial rate is the true heart rate",
-     "option_b": "18 beats/min; some heartbeats are not producing a palpable radial pulse",
+     "option_b": "18 beats/min; some heartbeats give no palpable radial pulse",
      "option_c": "87 beats/min; the average of the two counts is the heart rate",
      "option_d": "174 beats/min; the total of the two counts shows the cardiac output",
      "correct_option": "B",
@@ -5649,7 +5649,7 @@
      "option_a": "Respirations can only be counted while the wrist is being held",
      "option_b": "The pulse rate and respiratory rate must always be equal",
      "option_c": "The patient does not need to be told what is being measured",
-     "option_d": "Breathing is partly voluntary, so awareness may change the pattern",
+     "option_d": "Breathing is partly voluntary, so awareness can change it",
      "correct_option": "D",
      "option_explanations": {
       "A": "Wrong. Respirations are counted by watching the chest or abdomen; holding the wrist is only to look as if the pulse is still being taken.",
@@ -5738,7 +5738,7 @@
      "stem": "A nurse measures blood pressure on a patient with a very large, muscular upper arm using a standard adult cuff that is too narrow. What is the likely effect on the reading and why?",
      "option_a": "A falsely low reading because the cuff compresses the arm too gently",
      "option_b": "No effect because the cuff is wrapped around the same arm",
-     "option_c": "A falsely high reading because more pressure is needed to compress the artery",
+     "option_c": "A falsely high reading because the artery needs more pressure",
      "option_d": "A falsely low reading because blood flow is reduced to the forearm",
      "correct_option": "C",
      "option_explanations": {
@@ -5768,7 +5768,7 @@
      "stem": "While a nurse measures standing blood pressure after lying, Ms. Rubina says she feels dizzy and appears pale and sweaty. What is the best action?",
      "option_a": "Complete the standing reading and then let her sit down",
      "option_b": "Ask her to stand still for another minute to see if it passes",
-     "option_c": "Help her to sit or lie down at once, stay with her and report the findings",
+     "option_c": "Help her sit or lie down at once and report the findings",
      "option_d": "Ask her to walk back to bed to settle down",
      "correct_option": "C",
      "option_explanations": {
@@ -5847,7 +5847,7 @@
      ],
      "stem": "Which statement best defines a pressure (decubitus) ulcer?",
      "option_a": "A superficial skin rash that appears after the skin contacts an irritating soap or bed linen",
-     "option_b": "Localised injury to the skin and underlying tissue, usually over a bony prominence, caused by pressure or by pressure combined with shear",
+     "option_b": "Local injury to skin and deeper tissue over bone, caused by pressure or shear",
      "option_c": "A skin wound that develops only when bacteria invade previously intact and well-nourished skin",
      "option_d": "A dry, flaking skin change caused by loss of surface oils in older adults who bathe too often",
      "correct_option": "B",
@@ -5879,7 +5879,7 @@
      "option_a": "Pressure stretches the skin, which tears the epidermis and lets bacteria enter, causing local tissue death",
      "option_b": "Pressure raises skin temperature, which dries the epidermis and makes the skin crack open over a bone",
      "option_c": "Pressure damages nerve endings, which stops sweat production and causes the surface layers to peel away",
-     "option_d": "Pressure compresses small vessels, which reduces blood flow, so tissue is starved of oxygen and nutrients and begins to die",
+     "option_d": "Pressure compresses small vessels, so blood flow falls and tissue is starved of oxygen and begins to die",
      "correct_option": "D",
      "option_explanations": {
       "A": "Tearing of the epidermis and bacterial entry describe a skin tear or infection, not the primary ischaemic mechanism of pressure injury.",
@@ -5937,7 +5937,7 @@
       "O06"
      ],
      "stem": "Why does prolonged skin moisture from sweat or urine increase the risk of a pressure ulcer?",
-     "option_a": "It softens and weakens the outer skin, so it breaks down more easily under pressure and friction",
+     "option_a": "It softens and weakens the skin, so it breaks down more easily under pressure",
      "option_b": "It makes the skin thicker, so blood vessels are compressed more strongly",
      "option_c": "It raises the blood supply to the skin, so more tissue is damaged by pressure",
      "option_d": "It removes all bacteria from the surface, so the skin cannot heal normally",
@@ -5967,10 +5967,10 @@
       "O06"
      ],
      "stem": "Which group of areas is most at risk for pressure when a patient lies supine (on the back)?",
-     "option_a": "Knees, ankles and the front of the shins",
-     "option_b": "Hips, shoulders and ears",
+     "option_a": "Knees, ankles, toes and the front of the shins",
+     "option_b": "Ears, shoulders, hips and the outer side of the knee and ankle",
      "option_c": "Palms, forearms and the abdomen",
-     "option_d": "Back of the head, shoulder blades, elbows, sacrum and heels",
+     "option_d": "Back of the head, shoulder blades, elbows, sacrum, heels",
      "correct_option": "D",
      "option_explanations": {
       "A": "These areas bear weight mainly when the patient lies prone (face down).",
@@ -5997,10 +5997,10 @@
       "O06"
      ],
      "stem": "A patient is lying on the right side. Which area is most at risk of pressure injury in this position?",
-     "option_a": "The back of the head and the shoulder blades",
-     "option_b": "The front of the knees and the toes",
-     "option_c": "The right greater trochanter of the hip, the shoulder and the ear",
-     "option_d": "The sacrum and the heels",
+     "option_a": "The back of the head, shoulder blades and the elbows",
+     "option_b": "The front of the knees, toes and the front of the hips",
+     "option_c": "The right hip (trochanter), shoulder and ear",
+     "option_d": "The sacrum, the tailbone and both heels",
      "correct_option": "C",
      "option_explanations": {
       "A": "These areas carry weight in supine lying, not in side-lying.",
@@ -6027,7 +6027,7 @@
       "O06"
      ],
      "stem": "An older man spends most of the day sitting upright in a chair beside his bed. Which area should the nurse inspect most carefully for pressure damage?",
-     "option_a": "The skin over the ischial tuberosities and the sacrum or coccyx",
+     "option_a": "The skin over the ischial tuberosities and coccyx",
      "option_b": "The skin over the front of the thighs and the abdomen",
      "option_c": "The skin over the upper chest and collarbones",
      "option_d": "The skin over the palms and fingertips",
@@ -6057,7 +6057,7 @@
       "O06"
      ],
      "stem": "Which patient has the highest risk of developing a pressure ulcer because of mobility?",
-     "option_a": "A patient with a spinal injury who cannot move the lower body or change position without help",
+     "option_a": "A patient with a spinal injury who cannot change position without help",
      "option_b": "A patient who walks to the toilet and the corridor several times a day",
      "option_c": "A patient who sits in a chair for meals and then returns to walk",
      "option_d": "A patient who changes position freely and sleeps in a comfortable posture",
@@ -6090,7 +6090,7 @@
      "option_a": "Nerve damage increases the blood supply to the feet, so tissue swells",
      "option_b": "Nerve damage makes the skin thicker, so pressure is spread over a larger area",
      "option_c": "Nerve damage lowers body temperature, so the skin heals more slowly after injury",
-     "option_d": "The patient does not feel discomfort that normally prompts a change of position, so pressure continues unrelieved",
+     "option_d": "The patient cannot feel discomfort, so does not move and pressure continues",
      "correct_option": "D",
      "option_explanations": {
       "A": "Neuropathy does not raise blood supply; in diabetes, circulation is often reduced.",
@@ -6120,7 +6120,7 @@
      "option_a": "It increases the thickness of fat over bony prominences, which traps heat",
      "option_b": "It causes skin to produce excess oil, which attracts bacteria to the surface",
      "option_c": "It raises the blood pressure, which then increases the pressure on the skin",
-     "option_d": "It weakens tissue and slows repair, so the skin tolerates pressure less and heals more slowly",
+     "option_d": "It weakens tissue and slows repair, so skin tolerates pressure poorly",
      "correct_option": "D",
      "option_explanations": {
       "A": "Undernutrition tends to reduce, not increase, padding over bony prominences.",
@@ -6210,7 +6210,7 @@
      "option_a": "Only the patient's age, body weight and height, measured at admission",
      "option_b": "Only the depth and width of any wound that is already present on the skin",
      "option_c": "Only the patient's pain score, mood and level of anxiety on the day",
-     "option_d": "Sensory perception, moisture, activity, mobility, nutrition and friction or shear",
+     "option_d": "Sensation, moisture, activity, mobility, nutrition, and friction or shear",
      "correct_option": "D",
      "option_explanations": {
       "A": "Age and weight alone do not capture the main risk areas that these scales score.",
@@ -6299,7 +6299,7 @@
      "stem": "A nurse positions a patient in side-lying for pressure relief. Which position best reduces load on the trochanter of the hip?",
      "option_a": "Lying directly at ninety degrees on the side with the legs stacked on each other",
      "option_b": "Lying flat on the back with the head of the bed fully raised",
-     "option_c": "A tilted side-lying position of about thirty degrees, supported with pillows behind the back and between the knees and ankles",
+     "option_c": "Tilting about thirty degrees, with pillows behind the back and between the knees",
      "option_d": "Lying on the side with a firm ring placed under the hip",
      "correct_option": "C",
      "option_explanations": {
@@ -6330,7 +6330,7 @@
      "option_a": "Place it under the patient because the hole will take pressure off the sore area",
      "option_b": "Fill it with extra water so it feels softer",
      "option_c": "Use it only for patients who weigh more than the average adult",
-     "option_d": "Explain that ring cushions are not advised and use a pressure-redistributing device after informing the senior nurse",
+     "option_d": "Explain that ring cushions are not advised and use a pressure-relieving device",
      "correct_option": "D",
      "option_explanations": {
       "A": "The hole seems helpful, but the ring concentrates pressure on the surrounding tissue and can restrict blood flow, so damage may worsen.",
@@ -6387,10 +6387,10 @@
       "O06"
      ],
      "stem": "What is the purpose of a pressure-redistributing mattress or overlay for an at-risk patient?",
-     "option_a": "To keep the patient warm so that fewer blankets are used",
-     "option_b": "To spread body weight over a larger area and lower pressure on bony prominences",
-     "option_c": "To remove the need for repositioning the patient",
-     "option_d": "To make the patient sleep for longer periods",
+     "option_a": "To keep the patient warm so that fewer blankets are needed",
+     "option_b": "To spread weight over a wider area and lower pressure on bone",
+     "option_c": "To replace turning, so the patient does not need repositioning",
+     "option_d": "To help the patient sleep for longer periods at night",
      "correct_option": "B",
      "option_explanations": {
       "A": "Warmth is not the purpose; excess heat can even increase sweating and moisture.",
@@ -6477,9 +6477,9 @@
       "O06"
      ],
      "stem": "A nurse presses a finger lightly on a red area over a patient's heel and the redness stays when pressure is released and the colour does not pale. What does this finding most likely indicate?",
-     "option_a": "Early pressure-related tissue damage that needs pressure relief and reporting",
+     "option_a": "Early pressure damage; relieve pressure and report it",
      "option_b": "A normal short-term reaction that needs no action",
-     "option_c": "A sign of excessive skin dryness only",
+     "option_c": "A sign of skin dryness that needs only moisturiser applied",
      "option_d": "A sign that the skin has been well hydrated",
      "correct_option": "A",
      "option_explanations": {
@@ -6570,7 +6570,7 @@
      "option_a": "Reduce fluids so that the patient needs fewer position changes",
      "option_b": "Limit all protein foods to protect the kidneys of every patient",
      "option_c": "Allow the patient to skip meals so that the stomach can rest",
-     "option_d": "Encourage adequate food and fluids, and report poor intake so a dietitian or doctor can review it",
+     "option_d": "Encourage food and fluids, and report poor intake to the nurse",
      "correct_option": "D",
      "option_explanations": {
       "A": "Dehydration reduces skin resilience and does not reduce the need for repositioning.",
@@ -6597,7 +6597,7 @@
       "O06"
      ],
      "stem": "Two nurses need to move a weak patient higher in the bed. Which method best lowers shear and friction on the skin?",
-     "option_a": "Lift the patient on a draw sheet or use a slide sheet, with the patient's skin not dragged across the linen",
+     "option_a": "Lift on a draw sheet or use a slide sheet so skin is not dragged",
      "option_b": "Hold the patient under the arms and drag the patient up the bed",
      "option_c": "Ask the patient to pull up using the bed rail without assistance",
      "option_d": "Raise the head of the bed fully and let gravity slide the patient up",
@@ -6749,7 +6749,7 @@
      "stem": "A community nurse visits the home of a frail older woman who stays in bed most of the day and is cared for by her daughter. Which advice best prevents pressure ulcers?",
      "option_a": "Let the patient lie on her back all day so that the daughter does not disturb her sleep",
      "option_b": "Place the patient on a ring cushion and rub the sacrum each morning with lotion",
-     "option_c": "Teach the daughter to reposition her regularly, check bony areas, keep skin clean and dry, and encourage food and fluids",
+     "option_c": "Teach the daughter to reposition her often, check bony areas, and keep skin clean and dry",
      "option_d": "Advise the daughter to wait for a skin wound to appear before contacting the health centre",
      "correct_option": "C",
      "option_explanations": {
@@ -6978,10 +6978,10 @@
       "O07"
      ],
      "stem": "On a surgical ward, a staff member moves from a patient with a draining wound to the next patient without cleaning her hands. Which hazard does this action mainly create?",
-     "option_a": "Transfer of organisms between patients, raising infection risk",
-     "option_b": "Needle-stick injury to the staff member herself",
-     "option_c": "Slipping injury caused by a wet corridor floor",
-     "option_d": "Electrical shock from a damaged bedside socket",
+     "option_a": "Spread of organisms between patients on her hands",
+     "option_b": "Needle-stick injury to the staff member from a used needle",
+     "option_c": "Slipping injury from a wet floor in the corridor",
+     "option_d": "Electrical shock from a damaged socket beside the bed",
      "correct_option": "A",
      "option_explanations": {
       "A": "Correct. Unclean hands carry organisms from one patient to another and are a major route for healthcare-associated infection.",
@@ -7010,7 +7010,7 @@
      ],
      "stem": "While checking a bedside lamp, a nurse sees that the cord insulation is frayed and the wires are exposed. What is the best action?",
      "option_a": "Cover the wires with adhesive tape and keep using the lamp",
-     "option_b": "Take the lamp out of use, label it unsafe and report it for repair",
+     "option_b": "Take the lamp out of use, label it unsafe and report it",
      "option_c": "Leave it plugged in but tell the patient not to touch it",
      "option_d": "Wait for the next routine inspection before reporting it",
      "correct_option": "B",
@@ -7041,8 +7041,8 @@
      "stem": "What is the main reason open flames are kept away from a patient who is receiving oxygen?",
      "option_a": "Oxygen is a flammable gas that ignites by itself",
      "option_b": "Smoke reduces oxygen delivery from the cylinder",
-     "option_c": "Oxygen supports burning, so a small flame can become a large fire quickly",
-     "option_d": "Flames make the cylinder too cold to use",
+     "option_c": "Oxygen makes fires start and spread very quickly",
+     "option_d": "Flames make the cylinder too cold to deliver oxygen",
      "correct_option": "C",
      "option_explanations": {
       "A": "Incorrect. Oxygen does not burn by itself; it makes other materials burn more readily.",
@@ -7072,7 +7072,7 @@
      "option_a": "Teach the toddler that the liquid is dangerous and leave it there",
      "option_b": "Dilute the liquid with water so it is less harmful if swallowed",
      "option_c": "Keep it in the soft-drink bottle but close the cap tightly",
-     "option_d": "Store it in its original labelled container, out of children's reach",
+     "option_d": "Store it in its original labelled container, out of reach",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. A toddler cannot reliably understand or follow warnings, so the hazard must be removed.",
@@ -7190,10 +7190,10 @@
       "O07"
      ],
      "stem": "Which practice best reduces the risk of misidentifying a patient before a procedure?",
-     "option_a": "Asking 'Are you Mr Khan?' and accepting a nod",
-     "option_b": "Relying on the bed number written on the chart",
+     "option_a": "Asking 'Are you Mr Khan?' and accepting a nod or a yes",
+     "option_b": "Relying on the bed number written on the chart at the bedside",
      "option_c": "Checking the name displayed on the room door",
-     "option_d": "Checking at least two identifiers against the wristband and record",
+     "option_d": "Checking two identifiers against the wristband and chart",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. A confused, hard-of-hearing or drowsy patient may agree to any name.",
@@ -7250,10 +7250,10 @@
       "O07"
      ],
      "stem": "What is the main purpose of completing an incident report after a patient fall?",
-     "option_a": "To assign disciplinary blame to the nurse on duty",
-     "option_b": "To record the facts so that causes can be reviewed and recurrence prevented",
-     "option_c": "To replace the entry in the patient's clinical record",
-     "option_d": "To show that the family has no grounds for complaint",
+     "option_a": "To find which nurse on duty should be blamed and punished",
+     "option_b": "To record facts so causes can be found and repeat falls prevented",
+     "option_c": "To replace the nurse's entry in the patient's clinical record",
+     "option_d": "To show the family has no grounds for any complaint later",
      "correct_option": "B",
      "option_explanations": {
       "A": "Incorrect. A safety culture uses reports for learning, not only for punishment.",
@@ -7280,9 +7280,9 @@
       "O07"
      ],
      "stem": "What is the main purpose of an environmental safety assessment?",
-     "option_a": "To decide the patient's medical diagnosis",
-     "option_b": "To calculate the cost of care for the family",
-     "option_c": "To identify hazards in the setting so they can be removed or reduced",
+     "option_a": "To decide the patient's medical diagnosis and treatment",
+     "option_b": "To calculate the cost of the care for the whole family",
+     "option_c": "To find hazards in the setting so they can be removed",
      "option_d": "To check that visitors follow the visiting times",
      "correct_option": "C",
      "option_explanations": {
@@ -7310,10 +7310,10 @@
       "O07"
      ],
      "stem": "A nurse assesses the home of a 79-year-old woman with poor vision. Which finding should be dealt with first?",
-     "option_a": "A frayed mat in a guest room that is never used",
-     "option_b": "A stack of old magazines in the store room",
-     "option_c": "A kitchen tap that drips slowly into the sink",
-     "option_d": "A dark staircase with no handrail that she climbs several times a day",
+     "option_a": "A frayed mat in a guest room that nobody ever uses",
+     "option_b": "A stack of old magazines in the rarely used store room",
+     "option_c": "A kitchen tap that drips slowly into the sink at night",
+     "option_d": "A dark staircase with no handrail that she uses daily",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. The room is not in use, so the chance of injury is low.",
@@ -7371,7 +7371,7 @@
      ],
      "stem": "During a home visit, a nurse finds an oxygen cylinder in a corner, a family member smoking beside it, and a loose mat at the doorway. Which action addresses the most serious immediate hazard?",
      "option_a": "Secure the mat first because falls are the most common home injury",
-     "option_b": "Ask him to stop smoking, move him away, and relocate the cylinder away from flames",
+     "option_b": "Stop the smoking and move the cylinder away from flames",
      "option_c": "Record the three findings and discuss them at the next visit",
      "option_d": "Move the cylinder to the kitchen near the stove for better ventilation",
      "correct_option": "B",
@@ -7402,7 +7402,7 @@
      "stem": "Which practice best protects a nurse from occupational exposure when contact with blood or body fluids is likely?",
      "option_a": "Wearing gloves only for patients known to have a blood-borne infection",
      "option_b": "Relying on hand washing after contact instead of protective equipment",
-     "option_c": "Wearing protective equipment suited to the expected contact, such as gloves and eye protection for splashes",
+     "option_c": "Wearing protective equipment suited to the expected contact",
      "option_d": "Wearing gloves only when the patient requests them",
      "correct_option": "C",
      "option_explanations": {
@@ -7460,9 +7460,9 @@
       "O07"
      ],
      "stem": "An older man with confusion repeatedly tries to pull at his IV line. Which action best follows the principle of using the least restrictive measure?",
-     "option_a": "Tell the supervising nurse, look for causes like pain, and try reorientation",
-     "option_b": "Tie both wrists to the bed rails until the morning round",
-     "option_c": "Ask a relative to hold his hands through the whole night",
+     "option_a": "Look for causes like pain, reorient him and tell the nurse",
+     "option_b": "Tie both wrists to the bed rails until the morning round begins",
+     "option_c": "Ask a relative to hold his hands for the whole night shift",
      "option_d": "Apply a vest restraint at once to protect the IV line",
      "correct_option": "A",
      "option_explanations": {
@@ -7522,7 +7522,7 @@
       "O07"
      ],
      "stem": "A student nurse sees a colleague skip a patient identity check before a procedure because the ward is busy. Which response best supports patient safety?",
-     "option_a": "Respectfully raise it at once and tell the supervisor if the check stays undone",
+     "option_a": "Respectfully speak up at once and tell the supervisor if needed",
      "option_b": "Say nothing, because senior staff are responsible for decisions",
      "option_c": "Write a private note and wait for the next teaching session to raise it",
      "option_d": "Discuss it with other students after the shift has ended",
@@ -7556,7 +7556,7 @@
      "option_a": "A 25-year-old with a sprained wrist who walks independently and is alert",
      "option_b": "A 45-year-old who awaits tests, walks without help and is oriented",
      "option_c": "A 70-year-old who is alert, uses a walker correctly and has good vision",
-     "option_d": "An 82-year-old who is confused, has poor vision and needs to pass urine at night",
+     "option_d": "An 82-year-old who is confused, sees poorly and passes urine at night",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. Young age, independence and alertness mean lower risk.",
@@ -7584,7 +7584,7 @@
      ],
      "stem": "A newly admitted patient is disoriented to time and place. Which nursing measure best promotes safety?",
      "option_a": "Place him in a quiet side room away from the nursing station",
-     "option_b": "Orient him to his surroundings often and keep him where staff can see him",
+     "option_b": "Orient him often and keep him where staff can see him",
      "option_c": "Keep the room dark all night to encourage sleep",
      "option_d": "Remove his glasses and personal items to avoid clutter",
      "correct_option": "B",
@@ -7615,7 +7615,7 @@
      "stem": "A patient with a visual impairment is admitted to a ward. Which action best prevents injury?",
      "option_a": "Rearrange the furniture daily to keep the environment stimulating",
      "option_b": "Keep the lights off so that he can learn to adapt",
-     "option_c": "Explain the room layout and keep furniture and belongings in the same places",
+     "option_c": "Explain the room layout and keep furniture in the same places",
      "option_d": "Ask relatives to remove the call bell so it will not confuse him",
      "correct_option": "C",
      "option_explanations": {
@@ -7643,10 +7643,10 @@
       "O07"
      ],
      "stem": "Which risk is especially relevant to a toddler who explores by putting objects in the mouth?",
-     "option_a": "Pressure damage from lying in one position",
-     "option_b": "Falls caused by age-related balance changes",
+     "option_a": "Pressure damage from lying in one position for many days",
+     "option_b": "Falls caused by age-related changes in balance and strength",
      "option_c": "Injury from unsteady use of walking aids",
-     "option_d": "Choking on small objects and swallowing harmful substances",
+     "option_d": "Choking on small objects and swallowing poisons",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. Toddlers are mobile and active, so long periods in one position are not typical.",
@@ -7705,7 +7705,7 @@
      "stem": "On the first day after surgery, a 68-year-old woman stands with help and says she feels dizzy and the room is spinning. What should the nurse do first?",
      "option_a": "Encourage her to take a few steps to improve her circulation",
      "option_b": "Leave her standing while she fetches a chair",
-     "option_c": "Help her to sit or lie down safely, stay with her and call for senior help",
+     "option_c": "Help her sit or lie down, stay with her and call for help",
      "option_d": "Ask her to walk to the washroom as planned",
      "correct_option": "C",
      "option_explanations": {
@@ -7734,7 +7734,7 @@
      ],
      "stem": "Why is a fall-risk assessment tool used when a patient is admitted?",
      "option_a": "To decide which patients can be discharged early from the ward",
-     "option_b": "To identify who needs precautions, with reassessment if condition changes",
+     "option_b": "To identify who needs precautions and reassess if needed",
      "option_c": "To replace the nurse's clinical judgment with a numerical score",
      "option_d": "To predict the exact day on which a fall will happen",
      "correct_option": "B",
@@ -7763,10 +7763,10 @@
       "O07"
      ],
      "stem": "A man scored low for fall risk on admission. On the second night after surgery he is newly confused, tries to climb out of bed and has a drip and a catheter. What is the best nursing response?",
-     "option_a": "Keep the admission score because a validated tool produced it",
-     "option_b": "Wait for the routine reassessment in the morning",
-     "option_c": "Document the confusion and take no further action",
-     "option_d": "Reassess his risk now, update the precautions, increase observation and inform the senior nurse",
+     "option_a": "Keep the low admission score because a validated tool produced it",
+     "option_b": "Wait for the routine reassessment due on the morning round",
+     "option_c": "Document the new confusion and take no further action today",
+     "option_d": "Reassess risk now, update precautions and tell the senior nurse",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. A score reflects risk at one moment and does not remain valid when the condition changes.",
@@ -7844,8 +7844,8 @@
      "stem": "In health teaching, which statement best defines a patient's learning need?",
      "option_a": "A topic that the nurse personally finds interesting to teach",
      "option_b": "The diagnosis that is written on the front of the chart",
-     "option_c": "The gap between what the patient knows or can do and what is needed to manage health",
-     "option_d": "Any skill listed in the printed ward leaflet for that disease",
+     "option_c": "The gap between what the patient knows or can do and what he needs",
+     "option_d": "Any skill listed in the printed ward leaflet for that particular disease",
      "correct_option": "C",
      "option_explanations": {
       "A": "Incorrect: Nurse preference does not identify what the patient actually lacks.",
@@ -7872,7 +7872,7 @@
       "O08"
      ],
      "stem": "Which description best fits a patient's readiness to learn?",
-     "option_a": "Willingness and ability to take in and act on information at that moment",
+     "option_a": "Willingness and ability to take in and use information now",
      "option_b": "The number of free minutes the ward schedule gives the nurse",
      "option_c": "The highest class of schooling the patient completed",
      "option_d": "The amount of teaching material the nurse has prepared",
@@ -7933,7 +7933,7 @@
      ],
      "stem": "A patient going home must learn to change his own dry dressing. Which teaching approach best matches this psychomotor goal?",
      "option_a": "Give a talk on wound healing and ask for questions at the end",
-     "option_b": "Demonstrate the steps, then let him practise while the nurse observes and guides",
+     "option_b": "Demonstrate the steps, then let him practise with guidance",
      "option_c": "Hand him a printed leaflet of the steps to read at home",
      "option_d": "Hold a group discussion about how people feel about wounds",
      "correct_option": "B",
@@ -7963,9 +7963,9 @@
      ],
      "stem": "A man with a new colostomy turns away and says he cannot bear his wife seeing it. Which approach best fits this affective need?",
      "option_a": "Give him a detailed leaflet on the anatomy of the bowel",
-     "option_b": "Start a pouch-change demonstration immediately",
-     "option_c": "Listen, accept his feelings and encourage him to talk about his concerns",
-     "option_d": "Show him a video on diet after stoma surgery",
+     "option_b": "Start a pouch-change demonstration for his wife straight away",
+     "option_c": "Listen, accept his feelings and let him share his worries",
+     "option_d": "Show him a video on the diet to follow after stoma surgery",
      "correct_option": "C",
      "option_explanations": {
       "A": "Incorrect: Facts about anatomy do not address his distress and body-image concern.",
@@ -7992,10 +7992,10 @@
       "O08"
      ],
      "stem": "Which learner objective is written in measurable form?",
-     "option_a": "Before discharge the patient will state three signs of wound infection to report",
-     "option_b": "The patient will understand how to care for the wound",
-     "option_c": "The nurse will teach the patient about wound care today",
-     "option_d": "The patient will appreciate why wound care is important",
+     "option_a": "By discharge the patient will state three signs of infection",
+     "option_b": "The patient will understand how to care for the wound at home",
+     "option_c": "The nurse will teach the patient about wound care during the visit",
+     "option_d": "The patient will appreciate why wound care is so important",
      "correct_option": "A",
      "option_explanations": {
       "A": "Correct: It names the learner, uses an observable verb (state) and gives a clear number, so the nurse can check whether it was achieved.",
@@ -8053,9 +8053,9 @@
      ],
      "stem": "According to adult learning principles, adults learn best when",
      "option_a": "the nurse controls all content in a one-way lecture",
-     "option_b": "the topic order follows what is easiest for the teacher",
-     "option_c": "they are treated as passive recipients of expert advice",
-     "option_d": "the content is relevant to their own life problems and their experience is respected",
+     "option_b": "the topic order follows what is easiest and quickest for the teacher",
+     "option_c": "they are treated as passive recipients of advice from the expert",
+     "option_d": "the content is relevant to their lives and respects experience",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect: One-way lecture ignores their experience and active role.",
@@ -8112,10 +8112,10 @@
       "O08"
      ],
      "stem": "Which statement best defines health literacy?",
-     "option_a": "The ability to write one's own name in any language",
-     "option_b": "The ability to find, understand and use health information to make decisions",
-     "option_c": "The number of school years a person has completed",
-     "option_d": "Familiarity with the medical terms doctors use in notes",
+     "option_a": "The ability to write one's own name and sign a consent form",
+     "option_b": "The ability to find, understand and use health information",
+     "option_c": "The number of school years a person has completed in total",
+     "option_d": "Familiarity with the medical terms doctors use in their notes",
      "correct_option": "B",
      "option_explanations": {
       "A": "Incorrect: Signing a name is not enough to use health information.",
@@ -8202,7 +8202,7 @@
       "O08"
      ],
      "stem": "An elderly man with hearing loss and cataracts is being taught about home care. Which approach is best?",
-     "option_a": "Check his hearing aid and glasses, reduce noise, face him and use large print",
+     "option_a": "Check his aids, reduce noise, face him and use large print",
      "option_b": "Shout from across the room and use a small-print leaflet",
      "option_c": "Remove his glasses for comfort and teach while he lies back",
      "option_d": "Rely entirely on his grandson to pass on the message",
@@ -8233,9 +8233,9 @@
      ],
      "stem": "A nurse gives a printed leaflet to a patient in OPD, and he nods. Later he cannot say what he should do. Which step was most likely missed?",
      "option_a": "Taking his pulse and temperature before teaching",
-     "option_b": "Asking about his religion before starting the session",
-     "option_c": "Writing in the register that the leaflet was issued",
-     "option_d": "Assessing his literacy and health literacy before choosing the teaching material",
+     "option_b": "Asking about his religion and family before starting the session",
+     "option_c": "Writing in the register that the leaflet was given to him",
+     "option_d": "Assessing his literacy before choosing the teaching material",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect: Vital signs do not explain the lack of understanding.",
@@ -8292,9 +8292,9 @@
       "O08"
      ],
      "stem": "A newly diagnosed diabetic patient says the laboratory must have made a mistake and refuses to discuss it. What is the best nurse approach?",
-     "option_a": "Give full teaching immediately to prove the result is correct",
+     "option_a": "Give full teaching immediately to prove that the result is correct",
      "option_b": "Record him as ready, because he is talking",
-     "option_c": "Offer support, give only essential information now and return to teaching later",
+     "option_c": "Offer support, give only key information now and teach more later",
      "option_d": "Delay all teaching until the day of discharge",
      "correct_option": "C",
      "option_explanations": {
@@ -8322,9 +8322,9 @@
       "O08"
      ],
      "stem": "A community nurse at a BHU plans to teach twelve young mothers about handwashing and preparing ORS. Which method is best?",
-     "option_a": "A demonstration with participation by the mothers and group discussion",
-     "option_b": "A pamphlet in English given out at the gate",
-     "option_c": "A formal lecture using medical terms",
+     "option_a": "A demonstration with mothers taking part and discussion",
+     "option_b": "A pamphlet in English given out to mothers at the clinic gate",
+     "option_c": "A formal lecture using medical terms and a few slides",
      "option_d": "A single class with the topic only written on a board",
      "correct_option": "A",
      "option_explanations": {
@@ -8412,10 +8412,10 @@
       "O08"
      ],
      "stem": "A patient was taught to check his blood glucose with a meter. Which is the best way to evaluate whether he can do it?",
-     "option_a": "Ask him to list the steps in writing",
-     "option_b": "Ask whether he feels confident to do it",
-     "option_c": "Ask him to perform the complete procedure while the nurse observes",
-     "option_d": "Review how he manages at the clinic after a month",
+     "option_a": "Ask him to write down the steps of the test in order",
+     "option_b": "Ask whether he feels confident enough to do it alone",
+     "option_c": "Ask him to do the whole test with the nurse watching",
+     "option_d": "Review how he manages at the clinic after one month",
      "correct_option": "C",
      "option_explanations": {
       "A": "Incorrect: Listing steps tests knowledge but not the hands-on skill.",
@@ -8442,10 +8442,10 @@
       "O08"
      ],
      "stem": "A man with a mild stroke and slow speech is going home, and his daughter will be his main carer. What is the best teaching plan?",
-     "option_a": "Teach only the patient, since the plan is for him",
-     "option_b": "Teach only the daughter and avoid involving him",
-     "option_c": "Give the daughter a leaflet with no demonstration",
-     "option_d": "Include her as well, with his consent, and assess her own learning needs",
+     "option_a": "Teach only the patient, since the plan is meant for him alone",
+     "option_b": "Teach only the daughter and avoid involving him in any way",
+     "option_c": "Give the daughter a leaflet with no demonstration or practice",
+     "option_d": "Include her, with his consent, and check her learning needs",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect: Excluding the carer leaves no one prepared for home tasks.",
@@ -8472,10 +8472,10 @@
       "O08"
      ],
      "stem": "Which information should be documented after a health teaching session?",
-     "option_a": "What was taught, the method, who was taught and how well objectives were met",
-     "option_b": "Only that a leaflet was handed over",
-     "option_c": "Only the time the session started",
-     "option_d": "The nurse's opinion of the patient's intelligence",
+     "option_a": "What was taught, how, to whom and how well it worked",
+     "option_b": "Only that a leaflet was handed over to the patient",
+     "option_c": "Only the time the teaching session started and ended",
+     "option_d": "The nurse's personal opinion of the patient's intelligence",
      "correct_option": "A",
      "option_explanations": {
       "A": "Correct: Complete notes let other staff continue teaching, avoid repetition and provide a legal record of learner response.",
@@ -8502,9 +8502,9 @@
       "O08"
      ],
      "stem": "A night nurse reads the entry: Patient educated. Understands. What is the main weakness of this note?",
-     "option_a": "It should record how long the nurse spent with other patients",
-     "option_b": "It does not state the content, method or evidence of learning, so reinforcement is unclear",
-     "option_c": "It should be written in English only",
+     "option_a": "It should record how long the nurse spent with other patients that day",
+     "option_b": "It does not say what was taught, how, or what the patient learned",
+     "option_c": "It should be written in English only, not in Urdu",
      "option_d": "It should include the family's opinion of the nurse",
      "correct_option": "B",
      "option_explanations": {
@@ -8532,10 +8532,10 @@
       "O08"
      ],
      "stem": "After assessing a patient's learning needs and readiness, what is the next step in developing the teaching plan?",
-     "option_a": "Document that the teaching is complete",
-     "option_b": "Evaluate whether the patient met the outcomes",
-     "option_c": "Write measurable learner objectives based on the identified needs",
-     "option_d": "Hand over a leaflet and ask him to read it",
+     "option_a": "Document that the teaching is complete and sign the record",
+     "option_b": "Evaluate whether the patient has met all the outcomes",
+     "option_c": "Write measurable objectives based on the needs found",
+     "option_d": "Hand over a leaflet and ask him to read it at home",
      "correct_option": "C",
      "option_explanations": {
       "A": "Incorrect: Documenting completion before teaching is premature and inaccurate.",
@@ -8562,10 +8562,10 @@
       "O08"
      ],
      "stem": "A man newly diagnosed with diabetes is to be discharged tomorrow. His needs include long-term foot care, eye screening, family history and recognising dangerously low blood sugar. Which should the nurse teach first?",
-     "option_a": "A routine schedule for long-term daily foot care",
-     "option_b": "Details of yearly eye screening appointments",
-     "option_c": "How diabetes tends to run in families",
-     "option_d": "Recognising signs of very low blood sugar and when to seek help",
+     "option_a": "A routine schedule for daily foot care in the long term",
+     "option_b": "Details of yearly eye screening and clinic appointments",
+     "option_c": "How diabetes tends to run in families over generations",
+     "option_d": "Recognising very low blood sugar and when to seek help",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect: Foot care matters but is not an immediate threat to life.",
@@ -8623,7 +8623,7 @@
      ],
      "stem": "Which instruction is written in the best plain language for a patient?",
      "option_a": "Maintain wound asepsis and monitor for erythema, oedema or purulent exudate.",
-     "option_b": "Keep the wound dry and clean. Come to hospital if it turns red, swollen or leaks pus.",
+     "option_b": "Keep the wound clean and dry. Return if it turns red, swollen or leaks pus.",
      "option_c": "Observe the surgical site for signs of inflammatory sequelae.",
      "option_d": "Ensure moisture is avoided and report any adverse signs promptly.",
      "correct_option": "B",
@@ -8654,7 +8654,7 @@
      "stem": "A nurse wants to teach a 7-year-old child about handwashing. Which approach is best?",
      "option_a": "Give a written list of steps on microorganisms",
      "option_b": "Give a long lecture about infection spread",
-     "option_c": "Use simple words, play and a demonstration, then ask the child to show the steps",
+     "option_c": "Use simple words, play and a demonstration, then let him try",
      "option_d": "Teach the parents only, as children cannot learn health habits",
      "correct_option": "C",
      "option_explanations": {
@@ -8682,8 +8682,8 @@
       "O08"
      ],
      "stem": "Which is the most direct way to identify a patient's learning needs?",
-     "option_a": "Ask the patient and family what they know and want to know, and observe their skills",
-     "option_b": "Review only the doctor's order sheet",
+     "option_a": "Ask the patient and family what they already know",
+     "option_b": "Review only the doctor's order sheet and the drug chart",
      "option_c": "Assume needs from the diagnosis, the same for all with it",
      "option_d": "Ask a colleague what was taught last time",
      "correct_option": "A",
@@ -8712,10 +8712,10 @@
       "O08"
      ],
      "stem": "On a district hospital ward, a woman's husband answers every question for her. Which nurse action is best?",
-     "option_a": "Teach only the husband because he speaks for her",
-     "option_b": "Ask him to leave the ward right away",
-     "option_c": "Record that she refuses to learn",
-     "option_d": "Respect norms, include him, and teach her with a female nurse and teach-back",
+     "option_a": "Teach only the husband, since he already speaks for her at all times",
+     "option_b": "Ask him to leave the ward right away and not come back",
+     "option_c": "Record that she refuses to learn anything from the nurse",
+     "option_d": "Respect norms, include him, and teach her with teach-back",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect: Teaching only him leaves the patient without knowledge she needs.",
@@ -8743,7 +8743,7 @@
      ],
      "stem": "After a session, a patient has met two of three objectives. What should the nurse do?",
      "option_a": "Treat the plan as complete because most objectives were met",
-     "option_b": "Record the results, reinforce the unmet objective and adjust the teaching approach",
+     "option_b": "Record the results and reinforce the unmet objective",
      "option_c": "Delete the unmet objective from the plan",
      "option_d": "Report that the patient is unwilling to learn",
      "correct_option": "B",
@@ -8975,10 +8975,10 @@
       "O09"
      ],
      "stem": "Which finding is an early sign that the brain is receiving too little oxygen?",
-     "option_a": "Deep, slow sleep that is easy to wake from",
-     "option_b": "New restlessness and anxiety without another obvious cause",
-     "option_c": "Warm, flushed skin with a calm manner",
-     "option_d": "Slow, clear speech with good concentration",
+     "option_a": "Deep, slow sleep that he wakes from easily when called",
+     "option_b": "New restlessness and anxiety without another cause",
+     "option_c": "Warm, flushed skin with a calm and relaxed manner",
+     "option_d": "Slow, clear speech with good concentration and memory",
      "correct_option": "B",
      "option_explanations": {
       "A": "Easily rousable sleep is normal and does not suggest hypoxia.",
@@ -9039,7 +9039,7 @@
      "option_a": "Yellow colour of the skin and eyes from raised bilirubin",
      "option_b": "Redness of the face from widened skin blood vessels",
      "option_c": "Pale skin caused by reduced blood flow to the surface",
-     "option_d": "Bluish colour of the lips or nails from poorly oxygenated blood",
+     "option_d": "Bluish colour of lips or nails from low blood oxygen",
      "correct_option": "D",
      "option_explanations": {
       "A": "This describes jaundice, which relates to bilirubin and the liver.",
@@ -9067,10 +9067,10 @@
       "O09"
      ],
      "stem": "Mrs Shamim, 67, reports swollen ankles, needing extra pillows to breathe comfortably at night, and recent weight gain. Which interpretation is most appropriate for a first-semester student?",
-     "option_a": "Tight footwear and a poor diet, with no report needed",
-     "option_b": "Dehydration, so she should be asked to drink more at once",
-     "option_c": "Possible fluid build-up linked to reduced heart function, to be reported",
-     "option_d": "A normal ageing change that needs no further attention",
+     "option_a": "Tight footwear and a poor diet, with no need to report anything",
+     "option_b": "Dehydration, so she should be asked to drink more fluids at once",
+     "option_c": "Possible fluid build-up from reduced heart function, report it",
+     "option_d": "A normal ageing change that needs no further attention or report",
      "correct_option": "C",
      "option_explanations": {
       "A": "Footwear does not explain breathlessness when lying flat or weight gain, so the data should not be dismissed.",
@@ -9129,7 +9129,7 @@
       "O09"
      ],
      "stem": "A woman in the third trimester of an uncomplicated pregnancy reports mild breathlessness when climbing stairs. Which physiological change helps explain this?",
-     "option_a": "Upward pressure from the enlarged uterus and higher oxygen demand",
+     "option_a": "Upward push from the enlarged uterus and higher oxygen demand",
      "option_b": "Permanent loss of lung elasticity caused by pregnancy hormones",
      "option_c": "A falling maternal heart rate that lowers oxygen delivery",
      "option_d": "Narrowing of the airways by thick mucus plugs from infection",
@@ -9194,7 +9194,7 @@
      "option_a": "Infant airways are wider than adult airways, so mucus drains easily away",
      "option_b": "Infants breathe mainly through the mouth, so a blocked nose matters little",
      "option_c": "Infant lungs are fully mature, so a cold rarely affects breathing",
-     "option_d": "Infants breathe mainly through the nose, so blockage affects breathing quickly",
+     "option_d": "Infants breathe mainly through the nose, so a block affects breathing",
      "correct_option": "D",
      "option_explanations": {
       "A": "Infant airways are narrower, so small amounts of mucus matter more.",
@@ -9252,7 +9252,7 @@
       "O09"
      ],
      "stem": "A client two days after abdominal surgery avoids coughing because it hurts the incision. Which teaching helps most?",
-     "option_a": "Hold a folded pillow firmly over the incision while coughing",
+     "option_a": "Hold a pillow firmly over the incision while coughing",
      "option_b": "Hold back the cough to protect the wound until it heals",
      "option_c": "Take short shallow breaths so the incision is not stretched",
      "option_d": "Stay flat in bed with the head low to rest the abdomen",
@@ -9346,7 +9346,7 @@
      ],
      "stem": "A semi-conscious client after a stroke lies on his back, drooling, with a weak cough and gurgling breath sounds. A student nurse is alone with him for a moment. Which response is most appropriate?",
      "option_a": "Give small sips of water to clear the throat, then tell the nurse after",
-     "option_b": "Stay with him, call the nurse in charge, and if trained turn him on his side",
+     "option_b": "Stay with him, call the nurse, and if trained turn him on his side",
      "option_c": "Lower the bed flat so he rests easily and wait for the nurse's round",
      "option_d": "Go and find the suction machine and use it on your own at once",
      "correct_option": "B",
@@ -9377,7 +9377,7 @@
      "stem": "Which finding is subjective data in a respiratory assessment?",
      "option_a": "Respiratory rate counted as 22 breaths per minute",
      "option_b": "Bluish colour noted on the client's nail beds",
-     "option_c": "Client states he feels short of breath on climbing stairs",
+     "option_c": "Client says he is short of breath on climbing stairs",
      "option_d": "Wet crackling sounds heard over the lower lung areas",
      "correct_option": "C",
      "option_explanations": {
@@ -9500,7 +9500,7 @@
      "stem": "While feeding a client, a student sees him suddenly grasp his throat, unable to speak or cough. What is the best first response?",
      "option_a": "Fetch a glass of water so he can wash the food down",
      "option_b": "Ask him to lie down and rest while you search for the nurse",
-     "option_c": "Call for help, stay with him, and start the first aid you were trained in",
+     "option_c": "Call for help, stay with him and start first aid you know",
      "option_d": "Leave quickly to read the choking procedure in the book",
      "correct_option": "C",
      "option_explanations": {
@@ -9685,7 +9685,7 @@
      "option_a": "Encouraging the client to rest for long periods in bed",
      "option_b": "Moving the client's bed closer to the nurses' station",
      "option_c": "Offering the other clients extra fluids at mealtimes",
-     "option_d": "Teaching the client to cover the nose and mouth when coughing",
+     "option_d": "Teaching him to cover his nose and mouth when coughing",
      "correct_option": "D",
      "option_explanations": {
       "A": "Rest does not stop organisms leaving the client's respiratory tract.",
@@ -9715,7 +9715,7 @@
      "stem": "Which practice reflects standard precautions?",
      "option_a": "Using gloves only with clients who are known to have infection",
      "option_b": "Recapping used needles by hand to prevent needle loss",
-     "option_c": "Treating every client's blood and body fluids as possibly infectious",
+     "option_c": "Treating all clients' blood and body fluids as infectious",
      "option_d": "Sharing equipment between clients if the clients look healthy",
      "correct_option": "C",
      "option_explanations": {
@@ -9744,8 +9744,8 @@
       "O09"
      ],
      "stem": "A student nurse has a runny nose and sore throat on the morning of a posting in a newborn ward. What is the most appropriate action?",
-     "option_a": "Wear gloves for all care and attend as usual",
-     "option_b": "Inform the supervisor and follow ward policy on contact with vulnerable clients",
+     "option_a": "Wear gloves for all care and attend the posting as usual",
+     "option_b": "Tell the supervisor and follow ward policy about newborns",
      "option_c": "Attend and wash hands only when leaving the ward at the end",
      "option_d": "Skip the posting and tell no one about the reason",
      "correct_option": "B",
@@ -9839,7 +9839,7 @@
      "stem": "During a sterile dressing change, the nurse's sterile gloved hand brushes the unsterile bedside table. What should the nurse do?",
      "option_a": "Continue, since the gloves were sterile when put on",
      "option_b": "Wipe the glove with an alcohol swab and continue the dressing",
-     "option_c": "Treat the glove as contaminated and change to a new sterile pair",
+     "option_c": "Treat the glove as contaminated and put on a sterile pair",
      "option_d": "Rinse the glove with tap water and go on with the procedure",
      "correct_option": "C",
      "option_explanations": {
@@ -9869,7 +9869,7 @@
      ],
      "stem": "While a sterile field is being prepared, a spill soaks the table surface under a sterile pack. How should the nurse interpret this?",
      "option_a": "The pack stays sterile if the table is dried afterwards",
-     "option_b": "Moisture can carry microbes in, so the field is contaminated and replaced",
+     "option_b": "Moisture carries microbes in, so the field must be replaced",
      "option_c": "Only the outer wrapper is affected, so the contents remain usable",
      "option_d": "Sterility holds as long as the pack is used within an hour",
      "correct_option": "B",
@@ -10099,10 +10099,10 @@
       "O10"
      ],
      "stem": "A nurse observes four patients standing at a nursing station. Which patient is showing the best body alignment?",
-     "option_a": "Head over the shoulders, shoulders over the hips, weight even on both feet",
-     "option_b": "Head thrust forward, shoulders rounded, weight on one leg",
-     "option_c": "Trunk leaning back, knees locked, weight on the heels",
-     "option_d": "Trunk bent forward, hips pushed back, weight on the toes",
+     "option_a": "Head, shoulders and hips in line, weight even on both feet",
+     "option_b": "Head thrust forward, shoulders rounded, weight on one leg only",
+     "option_c": "Trunk leaning back, knees locked, weight resting on the heels",
+     "option_d": "Trunk bent forward, hips pushed back, weight resting on the toes",
      "correct_option": "A",
      "option_explanations": {
       "A": "A vertical line through head, shoulders and hips, with weight even on a stable base, keeps the line of gravity within the base and reduces muscle strain.",
@@ -10129,9 +10129,9 @@
       "O10"
      ],
      "stem": "Why should a nurse hold a load close to the body when lifting it?",
-     "option_a": "The load becomes physically lighter",
-     "option_b": "The base of support becomes wider",
-     "option_c": "The back muscles then do most of the work",
+     "option_a": "The load actually becomes lighter in weight for the nurse",
+     "option_b": "The base of support becomes much wider for the nurse",
+     "option_c": "The back muscles then do most of the lifting work",
      "option_d": "The load stays near the nurse's centre of gravity",
      "correct_option": "D",
      "option_explanations": {
@@ -10309,9 +10309,9 @@
       "O10"
      ],
      "stem": "While a student nurse performs passive range of motion on a patient's knee, the patient winces and says it hurts at the end of the movement. What should the student do?",
-     "option_a": "Push gently past the pain to stretch the joint",
-     "option_b": "Speed up the movement so the pain passes quickly",
-     "option_c": "Ask the patient to tolerate it until finished",
+     "option_a": "Push gently past the pain to stretch the joint further",
+     "option_b": "Speed up the movement so that the pain passes more quickly",
+     "option_c": "Ask the patient to tolerate it until the movement is finished",
      "option_d": "Stop at that point and report the pain to the supervisor",
      "correct_option": "D",
      "option_explanations": {
@@ -10369,10 +10369,10 @@
       "O10"
      ],
      "stem": "A community nurse is asked by a 58-year-old woman why daily walking is advised for her weak bones. Which explanation is most accurate?",
-     "option_a": "Walking removes extra calcium from the blood",
-     "option_b": "Walking mainly improves the skin's colour",
-     "option_c": "Weight-bearing activity helps bones keep their mineral content",
-     "option_d": "Walking replaces the need for a balanced diet",
+     "option_a": "Walking removes extra calcium from the blood and bones",
+     "option_b": "Walking mainly improves the skin's colour and tone",
+     "option_c": "Weight-bearing activity helps bones keep their minerals",
+     "option_d": "Walking replaces the need for a balanced diet and calcium",
      "correct_option": "C",
      "option_explanations": {
       "A": "Walking does not remove calcium; lack of weight-bearing activity is what causes bone mineral loss.",
@@ -10492,9 +10492,9 @@
       "O10"
      ],
      "stem": "Two days after knee surgery, a patient refuses to walk, saying the knee hurts too much. What is the best nursing action?",
-     "option_a": "Insist that he stand now because walking aids healing",
-     "option_b": "Assess the pain and report it so relief can be arranged before walking",
-     "option_c": "Accept the refusal and plan no further walking attempts",
+     "option_a": "Insist that he stand up now because walking will aid healing",
+     "option_b": "Assess the pain and report it so relief comes before walking",
+     "option_c": "Accept the refusal and plan no more walking attempts this week",
      "option_d": "Record the refusal and leave him resting for the whole day",
      "correct_option": "B",
      "option_explanations": {
@@ -10552,10 +10552,10 @@
       "O10"
      ],
      "stem": "A man on prolonged bed rest has feet that rest pointing downward. Which measure best helps prevent footdrop?",
-     "option_a": "Place a pillow under the knees at all times",
-     "option_b": "Tuck the sheets tightly over the toes",
-     "option_c": "Rest the soles against a footboard in a neutral position",
-     "option_d": "Keep the feet turned inward on the mattress",
+     "option_a": "Place a pillow under the knees to keep them bent",
+     "option_b": "Tuck the sheets tightly over the toes to keep them warm",
+     "option_c": "Rest the soles against a footboard at a right angle",
+     "option_d": "Keep the feet turned inward on the mattress for support",
      "correct_option": "C",
      "option_explanations": {
       "A": "A pillow under the knees keeps them bent for long periods, which risks flexion contractures and venous problems.",
@@ -10613,7 +10613,7 @@
       "O10"
      ],
      "stem": "A patient has been in bed for five days and is to stand for the first time. Which approach best reduces the risk of dizziness and fainting?",
-     "option_a": "Raise the head of the bed, let him sit with legs dangling, then help him stand",
+     "option_a": "Sit him up with legs dangling first, then help him stand",
      "option_b": "Ask him to jump to a standing position for quicker circulation",
      "option_c": "Lift him straight to standing while he looks down",
      "option_d": "Have him stand alone first, then sit if he feels unwell",
@@ -10643,10 +10643,10 @@
       "O10"
      ],
      "stem": "A patient on bed rest for a week complains of left calf pain. The calf is swollen, warm and red, and the right calf looks normal. What is the best nursing action?",
-     "option_a": "Massage the calf to improve blood flow",
-     "option_b": "Ask him to do vigorous leg exercises",
-     "option_c": "Apply a hot pack and reassess next shift",
-     "option_d": "Keep the leg at rest and report the findings immediately",
+     "option_a": "Massage the calf firmly to improve the blood flow",
+     "option_b": "Ask him to do vigorous leg exercises to help circulation",
+     "option_c": "Apply a hot pack and reassess on the next shift",
+     "option_d": "Keep the leg at rest and report the findings now",
      "correct_option": "D",
      "option_explanations": {
       "A": "Massage could dislodge a clot, which may travel to the lungs.",
@@ -10733,10 +10733,10 @@
       "O10"
      ],
      "stem": "A patient who has been on bed rest has not passed stool for four days and has hard, dry stool. Which immobility effect best explains this?",
-     "option_a": "Rapid movement of food through the intestine",
-     "option_b": "Greater absorption of fats from the intestine",
-     "option_c": "Reduced intestinal movement and more water absorption from stool",
-     "option_d": "Overactivity of the abdominal muscles",
+     "option_a": "Rapid movement of food through the whole intestine",
+     "option_b": "Greater absorption of fats and sugars from the intestine",
+     "option_c": "Slower gut movement and more water absorbed from stool",
+     "option_d": "Overactivity of the abdominal muscles during rest",
      "correct_option": "C",
      "option_explanations": {
       "A": "Rapid movement would cause loose stool, the opposite of this patient's picture.",
@@ -10823,10 +10823,10 @@
       "O10"
      ],
      "stem": "How does prolonged immobility most directly affect the skin?",
-     "option_a": "It makes the skin thicker and tougher",
-     "option_b": "It increases sweating that protects the skin",
-     "option_c": "Pressure on bony areas reduces blood flow and can damage tissue",
-     "option_d": "It speeds up healing of any wound",
+     "option_a": "It makes the skin thicker and tougher than before",
+     "option_b": "It increases sweating that protects the skin from damage",
+     "option_c": "Pressure on bony areas cuts blood flow and harms tissue",
+     "option_d": "It speeds up healing of any wound on the skin",
      "correct_option": "C",
      "option_explanations": {
       "A": "Immobility does not thicken the skin; it makes it more fragile under pressure.",
@@ -10853,10 +10853,10 @@
       "O10"
      ],
      "stem": "A patient confined to bed for two weeks has become quiet and tearful and shows little interest in the surroundings. Which nursing action is most appropriate?",
-     "option_a": "Limit visitors so he is not over-stimulated",
-     "option_b": "Keep the room dim to help him rest more",
-     "option_c": "Complete all his care so he does not tire",
-     "option_d": "Encourage family visits and let him choose small self-care tasks",
+     "option_a": "Limit all visitors so that he does not become over-stimulated",
+     "option_b": "Keep the room dim and quiet to help him rest more",
+     "option_c": "Complete all his care for him so he does not tire",
+     "option_d": "Encourage family visits and let him choose small tasks",
      "correct_option": "D",
      "option_explanations": {
       "A": "Isolation worsens sensory deprivation and low mood.",
@@ -10915,7 +10915,7 @@
      "stem": "A patient is dangling at the bedside for the first time. After two minutes he becomes pale, sweaty and dizzy, and his pulse rises. What should the nurse do first?",
      "option_a": "Stand him up to see if the dizziness passes",
      "option_b": "Encourage him to take deep breaths and walk",
-     "option_c": "Help him lie back down and then check his vital signs",
+     "option_c": "Help him lie back and then check his vital signs",
      "option_d": "Leave him seated while the nurse fetches a chair",
      "correct_option": "C",
      "option_explanations": {
@@ -10943,10 +10943,10 @@
       "O10"
      ],
      "stem": "A nurse is writing an expected outcome for a patient with impaired physical mobility after a stroke. Which statement is a measurable patient outcome?",
-     "option_a": "The patient will become more mobile",
-     "option_b": "The nurse will turn the patient every two hours",
-     "option_c": "The patient will understand why walking matters",
-     "option_d": "The patient will walk 10 metres with a walker and one helper by day 5",
+     "option_a": "The patient will become more mobile over time",
+     "option_b": "The nurse will turn the patient every two hours each shift",
+     "option_c": "The patient will understand why walking matters so much",
+     "option_d": "The patient will walk 10 metres with a walker by day 5",
      "correct_option": "D",
      "option_explanations": {
       "A": "This is vague and gives no measurable criterion or time frame.",
@@ -11086,7 +11086,7 @@
      "option_a": "The risks and expected outcome of the procedure planned for him",
      "option_b": "The diagnoses of other patients in the room so he knows his neighbours",
      "option_c": "The date by which the ward expects to discharge him",
-     "option_d": "The location of the call bell, toilet and bed controls, along with ward routines and visiting times",
+     "option_d": "The call bell, toilet and bed controls, and visiting times",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. Procedure risks are explained by the doctor who obtains consent.",
@@ -11114,7 +11114,7 @@
      ],
      "stem": "Mrs Nasreen, 45, is admitted with abdominal pain. The nurse records her vital signs, weight and nursing history on arrival. What is the main purpose of this baseline assessment?",
      "option_a": "It replaces the doctor's examination and confirms the diagnosis",
-     "option_b": "It gives reference data so that later changes in her condition can be recognised",
+     "option_b": "It gives reference data to spot later changes in her condition",
      "option_c": "It is needed mainly so the accounts office can finalise the bill",
      "option_d": "It is required only for patients who appear critically ill",
      "correct_option": "B",
@@ -11143,9 +11143,9 @@
       "O11"
      ],
      "stem": "During admission, a young man says he developed a rash after taking a certain antibiotic last year. What is the most appropriate nursing action?",
-     "option_a": "Record the allergy and reaction in the chart, follow policy for an allergy alert, and inform the doctor",
-     "option_b": "Make a note only if the doctor asks about allergies later",
-     "option_c": "Tell him to refuse that medicine if a nurse offers it",
+     "option_a": "Record the allergy, flag it as policy says, and tell the doctor",
+     "option_b": "Make a note only if the doctor asks about any allergies later on",
+     "option_c": "Tell him to refuse that medicine himself if a nurse offers it",
      "option_d": "Mention it to the next shift verbally and leave the chart unchanged",
      "correct_option": "A",
      "option_explanations": {
@@ -11176,7 +11176,7 @@
      "option_a": "Leave them unrecorded in the bedside locker, since relatives will collect them later",
      "option_b": "Give them to the first visitor who comes to the ward",
      "option_c": "Ask a ward attendant to keep them safely until discharge",
-     "option_d": "List the items with a second staff member and store them securely as the hospital policy directs",
+     "option_d": "List the items with a second staff member and store them per policy",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. Unrecorded items cannot be accounted for if lost.",
@@ -11233,9 +11233,9 @@
       "O11"
      ],
      "stem": "Which statement best defines transfer of a patient?",
-     "option_a": "Moving a patient from one unit, ward or facility to another to continue care",
-     "option_b": "Formally ending hospital care so the patient goes home",
-     "option_c": "Registering a new patient and allotting a bed",
+     "option_a": "Moving a patient from one ward or facility to another",
+     "option_b": "Formally ending hospital care so that the patient goes home",
+     "option_c": "Registering a new patient and allotting a bed in the ward",
      "option_d": "A change in the treating doctor with no change of ward",
      "correct_option": "A",
      "option_explanations": {
@@ -11323,9 +11323,9 @@
       "O11"
      ],
      "stem": "A nurse is documenting the transfer of a patient from the surgical ward to the high-dependency unit. Which entry set is most complete?",
-     "option_a": "Only the new bed number and the name of the porter",
-     "option_b": "The patient's diet preferences and the visiting timetable",
-     "option_c": "Time of transfer, condition at transfer, who handed over and received, and belongings sent",
+     "option_a": "Only the new bed number and the name of the ward porter on duty",
+     "option_b": "The patient's diet preferences and the ward visiting timetable",
+     "option_c": "Time of transfer, condition, who handed over and received, belongings",
      "option_d": "The name of the doctor who admitted the patient and the billing code",
      "correct_option": "C",
      "option_explanations": {
@@ -11353,10 +11353,10 @@
       "O11"
      ],
      "stem": "Which items should accompany a patient transferred to another ward?",
-     "option_a": "Only the identification band and the bed tag",
-     "option_b": "Only the nursing student's personal learning notes",
-     "option_c": "The visitor list and the receipt for the bed charges",
-     "option_d": "The medical record, medicine chart, test reports and a belongings list",
+     "option_a": "Only the identification band and the bed tag for the patient",
+     "option_b": "Only the nursing student's own personal learning notes and diary",
+     "option_c": "The visitor list and the receipt for the bed charges paid",
+     "option_d": "The record, medicine chart, test reports and belongings list",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. The band identifies but does not carry clinical information.",
@@ -11383,10 +11383,10 @@
       "O11"
      ],
      "stem": "At a district hospital, the doctor decides a patient needs referral to a tertiary hospital. Which nursing action best supports a safe transfer?",
-     "option_a": "Confirm the receiving hospital has accepted, send a written summary with records, and send a trained escort",
+     "option_a": "Confirm the receiving hospital has accepted and send records with an escort",
      "option_b": "Give the relatives a spoken message to pass on to the receiving doctor",
-     "option_c": "Send the patient with the driver and phone the hospital afterwards",
-     "option_d": "Wait until the family finds a vehicle before preparing any records",
+     "option_c": "Send the patient with the driver alone and phone the hospital afterwards",
+     "option_d": "Wait until the family finds a vehicle before preparing any records or summary",
      "correct_option": "A",
      "option_explanations": {
       "A": "Correct. Safe interfacility transfer needs acceptance by the receiving unit, written information and a suitable escort so the patient is monitored en route.",
@@ -11443,9 +11443,9 @@
       "O11"
      ],
      "stem": "Which statement best defines discharge from hospital?",
-     "option_a": "Accepting a patient for care and giving him a bed",
-     "option_b": "Moving a patient from the ward to the intensive care unit",
-     "option_c": "The formal end of hospital care when the patient leaves for home or another care setting",
+     "option_a": "Accepting a patient for care and giving him a bed in the ward",
+     "option_b": "Moving a patient from the general ward to the intensive care unit",
+     "option_c": "The formal end of hospital care when the patient leaves for home",
      "option_d": "Stopping all treatment even when the patient is still unstable",
      "correct_option": "C",
      "option_explanations": {
@@ -11503,10 +11503,10 @@
       "O11"
      ],
      "stem": "Mr Tariq, newly diagnosed with diabetes, will go home tomorrow. Which approach best prepares him for checking his blood glucose?",
-     "option_a": "Give a leaflet and ask whether he has questions",
-     "option_b": "Demonstrate the steps, then ask him and his wife to show them back to the nurse",
-     "option_c": "Explain it briefly at the door while he is leaving",
-     "option_d": "Teach his son and leave the patient out of the session",
+     "option_a": "Give a leaflet to read at home and ask whether he has questions",
+     "option_b": "Demonstrate, then ask him and his wife to show the steps back",
+     "option_c": "Explain it briefly at the door while he is leaving the ward",
+     "option_d": "Teach his son and leave the patient out of the whole session",
      "correct_option": "B",
      "option_explanations": {
       "A": "Incorrect. A leaflet alone does not confirm that he can perform the skill.",
@@ -11535,7 +11535,7 @@
      "stem": "A nurse is preparing a woman for discharge with four medicines. What is the best way to handle the medicines list?",
      "option_a": "Hand her the list and tell her the doctor has prescribed everything",
      "option_b": "Tell her the pharmacy will explain everything at collection",
-     "option_c": "Go through each medicine's name, purpose and timing, give a written list, and check her understanding",
+     "option_c": "Teach each medicine's purpose and timing, check her understanding",
      "option_d": "Explain only the most expensive medicines",
      "correct_option": "C",
      "option_explanations": {
@@ -11595,7 +11595,7 @@
      "stem": "A patient who is still receiving intravenous treatment tells the nurse he wants to go home immediately. What is the nurse's best first response?",
      "option_a": "Tell his relatives to sign and let him leave without informing the doctor",
      "option_b": "Lock the ward door so he cannot leave",
-     "option_c": "Listen to his reasons, inform the doctor and nurse in charge promptly, and follow hospital policy on documentation",
+     "option_c": "Listen to his reasons, inform the doctor and nurse in charge promptly",
      "option_d": "Hold his belongings until he agrees to stay",
      "correct_option": "C",
      "option_explanations": {
@@ -11623,10 +11623,10 @@
       "O11"
      ],
      "stem": "On the day of discharge, a patient asks for the jewellery stored at admission. What should the nurse do?",
-     "option_a": "Hand over the packet without opening or checking it",
-     "option_b": "Give it to the nearest relative without telling the patient",
+     "option_a": "Hand over the sealed packet without opening or checking it at all",
+     "option_b": "Give it to the nearest relative without telling the patient first",
      "option_c": "Tell the patient to collect it later from the ward attendant",
-     "option_d": "Check the items against the admission list and have the patient confirm and sign for them",
+     "option_d": "Check the items against the admission list and get him to sign",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. Unchecked release cannot show nothing is missing.",
@@ -11683,10 +11683,10 @@
       "O11"
      ],
      "stem": "Why is the family included when preparing a patient for discharge?",
-     "option_a": "They are responsible for the hospital bill after discharge",
-     "option_b": "The patient is not permitted to receive instructions",
-     "option_c": "They take over the hospital's legal duty of care",
-     "option_d": "They often give care at home and need the knowledge and skills to do it safely",
+     "option_a": "They are responsible for the full hospital bill after discharge",
+     "option_b": "The patient is not permitted to receive any instructions himself",
+     "option_c": "They take over the hospital's legal duty of care for the patient",
+     "option_d": "They often give care at home and need skills to do it safely",
      "correct_option": "D",
      "option_explanations": {
       "A": "Incorrect. Billing is not the reason for teaching.",
@@ -11715,7 +11715,7 @@
      "stem": "On the morning of discharge, a nurse finds that the patient's wife, who will change his dressing at home, has never been shown how. Discharge is planned for noon. What is the best action?",
      "option_a": "Give her the supplies and let her learn from people in the community",
      "option_b": "Proceed with discharge at noon and ask a neighbour to guide her",
-     "option_c": "Tell the nurse in charge and doctor, and arrange teaching with return demonstration before leaving",
+     "option_c": "Tell the nurse in charge and teach her with return demonstration",
      "option_d": "Leave the dressing care until the hospital visit at the next follow-up",
      "correct_option": "C",
      "option_explanations": {
@@ -11744,7 +11744,7 @@
      ],
      "stem": "Many relatives stay at the bedside of an elderly patient. For discharge preparation, which approach is most effective?",
      "option_a": "Teach all the relatives together during the busiest visiting hours of the day",
-     "option_b": "Identify the main caregiver, teach that person at the bedside, and explain visiting rules kindly",
+     "option_b": "Find the main caregiver, teach that person and explain visiting rules",
      "option_c": "Ask all relatives to leave the ward and stay away until discharge",
      "option_d": "Tell the family to decide among themselves who learns, without the nurse's help",
      "correct_option": "B",
@@ -11774,7 +11774,7 @@
      ],
      "stem": "Which assessment helps the nurse prepare a family for discharge?",
      "option_a": "The number of relatives who visit the patient each day in the ward",
-     "option_b": "Their willingness and ability to give care, home facilities and available support",
+     "option_b": "Their willingness and ability to give care, and home support",
      "option_c": "Their opinion of the hospital's doctors and nursing staff",
      "option_d": "Whether the family holds any health insurance cover",
      "correct_option": "B",
@@ -11834,9 +11834,9 @@
      ],
      "stem": "A patient is irritable and refuses to wear a hospital gown, saying, \"I do not even decide what to wear.\" Which nurse response is best?",
      "option_a": "Tell him the rules apply to everyone without further discussion",
-     "option_b": "Record him as uncooperative and avoid him",
-     "option_c": "Acknowledge his feelings, explain why it is needed, offer choices where possible and protect privacy",
-     "option_d": "Ask his relatives to persuade him by force",
+     "option_b": "Record him as uncooperative and avoid him afterwards",
+     "option_c": "Acknowledge his feelings, explain why and offer him choices",
+     "option_d": "Ask his relatives to make him wear it by force",
      "correct_option": "C",
      "option_explanations": {
       "A": "Incorrect. Dismissing his concern increases frustration.",
@@ -11893,9 +11893,9 @@
       "O11"
      ],
      "stem": "A 2-year-old cries and clings when her mother prepares to leave the ward. What is the best nursing approach?",
-     "option_a": "Encourage the mother to stay or visit often and tell the child honestly when she will return",
-     "option_b": "Advise the mother to slip away while the child is distracted",
-     "option_c": "Ignore the crying so the child learns to cope",
+     "option_a": "Let the mother stay or visit often and be honest with the child",
+     "option_b": "Advise the mother to slip away quietly while the child is distracted",
+     "option_c": "Ignore the crying so that the child learns to cope alone",
      "option_d": "Move the child to a quiet room away from other children",
      "correct_option": "A",
      "option_explanations": {
@@ -11924,7 +11924,7 @@
      ],
      "stem": "A woman in a Pakistani hospital asks for a female nurse for a procedure and wants her mother to stay with her. What is the most appropriate response?",
      "option_a": "Insist on the same arrangement for everyone regardless of preference",
-     "option_b": "Respect her modesty, arrange female staff where possible, and include her mother within ward policy",
+     "option_b": "Respect her modesty, offer a female nurse and include her mother",
      "option_c": "Tell her hospitals cannot consider such preferences",
      "option_d": "Allow the family to decide all of her care",
      "correct_option": "B",
@@ -11954,7 +11954,7 @@
      ],
      "stem": "The son of an elderly patient asks the staff not to tell his father the diagnosis. What is the best nursing action?",
      "option_a": "Follow the son's request and withhold all information from the patient",
-     "option_b": "Ask the doctor and nurse in charge to discuss with both what the patient wants to know",
+     "option_b": "Ask the doctor and nurse in charge to discuss what he wants to know",
      "option_c": "Tell the patient the full diagnosis yourself, against the son's wishes",
      "option_d": "Give the patient a printed report to read without any discussion",
      "correct_option": "B",
@@ -11983,7 +11983,7 @@
       "O11"
      ],
      "stem": "A hospitalised father tells the nurse he worries about who will earn for his family while he is ill. What is the best response?",
-     "option_a": "Listen, acknowledge his concern, then inform the nurse in charge about support",
+     "option_a": "Listen, acknowledge his concern, then tell the nurse in charge",
      "option_b": "Tell him not to worry because everything will certainly be fine",
      "option_c": "Change the subject to his diet and the next meal",
      "option_d": "Advise him to leave early and return to work",

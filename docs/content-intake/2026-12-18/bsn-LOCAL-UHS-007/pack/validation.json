@@ -47,7 +47,8 @@
      "D": 7,
      "A": 8,
      "C": 8
-    }
+    },
+    "longest_key_items": 3
    },
    {
     "lesson_id": "L02",
@@ -69,7 +70,8 @@
      "A": 9,
      "D": 7,
      "B": 9
-    }
+    },
+    "longest_key_items": 0
    },
    {
     "lesson_id": "L03",
@@ -91,7 +93,8 @@
      "D": 8,
      "A": 8,
      "C": 8
-    }
+    },
+    "longest_key_items": 0
    },
    {
     "lesson_id": "L04",
@@ -113,7 +116,8 @@
      "D": 8,
      "A": 9,
      "C": 10
-    }
+    },
+    "longest_key_items": 0
    },
    {
     "lesson_id": "L05",
@@ -135,7 +139,8 @@
      "C": 9,
      "A": 8,
      "D": 9
-    }
+    },
+    "longest_key_items": 0
    },
    {
     "lesson_id": "L06",
@@ -157,7 +162,8 @@
      "D": 9,
      "C": 9,
      "A": 8
-    }
+    },
+    "longest_key_items": 8
    },
    {
     "lesson_id": "L07",
@@ -179,7 +185,8 @@
      "C": 9,
      "D": 9,
      "B": 6
-    }
+    },
+    "longest_key_items": 7
    },
    {
     "lesson_id": "L08",
@@ -201,7 +208,8 @@
      "A": 8,
      "D": 7,
      "B": 9
-    }
+    },
+    "longest_key_items": 8
    },
    {
     "lesson_id": "L09",
@@ -223,7 +231,8 @@
      "D": 8,
      "A": 8,
      "C": 9
-    }
+    },
+    "longest_key_items": 6
    },
    {
     "lesson_id": "L10",
@@ -245,7 +254,8 @@
      "D": 9,
      "A": 8,
      "C": 9
-    }
+    },
+    "longest_key_items": 8
    },
    {
     "lesson_id": "L11",
@@ -267,7 +277,8 @@
      "D": 7,
      "A": 9,
      "C": 8
-    }
+    },
+    "longest_key_items": 9
    }
   ],
   "cognitive_levels": {

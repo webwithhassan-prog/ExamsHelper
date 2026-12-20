@@ -45,8 +45,8 @@
    "stem": "Which feature most clearly distinguishes a profession from an ordinary occupation?",
    "option_a": "A fixed monthly salary paid by one employer",
    "option_b": "A distinctive uniform that the public recognises",
-   "option_c": "A specialised body of knowledge gained through lengthy higher education",
-   "option_d": "Work carried out mainly inside hospital buildings",
+   "option_c": "Specialised knowledge gained by long higher education",
+   "option_d": "Work carried out mainly inside large hospital buildings",
    "correct_option": "C",
    "option_explanations": {
     "A": "A salary is common to many jobs and does not separate a profession from other occupations.",
@@ -73,10 +73,10 @@
     "O02"
    ],
    "stem": "In the context of a profession, what does autonomy mean for a nurse?",
-   "option_a": "Making decisions within the scope of practice and answering for them",
+   "option_a": "Deciding within scope of practice and answering for it",
    "option_b": "Practising freely without any licence or regulation",
    "option_c": "Changing medical orders whenever the nurse is uncertain",
-   "option_d": "Choosing personal duty hours without ward needs",
+   "option_d": "Choosing personal duty hours without regard to ward needs",
    "correct_option": "A",
    "option_explanations": {
     "A": "Professional autonomy is self-direction within a defined scope of practice, combined with accountability for the decisions made.",
@@ -104,9 +104,9 @@
    ],
    "stem": "What is the main purpose of a code of ethics in nursing?",
    "option_a": "To list the salary scale for each nursing grade",
-   "option_b": "To define the medical treatments nurses may prescribe",
+   "option_b": "To define the medical treatments that nurses may prescribe",
    "option_c": "To fix the entry marks for nursing schools",
-   "option_d": "To give nurses shared standards of conduct that protect the public",
+   "option_d": "To give nurses shared standards that protect the public",
    "correct_option": "D",
    "option_explanations": {
     "A": "Pay scales are decided by employers and governments, not by an ethical code.",
@@ -134,9 +134,9 @@
     "O02"
    ],
    "stem": "Nurse Saima regularly attends workshops, reads journals and updates her ward practice when new evidence appears. Which characteristic of a profession does this best show?",
-   "option_a": "Obedience to a strict chain of command",
-   "option_b": "Commitment to lifelong learning and a growing knowledge base",
-   "option_c": "Payment that rises with years of service",
+   "option_a": "Obedience to a strict chain of command at work",
+   "option_b": "Commitment to lifelong learning and evidence",
+   "option_c": "Payment that rises with each year of service",
    "option_d": "Reliance on physicians for clinical knowledge",
    "correct_option": "B",
    "option_explanations": {
@@ -164,10 +164,10 @@
     "O02"
    ],
    "stem": "What does a nurse's registration with the national nursing regulatory council mainly indicate?",
-   "option_a": "The nurse has met minimum standards and is accountable to the council",
+   "option_a": "The nurse has met required standards and is accountable",
    "option_b": "The nurse is guaranteed a post in a public hospital",
-   "option_c": "The nurse may prescribe therapy on ward rounds",
-   "option_d": "The nurse is protected from legal responsibility",
+   "option_c": "The nurse may prescribe therapy on routine ward rounds",
+   "option_d": "The nurse is protected from legal responsibility for errors",
    "correct_option": "A",
    "option_explanations": {
     "A": "Registration or licensure shows that a nurse has met required standards, and it places the nurse under the regulator's oversight for safe, ethical practice.",
@@ -197,7 +197,7 @@
    "stem": "A colleague argues that nursing is just a job. Which statement best supports the view that nursing is a profession?",
    "option_a": "Hospitals employ large numbers of nurses in every district each year",
    "option_b": "Nursing needs physical stamina and very long working hours on wards",
-   "option_c": "Practice rests on theory-based knowledge, is regulated by a council and follows an ethical code",
+   "option_c": "Practice rests on theory, is regulated, and follows an ethical code",
    "option_d": "Patients and families value nursing care highly in most communities",
    "correct_option": "C",
    "option_explanations": {
@@ -226,9 +226,9 @@
     "O02"
    ],
    "stem": "Which activity best reflects the nurse's role as a care provider?",
-   "option_a": "Preparing the monthly duty roster for the ward",
-   "option_b": "Bathing a dependent patient and monitoring his vital signs",
-   "option_c": "Collecting data for a study on ward infections",
+   "option_a": "Preparing the monthly duty roster for the whole ward",
+   "option_b": "Bathing a dependent patient and checking vital signs",
+   "option_c": "Collecting data for a study on infections in the ward",
    "option_d": "Orienting newly joined nurses to ward routines",
    "correct_option": "B",
    "option_explanations": {
@@ -259,7 +259,7 @@
    "option_a": "Encourage him to sign because the doctor knows best",
    "option_b": "Explain the surgical risks in detail herself and take the consent",
    "option_c": "Record his fear in the notes and proceed as scheduled",
-   "option_d": "Tell the doctor that he needs an explanation and make sure he gets it before consent",
+   "option_d": "Tell the doctor he needs an explanation before consent is taken",
    "correct_option": "D",
    "option_explanations": {
     "A": "Persuading him to sign denies his right to informed consent.",
@@ -287,10 +287,10 @@
     "O02"
    ],
    "stem": "Which description best fits the nurse in the role of manager or coordinator?",
-   "option_a": "Planning, organising and coordinating care and resources for a group of patients",
-   "option_b": "Diagnosing medical conditions to guide treatment",
-   "option_c": "Performing laboratory analysis of patient specimens",
-   "option_d": "Prescribing therapy for assigned patients",
+   "option_a": "Planning and coordinating care and resources for patients",
+   "option_b": "Diagnosing medical conditions to guide treatment plans",
+   "option_c": "Performing laboratory analysis of patient blood specimens",
+   "option_d": "Prescribing therapy for the patients assigned to her",
    "correct_option": "A",
    "option_explanations": {
     "A": "Managers and coordinators organise care, staff and supplies so that patients receive safe and timely care.",
@@ -319,7 +319,7 @@
    "stem": "A staff nurse responsible for six patients asks a trained healthcare assistant to record the temperature of stable patients and then checks the readings. Which principle does this illustrate?",
    "option_a": "Handing both the task and the accountability to the assistant",
    "option_b": "Referring the patients to another health discipline",
-   "option_c": "Delegating a task while keeping accountability for the outcome",
+   "option_c": "Delegating a task while keeping accountability for it",
    "option_d": "Acting as the assistant's patient advocate",
    "correct_option": "C",
    "option_explanations": {
@@ -348,9 +348,9 @@
    ],
    "stem": "Which nurse action best reflects the role of researcher in everyday practice?",
    "option_a": "Repeating a procedure the same way as done for years",
-   "option_b": "Reviewing published studies and using the findings to change a ward practice",
+   "option_b": "Using published studies to change a ward practice",
    "option_c": "Asking senior colleagues which method they like best",
-   "option_d": "Recording every procedure in the patient file",
+   "option_d": "Recording every procedure in the patient's file",
    "correct_option": "B",
    "option_explanations": {
     "A": "Continuing unchanged habits ignores evidence and is not research use.",
@@ -377,9 +377,9 @@
     "O02"
    ],
    "stem": "Which pairing of nurse action and role is correct?",
-   "option_a": "Preparing the duty roster: care provider",
-   "option_b": "Giving a bed bath: manager",
-   "option_c": "Explaining a diet plan: researcher",
+   "option_a": "Preparing the weekly duty roster of the ward: care provider",
+   "option_b": "Giving a bed bath to a dependent patient: manager",
+   "option_c": "Explaining a diet plan to a patient's family: researcher",
    "option_d": "Reporting a patient's unmet needs to the team: advocate",
    "correct_option": "D",
    "option_explanations": {
@@ -407,10 +407,10 @@
     "O02"
    ],
    "stem": "In nursing, leadership mainly involves which of the following?",
-   "option_a": "Influencing others to work toward shared patient-care goals",
-   "option_b": "Holding the highest post in the hospital",
-   "option_c": "Giving orders that staff must not question",
-   "option_d": "Performing the most technical procedures",
+   "option_a": "Influencing others toward shared patient-care goals",
+   "option_b": "Holding the highest senior post in the hospital",
+   "option_c": "Giving orders that staff must follow without question",
+   "option_d": "Performing the most technical procedures on the ward",
    "correct_option": "A",
    "option_explanations": {
     "A": "Leadership is the ability to influence and guide others toward common goals, and any nurse can show it.",
@@ -437,10 +437,10 @@
     "O02"
    ],
    "stem": "A nurse notices that a patient with a foot ulcer is eating poorly. She shares her observations with the doctor and dietitian and the three agree on a joint plan. Which role does this best show?",
-   "option_a": "Researcher testing a new feeding method",
-   "option_b": "Collaborator working with other members of the health team",
-   "option_c": "Case finder screening the community",
-   "option_d": "Manager allocating ward staff",
+   "option_a": "Researcher testing a new feeding method on patients",
+   "option_b": "Collaborator working with doctors and dietitians",
+   "option_c": "Case finder screening people in the community",
+   "option_d": "Manager allocating ward staff and supplies",
    "correct_option": "B",
    "option_explanations": {
     "A": "No study or testing of a method is taking place, so this is not the researcher role.",
@@ -469,7 +469,7 @@
    "stem": "Which action best reflects the nurse's role in promoting health?",
    "option_a": "Waiting for symptoms to appear and then giving care",
    "option_b": "Referring all well people to hospital for check-ups",
-   "option_c": "Helping a community identify risks and adopt healthy practices before illness occurs",
+   "option_c": "Helping a community spot risks and adopt healthy habits",
    "option_d": "Providing care to patients already admitted to the ward",
    "correct_option": "C",
    "option_explanations": {
@@ -497,8 +497,8 @@
     "O02"
    ],
    "stem": "Which career role describes a nurse with advanced expertise in a clinical specialty who gives direct care and advises colleagues?",
-   "option_a": "Nurse educator",
-   "option_b": "Nurse manager",
+   "option_a": "Nurse educator at a college",
+   "option_b": "Nurse manager of a hospital unit",
    "option_c": "Nurse researcher",
    "option_d": "Clinical nurse specialist",
    "correct_option": "D",
@@ -557,9 +557,9 @@
     "O02"
    ],
    "stem": "A staff nurse enjoys planning staffing, budgets and quality standards for her ward and wants a career built on this. Which role fits best?",
-   "option_a": "Nurse researcher",
-   "option_b": "Nurse manager or administrator",
-   "option_c": "Nurse educator",
+   "option_a": "Nurse researcher in a hospital",
+   "option_b": "Nurse manager of a unit",
+   "option_c": "Nurse educator in a college",
    "option_d": "Community health nurse",
    "correct_option": "B",
    "option_explanations": {
@@ -617,9 +617,9 @@
     "O02"
    ],
    "stem": "Why is communication considered central to every role of the professional nurse?",
-   "option_a": "It is used to gather and share information with patients and the team",
-   "option_b": "It allows nurses to avoid direct patient contact",
-   "option_c": "It replaces the need for written records",
+   "option_a": "It gathers and shares information with the team",
+   "option_b": "It allows nurses to avoid direct contact with patients",
+   "option_c": "It replaces the need for written records in the chart",
    "option_d": "It is needed only when patients are anxious",
    "correct_option": "A",
    "option_explanations": {
@@ -648,7 +648,7 @@
    ],
    "stem": "At shift change, a nurse hands over a patient whose pain has increased overnight. What should her handover include as part of the communicator role?",
    "option_a": "Only the patient's name, bed number and the diagnosis on the chart",
-   "option_b": "Accurate, concise information including the pain change and pending concerns",
+   "option_b": "Accurate, concise information about the pain change and concerns",
    "option_c": "Her personal opinion of the patient's character and family",
    "option_d": "A list of routine tasks that the day nurse may safely skip",
    "correct_option": "B",
@@ -680,7 +680,7 @@
    "stem": "Why does the nurse record observations and care in the patient's chart as part of the communicator role?",
    "option_a": "It removes the need to report urgent changes to the senior nurse verbally",
    "option_b": "It is required only when something goes wrong with the patient's care",
-   "option_c": "It shares accurate information with the whole team and supports continuity of care",
+   "option_c": "It shares accurate information with the team for continuity of care",
    "option_d": "It replaces asking the patient directly how he is feeling today",
    "correct_option": "C",
    "option_explanations": {
@@ -711,7 +711,7 @@
    "option_a": "Explain the likely diagnosis to calm him",
    "option_b": "Avoid talking to him until the doctor arrives",
    "option_c": "Tell him hospital routines are not open to questions",
-   "option_d": "Acknowledge his concern, find the facts and refer clinical questions to the doctor",
+   "option_d": "Acknowledge his concern and find the facts",
    "correct_option": "D",
    "option_explanations": {
     "A": "Giving a diagnosis goes beyond the nurse's role and may be inaccurate.",
@@ -739,7 +739,7 @@
    ],
    "stem": "A patient tells the nurse that he has stopped taking his tablets because of unpleasant side effects. What is the nurse's best action?",
    "option_a": "Advise him to keep taking them since doctors know best",
-   "option_b": "Report his statement accurately to the prescriber and document it",
+   "option_b": "Report his statement to the prescriber and record it",
    "option_c": "Suggest he changes the timing by himself",
    "option_d": "Say nothing because it is not a nursing matter",
    "correct_option": "B",
@@ -768,7 +768,7 @@
     "O02"
    ],
    "stem": "What is the main purpose of the nurse's role as a teacher?",
-   "option_a": "To help patients and families gain knowledge and skills for health",
+   "option_a": "To help patients and families learn skills for health",
    "option_b": "To prepare nursing students for their final examinations",
    "option_c": "To replace the instructions that the physician has given",
    "option_d": "To frighten patients into strictly following advice",
@@ -798,10 +798,10 @@
     "O02"
    ],
    "stem": "Before discharge, a nurse shows a patient's daughter how to change a wound dressing and then watches her do it. Which part of the teacher role does this show?",
-   "option_a": "Delegating dressing duties to a relative",
-   "option_b": "Advocating against the patient's discharge",
-   "option_c": "Collecting data for a nursing study",
-   "option_d": "Demonstrating a skill and checking the learner's performance",
+   "option_a": "Delegating dressing duties to a relative of the patient",
+   "option_b": "Advocating against the patient's discharge from hospital",
+   "option_c": "Collecting data for a nursing study on wounds",
+   "option_d": "Showing a skill and watching the learner do it",
    "correct_option": "D",
    "option_explanations": {
     "A": "The nurse is preparing the daughter, not delegating her own duty to her.",
@@ -830,7 +830,7 @@
    "stem": "When does the nurse act as a teacher?",
    "option_a": "During formal classes organised by the hospital",
    "option_b": "After a doctor writes an order for teaching",
-   "option_c": "During routine care, such as explaining a procedure while performing it",
+   "option_c": "During routine care, like explaining a procedure",
    "option_d": "When the patient is able to read written material",
    "correct_option": "C",
    "option_explanations": {
@@ -858,10 +858,10 @@
     "O02"
    ],
    "stem": "A nurse hands a leaflet to a patient who cannot read and walks away. Which teacher-role responsibility has she neglected?",
-   "option_a": "Recording the leaflet's printing date",
-   "option_b": "Making sure the information is understood by the learner",
+   "option_a": "Recording the printing date of the leaflet used",
+   "option_b": "Checking that the patient understood the leaflet",
    "option_c": "Obtaining a doctor's approval for each leaflet",
-   "option_d": "Choosing the cheapest leaflet available",
+   "option_d": "Choosing the cheapest leaflet available at the store",
    "correct_option": "B",
    "option_explanations": {
     "A": "The printing date has no bearing on whether the patient learned.",
@@ -888,7 +888,7 @@
     "O02"
    ],
    "stem": "Which nurse statement best shows a teaching approach rather than simply giving instructions?",
-   "option_a": "Please show me how you will check your sugar and I will help with any step",
+   "option_a": "Please show me how you will check your sugar and I will help",
    "option_b": "You must follow the diet chart exactly or you will return to hospital",
    "option_c": "Here is your medicine list, so please read it at home",
    "option_d": "Do not worry, the doctor will tell your family everything",
@@ -920,8 +920,8 @@
    "stem": "Which statement best describes the nurse's role as a counselor?",
    "option_a": "Telling patients what to do to solve their problems",
    "option_b": "Diagnosing emotional disorders and prescribing therapy",
-   "option_c": "Helping patients identify problems, cope with stress and reach their own decisions",
-   "option_d": "Making decisions for patients to spare them worry",
+   "option_c": "Helping patients face problems and cope with stress",
+   "option_d": "Making decisions for patients to spare them all worry",
    "correct_option": "C",
    "option_explanations": {
     "A": "Giving solutions removes the patient's own role in decision-making.",
@@ -952,7 +952,7 @@
    "option_a": "Assure her that everything will be fine and change the subject",
    "option_b": "Advise her to cope the way her sister did",
    "option_c": "Tell her other patients have it worse so she should be grateful",
-   "option_d": "Sit with her, invite her to share her worries and help her explore ways to cope",
+   "option_d": "Sit with her and invite her to share her worries",
    "correct_option": "D",
    "option_explanations": {
     "A": "False reassurance and changing the subject block expression of feelings.",
@@ -979,7 +979,7 @@
     "O02"
    ],
    "stem": "A man with a severely infected leg asks the nurse to decide for him whether he should accept amputation. What is the nurse's best response as counselor?",
-   "option_a": "Help him weigh options, support his decision and ensure the doctor explains details",
+   "option_a": "Help him weigh his options and support his own decision",
    "option_b": "Recommend the option that she herself would choose in his place",
    "option_c": "Tell him to decide quickly so that he can stop worrying soon",
    "option_d": "Tell him the decision belongs to the family elders to make",
@@ -1011,9 +1011,9 @@
    ],
    "stem": "During a counseling talk, a patient mentions thoughts of harming himself. What is the nurse's most appropriate action?",
    "option_a": "Promise to keep it secret and continue counseling alone",
-   "option_b": "Report it promptly to the doctor or senior nurse so he is assessed by a specialist",
-   "option_c": "Wait until the next scheduled session",
-   "option_d": "Tell him to avoid such thoughts",
+   "option_b": "Report it promptly to the doctor or senior nurse",
+   "option_c": "Wait until the next scheduled counseling session",
+   "option_d": "Tell him to avoid such thoughts and stay positive",
    "correct_option": "B",
    "option_explanations": {
     "A": "A secrecy promise puts the patient at risk and exceeds the nurse's scope.",

@@ -43,7 +43,7 @@
    ],
    "stem": "Which belief about the cause of illness was most typical in early primitive societies?",
    "option_a": "A result of germs spreading between crowded households",
-   "option_b": "A punishment or possession by spirits, treated by a priest or medicine man",
+   "option_b": "A punishment by spirits, treated by a priest or healer",
    "option_c": "A failure of the ruler to provide clean public water",
    "option_d": "A disorder that a trained nurse should diagnose and treat alone",
    "correct_option": "B",
@@ -100,8 +100,8 @@
     "O01"
    ],
    "stem": "Which facility, built beside army camps in ancient Rome, cared for sick and wounded soldiers?",
-   "option_a": "Valetudinarium, a military hospital attached to a camp",
-   "option_b": "Asclepieion, a temple of healing in Greece",
+   "option_a": "Valetudinarium, a hospital beside a Roman army camp",
+   "option_b": "Asclepieion, a healing temple in ancient Greece",
    "option_c": "Bimaristan, a hospital of the early Islamic world",
    "option_d": "Xenodochium, a hostel for pilgrims and travellers",
    "correct_option": "A",
@@ -131,7 +131,7 @@
    "stem": "The names Charaka and Sushruta are associated with which tradition of the ancient Indian subcontinent?",
    "option_a": "Unani medicine of Greek and Arab origin",
    "option_b": "Hippocratic medicine of ancient Greece",
-   "option_c": "Ayurveda, the traditional medical system of India",
+   "option_c": "Ayurveda, the traditional medicine of India",
    "option_d": "Temple medicine of ancient Egypt under Imhotep",
    "correct_option": "C",
    "option_explanations": {
@@ -159,7 +159,7 @@
    ],
    "stem": "Rufaida Al-Aslamia is remembered in the history of nursing in early Islam mainly because she",
    "option_a": "wrote the first Arabic textbook on drug preparation",
-   "option_b": "arranged a care tent for the wounded in Madinah and trained others to help",
+   "option_b": "set up a care tent for the wounded and trained helpers",
    "option_c": "founded the Red Crescent society in the twentieth century",
    "option_d": "served as a physician in a Byzantine royal court",
    "correct_option": "B",
@@ -189,7 +189,7 @@
     "O01"
    ],
    "stem": "A lecturer asks the class which action best reflects the example attributed to Rufaida Al-Aslamia. Which answer is most appropriate?",
-   "option_a": "Preparing an organised, stocked care area near the scene and teaching others to give care",
+   "option_a": "Setting up a stocked care area and teaching helpers",
    "option_b": "Treating only the members of her own tribe",
    "option_c": "Waiting until a senior physician arrives before any care starts",
    "option_d": "Keeping supplies at home and visiting the wounded only when called",
@@ -223,7 +223,7 @@
    "option_a": "Give care only after the family arranges payment for her time",
    "option_b": "Ask a nurse of the patient's own sect to take over all care",
    "option_c": "Complete the tasks but avoid emotional involvement",
-   "option_d": "Give attentive, compassionate care to the patient as she would to anyone",
+   "option_d": "Give kind, attentive care to the patient as to anyone",
    "correct_option": "D",
    "option_explanations": {
     "A": "Making care conditional on payment contradicts the ethic of service to the sick.",
@@ -251,7 +251,7 @@
    "stem": "Large hospitals called bimaristans developed in the early Islamic world. Which feature best describes them?",
    "option_a": "Care limited to soldiers of the ruling army",
    "option_b": "Management only by monastic orders in monasteries",
-   "option_c": "Care for the sick of all classes, with trained staff and separate wards",
+   "option_c": "Care for all classes, with trained staff and wards",
    "option_d": "Services limited to surgical operations for the wealthy",
    "correct_option": "C",
    "option_explanations": {
@@ -311,7 +311,7 @@
    "stem": "A ward at a busy district hospital is crowded, stuffy and dirty, and many patients develop infections. Which action best applies Nightingale's principles?",
    "option_a": "Keep all windows shut so patients stay warm and quiet",
    "option_b": "Add more beds so every patient is closer to a nurse",
-   "option_c": "Improve fresh air, cleanliness and light, and record the effect on patients",
+   "option_c": "Improve fresh air, cleanliness and light in the ward",
    "option_d": "Limit visiting hours but leave the ward conditions unchanged",
    "correct_option": "C",
    "option_explanations": {
@@ -338,7 +338,7 @@
     "O01"
    ],
    "stem": "Which contribution is credited to Florence Nightingale during the Crimean War?",
-   "option_a": "Cutting deaths by improving sanitation and using statistics",
+   "option_a": "Lowering deaths through sanitation and statistics",
    "option_b": "Founding the international Red Cross movement",
    "option_c": "Introducing the first general anaesthetic for surgery",
    "option_d": "Proving that micro-organisms cause infection",
@@ -370,7 +370,7 @@
    "option_a": "trained only army surgeons for field duty",
    "option_b": "was run by a religious order and trained nuns only",
    "option_c": "taught nursing entirely through lectures with no ward practice",
-   "option_d": "set a model of organised nurse training with supervised ward experience",
+   "option_d": "became a model for organised nurse training",
    "correct_option": "D",
    "option_explanations": {
     "A": "It trained nurses, not surgeons.",
@@ -397,7 +397,7 @@
    ],
    "stem": "A student writes four statements about Florence Nightingale. Which statement is accurate?",
    "option_a": "She founded the Red Cross after the battle of Solferino",
-   "option_b": "She argued that nurses need training and that the environment affects recovery",
+   "option_b": "She said nurses need training and clean surroundings",
    "option_c": "She created the five-step nursing process used today",
    "option_d": "She was the first nurse to hold a university degree",
    "correct_option": "B",
@@ -427,7 +427,7 @@
    "stem": "In parts of Europe, religious houses that had provided nursing were closed after the Reformation. What was the main effect on nursing care for many years?",
    "option_a": "Nursing became a university-based profession",
    "option_b": "Trained salaried nurses replaced religious sisters",
-   "option_c": "Care fell to untrained, poorly regarded women and standards declined",
+   "option_c": "Untrained women gave care and standards declined",
    "option_d": "All hospitals disappeared and care ended",
    "correct_option": "C",
    "option_explanations": {
@@ -454,8 +454,8 @@
     "O01"
    ],
    "stem": "Where did Florence Nightingale receive part of her formal nursing instruction before going to the Crimean War?",
-   "option_a": "The deaconess institute at Kaiserswerth in Germany",
-   "option_b": "The barrack hospital at Scutari",
+   "option_a": "The Kaiserswerth institute in Germany",
+   "option_b": "The barrack hospital at Scutari, Turkey",
    "option_c": "The training school at St Thomas' Hospital",
    "option_d": "The Johns Hopkins hospital school",
    "correct_option": "A",
@@ -486,7 +486,7 @@
    "option_a": "Nightingale's sanitary reforms at Scutari",
    "option_b": "The first meeting of the World Health Assembly",
    "option_c": "The founding of the first university school of nursing",
-   "option_d": "Henri Dunant's call for neutral care of wounded soldiers after Solferino",
+   "option_d": "Henri Dunant's call for neutral care after Solferino",
    "correct_option": "D",
    "option_explanations": {
     "A": "Nightingale's reforms improved hospitals but did not found the Red Cross.",
@@ -570,7 +570,7 @@
     "O01"
    ],
    "stem": "Which statement about care of the sick in the Mughal period of India is most consistent with the general history of the period?",
-   "option_a": "Hakims and traditional healers gave much care, and nursing was largely informal",
+   "option_a": "Hakims gave much care and nursing was mostly informal",
    "option_b": "University degree courses prepared nurses for hospitals",
    "option_c": "A national council registered all nurses",
    "option_d": "Nurses worked in Nightingale-style ward systems",
@@ -662,7 +662,7 @@
    "option_a": "Carrying out tasks delegated by the physician",
    "option_b": "Care limited to sick people in hospitals",
    "option_c": "Technical procedures only, without health promotion",
-   "option_d": "Autonomous and collaborative care for people of all ages in all settings",
+   "option_d": "Autonomous, collaborative care in all settings",
    "correct_option": "D",
    "option_explanations": {
     "A": "Nursing includes independent functions, so it is not only delegated tasks.",
@@ -690,7 +690,7 @@
     "O01"
    ],
    "stem": "A definition from the 1860s stresses fresh air and cleanliness, while a modern definition stresses health promotion in all settings. What does this difference mainly show?",
-   "option_a": "The scope of nursing has widened from caring for the sick to promoting health in communities",
+   "option_a": "Nursing now covers health promotion, not only sickness",
    "option_b": "Nursing has become less important to health care",
    "option_c": "Nurses no longer need knowledge of the patient's environment",
    "option_d": "Definitions are written only to satisfy legal requirements",
@@ -777,9 +777,9 @@
     "O01"
    ],
    "stem": "What best distinguishes a hospital-based diploma programme from a degree programme?",
-   "option_a": "It is awarded after a research thesis at a university",
+   "option_a": "It is awarded after a research thesis at a university school",
    "option_b": "It is offered only at the postgraduate level",
-   "option_c": "It is based in a hospital school and awards a diploma, not a degree",
+   "option_c": "It is hospital-based and awards a diploma, not a degree",
    "option_d": "It has no clinical practice component",
    "correct_option": "C",
    "option_explanations": {
@@ -898,7 +898,7 @@
    "stem": "A first-semester student asks why her college offers a four-year BSN while her aunt trained in a hospital school. Which explanation is best?",
    "option_a": "Hospital schools were always awarding degree qualifications",
    "option_b": "Degrees were introduced mainly to remove clinical practice",
-   "option_c": "Hospital training has given way to university degrees as roles expanded",
+   "option_c": "Nursing training has moved from hospitals to universities",
    "option_d": "Registration has been stopped for all diploma nurses",
    "correct_option": "C",
    "option_explanations": {

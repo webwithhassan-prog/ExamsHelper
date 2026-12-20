@@ -20,9 +20,10 @@ The first course through the pipeline was Fundamental of Nursing I (LOCAL-UHS-00
   - It also maps to a live app lesson only if that lesson genuinely covers the item.
   - The validator enforces both.
 - **Full explanations.** Every option has its own explanation, and there is exactly one key among 4 options.
-- **Nothing goes live without an educator.**
-  - Imported items are always `review_required`.
-  - Only a qualified nursing educator can approve publication.
+- **Only source-checked content goes live, and it carries a label.** (Owner decision, 20 December 2026.)
+  - Every published lesson and MCQ must be checked against a source that was actually opened, with a locator.
+  - Students see: "Checked against sources, not yet reviewed by a nursing educator".
+  - Medicine doses and emergency care stay hidden until a qualified nurse checks them.
   - Never record or imply educator approval, official UHS weightings, or any UHS affiliation that does not exist.
 - **Never write to the real database.** `backend/prepvault.db` is only ever opened read-only, for the inventory. Staging always goes into a new, throwaway SQLite file.
 
@@ -32,7 +33,7 @@ The first course through the pipeline was Fundamental of Nursing I (LOCAL-UHS-00
 |---|---|---|
 | Advisor | Opus session | Checks the outline, writes the course config and brief, reviews every item, records decisions, assembles, validates, stages and reports |
 | Worker | One Sonnet subagent per unit | Drafts 34 items for one unit to the brief and passes the self-check |
-| Educator | Qualified nursing educator (human) | Approves, edits or rejects items before anything is published |
+| Educator | Qualified nursing educator (human) | Reviews published items, and must clear dose and emergency items before they are shown |
 
 ## Tools
 
@@ -80,16 +81,16 @@ All tools are in `backend/scripts/bsn_mcq_bank/`. Run them from `backend/`.
    - open `verify_fact` flags
    - live-lesson gaps
    - uncovered printed topics
-10. **Queue for the educator.** The course folder, report and pack are the hand-off. Nothing is published at this stage.
+10. **Queue for the educator.** The course folder, report and pack are the hand-off. Publishing is a separate step: a release file in `backend/app/content_releases/`, gated by `app/seeds/source_checked_releases.py`.
 
 ### What publishing will need later
 
 Neither of these exists yet:
 - **A live lesson for every unit.** Items with `missing_live_lesson` cannot be published until a reviewed lesson exists for their unit. In FON I, 7 of 11 units have no live lesson.
-- **An append importer.** `import_draft_pack` only imports into an empty subject. Publishing into existing BSN subjects needs an append mode that:
+- **An append importer (built: `app/seeds/source_checked_releases.py`).** `import_draft_pack` only imports into an empty subject. The release importer:
   - adds MCQs to existing units, matched by `live_unit_id`
   - dedupes against existing stems
-  - keeps `review_required` until the educator signs off
+  - publishes only source-checked items with the label, and hides dose, emergency, flagged or unchecked items
 
 ## Validator rules (`bank_profile: "bsn-mcq-bank-v1"`)
 
@@ -113,7 +114,7 @@ Tests are in `backend/test_bsn_mcq_bank.py`, and `test_e2e.py` runs them.
 ```markdown
 # Worker brief: <course name> (<course code>), Unit <N>
 
-You are drafting original MCQs for the PrepVault PK BSN MCQ bank. A qualified nursing educator will review every item before any student sees it.
+You are drafting original MCQs for the PrepVault PK BSN MCQ bank. Every item will be checked against an opened source before any student sees it, and a nursing educator may review it later.
 
 ## Scope
 - Course: <name> (<code>), semester <s>, UHS COMPASS 2025, PDF p.<page>

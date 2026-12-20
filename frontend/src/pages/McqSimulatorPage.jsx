@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { mcqAPI, catalogAPI, aiAPI } from '../api/client';
+import ReviewLabel from '../components/ReviewLabel';
 import { useAuth } from '../context/AuthContext';
 import AntiCopyGuard from '../components/AntiCopyGuard';
 import {
@@ -929,6 +930,7 @@ export const McqSimulatorPage = () => {
                         <p className="text-slate-800 dark:text-slate-200 leading-relaxed font-sans whitespace-pre-line">
                           {currentQ.explanation}
                         </p>
+                        <ReviewLabel label={currentQ.review_label} />
 
                         {/* If user answered wrong: 1-Click Roman Urdu distractor explanation */}
                         {tutorUserAnswers[currentQ.id] !== currentQ.correct_option && (
@@ -1133,6 +1135,7 @@ export const McqSimulatorPage = () => {
                     {isAnswered && (
                       <div className="p-3 rounded-xl bg-indigo-50/70 dark:bg-slate-800/80 border border-indigo-100 dark:border-slate-700 text-xs text-slate-800 dark:text-slate-200 leading-relaxed whitespace-pre-line">
                         <strong>Rule: </strong>{q.explanation}
+                        <ReviewLabel label={q.review_label} />
                       </div>
                     )}
                   </div>
@@ -1599,6 +1602,7 @@ export const McqSimulatorPage = () => {
 
                   <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700 text-xs text-slate-700 dark:text-slate-300 leading-relaxed">
                     <strong>Solution: </strong>{m.explanation}
+                    <ReviewLabel label={m.review_label} />
                   </div>
                 </div>
               ))
