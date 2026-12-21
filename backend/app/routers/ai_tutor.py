@@ -5,7 +5,7 @@ from app.database import get_db
 from app.security import get_current_student
 from app.models import User, StudyUnit, Subject
 from app.services.ai_engine import ai_engine
-from app.services.entitlements import require_unit_access
+from app.services.entitlements import require_unit_access, has_active_pass
 from app.schemas import (
     AIExplainRequest,
     AIExplainResponse,
@@ -23,8 +23,10 @@ router = APIRouter(prefix="/ai", tags=["AI Study & Viva Engine"])
 
 
 @router.get('/status')
-def tutor_status(user: User = Depends(get_current_student)):
-    return {'generation_configured': ai_engine.configured(),
+def tutor_status(user: User = Depends(get_current_student), db: Session = Depends(get_db)):
+    allowed = has_active_pass(db, user)
+    return {'generation_configured': ai_engine.configured() and allowed,
+            'pass_required': ai_engine.configured() and not allowed,
             'reference_mode_available': True,
             'note': 'Generated help uses the selected lesson and recent conversation. Without a configured provider, the tutor returns labeled lesson references and practice prompts.'}
 
@@ -65,7 +67,8 @@ def explain_concept(
         notes_text=notes_text,
         cheat_sheet=cheat_sheet,
         subject_name=subject_name, mode=payload.mode, practice_text=practice_text,
-        history=[turn.model_dump() for turn in payload.history]
+        history=[turn.model_dump() for turn in payload.history],
+        allow_generation=has_active_pass(db, user)
     )
     result['sources'] = sources
 

@@ -39,7 +39,7 @@ def get_payment_methods():
                 "original": 1999,
                 "label": "BS Semester Pass (BSN or BS CS)",
                 "duration": "180 Days Access",
-                "features": ["Published material for one selected semester", "Source-linked curriculum versions", "Revision and supervised-practice preparation"]
+                "features": ["Every published unit in one selected semester", "Printable practice papers with an answer key", "Create class rooms for your classmates"]
             },
             "ENTRY_TEST": {
                 "id": "ENTRY_TEST",
@@ -55,7 +55,7 @@ def get_payment_methods():
                 "original": 6000,
                 "label": "All-Access Pro Pass",
                 "duration": "365 Days Full Access",
-                "features": ["Published material across supported programs", "Available entry-test and board revision", "Coverage shown separately for every course"]
+                "features": ["Every published unit in all programmes", "Printable practice papers with an answer key", "Create class rooms for your classmates"]
             }
         },
         "merchants": [

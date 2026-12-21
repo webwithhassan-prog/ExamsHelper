@@ -247,13 +247,13 @@ export default function AiLabPage() {
               </div>
               <div>
                 <div className="flex items-center gap-2">
-                  <h4 className="text-sm font-bold tracking-tight">Live Voice-to-Voice Oral Viva Room</h4>
+                  <h4 className="text-sm font-bold tracking-tight">Speak your viva answers aloud</h4>
                   <span className="px-2 py-0.5 rounded-full text-[9px] font-mono font-bold bg-amber-400 text-slate-950 uppercase">
                     Mic &amp; Audio
                   </span>
                 </div>
                 <p className="text-xs text-emerald-100">
-                  Speak your viva defense aloud using your microphone. The AI external examiner speaks back and cross-examines you live.
+                  Speak your viva defense aloud using your microphone. The app reads out practice questions. It does not give marks.
                 </p>
               </div>
             </div>
@@ -317,14 +317,10 @@ export default function AiLabPage() {
                   </div>
                   <div>
                     <h3 className="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">
-                      {vivaSubject === 'ANAT-101'
-                        ? 'Prof. Dr. Tariq Mahmood'
-                        : 'Prof. Dr. Aftab Hussain'}
+                      Viva self-practice
                     </h3>
                     <p className="text-[11px] text-slate-500">
-                      {vivaSubject === 'ANAT-101'
-                        ? 'External Examiner • King Edward / UHS Examination Board'
-                        : 'External Examiner • NUST / FAST-NU CS Department'}
+                      Practice questions only. No real examiner, no marks.
                     </p>
                   </div>
                 </div>

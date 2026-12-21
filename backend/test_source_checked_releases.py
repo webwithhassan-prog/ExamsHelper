@@ -55,6 +55,16 @@ class SourceCheckedReleaseTests(unittest.TestCase):
         self.assertEqual(REVIEW_LABELS['source_checked'], label)
         self.assertEqual({self.db.query(MCQQuestion).one().review_label, self.db.query(StudyUnit).one().review_label}, {label})
 
+    def test_only_the_first_three_units_are_free(self):
+        data = release([item(1)])
+        first = data['units'][0]
+        data['units'] = [dict(copy.deepcopy(first), sequence=n, title=f'Unit {n}', mcqs=[item(n)]) for n in range(1, 6)]
+        apply_release(self.db, data)
+        self.db.query(StudyUnit).update({'is_free_preview': False})
+        apply_release(self.db, data)
+        rows = self.db.query(StudyUnit).filter(StudyUnit.release_key.isnot(None)).order_by(StudyUnit.unit_number)
+        self.assertEqual([u.is_free_preview for u in rows], [True, True, True, False, False])
+
     def test_unsafe_or_unchecked_items_stay_hidden(self):
         unopened, unchecked, dose, emergency, flagged, held = (item(n) for n in range(2, 8))
         unopened['checks'] = [{'source_id': 'S2', 'locator': 'p. 1'}]

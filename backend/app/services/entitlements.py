@@ -10,6 +10,11 @@ ALIASES = {"ALL": "PRO_ALL_ACCESS", "PRO": "PRO_ALL_ACCESS", "ENTRY": "ENTRY_TES
            "BSN": "BS_SEMESTER", "BSCS": "BS_SEMESTER"}
 
 
+# The free offer: the first units of every finished course. Later units need a pass.
+FREE_UNITS_PER_COURSE = 3
+PASS_REQUIRED = "This feature needs an active pass. Units 1–3 of each finished course stay free."
+
+
 def canonical_plan(plan):
     value = plan.strip().upper()
     return ALIASES.get(value, value)
@@ -39,6 +44,15 @@ def active_enrollments(db, user_id):
     return [row for row in rows if canonical_plan(row.track) in PLANS and
             (canonical_plan(row.track) != "BS_SEMESTER" or
              (row.scope_track_id in (6, 7) and row.scope_level in range(1, 9)))]
+
+
+def has_active_pass(db, user):
+    return bool(user) and (user.role == "admin" or bool(active_enrollments(db, user.id)))
+
+
+def require_pass(db, user):
+    if not has_active_pass(db, user):
+        raise HTTPException(403, PASS_REQUIRED)
 
 
 def subject_scope_condition(db, user):

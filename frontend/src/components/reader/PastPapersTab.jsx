@@ -31,7 +31,7 @@ const PastPapersTab = ({ unit, fontSizeClass }) => {
             window.dispatchEvent(
               new CustomEvent('prepvault-open-ai-tutor', {
                 detail: {
-                  query: `Assalam-o-Alaikum! Please act as an official university external examiner and grade my written answer for Unit ${unit?.unit_number}: ${unit?.title} out of 5 marks based on standard UHS/FAST rubrics.`
+                  query: `Assalam-o-Alaikum! Please help me check my written answer for Unit ${unit?.unit_number}: ${unit?.title}.`
                 }
               })
             );
@@ -39,7 +39,7 @@ const PastPapersTab = ({ unit, fontSizeClass }) => {
           className="px-3 py-1 rounded-xl bg-brand-50 dark:bg-brand-950/60 border border-brand-200 dark:border-brand-800 text-brand-700 dark:text-brand-300 font-bold transition shrink-0 flex items-center gap-1.5 hover:bg-brand-100 active:scale-95"
         >
           <Sparkles className="w-3 h-3 text-brand-500" />
-          <span>Grade My Answer with AI</span>
+          <span>Check my answer with the tutor</span>
         </button>
       </div>
 

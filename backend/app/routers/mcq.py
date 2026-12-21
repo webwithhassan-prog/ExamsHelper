@@ -7,7 +7,7 @@ from fastapi import APIRouter, Depends, Query, HTTPException, status
 from sqlalchemy import or_, func, case
 from sqlalchemy.orm import Session
 from app.database import get_db
-from app.services.entitlements import accessible_mcqs
+from app.services.entitlements import accessible_mcqs, require_pass
 from app.services.verified_progress import award_correct_answer
 from app.models import ExamAttempt
 from app.schemas import ExamAttemptRequest
@@ -207,6 +207,23 @@ def get_exam_questions(
         db=db
     )
     return query.offset(offset).limit(limit).all()
+
+@router.get("/practice-paper", response_model=List[MCQQuestionResponse])
+def get_practice_paper(
+    subject_id: int = Query(...),
+    unit_ids: List[int] = Query(default=[]),
+    count: int = Query(25, ge=5, le=50),
+    user: User = Depends(get_current_student),
+    db: Session = Depends(get_db)
+):
+    """A random printable paper with its answer key, from lessons this pass opens."""
+    require_pass(db, user)
+    query = accessible_mcqs(db.query(MCQQuestion), db, user).filter(MCQQuestion.subject_id == subject_id)
+    if unit_ids:
+        query = query.filter(MCQQuestion.unit_id.in_(unit_ids))
+    questions = query.all()
+    return random.sample(questions, min(count, len(questions)))
+
 
 def _new_attempt(db, user, questions, negative=False, room=None):
     if room:
@@ -434,6 +451,7 @@ def create_class_challenge_room(
     user: User = Depends(get_current_student),
     db: Session = Depends(get_db)
 ):
+    require_pass(db, user)
     subject = db.query(Subject).filter(Subject.id == payload.subject_id).first()
     if not subject:
         raise HTTPException(status_code=404, detail="Subject not found")

@@ -27,6 +27,10 @@
    Roman Urdu summary, Sticky Notes. Hides all app chrome.
    ========================================================= */
 @media print {
+  body:has(> .print-sheet) > #root {
+    display: none !important;
+  }
+
   header,
   aside,
   nav,

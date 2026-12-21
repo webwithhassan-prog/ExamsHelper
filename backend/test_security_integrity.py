@@ -72,6 +72,30 @@ class SecurityIntegrityTests(unittest.TestCase):
     def approve(self, payment_id, **values):
         return self.client.post(f"/api/admin/payments/{payment_id}/verify", json={"status": "approved", **values})
 
+    def test_premium_features_need_a_pass_and_free_ones_do_not(self):
+        room, paper = {"subject_id": 4}, "/api/mcq/practice-paper?subject_id="
+        self.assertEqual(self.client.post("/api/mcq/challenge-room/create", json=room).status_code, 403)
+        self.assertEqual(self.client.get(paper + "4").status_code, 403)
+        self.assertEqual(self.client.get("/api/mcq/exam-questions?subject_id=4").status_code, 200)
+        self.assertEqual(self.client.get("/api/study/units/4").status_code, 200)
+        self.assertEqual(self.client.get("/api/study/units/1").status_code, 403)
+        self.assertEqual(self.approve(self.purchase().json()["id"]).status_code, 200)
+        self.assertEqual(self.client.get("/api/study/units/1").status_code, 200)
+        self.assertEqual([q["id"] for q in self.client.get(paper + "1&unit_ids=1").json()], [1])
+        self.assertEqual(self.client.get(paper + "2").json(), [], "a semester pass must not open another semester")
+        self.assertEqual(self.client.post("/api/mcq/challenge-room/create", json=room).status_code, 200)
+
+    def test_ai_written_answers_need_a_pass(self):
+        from unittest.mock import patch
+        ask = {"unit_id": 4, "query": "Explain", "language": "english"}
+        with patch.object(ai_tutor.ai_engine, "configured", return_value=True), \
+             patch.object(ai_tutor.ai_engine, "_generate", return_value="Written answer") as generate:
+            free = self.client.post("/api/ai/explain", json=ask).json()
+            self.assertEqual((free["generated"], free["provider_status"]), (False, "pass_required"))
+            generate.assert_not_called()
+            self.approve(self.purchase().json()["id"])
+            self.assertTrue(self.client.post("/api/ai/explain", json=ask).json()["generated"])
+
     def test_price_plan_method_and_scope_validation(self):
         for values in ({"amount_pkr": 1}, {"track": "FAKE"}, {"scope_level": 9},
                        {"scope_track_id": 4}, {"payment_method": "Fake"}):
@@ -156,6 +180,7 @@ class SecurityIntegrityTests(unittest.TestCase):
         self.assertEqual(board["university_wars"][0]["total_xp"], 0)
 
     def test_room_hides_answers_and_uses_server_receipt(self):
+        self.approve(self.purchase().json()["id"])
         room = self.client.post("/api/mcq/challenge-room/create", json={"subject_id": 4}).json()
         self.assertNotIn("correct_option", room["questions"][0])
         code = room["room_code"]

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 import client from '../api/client';
+import PassRequired from './PassRequired';
 
 const field = 'min-h-11 w-full min-w-0 rounded-xl border border-slate-300 bg-white p-3 text-base text-slate-900 dark:border-slate-600 dark:bg-slate-800 dark:text-white';
 const button = 'min-h-11 rounded-xl border px-3 py-2 text-sm font-semibold disabled:opacity-50';
@@ -50,6 +51,7 @@ export default function StudyTutor({ unitId, unitTitle, initialQuery = '' }) {
     <h2 className="text-xl font-bold">Your lesson study assistant</h2>
     <p className="text-sm">Ask for an explanation, try a hint, or check your reasoning. Answers use the selected lesson; academic and clinical review may still be pending.</p>
     <p role="status" className="rounded-xl border p-3 text-sm">{status ? status.generation_configured ? 'AI generation is configured. Your question and recent conversation are sent with the lesson for explanation.' : 'Reference mode: lesson excerpts and practice prompts are available. Generated explanations and translations are not configured.' : 'Checking tutor availability. You can still try a lesson question.'}</p>
+    {status?.pass_required && <PassRequired>AI-written answers need a pass. Without one, the assistant shows the matching parts of your lesson for free.</PassRequired>}
     {!unitId && <div className="space-y-2"><label className="block">Find your lesson<input className={field} placeholder="Search a topic, such as vectors or SQL" value={search} onChange={e => setSearch(e.target.value)} disabled={busy} /></label>
       {searching && <p role="status">Finding lessons…</p>}
       <div className="max-h-52 space-y-2 overflow-y-auto">{matches.map(m => <button key={m.id} disabled={busy} className={`${button} block w-full text-left`} onClick={() => { setSelected(m); setMessages([]); setMatches([]); setError(''); }}>{m.title}<span className="block text-xs">{m.subtitle}</span></button>)}</div>

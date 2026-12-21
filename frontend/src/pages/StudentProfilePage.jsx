@@ -380,11 +380,11 @@ export default function StudentProfilePage() {
                 <Award className="w-6 h-6" />
               </div>
               <div>
-                <h3 className="text-base font-black text-slate-900 dark:text-white">PrepVault Pro Pass Access</h3>
+                <h3 className="text-base font-black text-slate-900 dark:text-white">Your pass</h3>
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
                   {isPro
-                    ? 'Active Pro Lifetime Subscription. Unlimited AI tutor queries, MCQs, and downloadable mind-maps.'
-                    : 'Opens the lessons and questions in your plan. Check exactly what it includes before you pay.'}
+                    ? 'Your pass is active. It opens every published unit in your plan, printable practice papers and class rooms.'
+                    : 'Units 1–3 of each finished course are free. A pass opens the rest, plus printable papers and class rooms.'}
                 </p>
               </div>
             </div>
@@ -394,7 +394,7 @@ export default function StudentProfilePage() {
               className="px-5 py-2.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm shadow-md transition-all shrink-0 flex items-center gap-2"
             >
               <Award className="w-4 h-4" />
-              <span>{isPro ? 'Manage Pro Pass' : 'Unlock Pro Pass (Rs. 950)'}</span>
+              <span>{isPro ? 'See plans' : 'See plans (from Rs. 499)'}</span>
             </button>
           </div>
         </div>

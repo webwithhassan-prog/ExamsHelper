@@ -13,6 +13,7 @@ import {
   Loader2, Maximize2, List, ArrowRight, CircleDot, GraduationCap, BarChart2,
   Share2, Users, Copy, Trophy, FileCheck2
 } from 'lucide-react';
+import PassRequired from '../components/PassRequired';
 import CustomPaperBuilderModal from '../components/CustomPaperBuilderModal';
 import {
   playSuccessChime,
@@ -78,6 +79,7 @@ export const McqSimulatorPage = () => {
   const [roomCopied, setRoomCopied] = useState(false);
   const [roomLoading, setRoomLoading] = useState(false);
   const [isPaperModalOpen, setIsPaperModalOpen] = useState(false);
+  const [roomError, setRoomError] = useState('');
 
   // Close all modals helper
   const closeAllModals = () => {
@@ -475,6 +477,7 @@ export const McqSimulatorPage = () => {
     }
     const subjId = selectedSubjectId ? Number(selectedSubjectId) : (subjects[0]?.id || 1);
     setRoomLoading(true);
+    setRoomError('');
 
     try {
       const res = await mcqAPI.createChallengeRoom({
@@ -494,7 +497,7 @@ export const McqSimulatorPage = () => {
       closeAllModals();
       playLevelUpChime();
     } catch (err) {
-      console.error('Failed to create challenge room:', err);
+      setRoomError(err.response?.status === 403 ? 'pass' : 'The class room could not be made. Please try again.');
     } finally {
       setRoomLoading(false);
     }
@@ -697,7 +700,7 @@ export const McqSimulatorPage = () => {
             <button
               onClick={() => openModal(setIsPaperModalOpen)}
               className="px-2.5 py-1 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 text-xs font-bold transition flex items-center gap-1.5 active:scale-95"
-              title="Generate Custom Mid-Term / Final Examination Paper (Printable A4)"
+              title="Make a printable practice paper"
             >
               <FileCheck2 className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
               <span className="hidden sm:inline">Generate Paper</span>
@@ -1674,6 +1677,8 @@ export const McqSimulatorPage = () => {
               </div>
             </div>
 
+            {roomError === 'pass' && <PassRequired>Creating a class room needs a pass. Joining a classmate's room is free for the free units.</PassRequired>}
+            {roomError && roomError !== 'pass' && <p role="alert" className="text-sm text-rose-700 dark:text-rose-300">{roomError}</p>}
             <div className="pt-2 flex items-center justify-end gap-2">
               <button
                 type="button"

@@ -114,7 +114,7 @@ def build_unit(course, folder, number, texts):
     longest = [q['id'] for q in items if key_is_longest(q['options'], q['correct_option'])]
     if len(longest) > MAX_LONGEST_KEY_SHARE * len(items):
         errors.append(f'correct answer is the longest option in {len(longest)} of {len(items)} items')
-    unit = dict(sequence=number, free_preview=number == 1, title=lesson['title'],
+    unit = dict(sequence=number, title=lesson['title'],
                 lesson={k: v for k, v in lesson.items() if k != 'title'}, mcqs=items)
     return unit, sources, errors
 

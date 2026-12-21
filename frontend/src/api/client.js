@@ -160,6 +160,7 @@ export const mcqAPI = {
   startAttempt: (data) => client.post('/mcq/attempts', data),
   getQuestions: (params) => client.get('/mcq/questions', { params }),
   getExamQuestions: (params) => client.get('/mcq/exam-questions', { params }),
+  getPracticePaper: (params) => client.get('/mcq/practice-paper', { params, paramsSerializer: { indexes: null } }),
   getStats: (params) => client.get('/mcq/stats', { params }),
   submitSimulator: (data) => client.post('/mcq/submit-simulator', data),
   getMistakes: () => client.get('/mcq/mistake-notebook'),

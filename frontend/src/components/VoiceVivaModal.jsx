@@ -8,7 +8,7 @@ import { aiAPI, gamificationAPI } from '../api/client';
 import { soundSynth } from '../utils/audioSynth';
 
 /**
- * VoiceVivaModal - Live Voice-to-Voice Oral Viva Examiner
+ * VoiceVivaModal - Live Viva practice, spoken aloud
  * Uses Web Speech Synthesis (Professor Voice) and SpeechRecognition (Student Mic Input).
  * ZERO-EMOJI COMPLIANT: Uses ONLY lucide-react SVG icons.
  */
@@ -295,14 +295,14 @@ export default function VoiceVivaModal({ isOpen, onClose, initialSubject = 'ANAT
             <div>
               <div className="flex items-center gap-2">
                 <h3 className="text-base sm:text-lg font-black tracking-tight">
-                  Voice-to-Voice Oral Viva Examiner
+                  Viva practice, spoken aloud
                 </h3>
                 <span className="px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-amber-400 text-slate-950 uppercase">
-                  UHS &amp; PU Board
+                  Self-practice
                 </span>
               </div>
               <p className="text-xs text-indigo-100">
-                Live spoken oral defense with real-time speech evaluation &amp; cross-examination
+                Practise saying your answers aloud. No marks are given.
               </p>
             </div>
           </div>
@@ -488,12 +488,12 @@ export default function VoiceVivaModal({ isOpen, onClose, initialSubject = 'ANAT
                     {loading ? (
                       <>
                         <Loader2 className="w-4 h-4 animate-spin" />
-                        <span>External Examiner Evaluating...</span>
+                        <span>Saving your answer...</span>
                       </>
                     ) : (
                       <>
                         <Send className="w-4 h-4" />
-                        <span>Submit Answer for Oral Grading</span>
+                        <span>Save answer and continue</span>
                       </>
                     )}
                   </button>
@@ -598,33 +598,24 @@ export default function VoiceVivaModal({ isOpen, onClose, initialSubject = 'ANAT
 
               <div className="space-y-1">
                 <span className="px-3 py-1 rounded-full text-xs font-mono font-bold bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 uppercase">
-                  Oral Defense Complete
+                  Practice complete
                 </span>
                 <h3 className="text-2xl font-black text-slate-900 dark:text-white mt-2">
-                  Official Viva Voce Examination Sheet
+                  Your viva practice
                 </h3>
                 <p className="text-xs text-slate-500">
-                  UHS / PU External Examiner Final Evaluation
+                  Unscored self-practice, not an official evaluation
                 </p>
               </div>
 
               {/* Cumulative Score */}
               <div className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 max-w-sm mx-auto space-y-2">
                 <span className="text-xs font-mono uppercase font-bold text-slate-500">
-                  Cumulative Standing
+                  Self-review
                 </span>
-                <div className="text-3xl font-black font-mono text-brand-600 dark:text-brand-400">
-                  {feedback?.final_viva_grade || 'Pass with Distinction'}
-                </div>
-                <div className="text-xs text-slate-600 dark:text-slate-300">
-                  Average Oral Score:{' '}
-                  <strong>
-                    {vivaHistory.length > 0
-                      ? (vivaHistory.reduce((acc, h) => acc + h.score, 0) / vivaHistory.length).toFixed(1)
-                      : '8.5'}{' '}
-                    / 10.0
-                  </strong>
-                </div>
+                <p className="text-sm text-slate-700 dark:text-slate-300">
+                  No marks are given. Compare your answers with the lesson.
+                </p>
               </div>
 
               {/* Questions Breakdown */}
@@ -643,7 +634,7 @@ export default function VoiceVivaModal({ isOpen, onClose, initialSubject = 'ANAT
                         <span className="text-slate-600 dark:text-slate-300 truncate">{h.q}</span>
                       </div>
                       <span className="font-mono font-bold text-emerald-600 dark:text-emerald-400 shrink-0">
-                        {h.score}/10
+                        {h.score == null ? 'Not scored' : `${h.score}/10`}
                       </span>
                     </div>
                   ))}

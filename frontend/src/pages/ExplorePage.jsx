@@ -627,7 +627,7 @@ export const ExplorePage = () => {
                   {/* Strictly 2 Clean Action Buttons */}
                   {/* Action Buttons */}
                   <div className="pt-4 mt-4 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                    <div className="flex items-center gap-2.5">
+                    <div className="flex flex-wrap items-center gap-2.5">
                       {hasUnits ? (
                         <>
                           <Link
@@ -653,6 +653,22 @@ export const ExplorePage = () => {
                         </div>
                       )}
                     </div>
+
+                    {hasUnits && (
+                      <details className="text-sm">
+                        <summary className="min-h-11 flex items-center cursor-pointer font-semibold text-slate-700 dark:text-slate-300">See all units</summary>
+                        <ul className="space-y-1">
+                          {safeUnits.map(u => (
+                            <li key={u.id}>
+                              <Link to={`/study/${sub.id}/unit/${u.id}`} className="min-h-11 flex items-center justify-between gap-3 text-slate-700 dark:text-slate-300 hover:text-indigo-600">
+                                <span>{u.unit_number}. {u.title}</span>
+                                <span className={`shrink-0 text-xs font-bold ${u.is_free_preview ? 'text-emerald-700 dark:text-emerald-400' : 'text-amber-700 dark:text-amber-400'}`}>{u.is_free_preview ? 'Free' : 'Pass'}</span>
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </details>
+                    )}
 
                     <button onClick={() => { closeAllModals(); setStudyPlanSubject(sub); }} className="w-full rounded-xl border border-indigo-200 py-2 text-sm font-semibold text-indigo-600 dark:text-indigo-300">Study plan, textbooks &amp; official assessments</button>
                     <p className="text-xs text-slate-500">{sub.curriculum_version}</p>

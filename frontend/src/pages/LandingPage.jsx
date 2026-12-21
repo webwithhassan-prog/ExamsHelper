@@ -15,9 +15,11 @@ const LOOP_STEPS = [
   { icon: CalendarCheck, title: 'Plan the next day', text: 'Set your exam date and daily minutes; the plan lists what fits before it.', to: '/learning-plan' },
 ];
 
+const FREE_ITEMS = ['Units 1–3 of every finished course', 'All MCQs of those units, with explanations', 'Tutor mode and timed mode', 'Mistake notebook and study plan', 'Join a class room made by a classmate', 'Calculators, flashcards and self-practice viva'];
+
 const PLANS = [
-  { name: 'BS Semester Pass', price: 'Rs. 799', period: 'per semester', scope: 'One semester of BSN or BS CS', items: ['Lessons published for that semester', 'Original practice MCQs with explanations', 'Mistake notebook and study plan'], featured: true },
-  { name: 'All-Access Pass', price: 'Rs. 2,499', period: 'for 365 days', scope: 'All programmes on PrepVault', items: ['Every published BSN and BS CS semester', 'MDCAT, ECAT and board material that is published', 'Mistake notebook and study plan'] },
+  { name: 'BS Semester Pass', price: 'Rs. 799', period: 'per semester', scope: 'One semester of BSN or BS CS', items: ['Every published unit in that semester', 'Printable practice papers with an answer key', 'Create class rooms for your classmates'], featured: true },
+  { name: 'All-Access Pass', price: 'Rs. 2,499', period: 'for 365 days', scope: 'All programmes on PrepVault', items: ['Every published BSN and BS CS semester', 'MDCAT, ECAT and board material that is published', 'Printable practice papers and class rooms'] },
   { name: 'MDCAT / ECAT / NET Pass', price: 'Rs. 1,299', period: 'per season', scope: 'Entry-test preparation', items: ['Published practice questions with explanations', 'Timed practice sets', 'Mistake notebook'] },
   { name: 'Matric & FSc Board Pass', price: 'Rs. 499', period: 'per class', scope: 'BISE / FBISE boards', items: ['Published Physics, Chemistry, Biology and Maths notes', 'Worked revision exercises'] },
 ];
@@ -143,7 +145,15 @@ export const LandingPage = () => {
             Pay with JazzCash, Easypaisa or Raast, then submit your transaction ID. Each payment is checked by hand before access opens.
             A plan covers material that is published; it does not include past papers.
           </p>
-          <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          <div className="mt-6 p-5 rounded-2xl border border-emerald-300 dark:border-emerald-800 bg-emerald-50 dark:bg-emerald-950/40">
+            <h3 className="font-bold text-slate-900 dark:text-white">Free, no payment</h3>
+            <ul className="mt-3 grid gap-2 sm:grid-cols-2 text-sm text-slate-700 dark:text-slate-300">
+              {FREE_ITEMS.map((item) => (
+                <li key={item} className="flex gap-2"><CheckCircle2 className="w-4 h-4 mt-0.5 text-emerald-600 shrink-0" aria-hidden="true" />{item}</li>
+              ))}
+            </ul>
+          </div>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2">
             {PLANS.map((plan) => (
               <div key={plan.name} className={`p-5 rounded-2xl flex flex-col bg-slate-50 dark:bg-slate-900 border ${plan.featured ? 'border-brand-500' : 'border-slate-200 dark:border-slate-800'}`}>
                 <h3 className="font-bold text-slate-900 dark:text-white">{plan.name}</h3>

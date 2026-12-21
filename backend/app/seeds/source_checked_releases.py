@@ -13,6 +13,7 @@ import json
 import re
 from pathlib import Path
 from app.models import Subject, StudyUnit, MCQQuestion
+from app.services.entitlements import FREE_UNITS_PER_COURSE
 
 RELEASES = Path(__file__).resolve().parents[1] / 'content_releases'
 FORMAT = 'source-checked-release-v1'
@@ -96,12 +97,12 @@ def apply_release(db, release):
             continue
         unit = units.get(unit_key)
         if not unit:
-            unit = StudyUnit(subject_id=subject.id, unit_number=spec['sequence'], release_key=unit_key, is_free_preview=bool(spec.get('free_preview')))
+            unit = StudyUnit(subject_id=subject.id, unit_number=spec['sequence'], release_key=unit_key)
             db.add(unit)
         cited = list(dict.fromkeys(c['source_id'] for c in lesson['checks']))
         links = '\n'.join(f"- [{release['sources'][s]['title']}]({release['sources'][s]['url']})"
                           + (f" — {release['sources'][s]['licence']}" if release['sources'][s].get('licence') else '') for s in cited)
-        put(unit, unit_number=spec['sequence'], title=spec['title'], notes_markdown=f"{lesson['notes_markdown']}\n\n## Sources\n{links}",
+        put(unit, unit_number=spec['sequence'], is_free_preview=spec['sequence'] <= FREE_UNITS_PER_COURSE, title=spec['title'], notes_markdown=f"{lesson['notes_markdown']}\n\n## Sources\n{links}",
             past_papers_markdown=f"# Original practice — not a past paper\n\n{lesson['practice_markdown']}",
             cheat_sheet_markdown=lesson['cheat_sheet_markdown'], viva_flashcards_json=json.dumps(lesson['flashcards'], ensure_ascii=False),
             source_url=release['sources'][release['syllabus_source']]['url'], publication_status='published', review_status=STATUS,
