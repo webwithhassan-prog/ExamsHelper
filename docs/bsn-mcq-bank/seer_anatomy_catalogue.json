@@ -1,0 +1,626 @@
+{
+ "SEER-body": {
+  "title": "NCI SEER Training: Introduction to the Human Body",
+  "url": "https://training.seer.cancer.gov/anatomy/body/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-body-functions": {
+  "title": "NCI SEER Training: Body Functions & Life Process",
+  "url": "https://training.seer.cancer.gov/anatomy/body/functions.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-body-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Human Body",
+  "url": "https://training.seer.cancer.gov/anatomy/body/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-body-terminology": {
+  "title": "NCI SEER Training: Anatomical Terminology",
+  "url": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular": {
+  "title": "NCI SEER Training: Introduction to the Cardiovascular System",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-blood": {
+  "title": "NCI SEER Training: Blood",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-blood-classification": {
+  "title": "NCI SEER Training: Classification & Structure of Blood Vessels",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/classification.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-blood-pathways": {
+  "title": "NCI SEER Training: Circulatory Pathways",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/pathways.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-blood-physiology": {
+  "title": "NCI SEER Training: Physiology of Circulation",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/physiology.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-heart": {
+  "title": "NCI SEER Training: Heart",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-heart-physiology": {
+  "title": "NCI SEER Training: Physiology of the Heart",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/physiology.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-heart-structure": {
+  "title": "NCI SEER Training: Structure of the Heart",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cardiovascular-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Cardiovascular System",
+  "url": "https://training.seer.cancer.gov/anatomy/cardiovascular/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes": {
+  "title": "NCI SEER Training: Cells, Tissues, & Membranes",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-cells": {
+  "title": "NCI SEER Training: Cell Structure & Function",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-cells-function": {
+  "title": "NCI SEER Training: Cell Function",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-cells-structure": {
+  "title": "NCI SEER Training: Cell Structure",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/structure.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-membranes": {
+  "title": "NCI SEER Training: Membranes",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/membranes.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-review": {
+  "title": "NCI SEER Training: Review: Cells, Tissues, and Membranes",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-tissues": {
+  "title": "NCI SEER Training: Body Tissues",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-tissues-connective": {
+  "title": "NCI SEER Training: Connective Tissue",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/connective.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-tissues-epithelial": {
+  "title": "NCI SEER Training: Epithelial Tissue",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/epithelial.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-tissues-muscle": {
+  "title": "NCI SEER Training: Muscle Tissue",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/muscle.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-cells_tissues_membranes-tissues-nervous": {
+  "title": "NCI SEER Training: Nervous Tissue",
+  "url": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/nervous.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive": {
+  "title": "NCI SEER Training: Introduction to the Digestive System",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-regions": {
+  "title": "NCI SEER Training: Regions of the Digestive System",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-regions-accessory": {
+  "title": "NCI SEER Training: Accessory Organs",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-regions-intestine": {
+  "title": "NCI SEER Training: Small & Large Intestine",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/intestine.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-regions-mouth": {
+  "title": "NCI SEER Training: Mouth",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/mouth.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-regions-pharynx": {
+  "title": "NCI SEER Training: Pharynx & Esophagus",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/pharynx.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-regions-stomach": {
+  "title": "NCI SEER Training: Stomach",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/regions/stomach.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Digestive System",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-digestive-structure": {
+  "title": "NCI SEER Training: General Structure of the Digestive System",
+  "url": "https://training.seer.cancer.gov/anatomy/digestive/structure.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine": {
+  "title": "NCI SEER Training: Introduction to the Endocrine System",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands": {
+  "title": "NCI SEER Training: Endocrine Glands & Their Hormones",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands-adrenal": {
+  "title": "NCI SEER Training: Adrenal Gland",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/adrenal.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands-gonads": {
+  "title": "NCI SEER Training: Gonads",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/gonads.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands-other": {
+  "title": "NCI SEER Training: Other Endocrine Glands",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/other.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands-pancreas": {
+  "title": "NCI SEER Training: Pancreas\u2014Islets of Langerhans",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands-pituitary": {
+  "title": "NCI SEER Training: Pituitary & Pineal Glands",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-glands-thyroid": {
+  "title": "NCI SEER Training: Thyroid & Parathyroid Glands",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-hormones": {
+  "title": "NCI SEER Training: Characteristics of Hormones",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/hormones.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-endocrine-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Endocrine System",
+  "url": "https://training.seer.cancer.gov/anatomy/endocrine/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic": {
+  "title": "NCI SEER Training: Introduction to the Lymphatic System",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic-components": {
+  "title": "NCI SEER Training: Components of the Lymphatic System",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic-components-nodes": {
+  "title": "NCI SEER Training: Lymph Nodes",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/nodes.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic-components-spleen": {
+  "title": "NCI SEER Training: Spleen",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/spleen.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic-components-thymus": {
+  "title": "NCI SEER Training: Thymus",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/thymus.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic-components-tonsils": {
+  "title": "NCI SEER Training: Tonsils",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/components/tonsils.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-lymphatic-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Lymphatic System",
+  "url": "https://training.seer.cancer.gov/anatomy/lymphatic/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular": {
+  "title": "NCI SEER Training: Introduction to the Muscular System",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-groups": {
+  "title": "NCI SEER Training: Muscle Groups",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-groups-head_neck": {
+  "title": "NCI SEER Training: Muscles of the Head and Neck",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/head_neck.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-groups-lower": {
+  "title": "NCI SEER Training: Muscles of the Lower Extremity",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/lower.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-groups-trunk": {
+  "title": "NCI SEER Training: Muscles of the Trunk",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/trunk.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-groups-upper": {
+  "title": "NCI SEER Training: Muscles of the Upper Extremity",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/groups/upper.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Muscular System",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-structure": {
+  "title": "NCI SEER Training: Structure of Skeletal Muscle",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/structure.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-muscular-types": {
+  "title": "NCI SEER Training: Muscle Types",
+  "url": "https://training.seer.cancer.gov/anatomy/muscular/types.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-nervous": {
+  "title": "NCI SEER Training: Introduction to the Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-nervous-organization": {
+  "title": "NCI SEER Training: Organization of the Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-nervous-organization-cns": {
+  "title": "NCI SEER Training: The Central Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-nervous-organization-pns": {
+  "title": "NCI SEER Training: The Peripheral Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-nervous-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Nervous System",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-nervous-tissue": {
+  "title": "NCI SEER Training: Nerve Tissue",
+  "url": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive": {
+  "title": "NCI SEER Training: Introduction to the Reproductive System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-female": {
+  "title": "NCI SEER Training: Female Reproductive System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-female-genitalia": {
+  "title": "NCI SEER Training: External Genitalia",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/genitalia.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-female-glands": {
+  "title": "NCI SEER Training: Mammary Glands",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/glands.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-female-ovaries": {
+  "title": "NCI SEER Training: Ovaries",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/ovaries.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-female-response": {
+  "title": "NCI SEER Training: Female Sexual Response & Hormone Control",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/response.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-female-tract": {
+  "title": "NCI SEER Training: Genital Tract",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/female/tract.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-male": {
+  "title": "NCI SEER Training: Male Reproductive System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-male-duct": {
+  "title": "NCI SEER Training: Duct System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/duct.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-male-glands": {
+  "title": "NCI SEER Training: Accessory Glands",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/glands.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-male-penis": {
+  "title": "NCI SEER Training: Penis",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/penis.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-male-response": {
+  "title": "NCI SEER Training: Male Sexual Response and Hormonal Control",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/response.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-male-testes": {
+  "title": "NCI SEER Training: Testes",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/male/testes.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-reproductive-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Reproductive System",
+  "url": "https://training.seer.cancer.gov/anatomy/reproductive/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory": {
+  "title": "NCI SEER Training: Introduction to the Respiratory System",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-capacity": {
+  "title": "NCI SEER Training: Respiratory Volumes and Capacities",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/capacity.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-mechanics": {
+  "title": "NCI SEER Training: Mechanics of Ventilation",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/mechanics.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-passages": {
+  "title": "NCI SEER Training: Conducting Passages",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-passages-bronchi": {
+  "title": "NCI SEER Training: Bronchi, Bronchial Tree, & Lungs",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-passages-larynx": {
+  "title": "NCI SEER Training: Larynx & Trachea",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/larynx.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-passages-nose": {
+  "title": "NCI SEER Training: Nose, Nasal Cavities, & Paranasal Sinuses",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/nose.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-passages-pharynx": {
+  "title": "NCI SEER Training: Pharynx",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/passages/pharynx.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-respiratory-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Respiratory System",
+  "url": "https://training.seer.cancer.gov/anatomy/respiratory/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal": {
+  "title": "NCI SEER Training: Introduction to the Skeletal System",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-articulations": {
+  "title": "NCI SEER Training: Articulations",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-classification": {
+  "title": "NCI SEER Training: Classification of Bones",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/classification.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-divisions": {
+  "title": "NCI SEER Training: Divisions of the Skeleton",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-divisions-appendicular": {
+  "title": "NCI SEER Training: Appendicular Skeleton (126 bones)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/appendicular.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-divisions-axial": {
+  "title": "NCI SEER Training: Axial Skeleton (80 bones)",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-growth": {
+  "title": "NCI SEER Training: Bone Development & Growth",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/growth.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Skeletal System",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-skeletal-tissue": {
+  "title": "NCI SEER Training: Structure of Bone Tissue",
+  "url": "https://training.seer.cancer.gov/anatomy/skeletal/tissue.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary": {
+  "title": "NCI SEER Training: Introduction to the Urinary System",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary-components": {
+  "title": "NCI SEER Training: Components of the Urinary System",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary-components-bladder": {
+  "title": "NCI SEER Training: Urinary Bladder",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/bladder.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary-components-kidney": {
+  "title": "NCI SEER Training: Kidneys",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary-components-ureters": {
+  "title": "NCI SEER Training: Ureters",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/ureters.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary-components-urethra": {
+  "title": "NCI SEER Training: Urethra",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/components/urethra.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ },
+ "SEER-urinary-review": {
+  "title": "NCI SEER Training: Review: Introduction to the Urinary System",
+  "url": "https://training.seer.cancer.gov/anatomy/urinary/review.html",
+  "opened_on": "2026-12-21",
+  "licence": "US government work, public domain unless marked"
+ }
+}

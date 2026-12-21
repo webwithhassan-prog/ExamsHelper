@@ -1,0 +1,77 @@
+{
+ "curriculum_id": "UHS_BSN_COMPASS_2025",
+ "course_code": "LOCAL-UHS-006",
+ "course_name": "Basic Anatomy",
+ "subject_id": 381,
+ "semester": 1,
+ "syllabus": {
+  "title": "UHS COMPASS curriculum for BSN (2025), Basic Anatomy, page 61",
+  "url": "https://www.uhs.edu.pk/downloads/compasscurriculumv113062025.pdf"
+ },
+ "sources_checked_on": {
+  "S3": "2026-12-21"
+ },
+ "source_note": "Page 61 read directly on 2026-12-21. It prints 10 units; inventory.json lists only 9 because the parser missed Unit X.",
+ "units": [
+  {
+   "sequence": 1,
+   "title": "General Anatomy",
+   "printed_topics": "Planes, axes, general body organization and structures, bone and cartilage, joint, muscle",
+   "page": 61
+  },
+  {
+   "sequence": 2,
+   "title": "Gross Anatomy of Digestive system",
+   "printed_topics": "Oral cavity, pharynx, esophagus, stomach, small and large intestine",
+   "page": 61
+  },
+  {
+   "sequence": 3,
+   "title": "Gross Anatomy of Urinary system",
+   "printed_topics": "Kidney, ureter, bladder, urethra",
+   "page": 61
+  },
+  {
+   "sequence": 4,
+   "title": "Gross Anatomy of cardiovascular and lymphatic system",
+   "printed_topics": "Heart, pericardium, arterial and venous system, major arteries and veins, lymph flow, lymph vessel and lymph node",
+   "page": 61
+  },
+  {
+   "sequence": 5,
+   "title": "Gross Anatomy of respiratory system",
+   "printed_topics": "Nose, paranasal sinuses, larynx, trachea, bronchus, lungs and diaphragm",
+   "page": 61
+  },
+  {
+   "sequence": 6,
+   "title": "Gross Anatomy of reproductive system",
+   "printed_topics": "Male: testis, spermatic cord, penis, prostate, bulbourethral glands. Female: ovaries, fallopian tubes, uterus, vagina, vulva, breast",
+   "page": 61
+  },
+  {
+   "sequence": 7,
+   "title": "Gross Anatomy of endocrine system",
+   "printed_topics": "Pituitary, thyroid, parathyroid, thymus, adrenal gland, kidneys",
+   "page": 61
+  },
+  {
+   "sequence": 8,
+   "title": "Gross Anatomy of Nervous system and sensory organs",
+   "printed_topics": "Brain, spinal cord, cranial nerves, brachial plexus, sciatic nerve, ear, eye, tongue, taste buds, nose",
+   "page": 61
+  },
+  {
+   "sequence": 9,
+   "title": "Histology of cells, tissues, epithelium and connective tissue",
+   "printed_topics": "Cells, tissues, epithelium, connective tissue",
+   "page": 61
+  },
+  {
+   "sequence": 10,
+   "title": "Histology of bone, cartilage, muscles, cardiovascular system, lymphoid and blood",
+   "printed_topics": "Bone, cartilage, muscles, cardiovascular system, lymphoid tissue, blood",
+   "page": 61
+  }
+ ]
+}

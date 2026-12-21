@@ -12,6 +12,8 @@ Reads pack/ and COURSE_FOLDER/release/unit-NN.json:
                         "hold": "reason", "risk_cleared": "reason"}},
    "new_mcqs": [{"id", "stem", "options", "correct_option", "option_explanations", "difficulty", "checks"}]}   (optional extra items)
   CHECK = {"source_id", "locator", "evidence"}
+A course written straight from sources has no pack/: every item goes in "new_mcqs", "mcqs" is left out, and
+course_config.json gives the outline as "syllabus": {"title", "url"}.
 "evidence" is a short exact passage. It must be found in SOURCE_TEXT_FOLDER/<source_id>.txt, the saved text of the
 opened source, so a citation cannot be made up. Evidence stays in the repo's review files and is not shown to students.
 """
@@ -20,6 +22,7 @@ import json
 import re
 import sys
 import unicodedata
+from collections import Counter
 from pathlib import Path
 
 BACKEND = Path(__file__).resolve().parents[2]
@@ -28,6 +31,7 @@ from app.seeds.source_checked_releases import FORMAT, hold_reason, item_text  # 
 from validate_study_pack import MAX_LONGEST_KEY_SHARE, key_is_longest  # noqa: E402
 
 MIN_NOTES_WORDS, MIN_FLASHCARDS = 600, 10
+MAX_SAME_KEY_SHARE = 0.4
 REQUIRED_HEADINGS = ['What you will learn', 'Key words', 'Common mistakes', 'Quick summary', 'Roman Urdu']
 
 
@@ -61,8 +65,10 @@ def check_evidence(label, checks, sources, texts, folder, errors):
 
 def build_unit(course, folder, number, texts):
     config = load(course / 'course_config.json')
-    pack = load(course / 'pack' / f"{config['course_code']}__L{number:02}.json")
+    pack_path = course / 'pack' / f"{config['course_code']}__L{number:02}.json"
+    pack = load(pack_path) if pack_path.is_file() else {'mcqs': []}
     work = load(course / 'release' / f'unit-{number:02}.json')
+    work.setdefault('mcqs', {})
     sources, lesson, errors = work['sources'], work['lesson'], []
     for source_id, source in sources.items():
         if not all(source.get(k) for k in ('title', 'url', 'opened_on', 'licence')):
@@ -111,6 +117,13 @@ def build_unit(course, folder, number, texts):
             errors.append(f"{item['id']}: needs four different options with explanations")
         check_evidence(item['id'], item.get('checks'), sources, texts, folder, errors)
         items.append(dict(item))
+    if len({q['id'] for q in items}) < len(items):
+        errors.append('an item ID is used twice')
+    stems = [plain(q['stem']) for q in items]
+    errors += [f"{q['id']}: same question as an earlier item" for n, q in enumerate(items) if stems[n] in stems[:n]]
+    letters = Counter(q['correct_option'] for q in items)
+    if items and max(letters.values()) > MAX_SAME_KEY_SHARE * len(items):
+        errors.append(f'correct answers are not spread out: {dict(sorted(letters.items()))}')
     longest = [q['id'] for q in items if key_is_longest(q['options'], q['correct_option'])]
     if len(longest) > MAX_LONGEST_KEY_SHARE * len(items):
         errors.append(f'correct answer is the longest option in {len(longest)} of {len(items)} items')
@@ -134,7 +147,7 @@ def main():
     parser.add_argument('--write', action='store_true')
     args = parser.parse_args()
     config = load(args.course / 'course_config.json')
-    syllabus = next(s for s in load(args.course / 'drafts' / 'unit-01.json')['references'] if s['id'] == 'S3')
+    syllabus = config.get('syllabus') or next(s for s in load(args.course / 'drafts' / 'unit-01.json')['references'] if s['id'] == 'S3')
     release = dict(format=FORMAT, curriculum_id=config['curriculum_id'], course_code=config['course_code'], unit_count=len(config['units']), syllabus_source='S3',
                    sources={'S3': dict(title=syllabus['title'], url=syllabus['url'], opened_on=config['sources_checked_on']['S3'])}, units=[])
     texts, failed = {}, False
