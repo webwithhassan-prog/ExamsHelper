@@ -92,7 +92,8 @@ def get_study_unit_content(
             "past_papers_markdown": unit.past_papers_markdown,
             "cheat_sheet_markdown": unit.cheat_sheet_markdown,
             "paper_blueprint_json": subject.paper_blueprint_json if subject else None,
-            "reference_textbook": get_reference_textbook_for_subject(subject.code, subject.name) if subject else "Standard HEC & University Curriculum Textbook",
+            # Source-checked lessons list the sources they really used, so no general textbook is named for them.
+            "reference_textbook": None if unit.release_key else get_reference_textbook_for_subject(subject.code, subject.name) if subject else "Standard HEC & University Curriculum Textbook",
             "executive_summary": layers.get("executive_summary"),
             "video_and_study_guide": layers.get("video_and_study_guide"),
             "flashcards": flashcards_list,

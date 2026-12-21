@@ -741,7 +741,6 @@ export const McqSimulatorPage = () => {
             </span>
             {[
               { id: 'all', label: 'All', icon: Layers },
-              { id: 'past_paper', label: 'Past Papers', icon: FileCheck },
               {
                 id: 'clinical_code',
                 label: activeTrack === 'BSCS' ? 'Code Traces' : 'Clinical Scenarios',

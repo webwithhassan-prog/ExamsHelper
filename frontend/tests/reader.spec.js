@@ -29,7 +29,7 @@ test('reader renders notes, contents and every tab without runtime errors', asyn
 
   if ((page.viewportSize()?.width || 0) >= 1024) {
     await expect(page.getByText('On This Page').filter({ visible: true }).first()).toBeVisible();
-    await page.getByRole('button', { name: /Past Papers & Viva/ }).first().click();
+    await page.getByRole('button', { name: /Practice & Viva/ }).first().click();
     await expect(page.getByText('Explain why cuff size matters.').filter({ visible: true }).first()).toBeVisible();
     await page.getByRole('button', { name: /Interactive Lab & Quiz/ }).first().click();
     await expect(page.getByText('Normal adult pulse?').filter({ visible: true }).first()).toBeVisible();

@@ -52,7 +52,7 @@ export const RegisterPage = () => {
             Create Student Account
           </h2>
           <p className="text-xs text-slate-500 dark:text-slate-400">
-            Select your discipline to personalize past papers and MCQs
+            Select your discipline to see your own lessons and MCQs
           </p>
         </div>
 

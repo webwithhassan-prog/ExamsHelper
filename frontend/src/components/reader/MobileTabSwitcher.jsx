@@ -25,7 +25,7 @@ const MobileTabSwitcher = ({ activeTab, setActiveTab }) => {
         }`}
       >
         <CheckSquare className="w-3.5 h-3.5" />
-        <span>2. Past Papers</span>
+        <span>2. Practice</span>
       </button>
       <button
         onClick={() => setActiveTab('flashcards_lab')}

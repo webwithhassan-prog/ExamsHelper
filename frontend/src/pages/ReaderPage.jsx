@@ -493,7 +493,7 @@ export const ReaderPage = () => {
 
   const studyTabs = [
     { id: 'notes', label: '1. Complete Notes & Cheat Sheet', sub: 'Textbook & Formula Sheet', icon: BookOpen },
-    { id: 'past_papers', label: '2. Solved 5-Year Past Papers & OSPE', sub: '8+ Solved SEQs & Lab Manual', icon: FileText },
+    { id: 'past_papers', label: '2. Practice & Viva', sub: 'Practice questions and flashcards', icon: FileText },
     { id: 'flashcards_lab', label: '3. Viva Flashcards & Interactive Lab', sub: 'Viva Deck & Simulation', icon: Sparkles },
   ];
 

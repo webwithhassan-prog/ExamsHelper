@@ -26,7 +26,7 @@ const DesktopTabSwitcher = ({ activeTab, setActiveTab }) => {
         }`}
       >
         <CheckSquare className="w-3.5 h-3.5 shrink-0" />
-        <span>2. Past Papers &amp; Viva</span>
+        <span>2. Practice &amp; Viva</span>
       </button>
 
       <button

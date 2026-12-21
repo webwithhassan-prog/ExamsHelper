@@ -14,7 +14,7 @@ const SubscriptionRequiredView = ({ isCheckoutOpen, setIsCheckoutOpen }) => {
         Active Academic Pass Required
       </h2>
       <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 max-w-md mx-auto leading-relaxed">
-        This unit contains verified 5-year solved past papers, formula cheat sheets, and viva flashcards. Unlock access via JazzCash, Easypaisa, or Raast.
+        This lesson, its practice questions, cheat sheet and flashcards are part of a pass. You can pay by JazzCash, Easypaisa or Raast. Unit 1 of each course is free to try.
       </p>
 
       <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">

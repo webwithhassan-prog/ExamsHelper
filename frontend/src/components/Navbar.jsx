@@ -137,7 +137,7 @@ export const Navbar = () => {
               <div className="flex items-center gap-2 truncate">
                 <Search className="w-3.5 h-3.5 text-slate-400 shrink-0" />
                 <span className="text-slate-500 dark:text-slate-400 truncate">
-                  Search subjects, past papers, K-maps...
+                  Search subjects and lessons...
                 </span>
               </div>
               <kbd className="px-1.5 py-0.5 text-[10px] font-mono rounded-md bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 font-bold shrink-0 ml-1.5 shadow-2xs">

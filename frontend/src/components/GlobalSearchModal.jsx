@@ -140,7 +140,7 @@ export const GlobalSearchModal = ({ isOpen, onClose }) => {
           <input
             ref={inputRef}
             type="text"
-            placeholder="Search subjects, 8 semesters, solved past papers, or K-Maps (Ctrl+K)..."
+            placeholder="Search subjects and lessons (Ctrl+K)..."
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             className="flex-1 text-sm bg-transparent border-none outline-none text-slate-900 dark:text-white placeholder:text-slate-400"
@@ -263,7 +263,7 @@ export const GlobalSearchModal = ({ isOpen, onClose }) => {
               {/* Suggested Search Tags */}
               <div className="p-4 text-center text-xs text-slate-400 space-y-2 border-t border-slate-100 dark:border-slate-800/80">
                 <Sparkles className="w-4 h-4 mx-auto text-brand-500 opacity-60" />
-                <p>Search across 8 Semesters of BSN &amp; CS, past papers, or K-Maps:</p>
+                <p>Search subjects and lessons, for example:</p>
                 <div className="flex flex-wrap justify-center gap-1.5 pt-1">
                   {['Anatomy', 'K-Maps', 'MDCAT Biology', 'Cardiac Cycle', 'DSA Big-O'].map((tag) => (
                     <button
