@@ -18,6 +18,8 @@ import SubjectCompendiumModal from '../components/SubjectCompendiumModal';
 import CourseOutlineAndLabModal from '../components/CourseOutlineAndLabModal';
 import { SubjectCardSkeleton } from '../components/Skeleton';
 import { playSuccessChime } from '../utils/audioSynth';
+import SyllabusNotice from '../components/SyllabusNotice';
+import { savedSemester } from '../utils/syllabusChoice';
 
 const BSN_PRESETS = [
   { id: 'UHS_BSN_COMPASS_2025', name: 'UHS COMPASS 2025', badge: '2025 scheme' },
@@ -28,11 +30,11 @@ const BSCS_PRESETS = [
 ];
 
 export const ExplorePage = () => {
-  const { user } = useAuth();
+  const { user, activeTrack } = useAuth();
   const { categorySlug } = useParams();
   const [searchParams, setSearchParams] = useSearchParams();
-  const initialTrackId = searchParams.get('trackId') ? Number(searchParams.get('trackId')) : 7; // default BSCS (7)
-  const initialLevel = searchParams.get('level') ? searchParams.get('level') : 'all';
+  const initialTrackId = searchParams.get('trackId') ? Number(searchParams.get('trackId')) : activeTrack === 'BSN' ? 6 : 7;
+  const initialLevel = searchParams.get('level') || (searchParams.get('trackId') ? null : savedSemester()) || 'all';
 
   const [tracks, setTracks] = useState([]);
   const [presetRegistry, setPresetRegistry] = useState({ BSN: BSN_PRESETS, BSCS: BSCS_PRESETS });
@@ -70,7 +72,7 @@ export const ExplorePage = () => {
   const [universityPreset, setUniversityPreset] = useState(() => {
     if (searchParams.get('curriculum')) return searchParams.get('curriculum');
     const saved = localStorage.getItem('prepvault_university_preset');
-    return [...BSN_PRESETS, ...BSCS_PRESETS].some(p => p.id === saved) ? saved : BSCS_PRESETS[0].id;
+    return saved || BSCS_PRESETS[0].id;
   });
   const [isAuthorityModalOpen, setIsAuthorityModalOpen] = useState(false);
   const availablePresets = presetRegistry[selectedTrackId === 6 ? 'BSN' : selectedTrackId === 7 ? 'BSCS' : `TRACK_${selectedTrackId}`] || [];
@@ -304,6 +306,8 @@ export const ExplorePage = () => {
           <span>My Profile &amp; Progress Vault &rarr;</span>
         </Link>
       </div>
+
+      <SyllabusNotice trackId={selectedTrackId} />
 
       {/* Clean 2-Step Wrapping Curriculum Selector Card (ZERO HORIZONTAL SCROLLBARS) */}
       <div className="p-4 sm:p-5 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-sm space-y-4">

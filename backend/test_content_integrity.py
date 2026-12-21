@@ -196,6 +196,22 @@ class ContentIntegrityTests(unittest.TestCase):
         presets = self.client.get('/api/catalog/university-presets').json()
         self.assertEqual(presets['TRACK_8'][0]['id'], 'LOCAL_PNC_FOUNDATIONS_2026')
 
+    def test_every_syllabus_choice_is_real_or_says_it_is_not_covered(self):
+        choices = self.client.get('/api/catalog/syllabus-choices').json()
+        self.assertEqual(len({c['id'] for c in choices}), len(choices))
+        self.assertEqual({c['program'] for c in choices}, {'BSN', 'CS', 'MDCAT', 'FSC'})
+        for choice in choices:
+            with self.subTest(choice['id']):
+                self.assertTrue(choice['note'])
+                if choice['curriculum_id']:
+                    response = self.client.get('/api/catalog/subjects', params={'track_id': choice['track_id'], 'university_preset': choice['curriculum_id']})
+                    self.assertEqual(response.status_code, 200, response.text)
+                    self.assertEqual({s['curriculum_id'] for s in response.json()}, {choice['curriculum_id']})
+                else:
+                    self.assertEqual(choice['status'], 'not_covered')
+        annual = next(c for c in choices if c['id'] == 'bsn-uhs-annual')
+        self.assertIsNone(annual['curriculum_id'])
+
     def test_bsn_hub_separates_policy_from_paper_rules_and_scopes_courses(self):
         response = self.client.get('/api/mcq/bsn-preparation')
         self.assertEqual(response.status_code, 200, response.text)

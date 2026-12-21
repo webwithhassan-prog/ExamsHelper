@@ -77,7 +77,7 @@ export const Sidebar = () => {
                   {activeTrack === 'BSN' ? 'BS Nursing' : 'BS Computer Science'}
                 </span>
                 <span className="text-[10px] text-slate-500 font-medium truncate">
-                  {activeTrack === 'BSN' ? 'UHS / Dow Standard' : 'FAST / PU Standard'}
+                  {activeTrack === 'BSN' ? 'UHS syllabus' : 'Punjab University and FAST'}
                 </span>
               </div>
             )}

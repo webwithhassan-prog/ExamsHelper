@@ -16,6 +16,7 @@ from app.services.curriculum_mapper import (
     get_reference_textbook_for_subject
 )
 from app.services.curriculum_registry import CURRICULA, ALIASES, DEFAULTS, presets
+from app.services.syllabus_cohorts import COHORTS
 from app.services.learning_resources import course_resources, course_requirements
 from app.security import get_optional_student
 
@@ -32,6 +33,11 @@ def learner_flags(db, user):
 @router.get("/university-presets")
 def get_university_presets():
     return presets()
+
+
+@router.get("/syllabus-choices")
+def get_syllabus_choices():
+    return COHORTS
 
 
 def content_metadata(subject, db):

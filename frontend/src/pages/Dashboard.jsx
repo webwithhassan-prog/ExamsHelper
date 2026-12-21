@@ -17,17 +17,16 @@ import StudyBackupAndCertModal from '../components/StudyBackupAndCertModal';
 import CourseOutlineAndLabModal from '../components/CourseOutlineAndLabModal';
 import { DashboardSkeleton, SubjectCardSkeleton } from '../components/Skeleton';
 import { playSuccessChime } from '../utils/audioSynth';
+import SyllabusNotice from '../components/SyllabusNotice';
+import { savedSemester } from '../utils/syllabusChoice';
 
 const BSN_PRESETS = [
-  { id: 'UHS_COMPASS', name: 'UHS Lahore COMPASS', badge: 'UHS Official' },
-  { id: 'PNC_HEC_NATIONAL', name: 'PNC / KMU National', badge: 'HEC Standard' },
-  { id: 'DOW_KMU_CLINICAL', name: 'Dow / KMU Clinical', badge: 'Clinical Track' },
+  { id: 'UHS_BSN_COMPASS_2025', name: 'UHS COMPASS 2025', badge: '2025 scheme' },
 ];
 
 const BSCS_PRESETS = [
-  { id: 'PU_LAHORE', name: 'Punjab University (PU)', badge: 'PU Scheme' },
-  { id: 'FAST_NUCES', name: 'FAST-NUCES Scheme', badge: 'FAST-NUCES' },
-  { id: 'NUST_COMSATS', name: 'NUST / COMSATS HEC', badge: 'NUST Standard' },
+  { id: 'PU_BSCS_SNAPSHOT_2026_11', name: 'Punjab University', badge: 'Confirm batch' },
+  { id: 'FAST_BSCS_TENTATIVE_2026_11', name: 'FAST-NUCES', badge: 'Tentative plan' },
 ];
 
 export const Dashboard = () => {
@@ -39,15 +38,15 @@ export const Dashboard = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   // Semester Selector: 'all' or 1..8
-  const [selectedSemester, setSelectedSemester] = useState('all');
+  const [selectedSemester, setSelectedSemester] = useState(() => savedSemester() || 'all');
   const [searchQuery, setSearchQuery] = useState('');
   const [isAuthorityModalOpen, setIsAuthorityModalOpen] = useState(false);
 
   // University Preset (persisted in localStorage)
   const [universityPreset, setUniversityPreset] = useState(() => {
+    const options = activeTrack === 'BSN' ? BSN_PRESETS : BSCS_PRESETS;
     const saved = localStorage.getItem('prepvault_university_preset');
-    if (saved) return saved;
-    return activeTrack === 'BSN' ? 'UHS_COMPASS' : 'PU_LAHORE';
+    return options.some((p) => p.id === saved) ? saved : options[0].id;
   });
 
   // Custom Subject Level Mappings for Irregular/Backlog Students
@@ -76,15 +75,8 @@ export const Dashboard = () => {
 
   // Sync preset if activeTrack changes to an incompatible preset
   useEffect(() => {
-    const bsnPresetIds = BSN_PRESETS.map((p) => p.id);
-    const bscsPresetIds = BSCS_PRESETS.map((p) => p.id);
-    if (activeTrack === 'BSN' && !bsnPresetIds.includes(universityPreset)) {
-      setUniversityPreset('UHS_COMPASS');
-      localStorage.setItem('prepvault_university_preset', 'UHS_COMPASS');
-    } else if (activeTrack === 'BSCS' && !bscsPresetIds.includes(universityPreset)) {
-      setUniversityPreset('PU_LAHORE');
-      localStorage.setItem('prepvault_university_preset', 'PU_LAHORE');
-    }
+    const options = activeTrack === 'BSN' ? BSN_PRESETS : BSCS_PRESETS;
+    if (!options.some((p) => p.id === universityPreset)) setUniversityPreset(options[0].id);
   }, [activeTrack]);
 
   // Collapsible Secondary Tools at Bottom (Collapsed by default for calm study)
@@ -357,7 +349,7 @@ export const Dashboard = () => {
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1.5 min-w-0">
             <p className="text-xs font-semibold text-slate-300">
-              {activeTrack === 'BSN' ? 'BS Nursing · UHS & PNC curriculum' : 'BS Computer Science · HEC, FAST & PU curriculum'} · {subjects.length} courses
+              {activeTrack === 'BSN' ? 'BS Nursing' : 'BS Computer Science'} · {subjects.length} courses
             </p>
             <h1 id="dashboard-greeting" className="text-xl sm:text-2xl font-bold tracking-tight text-white font-heading truncate">
               Assalam-o-Alaikum, {user?.full_name?.split('(')[0]?.trim() || user?.full_name || 'Student'}
@@ -412,6 +404,8 @@ export const Dashboard = () => {
           </div>
         </div>
       )}
+
+      <SyllabusNotice trackId={activeTrack === 'BSN' ? 6 : 7} />
 
       {/* 2. UNIFIED 2-ROW CURRICULUM CONTROL BAR */}
       <div className="p-4 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs space-y-3">
@@ -503,7 +497,7 @@ export const Dashboard = () => {
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-200 dark:hover:bg-slate-700'
                   }`}
               >
-                Sem {lvl} ({semesterCounts[lvl] || 6})
+                Sem {lvl} ({semesterCounts[lvl] || 0})
               </button>
             ))}
           </div>

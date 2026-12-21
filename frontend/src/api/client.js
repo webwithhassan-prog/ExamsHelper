@@ -130,6 +130,7 @@ export const catalogAPI = {
   getSubjects: (params) => swrGet('/catalog/subjects', { params }),
   getSubjectDetail: (id) => swrGet(`/catalog/subjects/${id}`),
   getCoverage: (id) => client.get(`/catalog/subjects/${id}/coverage`),
+  getSyllabusChoices: () => swrGet('/catalog/syllabus-choices'),
   getUniversityPresets: () => swrGet('/catalog/university-presets'),
   search: (q, params) => client.get('/catalog/search', { params: { q, ...params } }),
   getMetrics: () => swrGet('/catalog/summary-metrics'),

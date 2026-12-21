@@ -2,6 +2,8 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { BookOpen, GraduationCap, Timer, RotateCcw, ExternalLink, Search, AlertCircle } from 'lucide-react';
 import client from '../api/client';
+import SyllabusNotice from '../components/SyllabusNotice';
+import { savedSemester } from '../utils/syllabusChoice';
 
 const card = 'rounded-2xl border border-slate-200 bg-white dark:border-slate-800 dark:bg-slate-900';
 const field = 'min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-sm text-slate-900 dark:border-slate-700 dark:bg-slate-800 dark:text-white';
@@ -22,7 +24,7 @@ function HubSkeleton() {
 export default function BsnMcqPage() {
   const [data, setData] = useState(null);
   const [error, setError] = useState('');
-  const [semester, setSemester] = useState('1');
+  const [semester, setSemester] = useState(() => String(savedSemester() || 1));
   const [search, setSearch] = useState('');
   const [retry, setRetry] = useState(0);
   useEffect(() => {
@@ -54,6 +56,7 @@ export default function BsnMcqPage() {
         <h1 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">BSN MCQ preparation</h1>
         <p className="text-sm text-slate-600 dark:text-slate-400">{data.curriculum_label}</p>
       </header>
+      <SyllabusNotice trackId={6} />
 
       <div className="grid gap-4 lg:grid-cols-[1fr_1fr]">
         <section className="rounded-2xl border border-bsn-border bg-bsn-light p-5 space-y-2 text-slate-900 dark:border-teal-900 dark:bg-teal-950/40 dark:text-slate-100" aria-label="UHS policy evidence">

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
-import { gamificationAPI, paymentsAPI } from '../api/client';
+import { catalogAPI, gamificationAPI, paymentsAPI } from '../api/client';
 import {
   UserCheck, GraduationCap, Calendar, Award, Flame, Trophy,
   ShieldCheck, Download, Upload, CheckCircle2,
@@ -9,22 +9,26 @@ import {
 } from 'lucide-react';
 import CheckoutModal from '../components/CheckoutModal';
 import { playSuccessChime, triggerConfettiBurst } from '../utils/audioSynth';
+import { saveChoice, savedChoiceId } from '../utils/syllabusChoice';
 
 export default function StudentProfilePage() {
-  const { user, logout } = useAuth();
+  const { user, logout, activeTrack, switchTrack } = useAuth();
   const navigate = useNavigate();
 
   // Active Profile Tab
   const [activeTab, setActiveTab] = useState('program'); // 'program' | 'analytics' | 'vault' | 'backup'
 
   // Enrollment settings in localStorage
-  const [selectedTrack, setSelectedTrack] = useState(() => localStorage.getItem('prepvault_active_track') || 'CS');
-  const [selectedScheme, setSelectedScheme] = useState(() => localStorage.getItem('prepvault_active_preset') || 'PU_LAHORE');
+  const [selectedTrack, setSelectedTrack] = useState(() => localStorage.getItem('prepvault_active_track') || (activeTrack === 'BSN' ? 'BSN' : 'CS'));
+  const [choices, setChoices] = useState([]);
+  const [selectedChoiceId, setSelectedChoiceId] = useState(savedChoiceId);
+  const programChoices = choices.filter(c => c.program === selectedTrack);
+  const selectedChoice = programChoices.find(c => c.id === selectedChoiceId);
   const [selectedSemester, setSelectedSemester] = useState(() => parseInt(localStorage.getItem('prepvault_active_semester') || '1', 10));
 
   // User stats & pro status
-  const [xp, setXp] = useState(1280);
-  const [streak, setStreak] = useState(5);
+  const [xp, setXp] = useState(0);
+  const [streak, setStreak] = useState(0);
   const [isPro, setIsPro] = useState(false);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
   const [saveSuccessMsg, setSaveSuccessMsg] = useState('');
@@ -50,6 +54,7 @@ export default function StudentProfilePage() {
   });
 
   useEffect(() => {
+    catalogAPI.getSyllabusChoices().then(res => setChoices(Array.isArray(res?.data) ? res.data : [])).catch(() => {});
     // Sync Pro status from payments API or user profile
     try {
       paymentsAPI.getStatus().then(res => {
@@ -69,12 +74,12 @@ export default function StudentProfilePage() {
 
   const handleSaveEnrollment = useCallback(() => {
     localStorage.setItem('prepvault_active_track', selectedTrack);
-    localStorage.setItem('prepvault_active_preset', selectedScheme);
-    localStorage.setItem('prepvault_active_semester', selectedSemester.toString());
-    setSaveSuccessMsg('Degree & Semester preference saved successfully!');
+    saveChoice(selectedChoice, Math.min(selectedSemester, selectedChoice.levels || 8));
+    if (selectedTrack === 'BSN' || selectedTrack === 'CS') switchTrack(selectedTrack === 'BSN' ? 'BSN' : 'BSCS');
+    setSaveSuccessMsg('Your batch is saved.');
     playSuccessChime();
     setTimeout(() => setSaveSuccessMsg(''), 3000);
-  }, [selectedTrack, selectedScheme, selectedSemester]);
+  }, [selectedTrack, selectedChoice, selectedSemester, switchTrack]);
 
   // Export JSON backup
   const handleExportBackup = useCallback(() => {
@@ -86,7 +91,7 @@ export default function StudentProfilePage() {
         email: user?.email,
         full_name: user?.full_name,
         track: selectedTrack,
-        scheme: selectedScheme,
+        syllabus: selectedChoiceId,
         semester: selectedSemester
       },
       bookmarks: bookmarkedUnits,
@@ -108,7 +113,7 @@ export default function StudentProfilePage() {
     setBackupStatus('Backup exported as prepvault-backup.json');
     playSuccessChime();
     setTimeout(() => setBackupStatus(''), 4000);
-  }, [user, selectedTrack, selectedScheme, selectedSemester, bookmarkedUnits, stickyNotes, xp, streak]);
+  }, [user, selectedTrack, selectedChoiceId, selectedSemester, bookmarkedUnits, stickyNotes, xp, streak]);
 
   // Import JSON backup
   const handleImportBackup = useCallback((e) => {
@@ -131,15 +136,12 @@ export default function StudentProfilePage() {
           setSelectedTrack(data.user.track);
           localStorage.setItem('prepvault_active_track', data.user.track);
         }
-        if (data.user?.scheme) {
-          setSelectedScheme(data.user.scheme);
-          localStorage.setItem('prepvault_active_preset', data.user.scheme);
-        }
+        if (data.user?.syllabus) setSelectedChoiceId(data.user.syllabus);
         if (data.user?.semester) {
           setSelectedSemester(data.user.semester);
           localStorage.setItem('prepvault_active_semester', data.user.semester.toString());
         }
-        setBackupStatus('Backup restored successfully! All bookmarks and notes synced.');
+        setBackupStatus('Backup restored. Check your batch below, then press Save.');
         playSuccessChime();
         triggerConfettiBurst();
         setTimeout(() => setBackupStatus(''), 5000);
@@ -182,16 +184,16 @@ export default function StudentProfilePage() {
                 )}
               </div>
               <p className="text-sm text-indigo-200/80 mt-1 flex flex-wrap items-center gap-2">
-                <span>{user?.email || 'student@pakistan.edu'}</span>
+                <span>{user?.phone_number || 'Student account'}</span>
                 <span>•</span>
                 <span className="font-semibold text-white">{degreeTitle}</span>
                 <span>•</span>
-                <span className="text-indigo-300">Semester {selectedSemester}</span>
+                <span className="text-indigo-300">{selectedChoice?.levels > 0 ? `${selectedChoice.level_label} ${selectedSemester}` : selectedChoice?.label || 'Batch not chosen'}</span>
               </p>
             </div>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-3">
             <div className="px-4 py-2.5 rounded-2xl bg-slate-800/80 border border-slate-700/60 text-center">
               <div className="flex items-center gap-1.5 text-xs text-amber-400 font-bold justify-center">
                 <Flame className="w-4 h-4 text-amber-500" /> Streak
@@ -275,10 +277,10 @@ export default function StudentProfilePage() {
             <div>
               <h2 className="text-xl font-black text-slate-900 dark:text-white flex items-center gap-2">
                 <GraduationCap className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
-                <span>Academic Degree &amp; Affiliated Curriculum</span>
+                <span>Your degree, batch and semester</span>
               </h2>
               <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-                Customize your university scheme of study. PrepVault will filter your course catalog, past papers, and examiner notes to match your official board.
+                Tell us your batch. We will open your own syllabus and semester first, and tell you if we do not have your syllabus yet.
               </p>
             </div>
 
@@ -289,18 +291,15 @@ export default function StudentProfilePage() {
               </label>
               <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-3">
                 {[
-                  { id: 'CS', label: 'BS Computer Science', sub: 'PU, FAST, NUST Schemes' },
-                  { id: 'BSN', label: 'BS Nursing Generic', sub: 'PNC & UHS Lahore 4-Year' },
-                  { id: 'MDCAT', label: 'MDCAT & Entry Tests', sub: 'PMDC & NUMS Syllabus' },
-                  { id: 'FSC', label: 'FSc Pre-Med & Pre-Eng', sub: 'Punjab & Federal Boards' },
+                  { id: 'CS', label: 'BS Computer Science', sub: 'Punjab University, FAST' },
+                  { id: 'BSN', label: 'BS Nursing Generic', sub: 'UHS, 4-year degree' },
+                  { id: 'MDCAT', label: 'MDCAT & Entry Tests', sub: 'MDCAT, ECAT, NUST NET' },
+                  { id: 'FSC', label: 'Matric & FSc', sub: 'Federal Board (FBISE)' },
                 ].map((item) => (
                   <button
                     key={item.id}
-                    onClick={() => {
-                      setSelectedTrack(item.id);
-                      if (item.id === 'CS') setSelectedScheme('PU_LAHORE');
-                      if (item.id === 'BSN') setSelectedScheme('UHS_AFFILIATED');
-                    }}
+                    onClick={() => setSelectedTrack(item.id)}
+                    aria-pressed={selectedTrack === item.id}
                     className={`p-4 rounded-2xl border text-left transition-all ${
                       selectedTrack === item.id
                         ? 'border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/40 text-indigo-900 dark:text-indigo-200 ring-2 ring-indigo-500/30'
@@ -314,51 +313,34 @@ export default function StudentProfilePage() {
               </div>
             </div>
 
-            {/* University Scheme Dropdown */}
-            {selectedTrack === 'CS' && (
-              <div>
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                  2. University Scheme of Study
+            {/* Batch and syllabus */}
+            <fieldset className="space-y-2">
+              <legend className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">2. Your batch and syllabus</legend>
+              {programChoices.map(c => (
+                <label key={c.id} className={`flex gap-3 rounded-2xl border p-4 cursor-pointer ${selectedChoice?.id === c.id
+                  ? 'border-indigo-600 bg-indigo-50/70 dark:bg-indigo-950/40 ring-2 ring-indigo-500/30'
+                  : 'border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600'}`}>
+                  <input type="radio" name="syllabus" value={c.id} checked={selectedChoice?.id === c.id} onChange={() => setSelectedChoiceId(c.id)} className="mt-1 h-4 w-4 shrink-0" />
+                  <span className="text-sm">
+                    <span className="block font-semibold text-slate-900 dark:text-white">{c.label}</span>
+                    {c.status === 'not_covered' && <strong className="block text-amber-800 dark:text-amber-300">Not on PrepVault yet</strong>}
+                    <span className="block text-slate-600 dark:text-slate-400">{c.note}</span>
+                    {c.source_url && <a href={c.source_url} target="_blank" rel="noopener noreferrer" className="font-semibold text-indigo-700 dark:text-indigo-300 underline underline-offset-2">Official source</a>}
+                  </span>
                 </label>
-                <select
-                  value={selectedScheme}
-                  onChange={(e) => setSelectedScheme(e.target.value)}
-                  className="w-full sm:w-96 px-4 py-2.5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm focus:ring-2 focus:ring-indigo-500 outline-none"
-                >
-                  <option value="PU_LAHORE">University of the Punjab (PU Affiliated Colleges &amp; FCIT - HEC 2023)</option>
-                  <option value="PU_LEGACY">University of the Punjab (Legacy Scheme 2017–2022)</option>
-                  <option value="FAST_NUCES">FAST-NUCES (Islamabad, Lahore, Karachi, Peshawar, CFD)</option>
-                  <option value="NUST_COMSATS">NUST &amp; COMSATS National Computing Curriculum</option>
-                </select>
-              </div>
-            )}
-
-            {selectedTrack === 'BSN' && (
-              <div>
-                <label className="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                  2. Nursing Council &amp; Affiliated University
-                </label>
-                <select
-                  value={selectedScheme}
-                  onChange={(e) => setSelectedScheme(e.target.value)}
-                  className="w-full sm:w-96 px-4 py-2.5 rounded-2xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white font-medium text-sm focus:ring-2 focus:ring-indigo-500 outline-none"
-                >
-                  <option value="UHS_AFFILIATED">PNC &amp; UHS Lahore Affiliated Nursing Colleges (4-Year BSN)</option>
-                  <option value="UHS_COMPASS">UHS Modular COMPASS Curriculum</option>
-                  <option value="KMU_DOW">KMU Peshawar &amp; Dow University of Health Sciences</option>
-                </select>
-              </div>
-            )}
+              ))}
+            </fieldset>
 
             {/* Active Semester Grid */}
-            <div>
+            {selectedChoice?.levels > 0 && <div>
               <label className="text-xs font-bold uppercase tracking-wider text-slate-400 block mb-2">
-                3. Current Enrolled Semester (All 8 Semesters Available)
+                3. Your current {selectedChoice.level_label.toLowerCase()}
               </label>
               <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-8 gap-2">
-                {[1, 2, 3, 4, 5, 6, 7, 8].map((sem) => (
+                {Array.from({ length: selectedChoice.levels }, (_, n) => n + 1).map((sem) => (
                   <button
                     key={sem}
+                    aria-pressed={selectedSemester === sem}
                     onClick={() => setSelectedSemester(sem)}
                     className={`py-3 rounded-2xl font-black text-sm border transition-all text-center ${
                       selectedSemester === sem
@@ -366,21 +348,21 @@ export default function StudentProfilePage() {
                         : 'bg-slate-50 dark:bg-slate-800/80 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-slate-300'
                     }`}
                   >
-                    <div>Sem {sem}</div>
-                    <div className="text-[10px] font-normal text-slate-400 mt-0.5">6 Subjects</div>
+                    {selectedChoice.level_label} {sem}
                   </button>
                 ))}
               </div>
-            </div>
+            </div>}
 
             {/* Action Bar */}
             <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-slate-200 dark:border-slate-800">
               <button
                 onClick={handleSaveEnrollment}
-                className="px-6 py-2.5 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-black text-sm shadow-md transition-all flex items-center gap-2"
+                disabled={!selectedChoice}
+                className="disabled:opacity-50 disabled:cursor-not-allowed px-6 py-2.5 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white font-black text-sm shadow-md transition-all flex items-center gap-2"
               >
                 <CheckCircle2 className="w-4 h-4" />
-                <span>Save Enrollment Preference</span>
+                <span>Save my batch</span>
               </button>
 
               {saveSuccessMsg && (
@@ -402,7 +384,7 @@ export default function StudentProfilePage() {
                 <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
                   {isPro
                     ? 'Active Pro Lifetime Subscription. Unlimited AI tutor queries, MCQs, and downloadable mind-maps.'
-                    : 'Upgrade for Rs. 950 to unlock all 48 subjects, official university past papers, and offline exports.'}
+                    : 'Opens the lessons and questions in your plan. Check exactly what it includes before you pay.'}
                 </p>
               </div>
             </div>
